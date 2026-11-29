@@ -22,6 +22,11 @@ After launch
 
 
 
+### 29 Nov 00:25 (Tony, screenshots of long cards on his phone)
+- Card layout fixed (pushed, Obtainium build): every card is the same height, the pips and buttons never move; a fact that still overflows steps down to 28px, then 24px (a safety net only, until the old cards are shortened). Checked at 412px in headless Chrome with Laddie, Tuvalu, the Pink Floyd pig and Tyrebagger.
+- Shortening the old cards is now first in the nightly run whenever two or more pages wait (both do), ahead of new areas. Tonight's run should shorten most of the 164 and send one review page. Also: Tuvalu (present tense, rule 20), Soho's "soho!," punctuation, Laddie (36 words).
+- Knock-on: the 28/24px step-down adds two font sizes to the card while any long card remains; once all shipped cards are 150 characters or less, check none trigger it and remove the two .long rules.
+
 ## Open area review pages (nightly run reads these first)
 - Batch 17, Lambeth and Clapham area run: https://claude.ai/artifact/B5KQANzJ3mmmrDrA3cuPXW (answers in collection review-batch-17; empty at 28 Nov night). 0 or 1 reject of the 12 new ships all 114 facts.
 - Batch 16, Bromley area run: https://claude.ai/artifact/17vuahQaZFrR4Raa6naJQC (answers in collection review-batch-16; empty at 27 Nov night). 0 or 1 reject of the 12 new ships all 97 facts.
