@@ -27,8 +27,13 @@ body.carded .tally { opacity: 0; }
 #cards.gone { opacity: 0; pointer-events: none; }
 #cards.wait { opacity: 0; pointer-events: none; } /* 9pm: the dust gathers first, then the cards fade in */
 #cards[hidden] { display: none; }
-.deck { position: relative; flex: 1; }
-.card { position: absolute; inset: 0; border-radius: 32px; background: #FFFFFF; color: var(--ink); padding: 32px 24px 24px; display: flex; flex-direction: column; touch-action: none; user-select: none; will-change: transform; }
+.deck { position: relative; flex: 1; min-height: 0; }
+.card { position: absolute; inset: 0; border-radius: 32px; background: #FFFFFF; color: var(--ink); padding: 32px 24px 24px; display: flex; flex-direction: column; overflow: hidden; touch-action: none; user-select: none; will-change: transform; }
+/* 29 Nov: every card is the same height, so the pips never move. A card that's still too long (the old ones,
+   until they're shortened) steps its fact down a size rather than pushing anything off screen. */
+.card > * { flex-shrink: 0; } /* the buttons keep their 64px; only .grow gives way */
+.card.long h2 { font-size: 28px; line-height: 36px; }
+.card.longer h2 { font-size: 24px; line-height: 32px; }
 .card h2 { margin: 0; font-size: 32px; line-height: 40px; font-weight: 600; letter-spacing: 0.2px; text-wrap: balance; }
 .card p { margin: 16px 0 0; font-size: 17px; line-height: 24px; color: var(--ink-soft); text-wrap: pretty; }
 .card .grow { flex: 1; min-height: 24px; } /* 27 Nov: the place line never touches the buttons */
@@ -43,7 +48,7 @@ body.carded .tally { opacity: 0; }
 /* A reopened find: same card, same scrim. */
 .peek { position: fixed; inset: 0; z-index: 5; padding: 96px 24px 24px; background: rgba(26,26,26,0.5); display: none; }
 .peek.on { display: flex; flex-direction: column; }
-.peek .card { position: relative; inset: auto; flex: 1; touch-action: pan-y; }
+.peek .card { position: relative; inset: auto; flex: 1 1 0; min-height: 0; touch-action: pan-y; }
 .pill { height: 64px; width: 100%; border-radius: 999px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font: 600 17px/24px var(--font); }
 .pill + .pill { margin-top: 16px; }
 
@@ -148,12 +153,17 @@ const nb = s => s.replace(/-/g, '\u2011'); // hyphenated words never break
 // Cards show just the area (22 Nov): Barclays, Enfield is Enfield; 145 Piccadilly is Piccadilly. The full place
 // still goes into Tell me more, where the detail helps.
 const area = p => String(p).split(',').pop().trim().replace(/^\d+[a-z]?\s+/i, '');
+function fitCard(el) {
+  el.classList.remove('long', 'longer');
+  if (el.scrollHeight > el.clientHeight + 1) el.classList.add('long');
+  if (el.scrollHeight > el.clientHeight + 1) el.classList.add('longer');
+}
 function renderCard() {
   const f = CARDS[idx], el = document.createElement('article');
   el.className = 'card';
   el.innerHTML = `<h2>${nb(esc(f.fact))}</h2><p>${esc(area(f.place))}${f.at ? ', ' + new Date(f.at).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) : ''}</p>`;
   el.setAttribute('aria-label', `Find ${idx + 1} of ${CARDS.length}. Swipe or tap for the next one.`);
-  deck.innerHTML = ''; deck.appendChild(el); wire(el);
+  deck.innerHTML = ''; deck.appendChild(el); wire(el); fitCard(el);
   pips.innerHTML = CARDS.length > 1 ? CARDS.map((_, i) => `<button type="button" aria-label="Find ${i + 1} of ${CARDS.length}"><i class="${i === idx ? 'now' : ''}"></i></button>`).join('') : '';
 }
 function page(n) { if (n < 0) return; if (n >= CARDS.length) { finish(); return; } idx = n; renderCard(); }
@@ -489,7 +499,7 @@ function showPeek(f, move) {
   document.getElementById('peekMore').hidden = String(f.id).startsWith('demo-'); // example finds open a placeholder card, nothing to ask about
   const day = keptInOrder().filter(g => g.d === f.d);
   document.getElementById('peekPips').innerHTML = day.length > 1 ? day.map(g => `<i${g === f ? ' class="now"' : ''}></i>`).join('') : '';
-  document.getElementById('peek').classList.add('on');
+  document.getElementById('peek').classList.add('on'); fitCard(document.querySelector("#peek .card"));
   if (move) { const m = balls.find(b => b.userData.f === f); if (m) glide = m.position.clone(); }
 }
 (() => {
