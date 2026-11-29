@@ -1,0 +1,2792 @@
+[
+ {
+  "id": "rp-never-a-park",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Raynes Park",
+  "points": [
+   [
+    51.407,
+    -0.229,
+    600
+   ]
+  ],
+  "line": "Did you know, Raynes Park was never a park?",
+  "fact": "Raynes Park was never a park. From 1822 Edward Rayne farmed here, splitting his land into three 'parks': one for animals, one for crops, one for hay.",
+  "source": "Hidden London, Raynes Park",
+  "year": 1900,
+  "topic": "names",
+  "old_fact": "Raynes Park was never a park. Edward Rayne farmed here from 1822 and split his land into three 'parks': one for sheep and cows, one for peas, turnips and swedes, one for hay.",
+  "old_line": "Did you know, Raynes Park was never a park?"
+ },
+ {
+  "id": "rp-station",
+  "kind": "building",
+  "score": 8,
+  "place": "Raynes Park station",
+  "points": [
+   [
+    51.4094,
+    -0.2299,
+    250
+   ]
+  ],
+  "line": "Did you know, a Victorian guidebook mocked Raynes Park station?",
+  "fact": "In 1889 a guidebook writer called a Norfolk halt possibly the least important station in England, except Raynes Park.",
+  "source": "LAMAS Transactions vol. 34, Railway development in south-west London",
+  "year": 1871,
+  "topic": "transport",
+  "old_fact": "In 1889 a guidebook writer called a Norfolk halt possibly the least important station in England, except Raynes Park. It had opened in 1871, on Edward Rayne's old farmland.",
+  "old_line": "Did you know, a Victorian guidebook mocked your station?"
+ },
+ {
+  "id": "rp-apostles",
+  "kind": "building",
+  "score": 7,
+  "place": "The Apostles",
+  "points": [
+   [
+    51.4068,
+    -0.2235,
+    300
+   ]
+  ],
+  "line": "Did you know, the Apostles aren't named after the Apostles?",
+  "fact": "The twelve terraced roads south of the railway at Raynes Park are known locally as the Apostles. Not one of them is named after an apostle.",
+  "source": "Raynes Park, Wikipedia; Wikishire",
+  "year": 1910,
+  "topic": "buildings",
+  "old_fact": "The twelve terraced roads south of the railway are known locally as the Apostles. None is named after one. They were laid out over a Victorian cricket ground.",
+  "old_line": "Did you know, the Apostles aren't named after the Apostles?"
+ },
+ {
+  "id": "beverley-brook",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Beverley Brook",
+  "points": [
+   [
+    51.4045,
+    -0.245,
+    1300
+   ]
+  ],
+  "line": "Did you know, Beverley Brook is named after beavers?",
+  "fact": "Beverley Brook, just west of Raynes Park, means a place where beavers live. It was first written down, as Beferithi, in 693.",
+  "source": "Merton Council, Beverley Brook Walk; London's Lost Rivers",
+  "year": 693,
+  "topic": "nature",
+  "old_fact": "Beverley Brook, just west of Raynes Park, is Beaver's Ley: a place where beavers live. It was written down as Beferithi in 693. Beavers were gone from Britain by Tudor times.",
+  "old_line": "Did you know, you were near a brook named after beavers?"
+ },
+ {
+  "id": "findon-haddie",
+  "kind": "fishing",
+  "score": 9,
+  "place": "Findon",
+  "points": [
+   [
+    57.0689,
+    -2.1022,
+    600
+   ]
+  ],
+  "line": "Did you know, the Finnan haddie is named after the village just north of Portlethen?",
+  "fact": "Findon, just north of Portlethen, gave its name to the Finnan haddie. Victorian gazetteers say its fishers were the first to cure the smoked haddock.",
+  "source": "Groome, Ordnance Gazetteer of Scotland (1882-4); Bartholomew, Gazetteer of the British Isles (1887); Wikipedia: Findon, Aberdeenshire",
+  "year": 1800,
+  "topic": "everyday",
+  "old_fact": "Findon, on the cliffs just north of Portlethen, gave its name to the Finnan haddie. Victorian gazetteers say its fishers were the first to cure the famous smoked haddock.",
+  "old_line": "Did you know, the Finnan haddie is named after the village just north of Portlethen?"
+ },
+ {
+  "id": "portlethen-castle",
+  "kind": "building",
+  "score": 7,
+  "place": "Mains of Portlethen",
+  "points": [
+   [
+    57.0585,
+    -2.118,
+    700
+   ]
+  ],
+  "line": "Did you know, Portlethen once had a castle that simply vanished?",
+  "fact": "A 1600s castle stood where Mains of Portlethen farm is now. Nobody knows why it disappeared, but bits of its walls are inside the farmhouse.",
+  "source": "Wikipedia: Portlethen Village (Castle)",
+  "year": 1500,
+  "topic": "buildings",
+  "old_fact": "A 1600s castle, built by the laird Robert Buchan, stood where Mains of Portlethen farm is now. Nobody knows why it disappeared. Bits of its walls are inside the farmhouse.",
+  "old_line": "Did you know, Portlethen once had a castle that simply vanished?"
+ },
+ {
+  "id": "causey-army",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Causey Mounth",
+  "points": [
+   [
+    57.056,
+    -2.145,
+    800
+   ]
+  ],
+  "line": "Did you know, a 9,000-strong army once marched through Portlethen?",
+  "fact": "In 1639 a Covenanter army of 9,000 men marched past Portlethen on the Causey Mounth, then the only road south from Aberdeen across the bog.",
+  "source": "Wikipedia: Portlethen Village and Downies (Causey Mounth)",
+  "year": 1639,
+  "topic": "war",
+  "old_fact": "In 1639 the Earl Marischal and Montrose led a Covenanter army of 9,000 men along the Causey Mounth past Portlethen, the only road south from Aberdeen across the bog.",
+  "old_line": "Did you know, a 9,000-strong army once marched through Portlethen?"
+ },
+ {
+  "id": "downies-petition",
+  "kind": "fishing",
+  "score": 7,
+  "place": "Downies",
+  "points": [
+   [
+    57.033,
+    -2.117,
+    600
+   ]
+  ],
+  "line": "Did you know, Downies nearly vanished, then fought the planners?",
+  "fact": "In the 1920s Downies was a near-derelict fishing village. When the new town came in the 1970s, all but six residents signed a petition against it.",
+  "source": "Peter Anson via old-portlethen.co.uk (1920s to 1940s); Press and Journal, Old Portlethen gallery (2025)",
+  "year": 1900,
+  "topic": "work",
+  "old_fact": "In the 1920s Downies was a near-derelict fishing village: a few whitewashed houses among ruins. When the new town came in the 1970s, all but six residents signed a petition against it.",
+  "old_line": "Did you know, Downies nearly vanished, then fought the planners?"
+ },
+ {
+  "id": "laddie-station",
+  "kind": "modern",
+  "score": 9,
+  "place": "Wimbledon station",
+  "points": [
+   [
+    51.4232,
+    -0.2043,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a stuffed dog collected money at Wimbledon station until 1990?",
+  "fact": "Laddie the dog collected money at Wimbledon station from 1949, with a box on his back. Stuffed after he died, he went on collecting there until 1990.",
+  "source": "Wikipedia: Wimbledon station",
+  "year": 1960,
+  "topic": "animals",
+  "old_fact": "Laddie the dog collected money at Wimbledon station from 1949, with a box on his back. When he died he was stuffed and put back on the platform in a glass case, still collecting, until 1990.",
+  "old_line": "Did you know, a stuffed dog collected money at Wimbledon station until 1990?"
+ },
+ {
+  "id": "merton-statute",
+  "kind": "medieval",
+  "score": 9,
+  "place": "Merton Priory",
+  "points": [
+   [
+    51.4142,
+    -0.1812,
+    400.0
+   ]
+  ],
+  "line": "Did you know, England's first recorded statute was passed in Merton?",
+  "fact": "In 1236 Henry III held a parliament at Merton Priory and passed England's first recorded statute, a written law. The priory itself is long gone.",
+  "source": "Wikipedia: Merton Priory",
+  "year": 1236,
+  "topic": "law",
+  "old_fact": "In 1236 Henry III held a parliament at Merton Priory and passed England's first recorded statute, a written law. The priory is long gone, and a Sainsbury's stands on the site.",
+  "old_line": "Did you know, England's first recorded statute was passed where Sainsbury's is now?"
+ },
+ {
+  "id": "mosque-chimney",
+  "kind": "building",
+  "score": 9,
+  "place": "Baitul Futuh, Morden",
+  "points": [
+   [
+    51.3961,
+    -0.1989,
+    350.0
+   ]
+  ],
+  "line": "Did you know, the minaret of Morden's mosque was a dairy chimney?",
+  "fact": "Baitul Futuh, the mosque in Morden, was built on an old Express Dairies depot. Its 35m minaret is the dairy's chimney, converted.",
+  "source": "Wikipedia: Baitul Futuh Mosque",
+  "year": 2003,
+  "topic": "religion",
+  "old_fact": "Baitul Futuh in Morden, one of the largest mosque complexes in Europe, stands on an old Express Dairies depot. Its 35m minaret is the dairy's chimney, converted.",
+  "old_line": "Did you know, the minaret of Morden's mosque was a dairy chimney?"
+ },
+ {
+  "id": "john-innes-compost",
+  "kind": "modern",
+  "score": 9,
+  "place": "Merton Park",
+  "points": [
+   [
+    51.4092,
+    -0.208,
+    400.0
+   ]
+  ],
+  "line": "Did you know, John Innes compost was invented in Merton Park?",
+  "fact": "John Innes compost was invented in Merton Park, at a plant research centre, the John Innes Horticultural Institution. The recipe came out in 1938.",
+  "source": "Wikipedia: Merton Park",
+  "year": 1938,
+  "topic": "science",
+  "old_fact": "John Innes compost was invented in Merton Park, at the John Innes Horticultural Institution, a plant research centre. Its scientists published the recipe in 1938.",
+  "old_line": "Did you know, John Innes compost was invented in Merton Park?"
+ },
+ {
+  "id": "ophelia-hogsmill",
+  "kind": "landscape",
+  "score": 9,
+  "place": "Old Malden",
+  "points": [
+   [
+    51.3823,
+    -0.2612,
+    500.0
+   ]
+  ],
+  "line": "Did you know, the river in the painting Ophelia is the Hogsmill in Old Malden?",
+  "fact": "The painting Ophelia by Millais shows Hamlet's Ophelia drowning. He painted its riverbank in 1852 on the Hogsmill, by Church Road in Old Malden.",
+  "source": "Wikipedia: Old Malden; Ophelia (Millais)",
+  "year": 1852,
+  "topic": "art",
+  "old_fact": "Millais's painting Ophelia shows Hamlet's Ophelia drowning in a river. He painted the riverbank in 1852 along the Hogsmill, beside Church Road in Old Malden.",
+  "old_line": "Did you know, the river in Millais's famous painting Ophelia is the Hogsmill in Old Malden?"
+ },
+ {
+  "id": "wimbledon-nz",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wimbledon Common",
+  "points": [
+   [
+    51.4297,
+    -0.2383,
+    900.0
+   ]
+  ],
+  "line": "Did you know, a place in New Zealand is called Wimbledon because of one gunshot?",
+  "fact": "In the 1880s a New Zealander shot a bullock from far off. Onlookers called it worthy of Wimbledon's rifle contests, so the spot was named Wimbledon.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1880,
+  "topic": "names",
+  "old_fact": "In the 1880s someone in New Zealand shot a bullock from very far away. Onlookers said it was worthy of the rifle championships then held at Wimbledon, so the place was named Wimbledon.",
+  "old_line": "Did you know, a place in New Zealand is called Wimbledon because of one gunshot?"
+ },
+ {
+  "id": "henman-hill",
+  "kind": "modern",
+  "score": 8,
+  "place": "Henman Hill",
+  "points": [
+   [
+    51.4356,
+    -0.216,
+    300.0
+   ]
+  ],
+  "line": "Did you know, Henman Hill's real name comes from New Zealand's highest mountain?",
+  "fact": "Henman Hill is officially Aorangi Terrace, after a New Zealand rugby club's ground. Aorangi is the Māori name for New Zealand's highest mountain.",
+  "source": "Wikipedia: Henman Hill",
+  "year": 1981,
+  "topic": "sport",
+  "old_fact": "The grass bank called Henman Hill is officially Aorangi Terrace. A New Zealand rugby club played here until 1981 and named its ground Aorangi, the Māori name for New Zealand's highest mountain.",
+  "old_line": "Did you know, Henman Hill's real name comes from New Zealand's highest mountain?"
+ },
+ {
+  "id": "gore-worple-road",
+  "kind": "modern",
+  "score": 8,
+  "place": "Worple Road",
+  "points": [
+   [
+    51.4161,
+    -0.2141,
+    400.0
+   ]
+  ],
+  "line": "Did you know, the first Wimbledon champion said tennis would never be a great game?",
+  "fact": "The first Wimbledon champion, Spencer Gore, won on Worple Road in 1877. He said: \"Lawn tennis will never rank among our great games.\"",
+  "source": "Wikipedia: All England Lawn Tennis and Croquet Club",
+  "year": 1877,
+  "topic": "sport",
+  "old_fact": "The first Wimbledon championship was played in 1877, on Worple Road. The winner, Spencer Gore, said: \"Lawn tennis will never rank among our great games.\"",
+  "old_line": "Did you know, the first Wimbledon champion said tennis would never be a great game?"
+ },
+ {
+  "id": "tuvalu-house",
+  "kind": "modern",
+  "score": 8,
+  "place": "Worple Road",
+  "points": [
+   [
+    51.412,
+    -0.2245,
+    300.0
+   ]
+  ],
+  "line": "Did you know, Tuvalu was represented in the UK from a house on Worple Road?",
+  "fact": "Tuvalu, a small Pacific island nation, had no ambassador in the UK. Its honorary consul worked from Tuvalu House, a house on Worple Road.",
+  "source": "Wikipedia: Tuvalu House",
+  "year": 2000,
+  "topic": "politics",
+  "old_fact": "Tuvalu, a small Pacific island nation, has no ambassador in the UK. Its honorary consul works from Tuvalu House, 230 Worple Road, and campaigns from there about rising sea levels.",
+  "old_line": "Did you know, Tuvalu is represented in the UK from a house on Worple Road?"
+ },
+ {
+  "id": "nuncio-racehorse",
+  "kind": "building",
+  "score": 8,
+  "place": "54 Parkside",
+  "points": [
+   [
+    51.4361,
+    -0.2239,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the Vatican's embassy in Wimbledon was named after a 200-to-1 racehorse?",
+  "fact": "Before it housed the Pope's ambassador, 54 Parkside was named Winkfield Lodge after Winkfield's Pride, a 200-to-1 horse that won its owner £20,000.",
+  "source": "Wikipedia: 54 Parkside",
+  "year": 1900,
+  "topic": "names",
+  "old_fact": "54 Parkside is home to the Pope's ambassador to Britain. An earlier owner named it Winkfield Lodge after Winkfield's Pride, a 200-to-1 horse that won him £20,000.",
+  "old_line": "Did you know, the Vatican's embassy in Wimbledon was named after a 200-to-1 racehorse?"
+ },
+ {
+  "id": "carry-on-sergeant",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kingston Road, Merton Park",
+  "points": [
+   [
+    51.4117,
+    -0.2084,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the first Carry On film was shot on Kingston Road?",
+  "fact": "The first Carry On film, Carry On Sergeant, was made in 1958 at Merton Park Studios, a film studio on Kingston Road.",
+  "source": "Wikipedia: Merton Park Studios",
+  "year": 1958,
+  "topic": "film",
+  "old_fact": "The first Carry On film, Carry On Sergeant, was shot at Merton Park Studios in 1958. The studio's old office, Long Lodge, still stands on Kingston Road.",
+  "old_line": "Did you know, the first Carry On film was shot on Kingston Road?"
+ },
+ {
+  "id": "north-koreans-malden",
+  "kind": "modern",
+  "score": 8,
+  "place": "New Malden",
+  "points": [
+   [
+    51.4005,
+    -0.2557,
+    600.0
+   ]
+  ],
+  "line": "Did you know, New Malden has the largest group of North Koreans in Europe?",
+  "fact": "In 2014 about 20,000 Koreans lived in and around New Malden, some 600 of them from North Korea: the largest group of North Koreans in Europe.",
+  "source": "Wikipedia: New Malden",
+  "year": 2014,
+  "topic": "people",
+  "old_fact": "In 2014 around 20,000 Koreans lived in and around New Malden, about 600 of them from North Korea. That makes it the largest group of North Koreans in Europe.",
+  "old_line": "Did you know, New Malden has the largest group of North Koreans in Europe?"
+ },
+ {
+  "id": "kingston-bypass",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Kingston Bypass",
+  "points": [
+   [
+    51.394,
+    -0.2564,
+    1500.0
+   ]
+  ],
+  "line": "Did you know, the A3 at Shannon Corner was the country's first dual carriageway across open fields?",
+  "fact": "The Kingston Bypass, the A3 past Shannon Corner, was the country's first dual carriageway built across green fields. Houses soon followed it.",
+  "source": "Wikipedia: Motspur Park",
+  "year": 1927,
+  "topic": "transport",
+  "old_fact": "The Kingston Bypass, the stretch of A3 past Shannon Corner, was the country's first dual carriageway purpose-built across green fields. Houses followed it, all the way to Chessington.",
+  "old_line": "Did you know, the A3 at Shannon Corner was the country's first dual carriageway across open fields?"
+ },
+ {
+  "id": "torch-motspur",
+  "kind": "modern",
+  "score": 8,
+  "place": "Motspur Park",
+  "points": [
+   [
+    51.3958,
+    -0.2397,
+    500.0
+   ]
+  ],
+  "line": "Did you know, the last runner of the 1948 Olympic torch trained in secret at Motspur Park?",
+  "fact": "In 1948 the runner chosen to carry the Olympic torch into Wembley and light the flame trained in secret, at the BBC sports ground in Motspur Park.",
+  "source": "Wikipedia: Motspur Park",
+  "year": 1948,
+  "topic": "sport",
+  "old_fact": "In 1948 the runner chosen to carry the Olympic torch into Wembley and light the flame trained for it in secret, at the BBC sports ground in Motspur Park.",
+  "old_line": "Did you know, the last runner of the 1948 Olympic torch trained in secret at Motspur Park?"
+ },
+ {
+  "id": "bazalgette-tomb",
+  "kind": "building",
+  "score": 8,
+  "place": "St Mary's, Wimbledon",
+  "points": [
+   [
+    51.4287,
+    -0.2102,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the engineer who built London's sewers lies in a second-hand tomb?",
+  "fact": "Joseph Bazalgette, who built London's sewers, lies at St Mary's, Wimbledon, in a second-hand tomb: the churchyard was full, so he bought an old one.",
+  "source": "Wikipedia: Bazalgette Mausoleum",
+  "year": 1891,
+  "topic": "people",
+  "old_fact": "Sir Joseph Bazalgette, who built London's sewers, lies at St Mary's, Wimbledon, in a tomb made for someone else. The churchyard was full, so he bought an old one, abandoned for 84 years.",
+  "old_line": "Did you know, the engineer who built London's sewers lies in a second-hand tomb?"
+ },
+ {
+  "id": "laetitia",
+  "kind": "building",
+  "score": 8,
+  "place": "New Wimbledon Theatre",
+  "points": [
+   [
+    51.4194,
+    -0.2016,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the gold statue on Wimbledon's theatre was taken down in case it guided German bombers?",
+  "fact": "In the Second World War the gold statue on top of the New Wimbledon Theatre came down, in case German bombers used it to find their way.",
+  "source": "Wikipedia: New Wimbledon Theatre",
+  "year": 1940,
+  "topic": "war",
+  "old_fact": "The gold statue on top of the New Wimbledon Theatre was taken down in the Second World War, as people thought German bombers could use it to find their way. It went back up in 1991.",
+  "old_line": "Did you know, the gold statue on Wimbledon's theatre was taken down in case it guided German bombers?"
+ },
+ {
+  "id": "hartley-fireproof",
+  "kind": "building",
+  "score": 8,
+  "place": "Putney Heath",
+  "points": [
+   [
+    51.4477,
+    -0.2253,
+    400.0
+   ]
+  ],
+  "line": "Did you know, George III watched a house on Putney Heath being set on fire, again and again?",
+  "fact": "David Hartley built a fireproof house on Putney Heath. Its lower floor was set on fire again and again, with George III and Queen Charlotte watching.",
+  "source": "Wikipedia: Wimbledon Common",
+  "year": 1774,
+  "topic": "invention",
+  "old_fact": "David Hartley invented fireproof plates and built a fireproof house on Putney Heath. Its lower floor was set on fire again and again, with George III and Queen Charlotte watching.",
+  "old_line": "Did you know, George III watched a house on Putney Heath being set on fire, again and again?"
+ },
+ {
+  "id": "old-rectory",
+  "kind": "building",
+  "score": 7,
+  "place": "Old Rectory, Wimbledon",
+  "points": [
+   [
+    51.4292,
+    -0.2109,
+    300.0
+   ]
+  ],
+  "line": "Did you know, Henry VIII was too ill to go on and stopped in Wimbledon?",
+  "fact": "In December 1546, near the end of his life, Henry VIII was too ill to get back to Whitehall. He stopped at Wimbledon's Old Rectory for three days.",
+  "source": "Wikipedia: Wimbledon Manor House",
+  "year": 1546,
+  "topic": "royals",
+  "old_fact": "In December 1546, near the end of his life, Henry VIII was too ill to get back to Whitehall. He stopped at Wimbledon's Old Rectory and stayed three days.",
+  "old_line": "Did you know, Henry VIII was too ill to go on and stopped in Wimbledon?"
+ },
+ {
+  "id": "wimbledon-pro-colour",
+  "kind": "modern",
+  "score": 7,
+  "place": "All England Club",
+  "points": [
+   [
+    51.4342,
+    -0.2144,
+    400.0
+   ]
+  ],
+  "line": "Did you know, the BBC put on a tennis tournament at Wimbledon to mark colour TV?",
+  "fact": "In 1967 the BBC put on a tennis tournament at Wimbledon to show off colour TV. Professional men played there for the first time since 1930.",
+  "source": "Wikipedia: Wimbledon Pro",
+  "year": 1967,
+  "topic": "sport",
+  "old_fact": "In 1967 the BBC put on a tennis tournament at Wimbledon to celebrate colour TV. It was the first time since 1930 that professional men could play there.",
+  "old_line": "Did you know, the BBC put on a tennis tournament at Wimbledon to mark colour TV?"
+ },
+ {
+  "id": "morden-boom",
+  "kind": "modern",
+  "score": 7,
+  "place": "Morden",
+  "points": [
+   [
+    51.4015,
+    -0.1949,
+    1200.0
+   ]
+  ],
+  "line": "Did you know, Morden's population grew ninefold in ten years?",
+  "fact": "Morden had only 1,355 people in 1921. The Underground arrived in 1926, and by 1931 the parish had 12,618.",
+  "source": "Wikipedia: Morden",
+  "year": 1926,
+  "topic": "everyday",
+  "old_fact": "Morden had 512 people in 1801 and still only 960 in 1901. Then the Underground arrived in 1926, and the parish went from 1,355 people in 1921 to 12,618 in 1931.",
+  "old_line": "Did you know, Morden's population grew ninefold in ten years?"
+ },
+ {
+  "id": "motspur-adams",
+  "kind": "modern",
+  "score": 7,
+  "place": "Motspur Park",
+  "points": [
+   [
+    51.3958,
+    -0.2397,
+    500.0
+   ]
+  ],
+  "line": "Did you know, Douglas Adams turned Motspur into a word?",
+  "fact": "The writer Douglas Adams gave motspur a meaning: the fourth wheel of a supermarket trolley, which looks like the rest but makes it hopeless to steer.",
+  "source": "Wikipedia: Motspur Park",
+  "year": 1983,
+  "topic": "comedy",
+  "old_fact": "According to Douglas Adams, a motspur is the fourth wheel of a supermarket trolley: the one that looks just like the other three but makes the trolley completely uncontrollable.",
+  "old_line": "Did you know, Douglas Adams turned Motspur into a word?"
+ },
+ {
+  "id": "surrey-iron-railway",
+  "kind": "modern",
+  "score": 7,
+  "place": "Merton Abbey",
+  "points": [
+   [
+    51.4141,
+    -0.1819,
+    500.0
+   ]
+  ],
+  "line": "Did you know, a horse-drawn railway ran through Merton in 1803?",
+  "fact": "In 1803 a railway pulled by horses opened through Merton, carrying goods from the Wandle's factories to the Thames, along today's Christchurch Road.",
+  "source": "Wikipedia: Merton, London",
+  "year": 1803,
+  "topic": "transport",
+  "old_fact": "In 1803 a railway pulled by horses opened through Merton, carrying goods from the factories by the Wandle to the Thames. It ran where Christchurch Road is now.",
+  "old_line": "Did you know, a horse-drawn railway ran through Merton in 1803?"
+ },
+ {
+  "id": "rogers-house",
+  "kind": "building",
+  "score": 7,
+  "place": "22 Parkside",
+  "points": [
+   [
+    51.4267,
+    -0.2221,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a yellow steel house on Parkside inspired the Pompidou Centre?",
+  "fact": "22 Parkside is a yellow steel and glass house the architect Richard Rogers designed for his parents in 1967. He said it led to the Pompidou Centre.",
+  "source": "Wikipedia: 22 Parkside",
+  "year": 1967,
+  "topic": "design",
+  "old_fact": "22 Parkside is a yellow steel and glass house Richard Rogers designed for his parents in 1967. He said it inspired his later buildings, including the Pompidou Centre.",
+  "old_line": "Did you know, a yellow steel house on Parkside inspired the Pompidou Centre?"
+ },
+ {
+  "id": "black-buddha",
+  "kind": "building",
+  "score": 6,
+  "place": "Wat Buddhapadipa",
+  "points": [
+   [
+    51.4307,
+    -0.2206,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a 700-year-old Buddha sits in a Wimbledon street?",
+  "fact": "Wat Buddhapadipa, a Thai temple on Calonne Road, holds a bronze Buddha nearly 700 years old, given to the King of Thailand in 1966 for the temple.",
+  "source": "Wikipedia: Wat Buddhapadipa",
+  "year": 1966,
+  "topic": "religion",
+  "old_fact": "Wat Buddhapadipa, a Thai temple on Calonne Road, holds a bronze Buddha nearly 700 years old. It was a gift to the King of Thailand in 1966, for this temple.",
+  "old_line": "Did you know, a 700-year-old Buddha sits in a Wimbledon street?"
+ },
+ {
+  "id": "alfred-roman-legs",
+  "kind": "roman",
+  "score": 9,
+  "place": "Trinity Church Square, Southwark",
+  "points": [
+   [
+    51.49889,
+    -0.09361,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the statue of Alfred the Great in Southwark stands on Roman legs?",
+  "fact": "The statue of Alfred the Great in Trinity Church Square has Roman legs, from about AD 100. The top half was added around 1800.",
+  "source": "Wikipedia: Statue of Alfred the Great, Southwark",
+  "year": 100,
+  "topic": "art",
+  "old_fact": "The legs of Southwark's Alfred the Great are Roman, from about AD 100. The top half was added around 1800, which makes it probably London's oldest outdoor statue.",
+  "old_line": "Did you know, the statue of Alfred the Great in Southwark stands on Roman legs?"
+ },
+ {
+  "id": "first-atm",
+  "kind": "modern",
+  "score": 9,
+  "place": "Barclays, Enfield",
+  "points": [
+   [
+    51.6523,
+    -0.08196,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the world's first cash machine was in Enfield?",
+  "fact": "The world's first cash machine opened at Barclays in Enfield in June 1967. It took paper vouchers bought in advance, and gave £10 at most.",
+  "source": "Wikipedia: Barclays Bank, Enfield",
+  "year": 1967,
+  "topic": "invention",
+  "old_fact": "The world's first cash machine opened at Barclays in Enfield in June 1967. People used a paper voucher bought in advance, and could take out £10 at most.",
+  "old_line": "Did you know, the world's first cash machine was in Enfield?"
+ },
+ {
+  "id": "bumper-harris",
+  "kind": "modern",
+  "score": 9,
+  "place": "Earl's Court station",
+  "points": [
+   [
+    51.4913,
+    -0.1947,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a one-legged man rode the Underground's first escalators to show they were safe?",
+  "fact": "The Underground's first escalators opened at Earl's Court in 1911. A one-legged man, Bumper Harris, rode them on the first day to reassure passengers.",
+  "source": "Wikipedia: Earl's Court tube station",
+  "year": 1911,
+  "topic": "transport",
+  "old_fact": "The Underground's first escalators opened at Earl's Court in 1911. A one-legged engineer, Bumper Harris, rode them on the first day to reassure passengers.",
+  "old_line": "Did you know, a one-legged man rode the Underground's first escalators to show they were safe?"
+ },
+ {
+  "id": "holborn-power",
+  "kind": "modern",
+  "score": 8,
+  "place": "Holborn Viaduct",
+  "points": [
+   [
+    51.51719722,
+    -0.10506944,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the world's first coal-fired public power station was on Holborn Viaduct?",
+  "fact": "The world's first coal-fired power station for public use was at 57 Holborn Viaduct, built by Thomas Edison's company. New York's came afterwards.",
+  "source": "Wikipedia: Holborn Viaduct power station",
+  "year": 1882,
+  "topic": "invention",
+  "old_fact": "The world's first coal-fired power station for public use was at 57 Holborn Viaduct, built by Thomas Edison's company. New York got its own afterwards.",
+  "old_line": "Did you know, the world's first coal-fired public power station was on Holborn Viaduct?"
+ },
+ {
+  "id": "first-tube-baby",
+  "kind": "modern",
+  "score": 8,
+  "place": "Elephant & Castle station",
+  "points": [
+   [
+    51.4944,
+    -0.0997,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the first baby born on the Underground arrived at Elephant & Castle?",
+  "fact": "In May 1924 a girl was born at Elephant & Castle, the first baby born on the Underground. The railway's chairman became her godfather.",
+  "source": "Wikipedia: Elephant & Castle tube station",
+  "year": 1924,
+  "topic": "transport",
+  "old_fact": "In May 1924 a girl was born at Elephant & Castle, the first baby born on the Underground. The railway's chairman, Lord Ashfield, became her godfather, and she got his name as a middle name.",
+  "old_line": "Did you know, the first baby born on the Underground arrived at Elephant & Castle?"
+ },
+ {
+  "id": "bomber-command-roof",
+  "kind": "modern",
+  "score": 8,
+  "place": "Green Park",
+  "points": [
+   [
+    51.50333,
+    -0.14889,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the Bomber Command Memorial's roof is made from a crashed bomber?",
+  "fact": "The roof of the Bomber Command Memorial in Green Park is made from a Halifax bomber that crashed in Belgium in 1944, pulled out of a swamp in 1997.",
+  "source": "Wikipedia: RAF Bomber Command Memorial",
+  "year": 1944,
+  "topic": "war",
+  "old_fact": "The roof of the Bomber Command Memorial in Green Park is made from a Halifax bomber that crashed in Belgium in 1944. It was pulled out of a swamp in 1997.",
+  "old_line": "Did you know, the Bomber Command Memorial's roof is made from a crashed bomber?"
+ },
+ {
+  "id": "down-street-barn",
+  "kind": "modern",
+  "score": 8,
+  "place": "Down Street, Mayfair",
+  "points": [
+   [
+    51.50465,
+    -0.14791,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Churchill hid in a closed tube station he called the Barn?",
+  "fact": "Down Street tube station closed in 1932. In the war Churchill's cabinet sheltered there until the Cabinet War Rooms were ready. He called it the Barn.",
+  "source": "Wikipedia: Down Street tube station",
+  "year": 1940,
+  "topic": "war",
+  "old_fact": "Down Street station closed in 1932. In the war Churchill and his cabinet sheltered there until the Cabinet War Rooms were ready, and he called it the Barn.",
+  "old_line": "Did you know, Churchill hid in a closed tube station he called the Barn?"
+ },
+ {
+  "id": "ilford-dickin",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ilford Animal Cemetery",
+  "points": [
+   [
+    51.5875,
+    0.04583,
+    400.0
+   ]
+  ],
+  "line": "Did you know, a fifth of all animal war heroes with the Dickin Medal are buried in Ilford?",
+  "fact": "Thirteen winners of the Dickin Medal, the animals' medal for bravery, are buried at Ilford Animal Cemetery: a fifth of all the animals ever given it.",
+  "source": "Wikipedia: Ilford Animal Cemetery",
+  "year": 1945,
+  "topic": "animals",
+  "old_fact": "Thirteen animals awarded the Dickin Medal, the animals' medal for bravery, are buried at Ilford Animal Cemetery. That's a fifth of every animal ever given it.",
+  "old_line": "Did you know, a fifth of all animal war heroes with the Dickin Medal are buried in Ilford?"
+ },
+ {
+  "id": "endell-street-hospital",
+  "kind": "modern",
+  "score": 8,
+  "place": "Endell Street, Covent Garden",
+  "points": [
+   [
+    51.51442,
+    -0.12441,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a First World War hospital on Endell Street was run entirely by women?",
+  "fact": "In the First World War a military hospital at 36 Endell Street was staffed entirely by women. Two suffragist doctors ran it, treating 24,000 patients.",
+  "source": "Wikipedia: Endell Street",
+  "year": 1915,
+  "topic": "war",
+  "old_fact": "In the First World War, a military hospital at 36 Endell Street was staffed entirely by women. Two suffragist doctors ran it, and it treated 24,000 patients.",
+  "old_line": "Did you know, a First World War hospital on Endell Street was run entirely by women?"
+ },
+ {
+  "id": "pall-mall-game",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pall Mall",
+  "points": [
+   [
+    51.50694,
+    -0.13306,
+    400.0
+   ]
+  ],
+  "line": "Did you know, Pall Mall is named after a game like croquet?",
+  "fact": "Pall Mall is named after pall-mall, a game like croquet played on a long, narrow court here in the 1600s. The street was built over the court in 1661.",
+  "source": "Wikipedia: Pall Mall, London",
+  "year": 1661,
+  "topic": "names",
+  "old_fact": "Pall Mall is named after pall-mall, a game like croquet, played here on a long, narrow court in the 17th century. The street was built over the old court in 1661.",
+  "old_line": "Did you know, Pall Mall is named after a game like croquet?"
+ },
+ {
+  "id": "james-ii-weeds",
+  "kind": "modern",
+  "score": 7,
+  "place": "Trafalgar Square",
+  "points": [
+   [
+    51.5084,
+    -0.129,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the statue of James II outside the National Gallery once lay in the weeds?",
+  "fact": "The statue of James II outside the National Gallery was moved for Edward VII's coronation stands. It lay on its back in the weeds until 1903.",
+  "source": "Wikipedia: Statue of James II, Trafalgar Square",
+  "year": 1902,
+  "topic": "royals",
+  "old_fact": "The statue of James II outside the National Gallery was taken down to make room for Edward VII's coronation stands. It lay on its back in the weeds until 1903.",
+  "old_line": "Did you know, the statue of James II outside the National Gallery once lay in the weeds?"
+ },
+ {
+  "id": "george-v-quarry",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Palace Yard",
+  "points": [
+   [
+    51.49897,
+    -0.12634,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the statue of George V by Parliament spent the war in a quarry?",
+  "fact": "The statue of George V opposite the House of Lords was carved in a Portland quarry. It spent the Second World War hidden in the quarry's tunnels.",
+  "source": "Wikipedia: Statue of George V, Westminster",
+  "year": 1940,
+  "topic": "war",
+  "old_fact": "The statue of George V opposite the House of Lords was carved in a Portland quarry. It spent the Second World War hidden in one of the quarry's tunnels.",
+  "old_line": "Did you know, the statue of George V by Parliament spent the war in a quarry?"
+ },
+ {
+  "id": "belgravia-fatberg",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cadogan Place, Belgravia",
+  "points": [
+   [
+    51.49667,
+    -0.1575,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a fatberg heavier than an elephant was pulled from under Cadogan Place?",
+  "fact": "In 2020 Thames Water found a 10-tonne fatberg of grease and wet wipes under Cadogan Place. It weighed more than an African elephant.",
+  "source": "Wikipedia: Cadogan Place",
+  "year": 2020,
+  "topic": "everyday",
+  "old_fact": "In 2020 Thames Water found a 10-tonne fatberg of grease, fat and wet wipes under Cadogan Place in Belgravia. They said it weighed more than an African elephant.",
+  "old_line": "Did you know, a fatberg heavier than an elephant was pulled from under Cadogan Place?"
+ },
+ {
+  "id": "primrose-hill-tunnel",
+  "kind": "building",
+  "score": 7,
+  "place": "Primrose Hill Tunnel",
+  "points": [
+   [
+    51.54222,
+    -0.16944,
+    400.0
+   ]
+  ],
+  "line": "Did you know, London's first railway tunnel runs under Primrose Hill?",
+  "fact": "The tunnel under Primrose Hill was London's first railway tunnel, dug for the London and Birmingham Railway in the 1830s.",
+  "source": "Wikipedia: Primrose Hill Tunnel",
+  "year": 1837,
+  "topic": "transport",
+  "old_fact": "The tunnel under Primrose Hill was London's first railway tunnel, dug for the London and Birmingham Railway in the 1830s. Its entrances have barely changed since.",
+  "old_line": "Did you know, London's first railway tunnel runs under Primrose Hill?"
+ },
+ {
+  "id": "sky-pool",
+  "kind": "building",
+  "score": 7,
+  "place": "Embassy Gardens, Nine Elms",
+  "points": [
+   [
+    51.482,
+    -0.131,
+    300.0
+   ]
+  ],
+  "line": "Did you know, there's a swimming pool hanging between two buildings in Nine Elms?",
+  "fact": "The Sky Pool at Embassy Gardens is a see-through swimming pool bridging the gap between two blocks of flats, high above the ground.",
+  "source": "Wikipedia: Sky Pool, London",
+  "year": 2021,
+  "topic": "buildings",
+  "old_fact": "The Sky Pool at Embassy Gardens is a swimming pool that bridges the gap between two blocks of flats, high above the ground. It's see-through, so it looks like a glass box floating in mid-air.",
+  "old_line": "Did you know, there's a swimming pool hanging between two buildings in Nine Elms?"
+ },
+ {
+  "id": "greenwich-oak-prison",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Greenwich Park",
+  "points": [
+   [
+    51.478104,
+    0.001764,
+    300.0
+   ]
+  ],
+  "line": "Did you know, a hollow oak tree in Greenwich Park was used as a prison?",
+  "fact": "The hollow trunk of an old oak tree in Greenwich Park was once a prison. Anyone caught breaking the law in the park was locked inside it.",
+  "source": "Wikipedia: Queen Elizabeth's Oak, Greenwich Park",
+  "year": 1600,
+  "topic": "nature",
+  "old_fact": "The hollow trunk of an old oak tree in Greenwich Park was used as a prison. Anyone caught breaking the law in the park was locked inside behind a heavy wooden door.",
+  "old_line": "Did you know, a hollow oak tree in Greenwich Park was used as a prison?"
+ },
+ {
+  "id": "ealing-bells-aberdeen",
+  "kind": "building",
+  "score": 7,
+  "place": "St Stephen's, Ealing",
+  "points": [
+   [
+    51.5197,
+    -0.3193,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the bells of an Ealing church now ring in a cathedral in Aberdeen?",
+  "fact": "St Stephen's Church in Ealing was declared unsafe in 1979 and its eight bells came down. In 1987 they were hung in St Machar's Cathedral, Aberdeen.",
+  "source": "Wikipedia: St Stephen's Church, Ealing",
+  "year": 1987,
+  "topic": "religion",
+  "old_fact": "St Stephen's Church in Ealing was declared unsafe in 1979, and its eight bells were taken down. In 1987 they were restored and hung in St Machar's Cathedral, Aberdeen.",
+  "old_line": "Did you know, the bells of an Ealing church now ring in a cathedral in Aberdeen?"
+ },
+ {
+  "id": "gants-hill-moscow",
+  "kind": "building",
+  "score": 8,
+  "place": "Gants Hill station",
+  "points": [
+   [
+    51.57666,
+    0.06611,
+    300.0
+   ]
+  ],
+  "line": "Did you know, Gants Hill station was built after a look at the Moscow Metro?",
+  "fact": "London's Underground engineers advised on the Moscow Metro in the 1930s. Their report led to a London station built in a similar style: Gants Hill.",
+  "source": "Wikipedia: Gants Hill tube station",
+  "year": 1947,
+  "topic": "transport",
+  "old_fact": "London's Underground engineers advised on the Moscow Metro in the 1930s. Their report on it led to a station built in London to a similar design: Gants Hill.",
+  "old_line": "Did you know, Gants Hill station was built after a look at the Moscow Metro?"
+ },
+ {
+  "id": "battle-of-brentford",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Brentford",
+  "points": [
+   [
+    51.47861,
+    -0.30694,
+    1200.0
+   ]
+  ],
+  "line": "Did you know, an English army beat an invading Danish army at Brentford in 1016?",
+  "fact": "In 1016 the English army, led by Edmund Ironside, beat the invading Danish army of Cnut at Brentford, though the English lost many men.",
+  "source": "Wikipedia: Battle of Brentford (1016)",
+  "year": 1016,
+  "topic": "war",
+  "old_fact": "In 1016 the English army, led by Edmund Ironside, beat Cnut's invading Danish army at Brentford. The English lost many men, and Cnut beat them in Essex later that year.",
+  "old_line": "Did you know, an English army beat an invading Danish army at Brentford in 1016?"
+ },
+ {
+  "id": "madness-dublin-castle",
+  "kind": "modern",
+  "score": 8,
+  "place": "Dublin Castle, Camden",
+  "points": [
+   [
+    51.53722,
+    -0.14556,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the band Madness made their name at a Camden pub?",
+  "fact": "The band Madness first played the Dublin Castle, a Camden pub, in January 1979. The landlord gave them a regular slot, and there they made their name.",
+  "source": "Wikipedia: Dublin Castle, Camden",
+  "year": 1979,
+  "topic": "music",
+  "old_fact": "The band Madness first played the Dublin Castle, a Camden pub, in January 1979. The landlord gave them a regular slot, and that's where they made their name.",
+  "old_line": "Did you know, the band Madness made their name at a Camden pub?"
+ },
+ {
+  "id": "fann-street-sans",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fann Street, Barbican",
+  "points": [
+   [
+    51.522,
+    -0.0969,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the first sans serif type with lower-case letters was made on Fann Street?",
+  "fact": "The Fann Street Foundry made the first sans serif type with lower-case letters: plain letters, without the little strokes at their ends.",
+  "source": "Wikipedia: Fann Street Foundry",
+  "year": 1832,
+  "topic": "design",
+  "old_fact": "William Thorowgood of the Fann Street Foundry designed the first sans serif type with lower-case letters: plain letters, without the little strokes at their ends. He called it Grotesque.",
+  "old_line": "Did you know, the first sans serif type with lower-case letters was made on Fann Street?"
+ },
+ {
+  "id": "clovelly-first-film",
+  "kind": "modern",
+  "score": 8,
+  "place": "Park Road, Chipping Barnet",
+  "points": [
+   [
+    51.6532292,
+    -0.1971497,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the first successful British film was shot outside a house in Barnet?",
+  "fact": "In March 1895 Birt Acres filmed outside his home on Park Road, Barnet. Incident at Clovelly Cottage was the first successful film made in Britain.",
+  "source": "Wikipedia: Incident at Clovelly Cottage",
+  "year": 1895,
+  "topic": "film",
+  "old_fact": "In March 1895 Birt Acres filmed outside his home, Clovelly Cottage on Park Road, Barnet. Incident at Clovelly Cottage was the first successful motion picture made in Britain.",
+  "old_line": "Did you know, the first successful British film was shot outside a house in Barnet?"
+ },
+ {
+  "id": "soho-charles-fountain",
+  "kind": "modern",
+  "score": 7,
+  "place": "Soho Square",
+  "points": [
+   [
+    51.515372,
+    -0.132264,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the statue of Charles II in Soho Square once stood in a fountain?",
+  "fact": "The statue of Charles II in Soho Square was once the centrepiece of a fountain in the middle of the square, built in 1681.",
+  "source": "Wikipedia: Statue of Charles II, Soho Square",
+  "year": 1681,
+  "topic": "art",
+  "old_fact": "The statue of Charles II was once the centrepiece of a fountain in the middle of Soho Square, built in 1681. The fountain was a modest copy of a famous one in Rome.",
+  "old_line": "Did you know, the statue of Charles II in Soho Square once stood in a fountain?"
+ },
+ {
+  "id": "leaning-tower-rotherhithe",
+  "kind": "building",
+  "score": 7,
+  "place": "Fulford Street, Rotherhithe",
+  "points": [
+   [
+    51.50072,
+    -0.05825,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a house by the Thames in Rotherhithe is nicknamed the Leaning Tower?",
+  "fact": "1 Fulford Street, a house nicknamed the Leaning Tower of Rotherhithe, was once a wages office. Bargemen pulled up alongside it to collect their pay.",
+  "source": "Wikipedia: 1 Fulford Street",
+  "year": 1900,
+  "topic": "work",
+  "old_fact": "1 Fulford Street, a house nicknamed the Leaning Tower of Rotherhithe, was once a wages office. Bargemen pulled their barges up alongside it to collect their pay.",
+  "old_line": "Did you know, a house by the Thames in Rotherhithe is nicknamed the Leaning Tower?"
+ },
+ {
+  "id": "lightship-studio",
+  "kind": "modern",
+  "score": 7,
+  "place": "Trinity Buoy Wharf",
+  "points": [
+   [
+    51.50808,
+    0.00917,
+    250.0
+   ]
+  ],
+  "line": "Did you know, an old lightship at Trinity Buoy Wharf became a recording studio?",
+  "fact": "Light Vessel 95, a lightship that warned ships off the Goodwin Sands in Kent, became a recording studio in 2003, moored at Trinity Buoy Wharf.",
+  "source": "Wikipedia: Light Vessel 95",
+  "year": 2003,
+  "topic": "music",
+  "old_fact": "Light Vessel 95, a lightship that once warned ships off the Goodwin Sands in Kent, became a recording studio in 2003. It's now moored at Trinity Buoy Wharf.",
+  "old_line": "Did you know, an old lightship at Trinity Buoy Wharf is now a recording studio?"
+ },
+ {
+  "id": "queen-toy-horses",
+  "kind": "modern",
+  "score": 8,
+  "place": "145 Piccadilly",
+  "points": [
+   [
+    51.5036,
+    -0.1503,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the young Elizabeth II kept 30 toy horses at a house on Piccadilly?",
+  "fact": "As a girl, the future Elizabeth II lived at 145 Piccadilly. Her toys there included 30 toy horses and a farm set bought bit by bit from Woolworths.",
+  "source": "Wikipedia: 145 Piccadilly",
+  "year": 1930,
+  "topic": "royals",
+  "old_fact": "As a girl, the future Elizabeth II lived at 145 Piccadilly. Her toys there included 30 toy horses and a farm set bought piece by piece from Woolworths.",
+  "old_line": "Did you know, the young Elizabeth II kept 30 toy horses at a house on Piccadilly?"
+ },
+ {
+  "id": "tbm-helen-amy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Battersea Power Station",
+  "points": [
+   [
+    51.4803,
+    -0.1403,
+    400.0
+   ]
+  ],
+  "line": "Did you know, the machines that dug the tube tunnels to Battersea were called Helen and Amy?",
+  "fact": "Schoolchildren named the machines that dug the tube tunnels to Battersea: Helen and Amy, after the astronaut Helen Sharman and the pilot Amy Johnson.",
+  "source": "Wikipedia: Northern line extension to Battersea",
+  "year": 2017,
+  "topic": "transport",
+  "old_fact": "Local schoolchildren named the two machines that dug the Northern line tunnels to Battersea. They chose Helen and Amy, after the astronaut Helen Sharman and the pilot Amy Johnson.",
+  "old_line": "Did you know, the machines that dug the tube tunnels to Battersea were called Helen and Amy?"
+ },
+ {
+  "id": "pepys-barnet-well",
+  "kind": "modern",
+  "score": 8,
+  "place": "Barnet Common",
+  "points": [
+   [
+    51.644,
+    -0.224,
+    600.0
+   ]
+  ],
+  "line": "Did you know, Samuel Pepys drank so much Barnet well water he stopped to pee eight times?",
+  "fact": "In 1664 Samuel Pepys drank five glasses of Barnet Common's purging well water. He then had to stop to pee seven or eight times on the road home.",
+  "source": "Wikipedia: Barnet Common",
+  "year": 1664,
+  "topic": "everyday",
+  "old_fact": "In 1664 Samuel Pepys drank five glasses of Barnet Common's famous purging well water. He then had to stop to pee seven or eight times on the road home.",
+  "old_line": "Did you know, Samuel Pepys drank so much well water on Barnet Common he had to stop to pee seven or eight times?"
+ },
+ {
+  "id": "bond-ambassadeurs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Les Ambassadeurs, Mayfair",
+  "points": [
+   [
+    51.50444,
+    -0.15056,
+    250.0
+   ]
+  ],
+  "line": "Did you know, James Bond first said his name on screen in a Mayfair club?",
+  "fact": "In Dr. No, the first James Bond film, Sean Connery first says he's Bond while playing cards at Les Ambassadeurs, a real Mayfair club.",
+  "source": "Wikipedia: Les Ambassadeurs Club",
+  "year": 1962,
+  "topic": "film",
+  "old_fact": "In Dr. No, the first Bond film, Sean Connery introduces himself as Bond for the first time while playing cards at Les Ambassadeurs, a real Mayfair club.",
+  "old_line": "Did you know, James Bond first said his name on screen in a Mayfair club?"
+ },
+ {
+  "id": "syds-coffee-stall",
+  "kind": "modern",
+  "score": 8,
+  "place": "Calvert Avenue, Shoreditch",
+  "points": [
+   [
+    51.5264,
+    -0.0777,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a man was called back from a secret RAF mission to run a Shoreditch coffee stall?",
+  "fact": "Syd's coffee stall stood in Shoreditch for 100 years. In the war the mayor had Syd's son called back from a secret RAF mission to keep it running.",
+  "source": "Wikipedia: Syd's coffee stall",
+  "year": 1940,
+  "topic": "work",
+  "old_fact": "Syd's coffee stall stood on Calvert Avenue, Shoreditch, for 100 years. In the war, the mayor got Syd's son called back from a secret RAF mission to run it.",
+  "old_line": "Did you know, a man was called back from a secret RAF mission to run a Shoreditch coffee stall?"
+ },
+ {
+  "id": "sellers-naked",
+  "kind": "modern",
+  "score": 8,
+  "place": "Monkenhurst, New Barnet",
+  "points": [
+   [
+    51.6578,
+    -0.18511,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Peter Sellers turned up naked at Spike Milligan's house in New Barnet, as a joke?",
+  "fact": "The comedian Spike Milligan lived at Monkenhurst in New Barnet from 1974. His friend Peter Sellers once turned up there naked, as a joke.",
+  "source": "Wikipedia: Monkenhurst",
+  "year": 1974,
+  "topic": "comedy",
+  "old_fact": "The comedian Spike Milligan lived at Monkenhurst in New Barnet from 1974. His friend Peter Sellers once arrived there naked as a joke, and was sent away still naked.",
+  "old_line": "Did you know, Peter Sellers turned up naked at Spike Milligan's house in New Barnet, as a joke?"
+ },
+ {
+  "id": "norway-tree",
+  "kind": "modern",
+  "score": 7,
+  "place": "Trafalgar Square",
+  "points": [
+   [
+    51.50806,
+    -0.12806,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Norway has given London the Trafalgar Square Christmas tree every year since 1947?",
+  "fact": "Every year since 1947, Norway's government has given London the Christmas tree in Trafalgar Square. It stands for 12 days either side of Christmas.",
+  "source": "Wikipedia: Trafalgar Square",
+  "year": 1947,
+  "topic": "traditions",
+  "old_fact": "Every year since 1947, Norway's government has given London the Christmas tree in Trafalgar Square. It stands for twelve days before and after Christmas.",
+  "old_line": "Did you know, Norway has given London the Trafalgar Square Christmas tree every year since 1947?"
+ },
+ {
+  "id": "caxton-weddings",
+  "kind": "building",
+  "score": 7,
+  "place": "Caxton Hall, Westminster",
+  "points": [
+   [
+    51.49861,
+    -0.13514,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Ringo Starr, Elizabeth Taylor and a future prime minister all married at Caxton Hall?",
+  "fact": "Many famous people married at Caxton Hall, a register office in Westminster: Elizabeth Taylor, Ringo Starr and a future prime minister among them.",
+  "source": "Wikipedia: Caxton Hall",
+  "year": 1950,
+  "topic": "people",
+  "old_fact": "Caxton Hall in Westminster was a register office where many famous people married. They included Anthony Eden, a future prime minister, Elizabeth Taylor and Ringo Starr.",
+  "old_line": "Did you know, Ringo Starr, Elizabeth Taylor and a future prime minister all married at Caxton Hall?"
+ },
+ {
+  "id": "kings-cross-1863",
+  "kind": "modern",
+  "score": 7,
+  "place": "King's Cross",
+  "points": [
+   [
+    51.5308,
+    -0.1202,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a closed station at King's Cross was one of London's first seven underground stations?",
+  "fact": "King's Cross Thameslink, closed in 2007, opened in 1863 as one of the first seven stations on the Metropolitan Railway, London's first underground.",
+  "source": "Wikipedia: King's Cross Thameslink railway station",
+  "year": 1863,
+  "topic": "transport",
+  "old_fact": "King's Cross Thameslink opened in 1863 as one of the first seven stations on the Metropolitan Railway, London's first underground line. It closed in 2007.",
+  "old_line": "Did you know, a closed station at King's Cross was one of the first seven on London's first underground line?"
+ },
+ {
+  "id": "cadiz-bum",
+  "kind": "modern",
+  "score": 8,
+  "place": "Horse Guards Parade",
+  "points": [
+   [
+    51.5042,
+    -0.1273,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a French cannon on Horse Guards Parade was a running joke about the Prince Regent's bottom?",
+  "fact": "The French mortar, a kind of cannon, on Horse Guards Parade was nicknamed the Prince Regent's Bomb. Bomb was then said bum, and he was very fat.",
+  "source": "Wikipedia: Cádiz Memorial",
+  "year": 1816,
+  "topic": "royals",
+  "old_fact": "The French mortar, a kind of cannon, on Horse Guards Parade was nicknamed the Prince Regent's Bomb. Back then bomb was pronounced bum, and he was famously fat.",
+  "old_line": "Did you know, a French cannon on Horse Guards Parade was a running joke about the Prince Regent's bottom?"
+ },
+ {
+  "id": "rolls-skating-rink",
+  "kind": "modern",
+  "score": 8,
+  "place": "Seagrave Road, Fulham",
+  "points": [
+   [
+    51.4863,
+    -0.1953,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Charles Rolls opened his first car showroom in an old skating rink in Fulham?",
+  "fact": "Around 1903 Charles Rolls, later a co-founder of Rolls-Royce, turned Lillie Hall, an old skating rink in Fulham, into his first car showroom.",
+  "source": "Wikipedia: Lillie Hall",
+  "year": 1903,
+  "topic": "invention",
+  "old_fact": "Around 1903, Charles Rolls turned Lillie Hall, a disused skating rink in Fulham, into his first car showroom. A few years later he co-founded Rolls-Royce.",
+  "old_line": "Did you know, Charles Rolls opened his first car showroom in an old skating rink in Fulham?"
+ },
+ {
+  "id": "bomb-shop",
+  "kind": "modern",
+  "score": 7,
+  "place": "66 Charing Cross Road",
+  "points": [
+   [
+    51.5123,
+    -0.1284,
+    200.0
+   ]
+  ],
+  "line": "Did you know, a bookshop on Charing Cross Road was known as the Bomb Shop?",
+  "fact": "Henderson's, at 66 Charing Cross Road, sold radical and anarchist books. People called it the Bomb Shop, and it proudly put the name on its adverts.",
+  "source": "Wikipedia: Henderson's",
+  "year": 1910,
+  "topic": "books",
+  "old_fact": "Henderson's, at 66 Charing Cross Road, sold radical and anarchist books. People called it the Bomb Shop, and the shop was so proud of the name it printed it on its adverts.",
+  "old_line": "Did you know, a bookshop on Charing Cross Road was known as the Bomb Shop?"
+ },
+ {
+  "id": "duck-island-bombs",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Duck Island, St James's Park",
+  "points": [
+   [
+    51.50303,
+    -0.13014,
+    250.0
+   ]
+  ],
+  "line": "Did you know, an island in St James's Park was where bombs were made safe?",
+  "fact": "In 1894 Duck Island in St James's Park, home of the park's bird keeper, was chosen as a safe spot to defuse terrorist bombs found in Westminster.",
+  "source": "Wikipedia: Duck Island Cottage",
+  "year": 1894,
+  "topic": "secrets",
+  "old_fact": "Duck Island in St James's Park was home to the park's bird keeper. In 1894 it was also chosen as a safe spot to defuse terrorist bombs found in Westminster.",
+  "old_line": "Did you know, an island in St James's Park was where bombs were made safe?"
+ },
+ {
+  "id": "name-richmond",
+  "kind": "modern",
+  "score": 8,
+  "place": "Richmond",
+  "points": [
+   [
+    51.4613,
+    -0.3037,
+    1000.0
+   ]
+  ],
+  "line": "Did you know, Richmond is named after a town in Yorkshire?",
+  "fact": "Richmond used to be Sheen. In 1501 Henry VII rebuilt the palace there and named it after his title, Earl of Richmond, from Richmond in Yorkshire.",
+  "source": "Wikipedia: Richmond, London",
+  "year": 1501,
+  "topic": "names",
+  "old_fact": "Richmond used to be called Sheen. In 1501 Henry VII rebuilt the palace there and named it Richmond, after his title, Earl of Richmond, which came from Richmond in Yorkshire.",
+  "old_line": "Did you know, Richmond is named after a town in Yorkshire?"
+ },
+ {
+  "id": "name-surbiton",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Surbiton",
+  "points": [
+   [
+    51.3937,
+    -0.3033,
+    1000.0
+   ]
+  ],
+  "line": "Did you know, Surbiton just means the south farm?",
+  "fact": "Surbiton comes from the Old English for southern farm, and Norbiton is the northern one. Both were outlying farms of the king's manor of Kingston.",
+  "source": "Wikipedia: Surbiton",
+  "year": 1179,
+  "topic": "names",
+  "old_fact": "Surbiton comes from the Old English for southern farm, as opposed to Norbiton, the northern one. Both were outlying farms belonging to the king's manor of Kingston.",
+  "old_line": "Did you know, Surbiton just means the south farm?"
+ },
+ {
+  "id": "name-soho",
+  "kind": "modern",
+  "score": 8,
+  "place": "Soho",
+  "points": [
+   [
+    51.5136,
+    -0.1365,
+    600.0
+   ]
+  ],
+  "line": "Did you know, Soho is named after a hunting cry?",
+  "fact": "Soho is named after soho, an old hunting cry. The name was first used for the area around 1636.",
+  "source": "Wikipedia: Soho",
+  "year": 1636,
+  "topic": "names",
+  "old_fact": "Soho takes its name from soho!, an old hunting cry. It was first used as the name of the area around 1636.",
+  "old_line": "Did you know, Soho is named after a hunting cry?"
+ },
+ {
+  "id": "name-bermondsey",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Bermondsey",
+  "points": [
+   [
+    51.4979,
+    -0.0637,
+    900.0
+   ]
+  ],
+  "line": "Did you know, Bermondsey means Beornmund's island?",
+  "fact": "Bermondsey means Beornmund's island, after a Saxon called Beornmund. It may never have been an island: the word can also mean firm ground in a marsh.",
+  "source": "Wikipedia: Bermondsey",
+  "year": 1086,
+  "topic": "names",
+  "old_fact": "Bermondsey means Beornmund's island, after a Saxon called Beornmund. It may not have been a real island: the Old English word could also mean firm ground in a marsh.",
+  "old_line": "Did you know, Bermondsey means Beornmund's island?"
+ },
+ {
+  "id": "name-southwark",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Southwark",
+  "points": [
+   [
+    51.5035,
+    -0.0804,
+    900.0
+   ]
+  ],
+  "line": "Did you know, Southwark's name means the southern fort?",
+  "fact": "Southwark means the southern defence. In the 900s it was a fort at the south end of London Bridge, across the river from the City.",
+  "source": "Wikipedia: Southwark",
+  "year": 900,
+  "topic": "names",
+  "old_fact": "Southwark means the southern defensive work. In the 900s it was the fort of the men of Surrey, at the south end of London Bridge, across the river from the City.",
+  "old_line": "Did you know, Southwark's name means the southern fort?"
+ },
+ {
+  "id": "name-vauxhall",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Vauxhall",
+  "points": [
+   [
+    51.4861,
+    -0.1253,
+    800.0
+   ]
+  ],
+  "line": "Did you know, Vauxhall is named after King John's mercenary chief?",
+  "fact": "Vauxhall is named after Falkes de Breauté, who led King John's hired soldiers. His big house here was known as Faulke's Hall, which became Vauxhall.",
+  "source": "Wikipedia: Vauxhall",
+  "year": 1250,
+  "topic": "names",
+  "old_fact": "Vauxhall is named after Falkes de Breauté, who led King John's hired soldiers. He had a big house here, known as Faulke's Hall, and over time the name became Vauxhall.",
+  "old_line": "Did you know, Vauxhall is named after King John's mercenary chief?"
+ },
+ {
+  "id": "name-brixton",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Brixton Hill",
+  "points": [
+   [
+    51.45,
+    -0.118,
+    900.0
+   ]
+  ],
+  "line": "Did you know, Brixton is named after a Saxon lord's stone?",
+  "fact": "Brixton means Brixi's stone. Brixi, a Saxon lord, is thought to have put up a stone at the top of today's Brixton Hill, where the local court met.",
+  "source": "Wikipedia: Brixton",
+  "year": 1000,
+  "topic": "names",
+  "old_fact": "Brixton means Brixi's stone. Brixi, a Saxon lord, is thought to have set up a stone at the top of what's now Brixton Hill, to mark where the local court met.",
+  "old_line": "Did you know, Brixton is named after a Saxon lord's stone?"
+ },
+ {
+  "id": "name-greenwich",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Greenwich",
+  "points": [
+   [
+    51.4826,
+    -0.0077,
+    1000.0
+   ]
+  ],
+  "line": "Did you know, Greenwich means the green trading town?",
+  "fact": "Greenwich was first written Gronewic in 918. The wic part means a trading town, so the name means the green trading town.",
+  "source": "Wikipedia: Greenwich",
+  "year": 918,
+  "topic": "names",
+  "old_fact": "Greenwich was first written Gronewic in 918. The wic part comes from the Latin vicus and means a trading town, so the name means the green trading town.",
+  "old_line": "Did you know, Greenwich means the green trading town?"
+ },
+ {
+  "id": "name-ealing",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ealing",
+  "points": [
+   [
+    51.513,
+    -0.3089,
+    1200.0
+   ]
+  ],
+  "line": "Did you know, Ealing is named after a Saxon tribe?",
+  "fact": "Ealing comes from the Gillingas, a Saxon tribe named in a charter from about the year 700. The tribe was named after its chief, a man called Gilla.",
+  "source": "Wikipedia: Ealing",
+  "year": 700,
+  "topic": "names",
+  "old_fact": "Ealing comes from the Gillingas, a Saxon tribe named in a charter from around the year 700. The tribe took its name from its chief, a man called Gilla.",
+  "old_line": "Did you know, Ealing is named after a Saxon tribe?"
+ },
+ {
+  "id": "name-brentford",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Brentford",
+  "points": [
+   [
+    51.487,
+    -0.309,
+    900.0
+   ]
+  ],
+  "line": "Did you know, the River Brent may be named after a goddess?",
+  "fact": "Brentford is the ford over the River Brent. The river is named from an ancient British word for high or holy, maybe linked to the goddess Brigantia.",
+  "source": "Wikipedia: Brentford",
+  "year": 705,
+  "topic": "names",
+  "old_fact": "Brentford is the ford over the River Brent. The river's name comes from an ancient British word for high or holy, and may be linked to the goddess Brigantia.",
+  "old_line": "Did you know, the River Brent may be named after a goddess?"
+ },
+ {
+  "id": "name-camden-town",
+  "kind": "modern",
+  "score": 8,
+  "place": "Camden Town",
+  "points": [
+   [
+    51.539,
+    -0.1426,
+    900.0
+   ]
+  ],
+  "line": "Did you know, Camden Town is named after a house in Chislehurst?",
+  "fact": "Camden Town is named after Earl Camden. He took his title from his house in Chislehurst, Camden Place, once owned by the historian William Camden.",
+  "source": "Wikipedia: Camden Town",
+  "year": 1791,
+  "topic": "names",
+  "old_fact": "Camden Town is named after Charles Pratt, Earl Camden. He took his title from his house in Chislehurst, Kent, Camden Place, once owned by the historian William Camden.",
+  "old_line": "Did you know, Camden Town is named after a house in Kent?"
+ },
+ {
+  "id": "barts-jester",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Bartholomew's Hospital",
+  "points": [
+   [
+    51.5174,
+    -0.1003,
+    300.0
+   ]
+  ],
+  "line": "Did you know, Barts hospital was founded by the king's jester?",
+  "fact": "Rahere, once jester to Henry I, fell ill on a pilgrimage to Rome and vowed to found a hospital if he recovered. In 1123 he founded St Bartholomew's.",
+  "source": "BHO: Old and New London vol 2; VCH London vol 1",
+  "year": 1123,
+  "topic": "people",
+  "old_fact": "St Bartholomew's Hospital was founded in 1123 by Rahere, once jester to Henry I. He fell ill on a pilgrimage to Rome and vowed to found a hospital if he recovered.",
+  "old_line": "Did you know, Barts hospital was founded by the king's jester?"
+ },
+ {
+  "id": "tower-white-bear",
+  "kind": "medieval",
+  "score": 9,
+  "place": "Tower of London",
+  "points": [
+   [
+    51.5081,
+    -0.0759,
+    350.0
+   ]
+  ],
+  "line": "Did you know, Henry III kept a white bear that went fishing in the Thames?",
+  "fact": "In 1252 the sheriffs of London were told to pay fourpence a day to feed the king's white bear at the Tower, and give it a chain to fish in the Thames.",
+  "source": "BHO: Old and New London vol 2",
+  "year": 1252,
+  "topic": "animals",
+  "old_fact": "In 1252, London's sheriffs were told to pay fourpence a day to feed the king's white bear at the Tower, and to give it a muzzle and chain for fishing in the Thames.",
+  "old_line": "Did you know, Henry III kept a white bear that went fishing in the Thames?"
+ },
+ {
+  "id": "moorfields-bone-skates",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Moorfields",
+  "points": [
+   [
+    51.5187,
+    -0.0883,
+    400.0
+   ]
+  ],
+  "line": "Did you know, medieval Londoners went skating at Moorfields on animal bones?",
+  "fact": "In the 1100s, when the marsh at Moorfields froze, young Londoners tied animal leg bones to their feet and pushed themselves across the ice with poles.",
+  "source": "BHO: Old and New London vol 2",
+  "year": 1174,
+  "topic": "sport",
+  "old_fact": "In the 1100s, when the marsh at Moorfields froze, young Londoners tied animal leg bones to their feet and pushed themselves across the ice with iron-tipped poles.",
+  "old_line": "Did you know, medieval Londoners went skating at Moorfields on animal bones?"
+ },
+ {
+  "id": "bow-bridge",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Bow",
+  "points": [
+   [
+    51.53,
+    -0.013,
+    600.0
+   ]
+  ],
+  "line": "Did you know, Bow is named after a bridge shaped like a bow?",
+  "fact": "Queen Matilda got soaked crossing the River Lea, so around 1110 she had a bridge built. It was arched like a bow, which gave Bow its name.",
+  "source": "BHO: Lysons, Environs of London vol 3; VCH Essex vol 6",
+  "year": 1110,
+  "topic": "names",
+  "old_fact": "Queen Matilda got soaked crossing the River Lea, so around 1110 she had a bridge built. It was arched like a bow, a shape England hadn't seen before, and gave Bow its name.",
+  "old_line": "Did you know, Bow is named after a bridge shaped like a bow?"
+ },
+ {
+  "id": "clerkenwell-plays",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Clerkenwell",
+  "points": [
+   [
+    51.5233,
+    -0.1055,
+    400.0
+   ]
+  ],
+  "line": "Did you know, Clerkenwell is named after a well where clergy put on plays?",
+  "fact": "Clerkenwell means the clerks' well. In the 1100s London's clergy gathered round a well here to act out stories from the Bible.",
+  "source": "BHO: Topographical Dictionary of England; Stow via Survey of London vol 46",
+  "year": 1174,
+  "topic": "names",
+  "old_fact": "Clerkenwell means the clerks' well. In the 1100s, London's clergy gathered around a well here to act out stories from the Bible, and the area took its name from it.",
+  "old_line": "Did you know, Clerkenwell is named after a well where clergy put on plays?"
+ },
+ {
+  "id": "temple-church-round",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Temple Church",
+  "points": [
+   [
+    51.5133,
+    -0.11,
+    250.0
+   ]
+  ],
+  "line": "Did you know, Temple Church is round to copy a church in Jerusalem?",
+  "fact": "The Knights Templar built Temple Church round, to copy the Church of the Holy Sepulchre in Jerusalem. It was dedicated in 1185.",
+  "source": "BHO: Survey of London vol 46; RCHME London vol 4",
+  "year": 1185,
+  "topic": "religion",
+  "old_fact": "The Knights Templar built Temple Church round to copy the Church of the Holy Sepulchre in Jerusalem. The head of the church in Jerusalem came to London to dedicate it in 1185.",
+  "old_line": "Did you know, Temple Church is round to copy a church in Jerusalem?"
+ },
+ {
+  "id": "guildhall-arena",
+  "kind": "roman",
+  "score": 9,
+  "place": "Guildhall Yard",
+  "points": [
+   [
+    51.5157,
+    -0.0924,
+    250.0
+   ]
+  ],
+  "line": "Did you know, there's a Roman arena under Guildhall Yard?",
+  "fact": "London's Roman amphitheatre, where gladiators fought, lies under Guildhall Yard. It was only found in 1988. A curve of dark stone marks its wall.",
+  "source": "London Museum: The Roman amphitheatre in central London; Wikipedia: Amphitheatre (London)",
+  "year": 70,
+  "topic": "ancient",
+  "old_fact": "London's Roman amphitheatre, where gladiators fought, lies under Guildhall Yard. It was only found in 1988, and a curve of dark stone in the yard marks its outer wall.",
+  "old_line": "Did you know, there's a Roman arena under Guildhall Yard?"
+ },
+ {
+  "id": "tabard-mp",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Talbot Yard, Borough High Street",
+  "points": [
+   [
+    51.5025,
+    -0.0911,
+    250.0
+   ]
+  ],
+  "line": "Did you know, the inn where Chaucer's pilgrims meet was run by Southwark's MP?",
+  "fact": "The pilgrims in The Canterbury Tales meet at the Tabard, a real inn on Borough High Street. Its landlord then, Henry Bailley, was Southwark's MP.",
+  "source": "BHO: Survey of London vol 22",
+  "year": 1376,
+  "topic": "books",
+  "old_fact": "In The Canterbury Tales, the pilgrims meet at the Tabard, a real inn on Borough High Street. Its real host at the time, Henry Bailley, was also Southwark's MP in 1376 and 1379.",
+  "old_line": "Did you know, the inn where Chaucer's pilgrims meet was run by Southwark's MP?"
+ },
+ {
+  "id": "thorney-island",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Westminster Abbey",
+  "points": [
+   [
+    51.4994,
+    -0.1273,
+    350.0
+   ]
+  ],
+  "line": "Did you know, Westminster Abbey was built on an island?",
+  "fact": "Westminster Abbey stands on what was Thorney Island, a patch of marshy ground in the Thames cut off by streams from Hampstead and Kilburn.",
+  "source": "BHO: Old and New London vol 3; New History of London",
+  "year": 610,
+  "topic": "nature",
+  "old_fact": "Westminster Abbey stands on what was Thorney Island, a patch of marshy ground in the Thames, cut off by streams flowing down from Hampstead and Kilburn.",
+  "old_line": "Did you know, Westminster Abbey was built on an island?"
+ },
+ {
+  "id": "kingston-bridge-old",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Kingston Bridge",
+  "points": [
+   [
+    51.4115,
+    -0.3082,
+    400.0
+   ]
+  ],
+  "line": "Did you know, Kingston had the next bridge up the Thames from London Bridge?",
+  "fact": "In the 1200s, Kingston's bridge was the first bridge over the Thames upstream of London Bridge, so Kingston was a main way into Surrey.",
+  "source": "BHO: VCH Surrey vol 3; Lysons, Environs of London vol 1",
+  "year": 1223,
+  "topic": "transport",
+  "old_fact": "In the 1200s, Kingston's bridge was the first bridge over the Thames upstream of London Bridge. That made Kingston one of the two main ways into Surrey from the north.",
+  "old_line": "Did you know, Kingston had the next bridge up the Thames from London Bridge?"
+ },
+ {
+  "id": "cheapside-joust",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Cheapside",
+  "points": [
+   [
+    51.5143,
+    -0.0937,
+    300.0
+   ]
+  ],
+  "line": "Did you know, knights once held a jousting tournament in Cheapside?",
+  "fact": "In 1330, to celebrate the birth of the king's heir, thirteen knights a side jousted in Cheapside. The street was sanded so the horses wouldn't slip.",
+  "source": "BHO: Old and New London vol 1",
+  "year": 1330,
+  "topic": "sport",
+  "old_fact": "In 1330, to celebrate the birth of the king's heir, thirteen knights a side jousted in Cheapside. The street was covered in sand so the horses wouldn't slip.",
+  "old_line": "Did you know, knights once held a jousting tournament in Cheapside?"
+ },
+ {
+  "id": "bedlam-liverpool-st",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Liverpool Street station",
+  "points": [
+   [
+    51.5178,
+    -0.0817,
+    300.0
+   ]
+  ],
+  "line": "Did you know, the word bedlam comes from a hospital where Liverpool Street station is now?",
+  "fact": "Bethlem Hospital was founded in 1247 just outside Bishopsgate, where Liverpool Street station is now. Londoners shortened its name to Bedlam.",
+  "source": "BHO: Survey of London vol 25; Stow",
+  "year": 1247,
+  "topic": "names",
+  "old_fact": "Bethlem Hospital was founded in 1247 just outside Bishopsgate, where Liverpool Street station is now. Londoners shortened its name to Bedlam, which is where the word comes from.",
+  "old_line": "Did you know, the word bedlam comes from a hospital where Liverpool Street station is now?"
+ },
+ {
+  "id": "caxton-almonry",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Westminster Abbey",
+  "points": [
+   [
+    51.499,
+    -0.131,
+    300.0
+   ]
+  ],
+  "line": "Did you know, England's first printing press was set up beside Westminster Abbey?",
+  "fact": "In the 1470s William Caxton set up England's first printing press in the Almonry, the building beside Westminster Abbey where alms went to the poor.",
+  "source": "BHO: Old and New London vol 3; VCH Middlesex vol 2",
+  "year": 1476,
+  "topic": "invention",
+  "old_fact": "In the 1470s, William Caxton set up the first printing press in England in the Almonry, next to Westminster Abbey, where the abbey handed out alms to the poor.",
+  "old_line": "Did you know, England's first printing press was set up beside Westminster Abbey?"
+ },
+ {
+  "id": "london-bridge-chapel",
+  "kind": "medieval",
+  "score": 8,
+  "place": "London Bridge",
+  "points": [
+   [
+    51.5079,
+    -0.0877,
+    300.0
+   ]
+  ],
+  "line": "Did you know, old London Bridge had a chapel in the middle?",
+  "fact": "The stone London Bridge, begun in 1176, had a two-storey chapel on its central pier. The lower chapel could be reached by stone steps from the river.",
+  "source": "BHO: Old and New London vol 2; Dictionary of London",
+  "year": 1205,
+  "topic": "religion",
+  "old_fact": "The stone London Bridge, begun in 1176, had a two-storey chapel on its central pier. You could reach the lower chapel from the one above, or by stone steps up from the river.",
+  "old_line": "Did you know, old London Bridge had a chapel in the middle?"
+ },
+ {
+  "id": "lundenwic-covent-garden",
+  "kind": "saxon",
+  "score": 9,
+  "place": "Covent Garden",
+  "points": [
+   [
+    51.5117,
+    -0.124,
+    600.0
+   ]
+  ],
+  "line": "Did you know, Saxon London was at Covent Garden, not in the City?",
+  "fact": "Digs in Covent Garden found a big Saxon town of the 600s outside the old Roman walls, stretching from today's National Gallery to Aldwych.",
+  "source": "Wikipedia: Aldwych",
+  "year": 650,
+  "topic": "names",
+  "old_fact": "In the 600s, Saxon London sat outside the old Roman walls, stretching from today's National Gallery to Aldwych. When London moved back inside the walls, this became the old port: Aldwych.",
+  "old_line": "Did you know, Saxon London was at Covent Garden, not in the City?"
+ },
+ {
+  "id": "mithras-returned",
+  "kind": "roman",
+  "score": 8,
+  "place": "London Mithraeum, Walbrook",
+  "points": [
+   [
+    51.5124,
+    -0.0905,
+    250.0
+   ]
+  ],
+  "line": "Did you know, a Roman temple on Walbrook was moved away, then brought back?",
+  "fact": "A Roman temple to the god Mithras was found on Walbrook in 1954 and moved 100 metres for an office block. In 2017 it went back to its first site.",
+  "source": "Wikipedia: London Mithraeum",
+  "year": 240,
+  "topic": "ancient",
+  "old_fact": "A Roman temple to the god Mithras was found on Walbrook in 1954 and moved 100 metres for an office block. In 2017 it went back to its original site, underground.",
+  "old_line": "Did you know, a Roman temple on Walbrook was moved away, then brought back?"
+ },
+ {
+  "id": "aldgate-chaucer",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Aldgate",
+  "points": [
+   [
+    51.5139,
+    -0.0775,
+    250
+   ]
+  ],
+  "line": "Did you know, Chaucer lived in the house over Aldgate?",
+  "fact": "In 1374 the City let the poet Geoffrey Chaucer the whole house over Aldgate, one of the gates in the City wall. He lived there until 1386.",
+  "source": "BHO: Old and New London vol 2; Memorials of London Life; Wikipedia: Aldgate",
+  "year": 1374,
+  "topic": "books",
+  "old_fact": "In 1374 the City of London let Geoffrey Chaucer, the poet of The Canterbury Tales, the whole house built over Aldgate, one of the gates in the City wall. He lived there until 1386.",
+  "old_line": "Did you know, Chaucer lived in the house over Aldgate?"
+ },
+ {
+  "id": "blackheath-emperor",
+  "kind": "medieval",
+  "score": 9,
+  "place": "Blackheath",
+  "points": [
+   [
+    51.4683,
+    0.0045,
+    800
+   ]
+  ],
+  "line": "Did you know, an emperor from Constantinople was welcomed to England on Blackheath?",
+  "fact": "On 21 December 1400 Henry IV met the emperor of Constantinople on Blackheath. He had come to ask for help against the Turks.",
+  "source": "Wikipedia: Manuel II Palaiologos",
+  "year": 1400,
+  "topic": "royals",
+  "old_fact": "On 21 December 1400, Henry IV met the emperor of Constantinople, now Istanbul, on Blackheath. He'd come to ask for help against the Turks, the only emperor from there ever to visit England.",
+  "old_line": "Did you know, an emperor from Constantinople was welcomed to England on Blackheath?"
+ },
+ {
+  "id": "greenwich-castle-observatory",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Royal Observatory, Greenwich",
+  "points": [
+   [
+    51.4769,
+    -0.0005,
+    250
+   ]
+  ],
+  "line": "Did you know, the Royal Observatory was built with the stones of an old castle?",
+  "fact": "The Royal Observatory stands where Greenwich Castle did. In 1675 the castle's tower was pulled down and its stones were used to build the observatory.",
+  "source": "BHO: Old and New London vol 6",
+  "year": 1437,
+  "topic": "buildings",
+  "old_fact": "The Royal Observatory stands where Greenwich Castle stood, a tower built by a royal duke in the 1400s. In 1675 the tower was pulled down and its stones used to build the observatory.",
+  "old_line": "Did you know, the Royal Observatory was built with the stones of an old castle?"
+ },
+ {
+  "id": "syon-nuns",
+  "kind": "medieval",
+  "score": 9,
+  "place": "Syon Park",
+  "points": [
+   [
+    51.4767,
+    -0.3119,
+    500
+   ]
+  ],
+  "line": "Did you know, Syon's nuns kept their abbey going abroad for 300 years?",
+  "fact": "Henry V founded Syon Abbey for nuns in 1415. When it was shut down in the 1500s, the nuns moved abroad together and only came home to England in 1861.",
+  "source": "BHO: VCH Middlesex vol 1 (Syon Abbey)",
+  "year": 1415,
+  "topic": "religion",
+  "old_fact": "Henry V founded Syon Abbey for nuns in 1415. When it was shut down in the 1500s, the nuns moved abroad together, to Flanders, France and Portugal, and came home to England in 1861.",
+  "old_line": "Did you know, Syon's nuns kept their abbey going abroad for 300 years?"
+ },
+ {
+  "id": "hendrix-handel",
+  "kind": "modern",
+  "score": 8,
+  "place": "Brook Street, Mayfair",
+  "points": [
+   [
+    51.513,
+    -0.1459,
+    250
+   ]
+  ],
+  "line": "Did you know, Jimi Hendrix lived next door to Handel's house on Brook Street?",
+  "fact": "Jimi Hendrix lived at 23 Brook Street in 1968 and 1969. Next door, at number 25, the composer Handel had lived from 1723 until 1759.",
+  "source": "Wikipedia: Handel Hendrix House",
+  "year": 1968,
+  "topic": "music",
+  "old_fact": "Jimi Hendrix lived at 23 Brook Street in 1968 and 1969. Next door, at number 25, the composer Handel had lived from 1723 until 1759. Today the two houses are one museum.",
+  "old_line": "Did you know, Jimi Hendrix lived next door to Handel's house on Brook Street?"
+ },
+ {
+  "id": "werewolf-piccadilly",
+  "kind": "modern",
+  "score": 7,
+  "place": "Piccadilly Circus",
+  "points": [
+   [
+    51.51,
+    -0.13444,
+    300
+   ]
+  ],
+  "line": "Did you know, Piccadilly Circus was closed to film crews for 15 years until 1981?",
+  "fact": "Piccadilly Circus was closed to film crews for 15 years. In 1981 the film An American Werewolf in London was the first to be let back in.",
+  "source": "Wikipedia: An American Werewolf in London",
+  "year": 1981,
+  "topic": "film",
+  "old_fact": "In 1981, An American Werewolf in London became the first film allowed to shoot in Piccadilly Circus in 15 years.",
+  "old_line": "Did you know, An American Werewolf in London was the first film in 15 years allowed to shoot in Piccadilly Circus?"
+ },
+ {
+  "id": "execution-dock",
+  "kind": "building",
+  "score": 9,
+  "place": "Execution Dock, Wapping",
+  "points": [
+   [
+    51.50333,
+    -0.05722,
+    300
+   ]
+  ],
+  "line": "Did you know, pirates were hanged at Wapping and left until three tides had washed over them?",
+  "fact": "For over 400 years pirates were hanged at Execution Dock in Wapping, past the low-tide mark. Their bodies stayed until three tides washed over them.",
+  "source": "Wikipedia: Execution Dock",
+  "year": 1700,
+  "topic": "crime",
+  "old_fact": "For over 400 years pirates were hanged at Execution Dock in Wapping, just past the low-tide mark. Their bodies were left until at least three tides had washed over their heads.",
+  "old_line": "Did you know, pirates were hanged at Wapping and left until three tides had washed over them?"
+ },
+ {
+  "id": "city-bonds",
+  "kind": "modern",
+  "score": 9,
+  "place": "Nicholas Lane, City of London",
+  "points": [
+   [
+    51.5121,
+    -0.0871,
+    250
+   ]
+  ],
+  "line": "Did you know, a courier was mugged for £292 million on Nicholas Lane?",
+  "fact": "In 1990 a courier was mugged on Nicholas Lane and lost £292 million in bearer bonds, which pay whoever holds them. All but two were found again.",
+  "source": "Wikipedia: City bonds robbery",
+  "year": 1990,
+  "topic": "crime",
+  "old_fact": "In 1990 a courier was mugged on Nicholas Lane and lost £292 million in bearer bonds, which pay whoever holds them. Police got back all but two of the 301 certificates.",
+  "old_line": "Did you know, a courier was mugged for £292 million on Nicholas Lane?"
+ },
+ {
+  "id": "baker-street-robbery",
+  "kind": "modern",
+  "score": 9,
+  "place": "Lloyds Bank, Baker Street",
+  "points": [
+   [
+    51.52231,
+    -0.15783,
+    250
+   ]
+  ],
+  "line": "Did you know, a 1971 bank raid on Baker Street was overheard on a radio half a mile away?",
+  "fact": "In 1971 a gang tunnelled into a bank vault on Baker Street. A radio fan half a mile off heard their walkie-talkies, but police thought it was a prank.",
+  "source": "Wikipedia: Baker Street robbery",
+  "year": 1971,
+  "topic": "crime",
+  "old_fact": "In 1971 a gang tunnelled into the Lloyds Bank vault on Baker Street from a shop two doors away. A radio fan half a mile off heard their walkie-talkies. Police thought it was a prank.",
+  "old_line": "Did you know, a 1971 bank raid on Baker Street was overheard on a radio half a mile away?"
+ },
+ {
+  "id": "abbey-road-crossing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Abbey Road, St John's Wood",
+  "points": [
+   [
+    51.53194,
+    -0.17833,
+    250
+   ]
+  ],
+  "line": "Did you know, the Abbey Road cover was shot in ten minutes while a policeman held up the traffic?",
+  "fact": "The cover of the Beatles' album Abbey Road was shot on the crossing by the studios in 1969. There were ten minutes, while a policeman held up traffic.",
+  "source": "Wikipedia: Abbey Road",
+  "year": 1969,
+  "topic": "music",
+  "old_fact": "The Beatles' Abbey Road cover was taken on the zebra crossing outside the studios on 8 August 1969. The photographer stood on a stepladder and had ten minutes, while a policeman held up the traffic.",
+  "old_line": "Did you know, the Abbey Road cover was shot in ten minutes while a policeman held up the traffic?"
+ },
+ {
+  "id": "stones-sutton",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sutton High Street",
+  "points": [
+   [
+    51.36552,
+    -0.194094,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Rolling Stones became a five-piece in a Sutton pub?",
+  "fact": "In January 1963, at the Red Lion pub on Sutton High Street, Charlie Watts and Bill Wyman joined the band the Rolling Stones for good.",
+  "source": "Wikipedia: Sutton High Street",
+  "year": 1963,
+  "topic": "music",
+  "old_fact": "The Rolling Stones played gigs at the Red Lion on Sutton High Street, now the Winning Post. It was there, in January 1963, that Charlie Watts and Bill Wyman joined the band for good.",
+  "old_line": "Did you know, the Rolling Stones became a five-piece in a Sutton pub?"
+ },
+ {
+  "id": "floyd-pig",
+  "kind": "modern",
+  "score": 9,
+  "place": "Battersea Power Station",
+  "points": [
+   [
+    51.4803,
+    -0.1403,
+    400
+   ]
+  ],
+  "line": "Did you know, the band Pink Floyd's giant pig broke loose at Battersea and flew over Heathrow?",
+  "fact": "In 1976 a giant inflatable pig flew between Battersea Power Station's chimneys for a Pink Floyd album cover. It broke free and drifted over Heathrow.",
+  "source": "Wikipedia: Animals (Pink Floyd album)",
+  "year": 1976,
+  "topic": "music",
+  "old_fact": "In December 1976 a giant inflatable pig was flown between Battersea Power Station's chimneys for a Pink Floyd album cover. It broke free, flew over Heathrow, grounded flights and landed in Kent.",
+  "old_line": "Did you know, Pink Floyd's giant pig broke loose from Battersea Power Station and flew over Heathrow?"
+ },
+ {
+  "id": "krays-esmeralda",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wilton Place, Knightsbridge",
+  "points": [
+   [
+    51.502,
+    -0.1563,
+    250
+   ]
+  ],
+  "line": "Did you know, the Kray twins once owned a Knightsbridge nightclub?",
+  "fact": "From 1960 to 1963 the gangsters the Kray twins owned Esmeralda's Barn, a nightclub on Wilton Place. They used it to move into the West End.",
+  "source": "Wikipedia: Esmeralda's Barn",
+  "year": 1960,
+  "topic": "crime",
+  "old_fact": "From 1960 to 1963 the Kray twins owned Esmeralda's Barn, a nightclub on Wilton Place in Knightsbridge. The gangsters used it to move their business into the West End.",
+  "old_line": "Did you know, the Kray twins once owned a Knightsbridge nightclub?"
+ },
+ {
+  "id": "marley-collingham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Collingham Gardens, Earl's Court",
+  "points": [
+   [
+    51.49167,
+    -0.18778,
+    250
+   ]
+  ],
+  "line": "Did you know, Bob Marley gave police a false address on Collingham Gardens?",
+  "fact": "Arrested for cannabis in 1977, Bob Marley gave police an address on Collingham Gardens. It wasn't his home: he lived on Oakley Street.",
+  "source": "Wikipedia: Collingham Gardens",
+  "year": 1977,
+  "topic": "music",
+  "old_fact": "When Bob Marley was arrested for cannabis in 1977, he gave police an address on Collingham Gardens. It wasn't his home: he gave it to keep police away from where he lived, on Oakley Street.",
+  "old_line": "Did you know, Bob Marley gave police a false address on Collingham Gardens?"
+ },
+ {
+  "id": "carnaby-time",
+  "kind": "modern",
+  "score": 7,
+  "place": "Carnaby Street",
+  "points": [
+   [
+    51.51333,
+    -0.13889,
+    250
+   ]
+  ],
+  "line": "Did you know, a Time magazine cover story made Carnaby Street world famous in 1966?",
+  "fact": "On 15 April 1966 a Time magazine cover story made Carnaby Street world famous, as the heart of Swinging London.",
+  "source": "Wikipedia: Carnaby Street",
+  "year": 1966,
+  "topic": "design",
+  "old_fact": "On 15 April 1966 a Time magazine cover story made Carnaby Street internationally famous, as the heart of Swinging London, where bands like the Who and the Rolling Stones shopped.",
+  "old_line": "Did you know, a Time magazine cover story made Carnaby Street world famous in 1966?"
+ },
+ {
+  "id": "markov-umbrella",
+  "kind": "modern",
+  "score": 9,
+  "place": "Waterloo Bridge",
+  "points": [
+   [
+    51.50861,
+    -0.11694,
+    400
+   ]
+  ],
+  "line": "Did you know, a writer was assassinated with an umbrella on Waterloo Bridge?",
+  "fact": "In 1978 the Bulgarian writer Georgi Markov was at a bus stop on Waterloo Bridge when a man used an umbrella to jab a tiny poison pellet into his leg.",
+  "source": "Wikipedia: Georgi Markov; Wikipedia: Waterloo Bridge",
+  "year": 1978,
+  "topic": "crime",
+  "old_fact": "In 1978 the Bulgarian writer Georgi Markov was waiting for a bus on Waterloo Bridge when a man used an umbrella to put a tiny pellet of poison into his leg.",
+  "old_line": "Did you know, a writer was assassinated with an umbrella on Waterloo Bridge?"
+ },
+ {
+  "id": "blind-beggar",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Blind Beggar, Whitechapel",
+  "points": [
+   [
+    51.52,
+    -0.0569,
+    250
+   ]
+  ],
+  "line": "Did you know, Ronnie Kray shot a rival gangster at the bar of the Blind Beggar?",
+  "fact": "On 9 March 1966 Ronnie Kray walked into the Blind Beggar pub in Whitechapel and shot George Cornell, of the rival Richardson gang, at the bar.",
+  "source": "Wikipedia: The Blind Beggar",
+  "year": 1966,
+  "topic": "crime",
+  "old_fact": "On 9 March 1966 Ronnie Kray walked into the Blind Beggar pub in Whitechapel and shot George Cornell, from the rival Richardson gang, as he sat at the bar, in front of witnesses.",
+  "old_line": "Did you know, Ronnie Kray shot a rival gangster at the bar of the Blind Beggar?"
+ },
+ {
+  "id": "biba-kensington",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kensington High Street",
+  "points": [
+   [
+    51.5013,
+    -0.1921,
+    250
+   ]
+  ],
+  "line": "Did you know, a fashion shop on Kensington High Street once drew a million customers a week?",
+  "fact": "In 1973 the fashion shop Biba moved into the seven-storey Derry & Toms building on Kensington High Street. Up to a million people came each week.",
+  "source": "Wikipedia: Biba",
+  "year": 1973,
+  "topic": "shops",
+  "old_fact": "In 1973 the fashion shop Biba moved into the seven-storey Derry & Toms building on Kensington High Street. Up to a million customers came every week, making it one of London's most visited sights.",
+  "old_line": "Did you know, a fashion shop on Kensington High Street once drew a million customers a week?"
+ },
+ {
+  "id": "spaghetti-house-siege",
+  "kind": "modern",
+  "score": 8,
+  "place": "Knightsbridge",
+  "points": [
+   [
+    51.5021,
+    -0.1577,
+    250
+   ]
+  ],
+  "line": "Did you know, a robbery in Knightsbridge turned into a six-day siege?",
+  "fact": "In September 1975 a robbery at the Spaghetti House in Knightsbridge went wrong and police arrived fast. It became a six-day siege.",
+  "source": "Wikipedia: Spaghetti House siege",
+  "year": 1975,
+  "topic": "crime",
+  "old_fact": "In September 1975 a robbery at the Spaghetti House on Knightsbridge went wrong and the police arrived fast. It became a six-day siege, and every hostage was let go unharmed.",
+  "old_line": "Did you know, a robbery in Knightsbridge turned into a six-day siege?"
+ },
+ {
+  "id": "clockwork-thamesmead",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southmere Lake, Thamesmead",
+  "points": [
+   [
+    51.504,
+    0.1261,
+    800
+   ]
+  ],
+  "line": "Did you know, Thamesmead's concrete estate starred in A Clockwork Orange?",
+  "fact": "The concrete blocks of Thamesmead, by Southmere Lake, were a setting for the 1971 film A Clockwork Orange, directed by Stanley Kubrick.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1971,
+  "topic": "film",
+  "old_fact": "The Tavy Bridge area of Thamesmead, by Southmere Lake, was a setting for Stanley Kubrick's A Clockwork Orange in 1971. Its concrete blocks still turn up in films for their rough urban look.",
+  "old_line": "Did you know, Thamesmead's concrete estate starred in A Clockwork Orange?"
+ },
+ {
+  "id": "punk-100-club",
+  "kind": "modern",
+  "score": 8,
+  "place": "100 Club, Oxford Street",
+  "points": [
+   [
+    51.51611,
+    -0.13536,
+    250
+   ]
+  ],
+  "line": "Did you know, the punk bands the Sex Pistols and the Clash played one festival on Oxford Street?",
+  "fact": "In September 1976 the 100 Club on Oxford Street held a two-night punk festival. The Sex Pistols headlined, with the Clash, the Damned and Buzzcocks.",
+  "source": "Wikipedia: 100 Club Punk Special",
+  "year": 1976,
+  "topic": "music",
+  "old_fact": "On 20 and 21 September 1976 the 100 Club on Oxford Street held a two-night punk festival. The Sex Pistols headlined, with the Clash, Siouxsie and the Banshees, the Damned and Buzzcocks.",
+  "old_line": "Did you know, the Sex Pistols, the Clash and the Damned all played one punk festival on Oxford Street?"
+ },
+ {
+  "id": "croydon-mayday",
+  "kind": "modern",
+  "score": 9,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.3564,
+    -0.1172,
+    500
+   ]
+  ],
+  "line": "Did you know, the distress call Mayday was invented at Croydon Airport?",
+  "fact": "Croydon Airport's radio chief needed a distress call Paris controllers would understand too. He chose Mayday, which sounds like French for help me.",
+  "source": "Wikipedia: Mayday",
+  "year": 1923,
+  "topic": "transport",
+  "old_fact": "In the early 1920s, Croydon Airport's head of radio needed a distress call that pilots and Paris controllers would both understand. He chose Mayday, because it sounds like the French for help me.",
+  "old_line": "Did you know, the distress call Mayday was invented at Croydon Airport?"
+ },
+ {
+  "id": "crystal-palace-dinner",
+  "kind": "modern",
+  "score": 9,
+  "place": "Crystal Palace Park",
+  "points": [
+   [
+    51.4175,
+    -0.0672,
+    400
+   ]
+  ],
+  "line": "Did you know, a dinner party was once held inside a dinosaur in Crystal Palace Park?",
+  "fact": "On New Year's Eve 1853 the maker of the Crystal Palace dinosaur sculptures held a dinner party inside the mould of one of his Iguanodons.",
+  "source": "Wikipedia: Crystal Palace Dinosaurs",
+  "year": 1853,
+  "topic": "science",
+  "old_fact": "To launch the world's first dinosaur sculptures, their maker held a dinner on New Year's Eve 1853 inside the mould of one of the Iguanodons. The sculptures are still in the park.",
+  "old_line": "Did you know, a dinner party was once held inside a dinosaur in Crystal Palace Park?"
+ },
+ {
+  "id": "chislehurst-bowie",
+  "kind": "modern",
+  "score": 8,
+  "place": "Chislehurst Caves",
+  "points": [
+   [
+    51.4074,
+    0.0575,
+    400
+   ]
+  ],
+  "line": "Did you know, David Bowie and Jimi Hendrix played gigs deep inside Chislehurst Caves?",
+  "fact": "Chislehurst Caves, old chalk mines, were a rock venue in the 1960s. David Bowie played there four times, and Jimi Hendrix twice.",
+  "source": "Wikipedia: Chislehurst Caves",
+  "year": 1966,
+  "topic": "music",
+  "old_fact": "The man-made caves under Chislehurst, old chalk mines, were a rock venue in the 1960s. David Bowie played there four times between 1962 and 1966, and Jimi Hendrix twice.",
+  "old_line": "Did you know, David Bowie and Jimi Hendrix played gigs deep inside Chislehurst Caves?"
+ },
+ {
+  "id": "down-house-origin",
+  "kind": "building",
+  "score": 8,
+  "place": "Down House, Downe",
+  "points": [
+   [
+    51.3314,
+    0.0533,
+    500
+   ]
+  ],
+  "line": "Did you know, Darwin wrote On the Origin of Species in a village that's now part of London?",
+  "fact": "Charles Darwin wrote On the Origin of Species at Down House, in Downe. It was in Kent then; since 1965 it has been in the London Borough of Bromley.",
+  "source": "Wikipedia: Down House",
+  "year": 1859,
+  "topic": "science",
+  "old_fact": "Charles Darwin wrote On the Origin of Species in his study at Down House, in Downe. It was Kent then; since 1965 it has been in the London Borough of Bromley.",
+  "old_line": "Did you know, Darwin wrote On the Origin of Species in a village that's now part of London?"
+ },
+ {
+  "id": "lesnes-becket",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Lesnes Abbey, Abbey Wood",
+  "points": [
+   [
+    51.4886,
+    0.1289,
+    400
+   ]
+  ],
+  "line": "Did you know, Lesnes Abbey may have been built as penance for Thomas Becket's murder?",
+  "fact": "The king's chief justice founded Lesnes Abbey in 1178, after Thomas Becket's murder. It may have been penance for his part in the feud with Becket.",
+  "source": "Wikipedia: Lesnes Abbey",
+  "year": 1178,
+  "topic": "religion",
+  "old_fact": "The king's chief justice founded Lesnes Abbey in 1178, eight years after Thomas Becket was murdered. It may have been penance for his part in Henry II's long feud with Becket.",
+  "old_line": "Did you know, Lesnes Abbey may have been built as penance for Thomas Becket's murder?"
+ },
+ {
+  "id": "red-house-wallpaper",
+  "kind": "building",
+  "score": 8,
+  "place": "Red House, Bexleyheath",
+  "points": [
+   [
+    51.4556,
+    0.1303,
+    300
+   ]
+  ],
+  "line": "Did you know, the designer William Morris drew his first wallpapers in a Bexleyheath house with none?",
+  "fact": "William Morris drew his earliest wallpapers at Red House, the only house he built. Yet it had none: its walls were painted or hung with tapestries.",
+  "source": "Wikipedia: Red House, Bexleyheath",
+  "year": 1860,
+  "topic": "design",
+  "old_fact": "The designer William Morris drew his earliest wallpapers at Red House, the only house he ever built. Yet there was to be no wallpaper in it: the walls were painted or hung with tapestries.",
+  "old_line": "Did you know, William Morris drew his first wallpapers at a house in Bexleyheath with no wallpaper?"
+ },
+ {
+  "id": "upminster-sound",
+  "kind": "building",
+  "score": 9,
+  "place": "St Laurence's Church, Upminster",
+  "points": [
+   [
+    51.5557,
+    0.2482,
+    400
+   ]
+  ],
+  "line": "Did you know, the speed of sound was first measured accurately from Upminster's church tower?",
+  "fact": "From St Laurence's tower, Upminster's rector timed how long the bang of far-off guns took to reach him. In 1709 he published a good speed of sound.",
+  "source": "Wikipedia: William Derham",
+  "year": 1709,
+  "topic": "science",
+  "old_fact": "From St Laurence's tower, Upminster's rector watched distant guns fire through a telescope and timed how long the bang took to reach him. In 1709 he published the first reasonably accurate speed of sound.",
+  "old_line": "Did you know, the speed of sound was first measured accurately from Upminster's church tower?"
+ },
+ {
+  "id": "walthamstow-first-flight",
+  "kind": "modern",
+  "score": 8,
+  "place": "Walthamstow Marshes",
+  "points": [
+   [
+    51.5706,
+    -0.0499,
+    500
+   ]
+  ],
+  "line": "Did you know, the first flight in an all-British plane took off from Walthamstow Marshes?",
+  "fact": "In 1909 a young designer flew a triplane over Walthamstow Marshes, the first flight in an all-British powered plane. He built it under a railway arch.",
+  "source": "Wikipedia: Walthamstow Marshes",
+  "year": 1909,
+  "topic": "transport",
+  "old_fact": "In July 1909 a young aircraft designer flew his triplane across Walthamstow Marshes: the first flight in an all-British powered plane. He built it under a railway arch, which now has a blue plaque.",
+  "old_line": "Did you know, the first flight in an all-British plane took off from Walthamstow Marshes?"
+ },
+ {
+  "id": "enfield-bren-sten",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Small Arms Factory, Enfield Lock",
+  "points": [
+   [
+    51.6687,
+    -0.016,
+    400
+   ]
+  ],
+  "line": "Did you know, the \"en\" in the Bren and Sten guns stands for Enfield?",
+  "fact": "The government's rifle factory at Enfield Lock put its name into its guns: the Bren is Brno plus Enfield, the Sten its two designers plus Enfield.",
+  "source": "Wikipedia: Royal Small Arms Factory",
+  "year": 1935,
+  "topic": "war",
+  "old_fact": "The government's rifle factory at Enfield Lock put its name into its guns. The Bren is Brno plus Enfield; the Sten is its two designers, Shepherd and Turpin, plus Enfield.",
+  "old_line": "Did you know, the \"en\" in the Bren and Sten guns stands for Enfield?"
+ },
+ {
+  "id": "nonsuch-debts",
+  "kind": "building",
+  "score": 9,
+  "place": "Nonsuch Park, Cheam",
+  "points": [
+   [
+    51.3544,
+    -0.2383,
+    500
+   ]
+  ],
+  "line": "Did you know, Henry VIII's palace at Cheam was pulled down to pay off gambling debts?",
+  "fact": "Henry VIII began Nonsuch Palace in 1538. Around 1682 Charles II's mistress had it pulled down and sold the materials to pay her gambling debts.",
+  "source": "Wikipedia: Nonsuch Palace",
+  "year": 1682,
+  "topic": "royals",
+  "old_fact": "Henry VIII began Nonsuch Palace in 1538; the name boasted there was none such. Around 1682 Charles II's mistress had it pulled down and sold the materials to pay her gambling debts.",
+  "old_line": "Did you know, Henry VIII's palace at Cheam was pulled down to pay off gambling debts?"
+ },
+ {
+  "id": "eel-pie-stones",
+  "kind": "modern",
+  "score": 8,
+  "place": "Eel Pie Island, Twickenham",
+  "points": [
+   [
+    51.4452,
+    -0.3246,
+    300
+   ]
+  ],
+  "line": "Did you know, the bands the Rolling Stones and the Who played on a tiny island at Twickenham?",
+  "fact": "In the 1960s a dance hall on Eel Pie Island was a major jazz and blues club. The bands the Rolling Stones, the Who and the Yardbirds all played there.",
+  "source": "Wikipedia: Eel Pie Island",
+  "year": 1963,
+  "topic": "music",
+  "old_fact": "In the 1960s a dance hall on Eel Pie Island was a major jazz and blues club. The Rolling Stones, the Who, the Yardbirds and Eric Clapton all played there.",
+  "old_line": "Did you know, the Rolling Stones and the Who played on a tiny island in the Thames at Twickenham?"
+ },
+ {
+  "id": "hounslow-baseline",
+  "kind": "landscape",
+  "score": 8,
+  "place": "Hounslow Heath",
+  "points": [
+   [
+    51.4263,
+    -0.3662,
+    500
+   ],
+   [
+    51.453,
+    -0.408,
+    600
+   ],
+   [
+    51.4798,
+    -0.4503,
+    500
+   ]
+  ],
+  "line": "Did you know, the mapping of all Britain began with a line measured across Hounslow Heath?",
+  "fact": "In 1784 surveyors measured a straight line of just over five miles across flat Hounslow Heath. The Ordnance Survey's map of Britain began with it.",
+  "source": "Wikipedia: Hounslow Heath",
+  "year": 1784,
+  "topic": "science",
+  "old_fact": "In 1784 surveyors measured a straight line of just over five miles across Hounslow Heath, chosen because it was flat. The Ordnance Survey's mapping of the whole country began with it.",
+  "old_line": "Did you know, the mapping of all Britain began with a straight line measured across Hounslow Heath?"
+ },
+ {
+  "id": "uxbridge-so-few",
+  "kind": "modern",
+  "score": 9,
+  "place": "Battle of Britain Bunker, Uxbridge",
+  "points": [
+   [
+    51.5413,
+    -0.4653,
+    400
+   ]
+  ],
+  "line": "Did you know, Churchill's famous \"so few\" line was spoken in a bunker in Uxbridge?",
+  "fact": "On 16 August 1940 Churchill visited the RAF's operations room, 60 feet under Uxbridge. There he said: \"Never was so much owed, by so many, to so few.\"",
+  "source": "Wikipedia: Battle of Britain Bunker",
+  "year": 1940,
+  "topic": "war",
+  "old_fact": "During the Battle of Britain, Churchill visited the RAF's operations room, 60 feet under Uxbridge, on 16 August 1940. There he said: \"Never was so much owed, by so many, to so few.\"",
+  "old_line": "Did you know, Churchill's famous \"so few\" line was spoken in a bunker in Uxbridge?"
+ },
+ {
+  "id": "marquee-stones-first",
+  "kind": "modern",
+  "score": 9,
+  "place": "165 Oxford Street",
+  "points": [
+   [
+    51.5154,
+    -0.1368,
+    250
+   ]
+  ],
+  "line": "Did you know, the band the Rolling Stones played their first ever gig on Oxford Street?",
+  "fact": "On 12 July 1962 the band the Rolling Stones played their first live show, at the Marquee Club, then in a basement under a cinema on Oxford Street.",
+  "source": "Wikipedia: Marquee Club",
+  "year": 1962,
+  "topic": "music",
+  "old_fact": "On 12 July 1962 the Rolling Stones played their first live show at the Marquee Club, then in a basement under a cinema on Oxford Street. The club moved to Wardour Street in 1964.",
+  "old_line": "Did you know, the Rolling Stones played their first ever gig on Oxford Street?"
+ },
+ {
+  "id": "heddon-ziggy",
+  "kind": "modern",
+  "score": 8,
+  "place": "Heddon Street",
+  "points": [
+   [
+    51.5113,
+    -0.1398,
+    250
+   ]
+  ],
+  "line": "Did you know, the Ziggy Stardust album cover was shot in a little street off Regent Street?",
+  "fact": "In January 1972 David Bowie posed outside number 23 Heddon Street for the cover of his album Ziggy Stardust.",
+  "source": "Wikipedia: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+  "year": 1972,
+  "topic": "music",
+  "old_fact": "In January 1972 David Bowie posed outside number 23 Heddon Street for the cover of Ziggy Stardust. Fans still photograph themselves on the doorstep, and a plaque now marks the spot.",
+  "old_line": "Did you know, the Ziggy Stardust album cover was shot in a little street off Regent Street?"
+ },
+ {
+  "id": "hatton-garden-lift",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hatton Garden",
+  "points": [
+   [
+    51.5194,
+    -0.1083,
+    250
+   ]
+  ],
+  "line": "Did you know, the Hatton Garden burglars got into the vault down a lift shaft?",
+  "fact": "Over Easter 2015 a gang climbed down a lift shaft into a Hatton Garden safe deposit vault and drilled through its wall. They took up to £14 million.",
+  "source": "Wikipedia: Hatton Garden safe deposit burglary",
+  "year": 2015,
+  "topic": "crime",
+  "old_fact": "Over the Easter weekend of 2015, a gang climbed down a lift shaft into a Hatton Garden safe deposit vault and drilled through its wall with an industrial drill. They took up to £14 million.",
+  "old_line": "Did you know, the Hatton Garden burglars got into the vault down a lift shaft?"
+ },
+ {
+  "id": "poe-stoke-newington",
+  "kind": "building",
+  "score": 8,
+  "place": "Church Street, Stoke Newington",
+  "points": [
+   [
+    51.5611,
+    -0.0825,
+    350
+   ]
+  ],
+  "line": "Did you know, Edgar Allan Poe went to school in Stoke Newington?",
+  "fact": "The American writer Edgar Allan Poe went to school on Church Street, Stoke Newington, around 1818, while his foster parents lived in Britain.",
+  "source": "Wikipedia: Edgar Allan Poe; Stoke Newington",
+  "year": 1818,
+  "topic": "books",
+  "old_fact": "The American writer Edgar Allan Poe was a pupil at the Manor House School on Church Street, Stoke Newington, around 1818, while his foster parents were living in Britain.",
+  "old_line": "Did you know, Edgar Allan Poe went to school in Stoke Newington?"
+ },
+ {
+  "id": "knightsbridge-deposit",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cheval Place, Knightsbridge",
+  "points": [
+   [
+    51.4987,
+    -0.166,
+    250
+   ]
+  ],
+  "line": "Did you know, one of the biggest robberies in history happened in a Knightsbridge side street?",
+  "fact": "In July 1987 two men walked into a safe deposit centre on Cheval Place asking to rent a box. They left with about £60 million.",
+  "source": "Wikipedia: Knightsbridge Security Deposit robbery",
+  "year": 1987,
+  "topic": "crime",
+  "old_fact": "In July 1987 two men entered a safe deposit centre in Cheval Place asking to rent a box. They left with about £60 million, one of the largest robberies in history.",
+  "old_line": "Did you know, one of the biggest robberies in history happened in a Knightsbridge side street?"
+ },
+ {
+  "id": "notting-hill-door",
+  "kind": "modern",
+  "score": 8,
+  "place": "Westbourne Park Road, Notting Hill",
+  "points": [
+   [
+    51.5165,
+    -0.2045,
+    300
+   ]
+  ],
+  "line": "Did you know, the blue door from the film Notting Hill belonged to the man who wrote it?",
+  "fact": "The house in the 1999 film Notting Hill, with its blue door, is 280 Westbourne Park Road, which belonged to the film's writer, Richard Curtis.",
+  "source": "Wikipedia: Notting Hill (film)",
+  "year": 1999,
+  "topic": "film",
+  "old_fact": "Hugh Grant's house in the 1999 film Notting Hill is 280 Westbourne Park Road, owned by the film's writer, Richard Curtis. The blue door was auctioned for charity; today's door is blue again.",
+  "old_line": "Did you know, the blue door from the film Notting Hill belonged to the man who wrote it?"
+ },
+ {
+  "id": "marlowe-deptford",
+  "kind": "building",
+  "score": 7,
+  "place": "St Nicholas Church, Deptford",
+  "points": [
+   [
+    51.482,
+    -0.0227,
+    250
+   ]
+  ],
+  "line": "Did you know, the playwright Christopher Marlowe lies in an unmarked grave in Deptford?",
+  "fact": "The playwright Christopher Marlowe was killed in a house in Deptford in 1593. He was buried in an unmarked grave in St Nicholas's churchyard.",
+  "source": "Wikipedia: Christopher Marlowe",
+  "year": 1593,
+  "topic": "books",
+  "old_fact": "Christopher Marlowe, one of the most famous Elizabethan playwrights, was killed in a house in Deptford in 1593. He was buried in an unmarked grave in St Nicholas's churchyard.",
+  "old_line": "Did you know, the playwright Christopher Marlowe lies in an unmarked grave in Deptford?"
+ },
+ {
+  "id": "brinks-mat-gold",
+  "kind": "modern",
+  "score": 9,
+  "place": "Heathrow International Trading Estate, Hounslow",
+  "points": [
+   [
+    51.4694,
+    -0.4061,
+    400
+   ]
+  ],
+  "line": "Did you know, robbers near Heathrow came for £1 million in cash and found three tonnes of gold?",
+  "fact": "In 1983 six robbers broke into a warehouse by Heathrow expecting about £1 million in cash. They found three tonnes of gold instead, worth £26 million.",
+  "source": "Wikipedia: Brink's-Mat robbery",
+  "year": 1983,
+  "topic": "crime",
+  "old_fact": "In November 1983 six robbers broke into a warehouse by Heathrow expecting about £1 million in Spanish money. They found three tonnes of gold instead, worth £26 million. Most of it was never recovered.",
+  "old_line": "Did you know, robbers near Heathrow came for £1 million in cash and found three tonnes of gold?"
+ }
+]

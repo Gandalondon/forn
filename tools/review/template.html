@@ -49,6 +49,7 @@ textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--soft);bor
 .list{display:flex;flex-direction:column;gap:8px;font-size:14px}
 .list div{border-top:1px solid var(--line);padding-top:8px;text-wrap:pretty}
 .status{font-size:13px;min-height:1.2em}
+.was{border-left:2px solid var(--line);padding-left:12px}
 </style></head><body>
 <div class="wrap">
   <header><div class="word">FORN</div><div class="count" id="count">Batch __BATCH__</div></header>
@@ -103,7 +104,7 @@ function intro(n) {
   $("#main").innerHTML = `<div class="panel" style="gap:24px">
     <h1>${esc(n.day)}</h1>
     <p class="about">${esc(n.about)}</p>
-    <p class="small">${n.cards.length} finds at 9pm, in the order the app would pick them. Keep or reject each one, then say how the night felt.</p>
+    <p class="small">${esc(n.how || (n.cards.length + " finds at 9pm, in the order the app would pick them. Keep or reject each one, then say how the night felt."))}</p>
     <div class="row">${step > 0 ? `<button class="plain" id="back">Back</button>` : "<span></span>"}<button class="primary" id="go">Start ${esc(n.day)}</button></div>
   </div>`;
   $("#go").onclick = () => { step++; render(); };
@@ -115,8 +116,8 @@ function showCard(c) {
   const body = `<div class="ping">${esc(c.line)}</div>
     <article class="card" id="card">
       <div class="fact">${esc(c.fact)}</div>
-      <div class="meta"><span class="place">${esc(c.place)}, ${esc(c.time)}</span><span>${esc(c.source)}</span></div>
-    </article>`;
+      <div class="meta"><span class="place">${esc(c.place)}${c.time ? ", " + esc(c.time) : ""}</span><span>${esc(c.source)}</span></div>
+    </article>${c.old_fact ? `<div class="was small"><b>Was</b> ${c.old_line && c.old_line !== c.line ? esc(c.old_line) + "<br>" : ""}${esc(c.old_fact)}</div>` : ""}`;
   let controls;
   if (!rejecting) {
     controls = `<div class="actions"><button id="reject">Reject</button><button id="keep" class="primary">Keep</button></div>
@@ -169,7 +170,7 @@ function rate(n) {
   const r = ratings[n.n] || {};
   const kept = n.cards.filter(c => answers[c.id] && answers[c.id].verdict === "keep").length;
   $("#main").innerHTML = `<div class="panel" style="gap:24px">
-    <h2>Was ${esc(n.day)} night good?</h2>
+    <h2>${esc(n.rateq || "Was " + n.day + " night good?")}</h2>
     <p class="small">You kept ${kept} of ${n.cards.length}. A good night makes you glad you opened it. A flat one, you'd rather have skipped.</p>
     <div class="actions"><button id="flat" aria-pressed="${r.rating === "flat"}">Flat night</button><button id="good" aria-pressed="${r.rating === "good"}">Good night</button></div>
     <textarea id="note" placeholder="Note (optional). What made it good or flat?">${esc(r.note)}</textarea>
