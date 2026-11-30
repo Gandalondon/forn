@@ -32,6 +32,10 @@ After launch
 - Batch 17, Lambeth and Clapham area run: https://claude.ai/artifact/B5KQANzJ3mmmrDrA3cuPXW (answers in collection review-batch-17; still empty 30 Nov night). 0 or 1 reject of the 12 new ships all 114 facts.
 - Batch 16, Bromley area run: https://claude.ai/artifact/17vuahQaZFrR4Raa6naJQC (answers in collection review-batch-16; still empty 30 Nov night). 0 or 1 reject of the 12 new ships all 97 facts (with the 30 Nov fixes below).
 
+### Mon 30 Nov 2026, evening (Tony)
+- Tony will review batches 16, 17 and 18 in bed tonight (he'll ask for the links). Goal: give Claude enough signal on what works to need less of his checking, so the runs can push towards 1,000+ London facts.
+- Next session after his answers: ship what passes (step 1), write up what he kept and rejected, then propose a lighter review for Tony to agree. Not agreed yet: (a) areas ship once the gate passes, and Tony checks a sample after; (b) a smaller sample per area; (c) two area runs a night.
+
 ### Latest: Mon 30 Nov 2026, night (nightly run 4: checks only, scheduled session)
 - **Nothing shipped**: batches 16, 17 and 18 all still unanswered (collections empty, no comments). spots.json unchanged at 218, no app build. Three pages wait, so no new area and no new review page (step 3).
 - **New check script** tools/pipeline/checks.py (needs `pip install --break-system-packages shapely`): runs over the set as it would be once all three batches ship (429 facts). Checks rewrite integrity (same id, place, points, year, topic, score; old text matches spots.json), rule 11 over everything, wording flags (stale tense, here, punctuation, 'd, line "you"), numbers and names missing from saved source text, possible duplicate stories (within 150m or sharing a rare name within 3km), borough per point, and with --coords each point against Wikidata's coordinate for its article.
