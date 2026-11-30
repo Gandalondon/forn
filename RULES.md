@@ -73,6 +73,7 @@ Core principle (Tony, 27 Nov): hidden history. The story a place doesn't tell yo
 20. Nothing that goes stale (27 Nov): past tense by default. Still only for things that can't easily vanish (a church, a stone circle, a bridge); never for shops, pubs, clubs, plaques or anything privately owned.
 21. Honest scores (27 Nov): in each area, at most 1 in 5 facts scored 9 or 10. Review pages show the score so Tony can call out inflation.
 22. Whose stories (27 Nov): each area run looks for women's, migrants' and working people's stories as well as the famous men and royals the sources lean to. A nudge, no quotas.
+23. The card stands alone (Tony, 30 Nov): only the night's top find gets a notification, and the cards are read without it. So every card names its place and its subject itself (Crystal Palace Park, the cricketer W. G. Grace), never "here", "it", "she" or "the writer" leaning on the line. Read the card on its own: if it doesn't land, rewrite it.
 
 Shipped facts over a limit (Tony, 27 Nov: shorten them, shorter is better): every shipped card over 150 characters (164 of 218 on 27 Nov), plus the copy runs (crystal-palace-dinner, werewolf-piccadilly) and long lines (pepys-barnet-well, werewolf-piccadilly). The nightly runs rewrite them in spare capacity, 20 or so a night, and also split or cut any card that carries two facts (rule 6: keep the one the line promises). They go to Tony as a sampled review page like an area (12 random rewrites; 0 or 1 reject ships the batch).
 
