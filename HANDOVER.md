@@ -30,6 +30,7 @@ After launch
 ## Open area review pages (nightly run reads these first)
 - Batch 19, Lambeth and Clapham re-sample after the 30 Nov fixes: https://claude.ai/artifact/5dx6ZKmiGnbXRTgpgxCpjU (answers in collection review-batch-19; empty at publish). content/review/batch19-nights.json: 12 new cards not shown in batch 17 (seed 1919) plus 8 shipped. 0 or 1 reject of the 12 ships all 113 facts in content/facts/london-lambeth-area17.json (keep only id, kind, score, place, points, line, fact, source, year, topic).
 - Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
+- **From 30 Nov (Tony said yes): new areas ship once the automatic gate passes, two a night; each night adds one spot-check page of 12 shipped cards, which never blocks a run.** Rejected cards come out of spots.json at once. The nightly scheduled task was rewritten to match (RULES.md Reviews). Batch 19 is the last page that gates shipping.
 
 ### Latest: Mon 30 Nov 2026, evening (Tony reviewed 16, 17, 18)
 - **Shipped (Obtainium build):** batch 18 passed 12 of 12, so all 139 shortened cards replaced the old text; batch 16 passed with 1 reject, so 96 Bromley facts went in (guy-the-gorilla held back, fixed to name Crystal Palace Park; put it on a later page). spots.json now 314; every card within the 150-character and 35-word limits. Also fixed in shipped: petts-wood-station (never named Petts Wood), port-leviathan ("ashore here").

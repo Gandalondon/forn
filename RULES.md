@@ -80,7 +80,7 @@ Shipped facts over a limit (Tony, 27 Nov: shorten them, shorter is better): ever
 ## Reviews (21 Nov)
 
 - Tony can't check every fact. Reviews are nights: four nights of five finds along a realistic day, mixing eras, about half new and half already passed. He keeps or rejects each card and rates each night good or flat.
-- Area runs (agreed 27 Nov): about 100 facts per area, written overnight. Each area gets one review page of four nights: 12 random new cards plus 8 already passed. 0 or 1 reject of the 12 new and the whole area ships; 2 or more and Claude finds the pattern, fixes it across the area and samples again. Nothing ships without a passed sample. The replay test picks the next area (central first, then outer London, then Surrey).
+- Area runs (agreed 27 Nov, changed 30 Nov): about 100 facts per area, two areas a night. From 30 Nov (Tony) an area ships as soon as it passes the automatic gate: lint.py, checks.py --coords, every flagged number and name reread against the source, and a blind rule 23 read by a separate agent (each card read without its line). Tony then spot-checks 12 random shipped cards per night on a page that never blocks a run. Any card he rejects comes out of spots.json at once; 2 or more rejects of a page's 12 and Claude finds the pattern and fixes it across that area before writing more. If 5 or more spot-check pages wait unanswered, one area a night. (Before 30 Nov: nothing shipped without a passed sample of 12.)
 - Launch gate (go bar, agreed 27 Nov): 75% of central days out and 50% of outer days out get a find, 5+ finds a week (notes/replay-test.md).
 - A blind grader agent agreed with Tony only about 2 in 3, so it's an optional editor pass, never a gate.
 
