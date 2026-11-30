@@ -9,3 +9,4 @@ Copied from the Forn Project (tools/pipeline/) on 21 Nov. The plan behind them i
 - raw.py: whole articles as plain text via action=raw.
 
 Caches and data stay out of git (cache/, geo/, raw.json, titles.txt).
+- checks.py (30 Nov): check-night script over the set as it would be once every waiting batch ships (lengths, rewrite integrity, wording, source names and numbers, duplicate stories, boroughs; --coords compares points with Wikidata). Needs shapely.

@@ -22,7 +22,7 @@
 
 ## Order of areas: let the replay test choose
 - After each run, re-run tools/replay/replay.py. Next area is whichever adds most to the go bar (notes/replay-test.md): central first (biggest jump for commuters), then outer boroughs ring by ring, then Tony's Surrey.
-- Coverage map (to build): spots per square km over Greater London, so gaps are visible.
+- Coverage map (built 30 Nov): python3 -I tools/coverage/coverage.py writes notes/coverage.png and notes/coverage.md (facts per borough and per ring, shipped and waiting).
 
 ## Sources per run (in order)
 - Wikipedia geotagged articles in the area (gather.py, filter.py), raw text via raw.py.

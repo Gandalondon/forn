@@ -1,0 +1,194 @@
+[
+ {
+  "id": "wells-freedom",
+  "file": "london-bromley-area16.json",
+  "before": "Offered the freedom of his home town, Wells said no: \"Bromley has not been particularly gracious to me nor I to Bromley\".",
+  "after": "Offered the freedom of his home town, H. G. Wells said no: \"Bromley has not been particularly gracious to me nor I to Bromley\"."
+ },
+ {
+  "id": "johnson-tetty-grave",
+  "file": "london-bromley-area16.json",
+  "before": "The writer's wife Tetty was buried here. He came to take leave of her, and was relieved to find his wish to marry again had cooled.",
+  "after": "Samuel Johnson's wife Tetty was buried at Bromley's parish church. In 1753 he came to take leave of her, and was glad his wish to remarry had cooled."
+ },
+ {
+  "id": "evelyn-highwaymen",
+  "file": "london-bromley-area16.json",
+  "before": "Bromley Common lay on the main road from Hastings to London and was a profitable haunt for highwaymen. In 1652 they robbed John Evelyn here.",
+  "after": "Bromley Common lay on the main road from Hastings to London, a rich haunt for highwaymen. In 1652 they robbed the diarist John Evelyn there."
+ },
+ {
+  "id": "beckenham-wimbledon-rehearsal",
+  "file": "london-bromley-area16.json",
+  "before": "From 1886 to 1996 a grass-court tournament here was a dress rehearsal for Wimbledon. 33 of its winners went on to win Wimbledon the same year.",
+  "after": "From 1886 to 1996 a grass-court tournament on Foxgrove Road was a dress rehearsal for Wimbledon. 33 of its winners went on to win Wimbledon that year."
+ },
+ {
+  "id": "bedlam-monks-orchard",
+  "file": "london-bromley-area16.json",
+  "before": "Bethlem hospital, nicknamed Bedlam, was founded in the City of London in 1247; its nickname became the word for chaos. In 1930 it moved out here.",
+  "after": "Bethlem, the hospital whose nickname became the word bedlam, moved from Bishopsgate to Moorfields in 1676, Southwark in 1815, Monks Orchard in 1930."
+ },
+ {
+  "id": "crystal-palace-circuit",
+  "file": "london-bromley-area16.json",
+  "before": "From 1927 a motor racing track ran along the park's paths, and Formula One cars raced here. It shut in 1974, once racing in a park was judged unsafe.",
+  "after": "From 1927 a motor racing track ran along Crystal Palace Park's paths, and Formula One cars raced on it. It shut in 1974, judged unsafe for a park."
+ },
+ {
+  "id": "crystal-palace-air-railway",
+  "file": "london-bromley-area16.json",
+  "before": "In 1864 a huge fan sucked a test railway's carriage along an airtight tunnel here, and back again. Rides cost sixpence and took 50 seconds.",
+  "after": "In 1864 a huge fan sucked a test railway's carriage through an airtight tunnel in Crystal Palace Park. Rides cost sixpence and lasted 50 seconds."
+ },
+ {
+  "id": "penge-watermen",
+  "file": "london-bromley-area16.json",
+  "before": "These almshouses were built in 1840 by the Thames watermen's company for its retired boatmen and their widows. They lived here until 1973.",
+  "after": "Penge High Street's almshouses were built in 1840 by the Thames watermen's company for retired boatmen and their widows, who lived there until 1973."
+ },
+ {
+  "id": "chislehurst-caves-cavena",
+  "file": "london-bromley-area16.json",
+  "before": "She was christened in the cave chapel during the Second World War. At 18 she changed her first name to Rose, keeping Cavena as her middle name.",
+  "after": "The one baby born in the Chislehurst Caves wartime shelter was christened Cavena in the cave chapel. At 18 she changed her first name to Rose."
+ },
+ {
+  "id": "camden-place-rowles",
+  "file": "london-bromley-area16.json",
+  "before": "In the 1830s the exile often visited Emily Rowles, whose father owned the house. She later helped him escape a French jail. He died here in 1873.",
+  "after": "In the 1830s the exiled future Napoleon III often visited Emily Rowles at her father's house, Camden Place. She later helped him escape a French jail."
+ },
+ {
+  "id": "camden-town-chislehurst",
+  "file": "london-bromley-area16.json",
+  "before": "Camden Town is named after Earl Camden, whose title came from his estate here, Camden Place. The house was named after historian William Camden.",
+  "after": "Camden Town is named after Earl Camden, whose title came from his Chislehurst estate, Camden Place, itself named after the historian William Camden."
+ },
+ {
+  "id": "chislehurst-prince-imperial",
+  "file": "london-bromley-area16.json",
+  "before": "Napoleon III's son trained at Woolwich and was killed in the Zulu War in 1879. Queen Victoria was among 10,000 people at his funeral here.",
+  "after": "Napoleon III's son trained at Woolwich and was killed in the Zulu War in 1879. Queen Victoria was among 10,000 people at his funeral in Chislehurst."
+ },
+ {
+  "id": "daylight-inn-one-pub",
+  "file": "london-bromley-area16.json",
+  "before": "Built in 1935 and named after summer time campaigner William Willett, the Daylight was Petts Wood's only pub until a Wetherspoons opened.",
+  "after": "Built in 1935 and named after summer time campaigner William Willett, the Daylight was long Petts Wood's only pub. Old rules barred another nearby."
+ },
+ {
+  "id": "petts-wood-name",
+  "file": "london-bromley-area16.json",
+  "before": "The name first appeared in 1577, as the wood of the Pett family. They were shipbuilders, and leased the wood for its timber.",
+  "after": "Petts Wood's name first appeared in 1577, as the wood of the Pett family. They were shipbuilders, and leased the wood for its timber."
+ },
+ {
+  "id": "petts-wood-fleet-street",
+  "file": "london-bromley-area16.json",
+  "before": "Its all-night trains suited reporters and sub-editors coming off late shifts. One writer said it gave them a heaven-sent excuse for one more drink.",
+  "after": "Petts Wood's all-night trains suited reporters and sub-editors off late shifts. One writer said it gave them a heaven-sent excuse for one more drink."
+ },
+ {
+  "id": "mottingham-almshouses",
+  "file": "london-bromley-area16.json",
+  "before": "The Ironmongers' Company built Sir Robert Geffrye's almshouses here in 1912, to replace its old ones in Hoxton. Those became the Museum of the Home.",
+  "after": "In 1912 the Ironmongers' Company built new almshouses on Mottingham Road to replace its old ones in Hoxton, which became the Museum of the Home."
+ },
+ {
+  "id": "grace-zeppelins",
+  "file": "london-bromley-area16.json",
+  "before": "Told that fast bowlers never unsettled him, the old cricketer replied: \"I could see those beggars; I can't see these.\" He died here in 1915.",
+  "after": "In the First World War the cricketer W. G. Grace shook his fist at Zeppelins over his Mottingham home. Fast bowlers, he said, he could at least see."
+ },
+ {
+  "id": "st-pauls-cray-name",
+  "file": "london-bromley-area16.json",
+  "before": "The name is short for St Paulinus Cray, after an early Christian missionary who became Archbishop of York. His church here is 11th century.",
+  "after": "St Paul's Cray is short for St Paulinus Cray, after an early Christian missionary who became Archbishop of York. The village church is 11th century."
+ },
+ {
+  "id": "cray-wanderers-railway",
+  "file": "london-bromley-area16.json",
+  "before": "Cray Wanderers trace their start to 1860, when migrant workers came to build the railway here. They first played at Star Lane, now a cemetery.",
+  "after": "Cray Wanderers trace their start to 1860, when migrant workers came to build the railway through St Mary Cray. Their first pitch is now a cemetery."
+ },
+ {
+  "id": "st-mary-cray-teddy-boys",
+  "file": "london-bromley-area16.json",
+  "before": "It began at a dance, where the MC had the band play calming music, no quicksteps. A fight then broke out at the station and 40 youths were held.",
+  "after": "A 1954 Teddy Boy fight at St Mary Cray station began at a dance, where the band was told to play calming music, no quicksteps. 40 youths were held."
+ },
+ {
+  "id": "orpington-romani-union",
+  "file": "london-bromley-area16.json",
+  "before": "Romani families came to camps round Orpington each year to pick hops and fruit. In 1971 an international Romani meeting here founded the union.",
+  "after": "Romani families came to camps round Orpington each year to pick hops and fruit. In 1971 an international Romani meeting there founded the union."
+ },
+ {
+  "id": "orpington-canadian-hospital",
+  "file": "london-bromley-area16.json",
+  "before": "Built in the First World War for about 1,000 patients, it treated over 25,000 wounded soldiers by 1919. Its prefab buildings lasted 80 years.",
+  "after": "Built in the First World War for about 1,000 patients, Orpington's Canadian hospital treated over 25,000 wounded soldiers by 1919."
+ },
+ {
+  "id": "green-street-green-cyclists",
+  "file": "london-bromley-area16.json",
+  "before": "From the 1920s to the 1960s, crowds of weekend cyclists rode out from London's suburbs and met here. Several tea rooms opened to serve them.",
+  "after": "From the 1920s to the 1960s, crowds of weekend cyclists rode out from London's suburbs to Green Street Green. Several tea rooms opened to serve them."
+ },
+ {
+  "id": "chelsfield-railway-children",
+  "file": "london-bromley-area16.json",
+  "before": "The line here climbs steadily into Chelsfield Tunnel. The story goes that this stretch inspired the writer E. Nesbit's book The Railway Children.",
+  "after": "The line through Chelsfield climbs steadily into Chelsfield Tunnel. The story goes that it inspired the writer E. Nesbit's book The Railway Children."
+ },
+ {
+  "id": "pratts-bottom-name",
+  "file": "london-bromley-area16.json",
+  "before": "In old place names a bottom is a valley or hollow. The Pratts were a noble family who once had their seat here, so the village became Pratt's Bottom.",
+  "after": "In old place names a bottom is a valley or hollow. The Pratts, a noble family, once had their seat in the area, so the village became Pratt's Bottom."
+ },
+ {
+  "id": "knockholt-station-name",
+  "file": "london-bromley-area16.json",
+  "before": "It opened in 1876 as Halstead for Knockholt. In 1900 a railway boss who lived in Knockholt got it renamed, after mix-ups with Halstead in Essex.",
+  "after": "Knockholt station opened in 1876 as Halstead for Knockholt. A railway boss from Knockholt had it renamed in 1900, after mix-ups with Halstead, Essex."
+ },
+ {
+  "id": "biggin-hill-zeppelins",
+  "file": "london-bromley-area16.json",
+  "before": "Long before the Battle of Britain, the Royal Flying Corps came here in 1917 for one huge open field. Its job was to fight off Zeppelins and bombers.",
+  "after": "Long before the Battle of Britain, the Royal Flying Corps came to Biggin Hill in 1917 for its huge open field, to fight off Zeppelins and bombers."
+ },
+ {
+  "id": "westerham-hill-climb",
+  "file": "london-bromley-area16.json",
+  "before": "A Catford cycling club held one of the earliest cycle hill climbs here in 1887, on a steep road with no hard surface. Half of the 24 riders made it.",
+  "after": "In 1887 a Catford cycling club held one of the earliest hill climbs, up steep, unsurfaced Westerham Hill. Half of the 24 riders made it to the top."
+ },
+ {
+  "id": "rp-never-a-park",
+  "file": "rewrites-short1.json",
+  "before": "Raynes Park was never a park. From 1822 Edward Rayne farmed here, splitting his land into three 'parks': one for animals, one for crops, one for hay.",
+  "after": "Raynes Park was never a park. From 1822 Edward Rayne farmed the land, splitting it into three 'parks': one for animals, one for crops, one for hay."
+ },
+ {
+  "id": "pall-mall-game",
+  "file": "rewrites-short1.json",
+  "before": "Pall Mall is named after pall-mall, a game like croquet played on a long, narrow court here in the 1600s. The street was built over the court in 1661.",
+  "after": "Pall Mall is named after pall-mall, a game like croquet played on a long, narrow court on the site in the 1600s. The street was built over it in 1661."
+ },
+ {
+  "id": "name-vauxhall",
+  "file": "rewrites-short1.json",
+  "before": "Vauxhall is named after Falkes de Breauté, who led King John's hired soldiers. His big house here was known as Faulke's Hall, which became Vauxhall.",
+  "after": "Vauxhall is named after Falkes de Breauté, who led King John's hired soldiers. His big house in the area was called Faulke's Hall, later Vauxhall."
+ },
+ {
+  "id": "clerkenwell-plays",
+  "file": "rewrites-short1.json",
+  "before": "Clerkenwell means the clerks' well. In the 1100s London's clergy gathered round a well here to act out stories from the Bible.",
+  "after": "Clerkenwell means the clerks' well. In the 1100s London's clergy gathered round the well to act out stories from the Bible."
+ }
+]
