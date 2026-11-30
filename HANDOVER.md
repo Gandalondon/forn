@@ -8,9 +8,9 @@ Play Store (needs Tony's Mac and Chrome on)
 - [ ] Internal testing with the signed .aab, then the location declaration video (item 2 below)
 - [ ] Listing: Tony to approve marketing/play-listing (privacy line fixed 26 Nov); maybe hidden history in the copy
 Content
-- [ ] Go bar: 75% central, 50% outer, 5+ finds a week (nightly area runs)
-- [ ] Shorten the shipped cards over 150 characters, cut any second fact: all 138 still over (plus Soho) rewritten 29 Nov night, waiting on review batch 18; ship them, then remove the card's two .long step-down rules
-- [ ] Six facts over the new limits: crystal-palace-dinner, werewolf-piccadilly (copying), pepys-barnet-well (line), laddie-station, laetitia (length): all fixed in rewrites-short1, ship with batch 18
+- [ ] Go bar: 75% central, 50% outer, 5+ finds a week (nightly area runs). 30 Nov with Bromley shipped: commuter 23%, outer 49% (3.3 a week); Lambeth (batch 19) takes the commuter to 72%
+- [x] Shorten the shipped cards over 150 characters, cut any second fact: shipped 30 Nov (batch 18 passed 12 of 12). The .long step-down rules kept as a safety net
+- [x] Six facts over the new limits: shipped fixed with batch 18 (30 Nov)
 - [ ] Credits in About and the privacy page once Historic England list data or OpenStreetMap facts ship (rule 17)
 Site and marketing
 - [ ] At launch: getforn.app's Grow yours. step swaps Coming soon to London. and Try it early for the Play badge
@@ -28,15 +28,23 @@ After launch
 - Knock-on: the 28/24px step-down adds two font sizes to the card while any long card remains; once all shipped cards are 150 characters or less, check none trigger it and remove the two .long rules.
 
 ## Open area review pages (nightly run reads these first)
-- Batch 18, shortened shipped cards (rewrites-short1): https://claude.ai/artifact/2p7cDSp9Aa2LR7MJwzUvTR (answers in collection review-batch-18; still empty 30 Nov night, no comments). 0 or 1 reject of the 12 ships all 139 rewrites: replace fact and line in spots.json by id from content/facts/rewrites-short1.json (drop its old_fact and old_line fields).
-- Batch 17, Lambeth and Clapham area run: https://claude.ai/artifact/B5KQANzJ3mmmrDrA3cuPXW (answers in collection review-batch-17; still empty 30 Nov night). 0 or 1 reject of the 12 new ships all 114 facts.
-- Batch 16, Bromley area run: https://claude.ai/artifact/17vuahQaZFrR4Raa6naJQC (answers in collection review-batch-16; still empty 30 Nov night). 0 or 1 reject of the 12 new ships all 97 facts (with the 30 Nov fixes below).
+- Batch 19, Lambeth and Clapham re-sample after the 30 Nov fixes: https://claude.ai/artifact/5dx6ZKmiGnbXRTgpgxCpjU (answers in collection review-batch-19; empty at publish). content/review/batch19-nights.json: 12 new cards not shown in batch 17 (seed 1919) plus 8 shipped. 0 or 1 reject of the 12 ships all 113 facts in content/facts/london-lambeth-area17.json (keep only id, kind, score, place, points, line, fact, source, year, topic).
+- Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
 
-### Mon 30 Nov 2026, evening (Tony)
+### Latest: Mon 30 Nov 2026, evening (Tony reviewed 16, 17, 18)
+- **Shipped (Obtainium build):** batch 18 passed 12 of 12, so all 139 shortened cards replaced the old text; batch 16 passed with 1 reject, so 96 Bromley facts went in (guy-the-gorilla held back, fixed to name Crystal Palace Park; put it on a later page). spots.json now 314; every card within the 150-character and 35-word limits. Also fixed in shipped: petts-wood-station (never named Petts Wood), port-leviathan ("ashore here").
+- **Batch 17 not shipped (5 rejects of 12):** pattern was compression, not dull facts (see review log 4). 32 Lambeth cards reworded to stand alone, brixton-swamp-81 dropped (Dull, too grim), 113 left; fresh sample batch 19 (link above).
+- **New rule 23 (Tony):** the card stands alone. Only the top find gets a notification; every card names its place and subject.
+- **Tony's verdict:** the rules, content and length are working; some cards are a little dry, which is fine, since an app of only 10s isn't possible. Next: once 19 passes, propose the lighter review (options in the 30 Nov evening note below) so runs can scale towards 1,000+.
+- Kept on purpose: the card's two step-down font sizes (.long and .longer). No card should trigger them now, but they're a cheap safety net for phones smaller than the Pixel 8.
+- **Replay** (weeks 3 to 8) with Bromley shipped: Tony 29% days out and 7.1 finds a week; commuter 23% and 1.7; outer Londoner 49% and 3.3 (bar 75%, 50%, 5 a week). With Lambeth too: commuter 72% and 6.9, outer 49% and 3.4.
+- notes/coverage.md and coverage.png refreshed (Bromley now shipped).
+
+### Earlier: Mon 30 Nov 2026, evening (Tony, before reviewing)
 - Tony will review batches 16, 17 and 18 in bed tonight (he'll ask for the links). Goal: give Claude enough signal on what works to need less of his checking, so the runs can push towards 1,000+ London facts.
 - Next session after his answers: ship what passes (step 1), write up what he kept and rejected, then propose a lighter review for Tony to agree. Not agreed yet: (a) areas ship once the gate passes, and Tony checks a sample after; (b) a smaller sample per area; (c) two area runs a night.
 
-### Latest: Mon 30 Nov 2026, night (nightly run 4: checks only, scheduled session)
+### Earlier: Mon 30 Nov 2026, early hours (nightly run 4: checks only, scheduled session)
 - **Nothing shipped**: batches 16, 17 and 18 all still unanswered (collections empty, no comments). spots.json unchanged at 218, no app build. Three pages wait, so no new area and no new review page (step 3).
 - **New check script** tools/pipeline/checks.py (needs `pip install --break-system-packages shapely`): runs over the set as it would be once all three batches ship (429 facts). Checks rewrite integrity (same id, place, points, year, topic, score; old text matches spots.json), rule 11 over everything, wording flags (stale tense, here, punctuation, 'd, line "you"), numbers and names missing from saved source text, possible duplicate stories (within 150m or sharing a rare name within 3km), borough per point, and with --coords each point against Wikidata's coordinate for its article.
 - Results: no duplicate ids; rewrites intact; **0 cards over the limits once batch 18 ships**; no points wrong (the 26 "far" ones are exact spots against a district article's centre; borough mismatches are bridges and boundary streets: Chelsea Bridge, Lambeth Bridge, the IWM and Herne Hill velodrome sit just inside Southwark or Westminster).

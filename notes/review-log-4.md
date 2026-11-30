@@ -1,0 +1,23 @@
+# Review log 4 (batches 16 to 19)
+
+## 30 Nov 2026, evening: batches 16, 17 and 18 (Tony)
+
+| Batch | What | New cards | Rejects | Nights | Result |
+|---|---|---|---|---|---|
+| 16 | Bromley area run (97) | 12 | 1 (guy-the-gorilla, Confusing) | 4 good | Shipped 96; Guy held back, fixed |
+| 17 | Lambeth and Clapham area run (114) | 12 | 5 | 4 good | Not shipped: pattern fixed, fresh sample batch 19 |
+| 18 | Shortened shipped cards (139) | 12 rewrites | 0 | 3 good | Shipped all 139 |
+
+Rejects and notes:
+- guy-the-gorilla (16): Confusing. Card said "by the lake" and never named Crystal Palace Park; it leaned on the notification. Tony: only the night's top find gets a notification, so every card must stand alone (now RULES.md rule 23).
+- brixton-swamp-81 (17): Dull, too grim (the stops before the 1981 riot). Dropped.
+- brockwell-rock-against-racism (17): Confusing, "Don't need the bit about trees". Stray detail cut.
+- century-house-taxi (17): Confusing, "What paper? ... maybe just say but taxi drivers knew it." Done.
+- empress-laurel-hardy (17): Confusing, "What is the Empress? Building?" Kind of thing not named (rule 7).
+- railton-road-panthers-squat (17): Confusing, two stories squashed into one card ("then opened number 121"). Cut to the one the line promises.
+
+Pattern (17): not dull facts but compression. Cards written short dropped the kind of thing, leaned on the line, or kept a stray second detail. Fix across area 17: 32 cards reworded so each names its place and kind and carries one detail (content/facts/fixes-30nov.json), Swamp 81 dropped (113 left). Same check on shipped cards: petts-wood-station and port-leviathan fixed.
+
+Tony's overall view (30 Nov): "they're all fine". Some are a little dry, but interesting enough at 9pm; an app of only 10 out of 10s isn't possible, as finds depend on where you go. The rules, content and length are working. A few made him want to know more, which is what Tell me more is for. Good or flat per night isn't quite the right question.
+
+Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.

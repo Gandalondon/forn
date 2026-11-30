@@ -32,7 +32,7 @@
    ]
   ],
   "line": "Did you know, many Windrush arrivals settled in Brixton because the nearest job centre to their shelter was there?",
-  "fact": "In 1948, 236 Windrush passengers with nowhere to go slept in a shelter under Clapham Common. The nearest labour exchange was on Coldharbour Lane.",
+  "fact": "In 1948, 236 Windrush passengers slept in a shelter under Clapham Common. The nearest job centre was on Coldharbour Lane, so many settled in Brixton.",
   "source": "Wikipedia: Windrush Square; Brixton",
   "year": 1948,
   "topic": "people",
@@ -52,7 +52,7 @@
    ]
   ],
   "line": "Did you know, the butterfly called the Camberwell beauty is named after two found on Coldharbour Lane in 1748?",
-  "fact": "The rare butterfly is named after 2 found on Coldharbour Lane in 1748. They had probably stowed away on timber ships from Scandinavia.",
+  "fact": "The rare butterfly called the Camberwell beauty is named after two found on Coldharbour Lane in 1748, probably stowaways on ships from Scandinavia.",
   "source": "Wikipedia: Coldharbour Lane",
   "year": 1748,
   "topic": "animals",
@@ -91,7 +91,7 @@
    ]
   ],
   "line": "Did you know, the Brixton nightclub the Fridge opened above a frozen food shop?",
-  "fact": "In 1982 the club the Fridge moved in above Iceland on Brixton Road, decorated with battered ice boxes and fake dead cats hung from the ceiling.",
+  "fact": "In 1982 the club the Fridge moved in above the frozen food shop Iceland on Brixton Road, decorated with battered ice boxes and fake dead cats.",
   "source": "Wikipedia: The Fridge (nightclub)",
   "year": 1982,
   "topic": "music",
@@ -111,7 +111,7 @@
    ]
   ],
   "line": "Did you know, Laurel and Hardy once played a Brixton music hall that's now housing?",
-  "fact": "The Empress opened in 1898 and later hosted Marie Lloyd, Vera Lynn and Laurel and Hardy. It became a cinema, then bingo, and was knocked down in 1992.",
+  "fact": "Brixton's Empress music hall opened in 1898 and later hosted Marie Lloyd, Vera Lynn and Laurel and Hardy. It ended as a cinema and bingo hall.",
   "source": "Wikipedia: Empress Theatre (Brixton)",
   "year": 1898,
   "topic": "comedy",
@@ -130,7 +130,7 @@
    ]
   ],
   "line": "Did you know, the band Basement Jaxx found their sound in the back room of a Brixton Hill pub?",
-  "fact": "From 1994 the band Basement Jaxx ran a club night at the back of the George IV pub. They said its chaos shaped their music. It became a Tesco in 2013.",
+  "fact": "From 1994 the band Basement Jaxx ran a club night in the back room of the George IV pub on Brixton Hill. They said its chaos shaped their music.",
   "source": "Wikipedia: George IV, Brixton",
   "year": 1994,
   "topic": "music",
@@ -244,7 +244,7 @@
    ]
   ],
   "line": "Did you know, Windrush Square began as a garden bought by Henry Tate's wife when the council wouldn't pay?",
-  "fact": "In 1901 Lambeth thought £3,000 too much for the land by Brixton's library. In 1904 Amy Tate paid £3,250 for it and gave it to the council as a garden.",
+  "fact": "In 1901 Lambeth thought £3,000 too much for the land by Brixton's library. In 1904 Amy Tate, Henry Tate's wife, paid £3,250 and gave it as a garden.",
   "source": "Wikipedia: Windrush Square; Brixton Library",
   "year": 1904,
   "topic": "people",
@@ -263,7 +263,7 @@
    ]
   ],
   "line": "Did you know, the bronze commuters on Brixton station's platforms were cast from real locals?",
-  "fact": "For the 1986 statues the artist chose 3 locals, 2 of them staff at the leisure centre opposite, and made their moulds in a disused ticket office.",
+  "fact": "The three bronze commuters on Brixton station's platforms, from 1986, were cast from real locals. Two worked at the leisure centre over the road.",
   "source": "Wikipedia: Platforms Piece",
   "year": 1986,
   "topic": "art",
@@ -358,7 +358,7 @@
    ]
   ],
   "line": "Did you know, about 150,000 people filled Brockwell Park for a Rock Against Racism concert in 1978?",
-  "fact": "In 1978 about 150,000 came to a Rock Against Racism carnival in Brockwell Park, headlined by the singer Elvis Costello. Some watched from trees.",
+  "fact": "In September 1978 about 150,000 people came to a free Rock Against Racism carnival in Brockwell Park. The singer Elvis Costello headlined.",
   "source": "Wikipedia: Brockwell Park",
   "year": 1978,
   "topic": "music",
@@ -377,7 +377,7 @@
    ]
   ],
   "line": "Did you know, Brockwell Lido was saved by two former council workers after Lambeth shut it?",
-  "fact": "Lambeth closed the 1937 lido in 1990 to save money. Two former council workers then won the contract to run it and reopened it in 1994.",
+  "fact": "Lambeth shut Brockwell Lido, built in 1937, in 1990 to save money. Two former council workers then won the contract to run it and reopened it in 1994.",
   "source": "Wikipedia: Brockwell Lido",
   "year": 1990,
   "topic": "work",
@@ -436,7 +436,7 @@
    ]
   ],
   "line": "Did you know, two Black Panthers squatted on Railton Road in 1972 and fought off eviction?",
-  "fact": "In 1972 two women from the British Black Panthers took over a flat above a Railton Road launderette, then opened number 121, squatted until 1999.",
+  "fact": "In 1972 two women from the British Black Panthers moved into a flat above a launderette on Railton Road, and fought off attempts to evict them.",
   "source": "Wikipedia: Railton Road",
   "year": 1972,
   "topic": "politics",
@@ -513,29 +513,10 @@
    ]
   ],
   "line": "Did you know, the tiles in Brixton tube station's seat alcoves are a pun on its name?",
-  "fact": "Every Victoria line station got its own tile design in the seat alcoves. Brixton's, from 1971, shows a ton of bricks.",
+  "fact": "Every Victoria line station got its own tile design in the seat alcoves. Brixton tube station's, from 1971, shows a ton of bricks.",
   "source": "Wikipedia: Brixton tube station",
   "year": 1971,
   "topic": "design",
-  "area": "lambeth"
- },
- {
-  "id": "brixton-swamp-81",
-  "kind": "late-20c",
-  "score": 7,
-  "place": "Atlantic Road, Brixton",
-  "points": [
-   [
-    51.4575,
-    -0.1175,
-    500
-   ]
-  ],
-  "line": "Did you know, police stopped almost 1,000 people in Brixton in 5 days just before the 1981 riot?",
-  "fact": "In April 1981 plain-clothes police were sent into Brixton. In 5 days they stopped almost 1,000 people, mostly young black men. Rioting followed.",
-  "source": "Wikipedia: Brixton",
-  "year": 1981,
-  "topic": "politics",
   "area": "lambeth"
  },
  {
@@ -687,7 +668,7 @@
    ]
   ],
   "line": "Did you know, a slave trader worshipped in the same Clapham church as the anti-slavery campaigners?",
-  "fact": "Wilberforce's anti-slavery circle prayed at Holy Trinity on Clapham Common. So did George Hibbert, a merchant and slave trader who opposed him.",
+  "fact": "William Wilberforce's anti-slavery circle prayed at Holy Trinity, Clapham Common. So did George Hibbert, a merchant and slave trader who opposed him.",
   "source": "Wikipedia: Clapham",
   "year": 1800,
   "topic": "politics",
@@ -860,7 +841,7 @@
    ]
   ],
   "line": "Did you know, the Who built their own studio in a Battersea church hall to make Quadrophenia?",
-  "fact": "In 1973 the band the Who turned a church hall on Thessaly Road into a studio to record their album Quadrophenia. It later became a doctors' surgery.",
+  "fact": "In 1973 the band the Who turned a church hall on Thessaly Road, Battersea, into their own studio to record the album Quadrophenia.",
   "source": "Wikipedia: Ramport Studios",
   "year": 1973,
   "topic": "music",
@@ -898,7 +879,7 @@
    ]
   ],
   "line": "Did you know, Battersea Dogs Home looked after 145,000 dogs during the Second World War?",
-  "fact": "In the Second World War Battersea's manager urged owners not to put pets down for fear of food shortages. It fed and cared for over 145,000 dogs.",
+  "fact": "In the Second World War, Battersea Dogs Home urged owners not to put pets down for fear of food shortages. It fed and cared for over 145,000 dogs.",
   "source": "Wikipedia: Battersea Dogs & Cats Home",
   "year": 1940,
   "topic": "war",
@@ -974,7 +955,7 @@
    ]
   ],
   "line": "Did you know, 34,000 people from occupied Europe were questioned for spies in a Wandsworth orphanage?",
-  "fact": "In the Second World War, 34,000 people from occupied Europe were questioned for spies in this old Wandsworth orphanage. 50 were confirmed as agents.",
+  "fact": "In the Second World War, 34,000 people from occupied Europe were screened for spies at the Royal Victoria Patriotic Building, once an orphanage.",
   "source": "Wikipedia: Royal Victoria Patriotic Building",
   "year": 1940,
   "topic": "war",
@@ -1358,7 +1339,7 @@
    ]
   ],
   "line": "Did you know, the Imperial War Museum's home was the Bethlem asylum, and its dome housed the chapel?",
-  "fact": "The Imperial War Museum moved in 1936 into what had been Bethlem, London's old asylum. Its 2 long wings were knocked down to make a park.",
+  "fact": "The Imperial War Museum moved in 1936 into Bethlem, London's old asylum. Its dome was added in 1846 to house the hospital's chapel.",
   "source": "Wikipedia: Imperial War Museum",
   "year": 1936,
   "topic": "buildings",
@@ -1415,7 +1396,7 @@
    ]
   ],
   "line": "Did you know, police who raided the Royal Vauxhall Tavern in 1987 wore rubber gloves?",
-  "fact": "Police raided the gay pub the Royal Vauxhall Tavern in 1987 in rubber gloves, against AIDS, a minister said. The drag act Lily Savage was arrested.",
+  "fact": "In 1987 police wore rubber gloves to raid the gay pub the Royal Vauxhall Tavern, for fear of AIDS. The drag act Lily Savage was among 11 arrested.",
   "source": "Wikipedia: Royal Vauxhall Tavern",
   "year": 1987,
   "topic": "law",
@@ -1491,7 +1472,7 @@
    ]
   ],
   "line": "Did you know, MI6's secret headquarters from 1964 was an office block on Westminster Bridge Road?",
-  "fact": "From 1964 MI6 was based at Century House on Westminster Bridge Road. Its address was officially secret, yet a paper said every taxi driver knew it.",
+  "fact": "From 1964 MI6 was based at Century House, an office block on Westminster Bridge Road. Its address was officially secret, but taxi drivers knew it.",
   "source": "Wikipedia: SIS Building",
   "year": 1964,
   "topic": "secrets",
@@ -1511,7 +1492,7 @@
    ]
   ],
   "line": "Did you know, Lambeth Bridge is red, the colour of the benches in the House of Lords?",
-  "fact": "The Lords sit at the end of Parliament nearest Lambeth Bridge. Westminster Bridge, by the Commons end, is green like the Commons benches.",
+  "fact": "Lambeth Bridge is painted red like the benches in the House of Lords, the end of Parliament nearest it. Westminster Bridge, by the Commons, is green.",
   "source": "Wikipedia: Lambeth Bridge",
   "year": 1932,
   "topic": "design",
@@ -1530,7 +1511,7 @@
    ]
   ],
   "line": "Did you know, Lambeth Palace had its own prison at the top of a tower?",
-  "fact": "The archbishops of Canterbury kept a prison room at the top of the stairs in the palace's Lollards' Tower, built in the 1430s.",
+  "fact": "The archbishops of Canterbury kept a prison room at the top of the stairs in Lambeth Palace's Lollards' Tower, built in the 1430s.",
   "source": "Wikipedia: Lambeth Palace",
   "year": 1435,
   "topic": "law",
@@ -1549,7 +1530,7 @@
    ]
   ],
   "line": "Did you know, the Garden Museum began when a visitor found Lambeth's old church boarded up for demolition?",
-  "fact": "In 1976 Rosemary Nicholson came to see the tomb of 2 royal gardeners and found St Mary's shut. She saved it and opened a museum of garden history.",
+  "fact": "In 1976 Rosemary Nicholson came to see 2 royal gardeners' tomb and found St Mary's, Lambeth, boarded up for demolition. She saved it as a museum.",
   "source": "Wikipedia: Garden Museum",
   "year": 1977,
   "topic": "people",
@@ -1666,7 +1647,7 @@
    ]
   ],
   "line": "Did you know, golfers dressed as mourners to ride the cheap funeral train out of Waterloo?",
-  "fact": "Fares on the coffin train never changed for 85 years. Golfers posed as mourners to reach a golf course on the cemetery company's spare land.",
+  "fact": "Fares on Waterloo's coffin train never changed in 85 years. Golfers posed as mourners to reach a golf course on the cemetery company's spare land.",
   "source": "Wikipedia: London Necropolis Railway",
   "year": 1902,
   "topic": "sport",
@@ -1724,7 +1705,7 @@
    ]
   ],
   "line": "Did you know, the Kinks' song Waterloo Sunset was first called Liverpool Sunset?",
-  "fact": "The Kinks' 1967 song Waterloo Sunset began as Liverpool Sunset. The band changed it as there were already too many songs about Liverpool.",
+  "fact": "The band the Kinks' 1967 song Waterloo Sunset began as Liverpool Sunset. They changed it as there were already too many songs about Liverpool.",
   "source": "Wikipedia: London Waterloo station",
   "year": 1967,
   "topic": "music",
@@ -1743,7 +1724,7 @@
    ]
   ],
   "line": "Did you know, a star actor at the Old Vic told his audience they were ignorant brutes?",
-  "fact": "In 1824 the actor Edmund Kean played six Shakespeare plays in six nights there, then said he had never acted to such \"ignorant, unmitigated brutes\".",
+  "fact": "In 1824 the actor Edmund Kean played six Shakespeare plays in six nights at the Old Vic, then called his audience \"ignorant, unmitigated brutes\".",
   "source": "Wikipedia: The Old Vic",
   "year": 1824,
   "topic": "people",
@@ -1819,7 +1800,7 @@
    ]
   ],
   "line": "Did you know, a Lambeth music hall had a glass roof that slid back to let the cigar smoke out?",
-  "fact": "The Canterbury, rebuilt for 1,500 in 1856, was a pub music hall where waiters served at tables. Its glazed roof could open to clear the smoke.",
+  "fact": "The Canterbury, a Lambeth pub music hall rebuilt for 1,500 in 1856, had waiters serving at tables. Its glazed roof could open to clear the smoke.",
   "source": "Wikipedia: Canterbury Music Hall",
   "year": 1856,
   "topic": "buildings",
@@ -1876,7 +1857,7 @@
    ]
   ],
   "line": "Did you know, the stone lion by Westminster Bridge was painted red for 15 years?",
-  "fact": "The 1837 lion came off a brewery knocked down for the Festival Hall. Painted red as British Rail's symbol, it was stripped when moved in 1966.",
+  "fact": "The South Bank Lion, from 1837, came off a brewery knocked down for the Festival Hall. Painted red as British Rail's symbol, it was stripped in 1966.",
   "source": "Wikipedia: South Bank Lion",
   "year": 1951,
   "topic": "design",
@@ -1895,7 +1876,7 @@
    ]
   ],
   "line": "Did you know, the South Bank Lion had its maker's initials and a date hidden under a paw?",
-  "fact": "When the lion came down from the old Lion Brewery, the sculptor's initials and the date 24 May 1837 were found under one of its paws.",
+  "fact": "When the South Bank Lion came down from the old Lion Brewery, the sculptor's initials and the date 24 May 1837 were found under one of its paws.",
   "source": "Wikipedia: South Bank Lion",
   "year": 1837,
   "topic": "secrets",
@@ -1933,7 +1914,7 @@
    ]
   ],
   "line": "Did you know, the Royal Festival Hall once used hidden microphones and speakers to fix its dry sound?",
-  "fact": "Microphones in the ceiling fed lost sound back through speakers. As the system aged it made odd noises during concerts, and was switched off in 1998.",
+  "fact": "The Royal Festival Hall's dry sound was boosted by ceiling microphones feeding speakers. As it aged the system made odd noises, and went off in 1998.",
   "source": "Wikipedia: Royal Festival Hall",
   "year": 1962,
   "topic": "science",
@@ -2047,7 +2028,7 @@
    ]
   ],
   "line": "Did you know, the Shell Centre was built with a rifle range and a swimming pool in its basement?",
-  "fact": "Finished in 1962, the oil firm's tower gave staff a full-size pool, a gym, a rifle range, a snooker room and their own supermarket underground.",
+  "fact": "Finished in 1962, the oil firm's Shell Centre gave staff a full-size pool, a gym, a rifle range, a snooker room and their own supermarket underground.",
   "source": "Wikipedia: Shell Centre",
   "year": 1962,
   "topic": "work",
@@ -2085,7 +2066,7 @@
    ]
   ],
   "line": "Did you know, the London Eye began as an entry in a newspaper contest that nobody won?",
-  "fact": "In 1993 two architects, a married couple, entered a design for a millennium landmark. The judges chose no winner, so they remortgaged their home.",
+  "fact": "The London Eye began as a married couple's entry to a 1993 contest for a millennium landmark. No one won, so they remortgaged their home to push on.",
   "source": "Wikipedia: London Eye",
   "year": 1993,
   "topic": "design",
@@ -2142,7 +2123,7 @@
    ]
   ],
   "line": "Did you know, Lambeth North station has had four names?",
-  "fact": "It opened in 1906 as Kennington Road, became Westminster Bridge Road that July, Lambeth (North) in 1917 and Lambeth North in 1928.",
+  "fact": "Lambeth North station opened in 1906 as Kennington Road, became Westminster Bridge Road that July, Lambeth (North) in 1917 and Lambeth North in 1928.",
   "source": "Wikipedia: Lambeth North tube station",
   "year": 1906,
   "topic": "names",
@@ -2161,7 +2142,7 @@
    ]
   ],
   "line": "Did you know, the National Theatre's foundation stone was laid 25 years before it opened?",
-  "fact": "The stone went down in 1951, but 10 years on the government said the nation couldn't afford a national theatre. It opened in 1976.",
+  "fact": "The National Theatre's foundation stone was laid in 1951, but 10 years on the government said the nation couldn't afford one. It opened in 1976.",
   "source": "Wikipedia: Royal National Theatre; The Old Vic",
   "year": 1951,
   "topic": "politics",

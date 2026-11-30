@@ -190,5 +190,203 @@
   "file": "rewrites-short1.json",
   "before": "Clerkenwell means the clerks' well. In the 1100s London's clergy gathered round a well here to act out stories from the Bible.",
   "after": "Clerkenwell means the clerks' well. In the 1100s London's clergy gathered round the well to act out stories from the Bible."
+ },
+ {
+  "id": "windrush-labour-exchange",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1948, 236 Windrush passengers with nowhere to go slept in a shelter under Clapham Common. The nearest labour exchange was on Coldharbour Lane.",
+  "after": "In 1948, 236 Windrush passengers slept in a shelter under Clapham Common. The nearest job centre was on Coldharbour Lane, so many settled in Brixton."
+ },
+ {
+  "id": "camberwell-beauty",
+  "file": "london-lambeth-area17.json",
+  "before": "The rare butterfly is named after 2 found on Coldharbour Lane in 1748. They had probably stowed away on timber ships from Scandinavia.",
+  "after": "The rare butterfly called the Camberwell beauty is named after two found on Coldharbour Lane in 1748, probably stowaways on ships from Scandinavia."
+ },
+ {
+  "id": "fridge-dead-cats",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1982 the club the Fridge moved in above Iceland on Brixton Road, decorated with battered ice boxes and fake dead cats hung from the ceiling.",
+  "after": "In 1982 the club the Fridge moved in above the frozen food shop Iceland on Brixton Road, decorated with battered ice boxes and fake dead cats."
+ },
+ {
+  "id": "empress-laurel-hardy",
+  "file": "london-lambeth-area17.json",
+  "before": "The Empress opened in 1898 and later hosted Marie Lloyd, Vera Lynn and Laurel and Hardy. It became a cinema, then bingo, and was knocked down in 1992.",
+  "after": "Brixton's Empress music hall opened in 1898 and later hosted Marie Lloyd, Vera Lynn and Laurel and Hardy. It ended as a cinema and bingo hall."
+ },
+ {
+  "id": "george-iv-basement-jaxx",
+  "file": "london-lambeth-area17.json",
+  "before": "From 1994 the band Basement Jaxx ran a club night at the back of the George IV pub. They said its chaos shaped their music. It became a Tesco in 2013.",
+  "after": "From 1994 the band Basement Jaxx ran a club night in the back room of the George IV pub on Brixton Hill. They said its chaos shaped their music."
+ },
+ {
+  "id": "windrush-square-amy-tate",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1901 Lambeth thought £3,000 too much for the land by Brixton's library. In 1904 Amy Tate paid £3,250 for it and gave it to the council as a garden.",
+  "after": "In 1901 Lambeth thought £3,000 too much for the land by Brixton's library. In 1904 Amy Tate, Henry Tate's wife, paid £3,250 and gave it as a garden."
+ },
+ {
+  "id": "platforms-piece-locals",
+  "file": "london-lambeth-area17.json",
+  "before": "For the 1986 statues the artist chose 3 locals, 2 of them staff at the leisure centre opposite, and made their moulds in a disused ticket office.",
+  "after": "The three bronze commuters on Brixton station's platforms, from 1986, were cast from real locals. Two worked at the leisure centre over the road."
+ },
+ {
+  "id": "brockwell-rock-against-racism",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1978 about 150,000 came to a Rock Against Racism carnival in Brockwell Park, headlined by the singer Elvis Costello. Some watched from trees.",
+  "after": "In September 1978 about 150,000 people came to a free Rock Against Racism carnival in Brockwell Park. The singer Elvis Costello headlined."
+ },
+ {
+  "id": "brockwell-lido-staff",
+  "file": "london-lambeth-area17.json",
+  "before": "Lambeth closed the 1937 lido in 1990 to save money. Two former council workers then won the contract to run it and reopened it in 1994.",
+  "after": "Lambeth shut Brockwell Lido, built in 1937, in 1990 to save money. Two former council workers then won the contract to run it and reopened it in 1994."
+ },
+ {
+  "id": "railton-road-panthers-squat",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1972 two women from the British Black Panthers took over a flat above a Railton Road launderette, then opened number 121, squatted until 1999.",
+  "after": "In 1972 two women from the British Black Panthers moved into a flat above a launderette on Railton Road, and fought off attempts to evict them."
+ },
+ {
+  "id": "brixton-tube-ton-of-bricks",
+  "file": "london-lambeth-area17.json",
+  "before": "Every Victoria line station got its own tile design in the seat alcoves. Brixton's, from 1971, shows a ton of bricks.",
+  "after": "Every Victoria line station got its own tile design in the seat alcoves. Brixton tube station's, from 1971, shows a ton of bricks."
+ },
+ {
+  "id": "hibbert-holy-trinity",
+  "file": "london-lambeth-area17.json",
+  "before": "Wilberforce's anti-slavery circle prayed at Holy Trinity on Clapham Common. So did George Hibbert, a merchant and slave trader who opposed him.",
+  "after": "William Wilberforce's anti-slavery circle prayed at Holy Trinity, Clapham Common. So did George Hibbert, a merchant and slave trader who opposed him."
+ },
+ {
+  "id": "ramport-who",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1973 the band the Who turned a church hall on Thessaly Road into a studio to record their album Quadrophenia. It later became a doctors' surgery.",
+  "after": "In 1973 the band the Who turned a church hall on Thessaly Road, Battersea, into their own studio to record the album Quadrophenia."
+ },
+ {
+  "id": "dogs-home-war",
+  "file": "london-lambeth-area17.json",
+  "before": "In the Second World War Battersea's manager urged owners not to put pets down for fear of food shortages. It fed and cared for over 145,000 dogs.",
+  "after": "In the Second World War, Battersea Dogs Home urged owners not to put pets down for fear of food shortages. It fed and cared for over 145,000 dogs."
+ },
+ {
+  "id": "patriotic-spies",
+  "file": "london-lambeth-area17.json",
+  "before": "In the Second World War, 34,000 people from occupied Europe were questioned for spies in this old Wandsworth orphanage. 50 were confirmed as agents.",
+  "after": "In the Second World War, 34,000 people from occupied Europe were screened for spies at the Royal Victoria Patriotic Building, once an orphanage."
+ },
+ {
+  "id": "iwm-bethlem",
+  "file": "london-lambeth-area17.json",
+  "before": "The Imperial War Museum moved in 1936 into what had been Bethlem, London's old asylum. Its 2 long wings were knocked down to make a park.",
+  "after": "The Imperial War Museum moved in 1936 into Bethlem, London's old asylum. Its dome was added in 1846 to house the hospital's chapel."
+ },
+ {
+  "id": "rvt-rubber-gloves",
+  "file": "london-lambeth-area17.json",
+  "before": "Police raided the gay pub the Royal Vauxhall Tavern in 1987 in rubber gloves, against AIDS, a minister said. The drag act Lily Savage was arrested.",
+  "after": "In 1987 police wore rubber gloves to raid the gay pub the Royal Vauxhall Tavern, for fear of AIDS. The drag act Lily Savage was among 11 arrested."
+ },
+ {
+  "id": "century-house-taxi",
+  "file": "london-lambeth-area17.json",
+  "before": "From 1964 MI6 was based at Century House on Westminster Bridge Road. Its address was officially secret, yet a paper said every taxi driver knew it.",
+  "after": "From 1964 MI6 was based at Century House, an office block on Westminster Bridge Road. Its address was officially secret, but taxi drivers knew it."
+ },
+ {
+  "id": "lambeth-bridge-red",
+  "file": "london-lambeth-area17.json",
+  "before": "The Lords sit at the end of Parliament nearest Lambeth Bridge. Westminster Bridge, by the Commons end, is green like the Commons benches.",
+  "after": "Lambeth Bridge is painted red like the benches in the House of Lords, the end of Parliament nearest it. Westminster Bridge, by the Commons, is green."
+ },
+ {
+  "id": "lambeth-palace-prison",
+  "file": "london-lambeth-area17.json",
+  "before": "The archbishops of Canterbury kept a prison room at the top of the stairs in the palace's Lollards' Tower, built in the 1430s.",
+  "after": "The archbishops of Canterbury kept a prison room at the top of the stairs in Lambeth Palace's Lollards' Tower, built in the 1430s."
+ },
+ {
+  "id": "garden-museum-nicholson",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1976 Rosemary Nicholson came to see the tomb of 2 royal gardeners and found St Mary's shut. She saved it and opened a museum of garden history.",
+  "after": "In 1976 Rosemary Nicholson came to see 2 royal gardeners' tomb and found St Mary's, Lambeth, boarded up for demolition. She saved it as a museum."
+ },
+ {
+  "id": "necropolis-golfers",
+  "file": "london-lambeth-area17.json",
+  "before": "Fares on the coffin train never changed for 85 years. Golfers posed as mourners to reach a golf course on the cemetery company's spare land.",
+  "after": "Fares on Waterloo's coffin train never changed in 85 years. Golfers posed as mourners to reach a golf course on the cemetery company's spare land."
+ },
+ {
+  "id": "waterloo-sunset-liverpool",
+  "file": "london-lambeth-area17.json",
+  "before": "The Kinks' 1967 song Waterloo Sunset began as Liverpool Sunset. The band changed it as there were already too many songs about Liverpool.",
+  "after": "The band the Kinks' 1967 song Waterloo Sunset began as Liverpool Sunset. They changed it as there were already too many songs about Liverpool."
+ },
+ {
+  "id": "old-vic-kean-brutes",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1824 the actor Edmund Kean played six Shakespeare plays in six nights there, then said he had never acted to such \"ignorant, unmitigated brutes\".",
+  "after": "In 1824 the actor Edmund Kean played six Shakespeare plays in six nights at the Old Vic, then called his audience \"ignorant, unmitigated brutes\"."
+ },
+ {
+  "id": "canterbury-smoke-roof",
+  "file": "london-lambeth-area17.json",
+  "before": "The Canterbury, rebuilt for 1,500 in 1856, was a pub music hall where waiters served at tables. Its glazed roof could open to clear the smoke.",
+  "after": "The Canterbury, a Lambeth pub music hall rebuilt for 1,500 in 1856, had waiters serving at tables. Its glazed roof could open to clear the smoke."
+ },
+ {
+  "id": "south-bank-lion-red",
+  "file": "london-lambeth-area17.json",
+  "before": "The 1837 lion came off a brewery knocked down for the Festival Hall. Painted red as British Rail's symbol, it was stripped when moved in 1966.",
+  "after": "The South Bank Lion, from 1837, came off a brewery knocked down for the Festival Hall. Painted red as British Rail's symbol, it was stripped in 1966."
+ },
+ {
+  "id": "south-bank-lion-paw",
+  "file": "london-lambeth-area17.json",
+  "before": "When the lion came down from the old Lion Brewery, the sculptor's initials and the date 24 May 1837 were found under one of its paws.",
+  "after": "When the South Bank Lion came down from the old Lion Brewery, the sculptor's initials and the date 24 May 1837 were found under one of its paws."
+ },
+ {
+  "id": "festival-hall-speakers",
+  "file": "london-lambeth-area17.json",
+  "before": "Microphones in the ceiling fed lost sound back through speakers. As the system aged it made odd noises during concerts, and was switched off in 1998.",
+  "after": "The Royal Festival Hall's dry sound was boosted by ceiling microphones feeding speakers. As it aged the system made odd noises, and went off in 1998."
+ },
+ {
+  "id": "shell-basement-rifle-range",
+  "file": "london-lambeth-area17.json",
+  "before": "Finished in 1962, the oil firm's tower gave staff a full-size pool, a gym, a rifle range, a snooker room and their own supermarket underground.",
+  "after": "Finished in 1962, the oil firm's Shell Centre gave staff a full-size pool, a gym, a rifle range, a snooker room and their own supermarket underground."
+ },
+ {
+  "id": "london-eye-no-winner",
+  "file": "london-lambeth-area17.json",
+  "before": "In 1993 two architects, a married couple, entered a design for a millennium landmark. The judges chose no winner, so they remortgaged their home.",
+  "after": "The London Eye began as a married couple's entry to a 1993 contest for a millennium landmark. No one won, so they remortgaged their home to push on."
+ },
+ {
+  "id": "lambeth-north-four-names",
+  "file": "london-lambeth-area17.json",
+  "before": "It opened in 1906 as Kennington Road, became Westminster Bridge Road that July, Lambeth (North) in 1917 and Lambeth North in 1928.",
+  "after": "Lambeth North station opened in 1906 as Kennington Road, became Westminster Bridge Road that July, Lambeth (North) in 1917 and Lambeth North in 1928."
+ },
+ {
+  "id": "national-theatre-stone-1951",
+  "file": "london-lambeth-area17.json",
+  "before": "The stone went down in 1951, but 10 years on the government said the nation couldn't afford a national theatre. It opened in 1976.",
+  "after": "The National Theatre's foundation stone was laid in 1951, but 10 years on the government said the nation couldn't afford one. It opened in 1976."
+ },
+ {
+  "id": "guy-the-gorilla",
+  "file": "london-bromley-area16.json",
+  "before": "The black marble gorilla by the lake is Guy, a London Zoo favourite. He reached the zoo on Guy Fawkes Day 1947, which is how he got his name.",
+  "after": "The black marble gorilla by Crystal Palace Park's lake is Guy, a London Zoo favourite. He arrived at the zoo on Guy Fawkes Day 1947, hence his name."
  }
 ]

@@ -26,6 +26,7 @@ for i, s in by_id.items():
 dup_ids = []
 for p in AREAS:
     for f in json.load(open(p)):
+        if f["id"] in by_id: continue   # already shipped
         if f["id"] in merged: dup_ids.append((f["id"], p))
         m = dict(f); m["_from"] = p.split("/")[-1]; merged[f["id"]] = m
 SRC = {}
