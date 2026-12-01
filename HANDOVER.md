@@ -24,6 +24,7 @@ After launch
 
 ### 1 Dec 23:55: extra runs until 4 Dec (Tony's plan gets smaller on 4 Dec)
 - 13 one-off scheduled tasks, "Forn extra area run 1" to "13": 2 and 3 Dec at 04:17, 07:43, 11:13, 19:47 and 22:41; 4 Dec at 04:17, 07:43 and 11:13 (London). Each ships two areas on the automatic gate with up to six writer agents, lists them under "Spot-check backlog" (below) and makes no review page. The 01:46 nightly run makes one spot-check page a day from the backlog, and from 5 Dec writes one area of 50 to 100 facts a night.
+- Quality pass (Tony said yes, 1 Dec): one run on 3 Dec at 13:37, "Forn quality pass", re-checks the 629 cards shipped before 2 Dec against rules 1 to 23 with fresh blind readers, fixes or drops, and makes one review page of the changes (not blocking).
 - One session at a time: each run stops if the newest commit is under 25 minutes old and the latest section doesn't say that run finished.
 
 ## Spot-check backlog (areas shipped by extra runs, not yet sampled)
