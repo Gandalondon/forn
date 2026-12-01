@@ -20,9 +20,10 @@ def borough(lat, lng):
     return None
 
 shipped = json.load(open("app/src/main/assets/spots.json"))
-waiting = []
-for p in ["content/facts/london-bromley-area16.json", "content/facts/london-lambeth-area17.json"]:
-    waiting += json.load(open(p))
+shipped_ids = {f["id"] for f in shipped}
+waiting = []   # drafted area files not shipped yet
+for p in sorted(glob.glob("content/facts/london-*area*.json")):
+    waiting += [f for f in json.load(open(p)) if f["id"] not in shipped_ids]
 def first(f): return f["points"][0][:2]
 
 rows = collections.defaultdict(lambda: [0, 0])
@@ -40,7 +41,7 @@ for i, fs in enumerate((shipped, waiting)):
             if a <= d < b: ring[(a, b)][i] += 1
 
 out = ["# Coverage (built by tools/coverage/coverage.py)", "",
-       f"{len(shipped)} shipped, {len(waiting)} waiting in batches 16 and 17. Map: notes/coverage.png (off-black = shipped, grey = waiting).", "",
+       f"{len(shipped)} shipped, {len(waiting)} drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).", "",
        "## By borough (first point of each fact)", "", "| Borough | Shipped | With waiting | Per 10 km² with waiting |", "|---|---|---|---|"]
 for n, _ in sorted(boros, key=lambda b: -(rows[b[0]][0] + rows[b[0]][1])):
     s, w = rows[n]

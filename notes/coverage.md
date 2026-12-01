@@ -1,28 +1,28 @@
 # Coverage (built by tools/coverage/coverage.py)
 
-314 shipped, 210 waiting in batches 16 and 17. Map: notes/coverage.png (off-black = shipped, grey = waiting).
+428 shipped, 0 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
 
 ## By borough (first point of each fact)
 
 | Borough | Shipped | With waiting | Per 10 km² with waiting |
 |---|---|---|---|
-| Bromley | 96 | 190 | 12.7 |
-| Lambeth | 6 | 94 | 34.6 |
-| Westminster | 42 | 43 | 19.5 |
+| Bromley | 97 | 97 | 6.5 |
+| Lambeth | 94 | 94 | 34.6 |
+| Westminster | 43 | 43 | 19.5 |
 | Merton | 35 | 35 | 9.3 |
-| Wandsworth | 8 | 27 | 7.7 |
+| Wandsworth | 27 | 27 | 7.7 |
 | City of London | 16 | 16 | 50.8 |
-| Kensington and Chelsea | 10 | 12 | 9.7 |
+| Kensington and Chelsea | 12 | 12 | 9.7 |
 | Kingston upon Thames | 10 | 10 | 2.7 |
-| Southwark | 7 | 10 | 3.3 |
+| Southwark | 10 | 10 | 3.3 |
 | Camden | 9 | 9 | 4.1 |
 | Greenwich | 6 | 6 | 1.2 |
 | Tower Hamlets | 6 | 6 | 2.8 |
-| Bexley | 4 | 5 | 0.8 |
 | Ealing | 5 | 5 | 0.9 |
 | Hillingdon | 5 | 5 | 0.4 |
 | Richmond upon Thames | 5 | 5 | 0.9 |
 | Barnet | 4 | 4 | 0.5 |
+| Bexley | 4 | 4 | 0.6 |
 | Hounslow | 4 | 4 | 0.7 |
 | Enfield | 3 | 3 | 0.4 |
 | Lewisham | 3 | 3 | 0.9 |
@@ -39,17 +39,17 @@
 | Waltham Forest | 1 | 1 | 0.3 |
 | Barking and Dagenham | 0 | 0 | 0.0 |
 | Haringey | 0 | 0 | 0.0 |
-| Outside Greater London | 14 | 16 | |
+| Outside Greater London | 14 | 14 | |
 
 ## By ring from Charing Cross
 
 | Ring | Shipped | With waiting | Per km² with waiting |
 |---|---|---|---|
-| 0 to 2km | 44 | 82 | 6.53 |
-| 2 to 5km | 51 | 83 | 1.26 |
-| 5 to 10km | 25 | 68 | 0.29 |
-| 10 to 15km | 79 | 105 | 0.27 |
-| 15 to 20km | 65 | 104 | 0.19 |
-| 20 to 30km | 39 | 71 | 0.05 |
+| 0 to 2km | 82 | 82 | 6.53 |
+| 2 to 5km | 83 | 83 | 1.26 |
+| 5 to 10km | 68 | 68 | 0.29 |
+| 10 to 15km | 80 | 80 | 0.20 |
+| 15 to 20km | 65 | 65 | 0.12 |
+| 20 to 30km | 39 | 39 | 0.02 |
 
 Boroughs with nothing shipped or waiting: Barking and Dagenham, Haringey.

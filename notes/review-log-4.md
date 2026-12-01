@@ -21,3 +21,9 @@ Pattern (17): not dull facts but compression. Cards written short dropped the ki
 Tony's overall view (30 Nov): "they're all fine". Some are a little dry, but interesting enough at 9pm; an app of only 10 out of 10s isn't possible, as finds depend on where you go. The rules, content and length are working. A few made him want to know more, which is what Tell me more is for. Good or flat per night isn't quite the right question.
 
 Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
+
+## 1 Dec 2026: batch 19 (Lambeth re-sample after the 30 Nov fixes)
+- 12 of 12 new kept, 8 of 8 shipped kept, nights rated good (3 rated). No notes.
+- Shipped: all 113 Lambeth and Clapham facts. guy-the-gorilla (rejected in 16 for not naming Crystal Palace Park) shipped fixed as Tony's note asked. spots.json now 428.
+- Reject rate: 19: 0 of 12. The 30 Nov fix (rule 23, the card stands alone) worked.
+- This was the last page that gates shipping. From now on areas ship on the automatic gate and Tony spot-checks after (RULES.md Reviews).
