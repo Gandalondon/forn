@@ -22,6 +22,13 @@ After launch
 
 
 
+### 1 Dec 23:55: extra runs until 4 Dec (Tony's plan gets smaller on 4 Dec)
+- 13 one-off scheduled tasks, "Forn extra area run 1" to "13": 2 and 3 Dec at 04:17, 07:43, 11:13, 19:47 and 22:41; 4 Dec at 04:17, 07:43 and 11:13 (London). Each ships two areas on the automatic gate with up to six writer agents, lists them under "Spot-check backlog" (below) and makes no review page. The 01:46 nightly run makes one spot-check page a day from the backlog, and from 5 Dec writes one area of 50 to 100 facts a night.
+- One session at a time: each run stops if the newest commit is under 25 minutes old and the latest section doesn't say that run finished.
+
+## Spot-check backlog (areas shipped by extra runs, not yet sampled)
+- (none yet)
+
 ### 29 Nov 00:25 (Tony, screenshots of long cards on his phone)
 - Card layout fixed (pushed, Obtainium build): every card is the same height, the pips and buttons never move; a fact that still overflows steps down to 28px, then 24px (a safety net only, until the old cards are shortened). Checked at 412px in headless Chrome with Laddie, Tuvalu, the Pink Floyd pig and Tyrebagger.
 - Shortening the old cards is now first in the nightly run whenever two or more pages wait (both do), ahead of new areas. Tonight's run should shorten most of the 164 and send one review page. Also: Tuvalu (present tense, rule 20), Soho's "soho!," punctuation, Laddie (36 words).
