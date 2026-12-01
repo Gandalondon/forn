@@ -42,10 +42,17 @@ def passed(name, outing, spots):
         _cache[name] = hit
     return _cache[name]
 
+NEAR = 150  # metres: one card per spot a night (Tony, 1 Dec), same rule as Night.pick in the app
+
+def near(a, b):
+    return any(dist((p[0], p[1]), (q[0], q[1])) <= NEAR for p in a["points"] for q in b["points"])
+
 def pick(cands):
     out = []
     cands = list(cands)
     while cands and len(out) < 5:
+        cands = [s for s in cands if not any(near(s, o) for o in out)]
+        if not cands: break
         best = max(cands, key=lambda s: s["score"] - 1.5 * sum(o["era"] == s["era"] for o in out)
                    - 1.5 * sum(o["topic"] == s["topic"] for o in out))
         out.append(best); cands.remove(best)

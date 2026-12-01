@@ -21,7 +21,7 @@ Go about your day. Forn quietly notes the old places you pass: each one leaves d
 ## What you're told
 
 - A Forn day runs 9pm to 9pm. Anything passed after tonight's line counts towards tomorrow's.
-- The pick is the nightly mix (agreed 21 Nov): among places passed that day and never told before, the highest score first; each next pick loses 1.5 for every find already picked from the same era and 1.5 for every one with the same topic. Interest still leads (a 9 from a picked era beats a 7 from a new one), but a night spreads across time. Each fact is told once, ever.
+- The pick is the nightly mix (agreed 21 Nov): among places passed that day and never told before, the highest score first; each next pick loses 1.5 for every find already picked from the same era and 1.5 for every one with the same topic. Interest still leads (a 9 from a picked era beats a 7 from a new one), but a night spreads across time. One card per spot a night (Tony, 1 Dec): no two finds within 150m of each other; the rest stay dust for another night. Each fact is told once, ever.
 - Ties go to whichever place was passed longest ago (22 Nov), so old dust gets its turn.
 - Unpicked places stay dust. Dust isn't final: pass a dusty place again on a later, quieter day and it can be uncovered then. Not being picked is the five-a-night limit, never a judgement (only reviewed facts ship).
 - No personalisation and no answers (22 Nov): the app never asks whether you liked a find.

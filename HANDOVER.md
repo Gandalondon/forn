@@ -41,6 +41,7 @@ After launch
 - **Coverage:** City 120 facts, Greenwich 99. Still empty: Haringey, Barking and Dagenham; near-empty Hackney, Islington, Newham, Waltham Forest, Brent, Croydon.
 - tools/pipeline/checks.py now covers areas 18 and 19 and no longer reports already-shipped rewrites as problems.
 - **Open issues (knock-on check):**
+  - DONE 1 Dec 23:40 (Tony said yes): one card per spot a night, nothing within 150m of a find already picked (Night.pick, tools/replay, RULES.md). Replay after: commuter 75% of days out (bar met), outer 81% and 4.6 a week, Tony 33% and 8.1. Finds a week unchanged; cluster cards wait as dust for other nights.
   - Same-spot clusters got bigger: Pudding Lane and the Monument (5 cards within 90m), Fleet Street by St Dunstan's (6 within 120m), Poultry and the Mansion House (5), the Old Royal Naval College (4), Liverpool Street (4). Different stories and topics, but one walk could make a whole night about one corner. The same-place penalty in the nightly mix (app change, 30 Nov note) matters more now: Tony to decide.
   - Two people appear twice in different places: Fanny Wilkinson (St Alfege Park, Greenwich; St Mary's Gardens, Woolwich) and the Peasants' Revolt (John Ball on Blackheath; Richard II off Greenwich). Fine by the mix's topic spread, worth Tony's eye.
   - Four Blackheath cards sit on the Lewisham side of the heath (the heath is split); counted as Greenwich's area.

@@ -37,7 +37,7 @@ object Night {
      * Tonight's finds: up to five places passed today, never told before, picked by the nightly mix (agreed 21 Nov):
      * highest score first, then each next pick loses 1.5 for every find already picked from the same era and
      * 1.5 for every one with the same topic. Interest still leads (a 9 from a picked era beats a 7 from a new one),
-     * but a night spreads across time.
+     * but a night spreads across time. And never two finds within 150m of each other in one night (1 Dec).
      * Ties go to whichever was passed longest ago (22 Nov), so old dust gets its turn. Unpicked places stay dust:
      * pass them again on a quieter day and they can be uncovered then.
      */
@@ -51,7 +51,11 @@ object Night {
             .sortedWith(compareByDescending<Spot> { it.score }.thenBy { first[it.id] ?: day }.thenBy { it.id }) // best, then oldest dust, then stable
             .toMutableList()
         val picked = mutableListOf<Spot>()
-        while (picked.size < 5 && left.isNotEmpty()) {
+        while (picked.size < 5) {
+            // One card per spot a night (Tony, 1 Dec): nothing within 150m of a find already picked. The rest stay
+            // dust for another night, so a walk down Fleet Street can't turn the whole night into one street corner.
+            left.removeAll { s -> picked.any { o -> near(s, o) } }
+            if (left.isEmpty()) break
             val best = left.maxWith(compareBy<Spot> { s ->
                 s.score - 1.5 * picked.count { it.era == s.era } - 1.5 * picked.count { it.topic.isNotEmpty() && it.topic == s.topic }
             }.thenBy { -left.indexOf(it) })
@@ -59,6 +63,10 @@ object Night {
         }
         return picked
     }
+
+    private fun near(a: Spot, b: Spot): Boolean = a.points.any { p -> b.points.any { q ->
+        val r = FloatArray(1); android.location.Location.distanceBetween(p.lat, p.lng, q.lat, q.lng, r); r[0] <= 150f
+    } }
 
     /** At 9pm: first count any untold zone you're standing in right now (the zone fix, 21 Nov), then pick and tell. */
     fun run(c: Context, done: () -> Unit = {}) {
