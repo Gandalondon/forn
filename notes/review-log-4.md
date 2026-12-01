@@ -27,3 +27,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - Shipped: all 113 Lambeth and Clapham facts. guy-the-gorilla (rejected in 16 for not naming Crystal Palace Park) shipped fixed as Tony's note asked. spots.json now 428.
 - Reject rate: 19: 0 of 12. The 30 Nov fix (rule 23, the card stands alone) worked.
 - This was the last page that gates shipping. From now on areas ship on the automatic gate and Tony spot-checks after (RULES.md Reviews).
+
+## 1 Dec 2026, early hours: nightly run 5 (no pages to answer)
+- No page was open, so nothing to log from Tony. City (104) and Greenwich (97) shipped on the automatic gate; spot check batch 20 published (12 random shipped cards, not blocking).
+- Writing guidance followed his 30 Nov rejects: every card names its place, its subject and the kind of thing, and carries one detail. The blind read still caught 28 of 203 before shipping (unexplained kinds, stray second details, jargon such as sexton and livery hall, a few garbled sentences), so the blind read is earning its place in the gate.

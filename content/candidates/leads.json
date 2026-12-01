@@ -4,181 +4,6 @@
 },
 "rule14": [
 {
-"src": "wikidata-filming",
-"ref": "Q1138912",
-"name": "Battersea",
-"lat": 51.46377,
-"lon": -0.16771,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Battersea",
-"note": "My Beautiful Laundrette (1985)",
-"flags": [
-"rule14"
-],
-"route": 0.79,
-"gap_m": 1796,
-"rank": 18.93
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q18125265",
-"name": "Grand Theatre",
-"lat": 51.46314,
-"lon": -0.16942,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Clapham_Grand",
-"note": "music venue, cinema, theatre",
-"flags": [
-"rule14"
-],
-"route": 0.79,
-"gap_m": 1659,
-"rank": 18.93
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q5540926",
-"name": "George IV, Brixton",
-"lat": 51.4522,
-"lon": -0.12167,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/George_IV,_Brixton",
-"note": "nightclub",
-"flags": [
-"rule14"
-],
-"route": 1.03,
-"gap_m": 353,
-"rank": 17.92
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q4869746",
-"name": "Battersea Arts Centre",
-"lat": 51.4648,
-"lon": -0.1607,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Battersea_Arts_Centre",
-"note": "music venue, cinema, theatre",
-"flags": [
-"rule14"
-],
-"route": 0.73,
-"gap_m": 2142,
-"rank": 17.84
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7336933",
-"name": "Ritzy Picturehouse",
-"lat": 51.4613,
-"lon": -0.1148,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Ritzy_Cinema",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.7,
-"gap_m": 131,
-"rank": 13.3
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7735292",
-"name": "The Fridge",
-"lat": 51.4602,
-"lon": -0.1169,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/The_Fridge_(nightclub)",
-"note": "cinema, opened 1981",
-"flags": [
-"rule14"
-],
-"route": 0.7,
-"gap_m": 317,
-"rank": 13.3
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q32269794",
-"name": "Empress Theatre of Varieties",
-"lat": 51.46216,
-"lon": -0.11637,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Empress_Theatre_(Brixton)",
-"note": "cinema, theatre, closed 1993",
-"flags": [
-"rule14"
-],
-"route": 0.7,
-"gap_m": 178,
-"rank": 13.3
-},
-{
-"src": "nhle-listed",
-"ref": 1412897,
-"name": "The Summer Pavilion, Beckenham Tennis Club",
-"lat": 51.41448,
-"lon": -0.02118,
-"borough": "Bromley",
-"note": "grade II",
-"flags": [
-"rule14"
-],
-"route": 1.0,
-"gap_m": 3212,
-"rank": 12.35
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q4922994",
-"name": "Blackheath Halls",
-"lat": 51.46444,
-"lon": 0.00968,
-"borough": "Greenwich",
-"wiki": "https://en.wikipedia.org/wiki/Blackheath_Halls",
-"note": "concert hall, opened 1895",
-"flags": [
-"rule14"
-],
-"route": 0.4,
-"gap_m": 560,
-"rank": 11.83
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q16707735",
-"name": "Granada Theatre, Clapham Junction",
-"lat": 51.4621,
-"lon": -0.17331,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Granada_Theatre,_Clapham_Junction",
-"note": "Grade II* listed building",
-"flags": [
-"rule14"
-],
-"route": 0.39,
-"gap_m": 1366,
-"rank": 11.65
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q16707735",
-"name": "Granada Theatre, Clapham Junction",
-"lat": 51.4621,
-"lon": -0.17331,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Granada_Theatre,_Clapham_Junction",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.39,
-"gap_m": 1366,
-"rank": 11.65
-},
-{
 "src": "wikidata-music-crime",
 "ref": "Q4928529",
 "name": "Blow Up",
@@ -292,22 +117,6 @@
 },
 {
 "src": "wikidata-filming",
-"ref": "Q647390",
-"name": "Royal Festival Hall",
-"lat": 51.50584,
-"lon": -0.11679,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
-"note": "Frank Sinatra: In Concert at the Royal Festival Hall (1970); Time's Up Live (2001)",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 308,
-"rank": 9.72
-},
-{
-"src": "wikidata-filming",
 "ref": "Q1814818",
 "name": "Lloyd's building",
 "lat": 51.51306,
@@ -318,25 +127,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.19,
+"route": 0.17,
 "gap_m": 75,
-"rank": 9.68
-},
-{
-"src": "wikidata-filming",
-"ref": "Q2166359",
-"name": "Wandsworth",
-"lat": 51.455,
-"lon": -0.192,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Wandsworth",
-"note": "A Fish Called Wanda (1988)",
-"flags": [
-"rule14"
-],
-"route": 0.36,
-"gap_m": 201,
-"rank": 8.54
+"rank": 9.24
 },
 {
 "src": "wikidata-filming",
@@ -355,183 +148,6 @@
 "rank": 8.29
 },
 {
-"src": "wikidata-filming",
-"ref": "Q386707",
-"name": "HM Prison Wandsworth",
-"lat": 51.45015,
-"lon": -0.17765,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/HM_Prison_Wandsworth",
-"note": "Q181086 (1971)",
-"flags": [
-"rule14",
-"rule3"
-],
-"route": 0.05,
-"gap_m": 1178,
-"rank": 7.8
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q5033672",
-"name": "Canterbury Music Hall",
-"lat": 51.4991,
-"lon": -0.1134,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Canterbury_Music_Hall",
-"note": "theatre, opened 1852",
-"flags": [
-"rule14"
-],
-"route": 0.3,
-"gap_m": 403,
-"rank": 7.7
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q6670485",
-"name": "BFI IMAX",
-"lat": 51.505,
-"lon": -0.11361,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/BFI_IMAX",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.3,
-"gap_m": 463,
-"rank": 7.7
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7601989",
-"name": "Starkers!",
-"lat": 51.4871,
-"lon": -0.1222,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Starkers!",
-"note": "nightclub, opened 2003",
-"flags": [
-"rule14"
-],
-"route": 0.3,
-"gap_m": 199,
-"rank": 7.7
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7993784",
-"name": "Whirl-Y-Gig",
-"lat": 51.4843,
-"lon": -0.12546,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Whirl-Y-Gig",
-"note": "nightclub",
-"flags": [
-"rule14"
-],
-"route": 0.3,
-"gap_m": 190,
-"rank": 7.7
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7695794",
-"name": "Telecinema",
-"lat": 51.5053,
-"lon": -0.11528,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Telecinema",
-"note": "cinema, opened 1951, closed 1957",
-"flags": [
-"rule14"
-],
-"route": 0.3,
-"gap_m": 386,
-"rank": 7.7
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q511108",
-"name": "Royal National Theatre",
-"lat": 51.5071,
-"lon": -0.1141,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
-"note": "concert hall, opened 1963",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 258,
-"rank": 7.56
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q647390",
-"name": "Royal Festival Hall",
-"lat": 51.50584,
-"lon": -0.11679,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
-"note": "concert hall",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 308,
-"rank": 7.56
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q683076",
-"name": "BFI Southbank",
-"lat": 51.5072,
-"lon": -0.1157,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/BFI_Southbank",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 178,
-"rank": 7.56
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q1622428",
-"name": "Queen Elizabeth Hall",
-"lat": 51.50667,
-"lon": -0.11636,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Hall",
-"note": "concert hall",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 219,
-"rank": 7.56
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q3925902",
-"name": "Purcell Room",
-"lat": 51.5065,
-"lon": -0.1159,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Purcell_Room",
-"note": "concert hall",
-"flags": [
-"rule14"
-],
-"route": 0.29,
-"gap_m": 245,
-"rank": 7.56
-},
-{
 "src": "nhle-listed",
 "ref": 1390876,
 "name": "Primrose Hill Studios",
@@ -545,6 +161,22 @@
 "route": 0.5,
 "gap_m": 661,
 "rank": 7.41
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q4922994",
+"name": "Blackheath Halls",
+"lat": 51.46444,
+"lon": 0.00968,
+"borough": "Greenwich",
+"wiki": "https://en.wikipedia.org/wiki/Blackheath_Halls",
+"note": "concert hall, opened 1895",
+"flags": [
+"rule14"
+],
+"route": 0.15,
+"gap_m": 560,
+"rank": 7.28
 },
 {
 "src": "wikidata-filming",
@@ -580,70 +212,6 @@
 },
 {
 "src": "wikidata-filming",
-"ref": "Q4752659",
-"name": "The Anchor",
-"lat": 51.50726,
-"lon": -0.09292,
-"borough": "Southwark",
-"wiki": "https://en.wikipedia.org/wiki/The_Anchor,_Bankside",
-"note": "Mission: Impossible (1996)",
-"flags": [
-"rule14"
-],
-"route": 0.25,
-"gap_m": 311,
-"rank": 7.0
-},
-{
-"src": "wikidata-filming",
-"ref": "Q116215398",
-"name": "11 Wilcox Road, South Lambeth, Lambeth, London, England, UK",
-"lat": 51.47979,
-"lon": -0.12696,
-"borough": "Lambeth",
-"wiki": null,
-"note": "My Beautiful Laundrette (1985)",
-"flags": [
-"rule14"
-],
-"route": 0.25,
-"gap_m": 372,
-"rank": 7.0
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7439753",
-"name": "SeOne",
-"lat": 51.5042,
-"lon": -0.08472,
-"borough": "Southwark",
-"wiki": "https://en.wikipedia.org/wiki/SeOne",
-"note": "nightclub, opened 2002",
-"flags": [
-"rule14"
-],
-"route": 0.25,
-"gap_m": 309,
-"rank": 7.0
-},
-{
-"src": "wikidata-filming",
-"ref": "Q169101",
-"name": "10 Downing Street",
-"lat": 51.50333,
-"lon": -0.12778,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/10_Downing_Street",
-"note": "Britains New Prime Minister, 1957 (1957); Casino Royale (1967)",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 102,
-"rank": 6.66
-},
-{
-"src": "wikidata-filming",
 "ref": "Q1194829",
 "name": "Old Bailey",
 "lat": 51.51583,
@@ -654,86 +222,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.22,
+"route": 0.21,
 "gap_m": 208,
-"rank": 6.58
-},
-{
-"src": "nhle-listed",
-"ref": 1246342,
-"name": "Blackheath Art Club",
-"lat": 51.46569,
-"lon": 0.01247,
-"borough": "Greenwich",
-"note": "grade II",
-"flags": [
-"rule14"
-],
-"route": 0.4,
-"gap_m": 624,
-"rank": 6.42
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7926899",
-"name": "Victoria Palace Theatre",
-"lat": 51.49694,
-"lon": -0.1425,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Victoria_Palace_Theatre",
-"note": "cinema, theatre",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 542,
-"rank": 6.37
-},
-{
-"src": "nhle-listed",
-"ref": 1226811,
-"name": "St James'S Club",
-"lat": 51.50511,
-"lon": -0.14667,
-"borough": "Westminster",
-"note": "grade I",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 100,
-"rank": 6.3
-},
-{
-"src": "nhle-listed",
-"ref": 1264877,
-"name": "White'S Club",
-"lat": 51.50761,
-"lon": -0.13995,
-"borough": "Westminster",
-"note": "grade I",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 227,
-"rank": 6.3
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q492758",
-"name": "Athenaeum Club",
-"lat": 51.5069,
-"lon": -0.13278,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Athenaeum_Club,_London",
-"note": "Grade I listed building",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 19,
-"rank": 6.3
+"rank": 6.44
 },
 {
 "src": "wikidata-heritage",
@@ -763,56 +254,25 @@
 "flags": [
 "rule14"
 ],
-"route": 0.19,
+"route": 0.17,
 "gap_m": 257,
-"rank": 6.16
+"rank": 5.88
 },
 {
-"src": "nhle-listed",
-"ref": 1264870,
-"name": "Boodle'S Club",
-"lat": 51.50697,
-"lon": -0.13926,
-"borough": "Westminster",
-"note": "grade I",
+"src": "wikidata-filming",
+"ref": "Q1138912",
+"name": "Battersea",
+"lat": 51.46377,
+"lon": -0.16771,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Battersea",
+"note": "My Beautiful Laundrette (1985)",
 "flags": [
 "rule14"
 ],
-"route": 0.09,
-"gap_m": 312,
-"rank": 6.12
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q492221",
-"name": "Travellers Club",
-"lat": 51.5069,
-"lon": -0.13317,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Travellers_Club",
-"note": "Grade I listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 8,
-"rank": 6.12
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q962177",
-"name": "Reform Club",
-"lat": 51.50667,
-"lon": -0.13333,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Reform_Club",
-"note": "Grade I listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 35,
-"rank": 6.12
+"route": 0.17,
+"gap_m": 259,
+"rank": 5.88
 },
 {
 "src": "wikidata-filming",
@@ -847,6 +307,22 @@
 "rank": 5.88
 },
 {
+"src": "wikidata-music-crime",
+"ref": "Q18125265",
+"name": "Grand Theatre",
+"lat": 51.46314,
+"lon": -0.16942,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Clapham_Grand",
+"note": "music venue, cinema, theatre",
+"flags": [
+"rule14"
+],
+"route": 0.17,
+"gap_m": 178,
+"rank": 5.88
+},
+{
 "src": "wikidata-heritage",
 "ref": "Q5594079",
 "name": "Granada, Tooting",
@@ -860,22 +336,6 @@
 ],
 "route": 0.0,
 "gap_m": 1148,
-"rank": 5.85
-},
-{
-"src": "wikidata-filming",
-"ref": "Q146891",
-"name": "Stockwell",
-"lat": 51.46806,
-"lon": -0.12056,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/Stockwell",
-"note": "Blowup (1966); My Beautiful Laundrette (1985)",
-"flags": [
-"rule14"
-],
-"route": 0.0,
-"gap_m": 794,
 "rank": 5.85
 },
 {
@@ -911,6 +371,100 @@
 "rank": 5.85
 },
 {
+"src": "wikidata-music-crime",
+"ref": "Q7926899",
+"name": "Victoria Palace Theatre",
+"lat": 51.49694,
+"lon": -0.1425,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Victoria_Palace_Theatre",
+"note": "cinema, theatre",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 542,
+"rank": 5.64
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q4869746",
+"name": "Battersea Arts Centre",
+"lat": 51.4648,
+"lon": -0.1607,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Battersea_Arts_Centre",
+"note": "music venue, cinema, theatre",
+"flags": [
+"rule14"
+],
+"route": 0.15,
+"gap_m": 0,
+"rank": 5.6
+},
+{
+"src": "nhle-listed",
+"ref": 1226811,
+"name": "St James'S Club",
+"lat": 51.50511,
+"lon": -0.14667,
+"borough": "Westminster",
+"note": "grade I",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 100,
+"rank": 5.58
+},
+{
+"src": "nhle-listed",
+"ref": 1264877,
+"name": "White'S Club",
+"lat": 51.50761,
+"lon": -0.13995,
+"borough": "Westminster",
+"note": "grade I",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 227,
+"rank": 5.58
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q492758",
+"name": "Athenaeum Club",
+"lat": 51.5069,
+"lon": -0.13278,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Athenaeum_Club,_London",
+"note": "Grade I listed building",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 19,
+"rank": 5.58
+},
+{
+"src": "wikidata-filming",
+"ref": "Q169101",
+"name": "10 Downing Street",
+"lat": 51.50333,
+"lon": -0.12778,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/10_Downing_Street",
+"note": "Britains New Prime Minister, 1957 (1957); Casino Royale (1967)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 102,
+"rank": 5.58
+},
+{
 "src": "wikidata-filming",
 "ref": "Q649419",
 "name": "Marylebone station",
@@ -927,84 +481,100 @@
 "rank": 5.5
 },
 {
-"src": "wikidata-filming",
-"ref": "Q2685594",
-"name": "Queenstown Road railway station",
-"lat": 51.4748,
-"lon": -0.147,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/Queenstown_Road_railway_station",
-"note": "My Beautiful Laundrette (1985)",
-"flags": [
-"rule14"
-],
-"route": 0.05,
-"gap_m": 768,
-"rank": 5.46
-},
-{
 "src": "wikidata-music-crime",
-"ref": "Q7762206",
-"name": "The Sanctuary",
-"lat": 51.4742,
-"lon": -0.15389,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/The_Sanctuary_(recording_studio)",
-"note": "recording studio",
-"flags": [
-"rule14"
-],
-"route": 0.05,
-"gap_m": 1161,
-"rank": 5.46
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q26640476",
-"name": "Wimbledon Town Hall",
-"lat": 51.42079,
-"lon": -0.20508,
-"borough": "Merton",
-"wiki": "https://en.wikipedia.org/wiki/Wimbledon_Town_Hall",
-"note": "cinema",
+"ref": "Q5540926",
+"name": "George IV, Brixton",
+"lat": 51.4522,
+"lon": -0.12167,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/George_IV,_Brixton",
+"note": "nightclub",
 "flags": [
 "rule14"
 ],
 "route": 0.14,
-"gap_m": 273,
+"gap_m": 0,
 "rank": 5.46
 },
 {
-"src": "wikidata-music-crime",
-"ref": "Q16901753",
-"name": "Tivoli Music Hall",
-"lat": 51.5097,
-"lon": -0.1228,
+"src": "nhle-listed",
+"ref": 1264870,
+"name": "Boodle'S Club",
+"lat": 51.50697,
+"lon": -0.13926,
 "borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Tivoli_Theatre_of_Varieties",
-"note": "theatre, closed 1922",
+"note": "grade I",
 "flags": [
 "rule14"
 ],
-"route": 0.13,
-"gap_m": 237,
-"rank": 5.32
+"route": 0.05,
+"gap_m": 312,
+"rank": 5.4
 },
 {
-"src": "wikidata-music-crime",
-"ref": "Q116507375",
-"name": "The Rock Garden",
-"lat": 51.5122,
-"lon": -0.1225,
+"src": "wikidata-heritage",
+"ref": "Q492221",
+"name": "Travellers Club",
+"lat": 51.5069,
+"lon": -0.13317,
 "borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/The_Rock_Garden",
-"note": "music venue",
+"wiki": "https://en.wikipedia.org/wiki/Travellers_Club",
+"note": "Grade I listed building",
 "flags": [
 "rule14"
 ],
-"route": 0.13,
-"gap_m": 117,
-"rank": 5.32
+"route": 0.05,
+"gap_m": 8,
+"rank": 5.4
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q962177",
+"name": "Reform Club",
+"lat": 51.50667,
+"lon": -0.13333,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Reform_Club",
+"note": "Grade I listed building",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 35,
+"rank": 5.4
+},
+{
+"src": "wikidata-filming",
+"ref": "Q647390",
+"name": "Royal Festival Hall",
+"lat": 51.50584,
+"lon": -0.11679,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
+"note": "Frank Sinatra: In Concert at the Royal Festival Hall (1970); Time's Up Live (2001)",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 0,
+"rank": 5.4
+},
+{
+"src": "wikidata-filming",
+"ref": "Q386707",
+"name": "HM Prison Wandsworth",
+"lat": 51.45015,
+"lon": -0.17765,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/HM_Prison_Wandsworth",
+"note": "Q181086 (1971)",
+"flags": [
+"rule14",
+"rule3"
+],
+"route": 0.02,
+"gap_m": 0,
+"rank": 5.4
 },
 {
 "src": "wikidata-music-crime",
@@ -1118,244 +688,52 @@
 "rank": 5.2
 },
 {
-"src": "wikidata-heritage",
-"ref": "Q1868965",
-"name": "London Coliseum",
+"src": "wikidata-music-crime",
+"ref": "Q16901753",
+"name": "Tivoli Music Hall",
 "lat": 51.5097,
-"lon": -0.12639,
+"lon": -0.1228,
 "borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/London_Coliseum",
-"note": "Grade II* listed building",
+"wiki": "https://en.wikipedia.org/wiki/Tivoli_Theatre_of_Varieties",
+"note": "theatre, closed 1922",
 "flags": [
 "rule14"
 ],
-"route": 0.12,
-"gap_m": 168,
-"rank": 5.18
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q5043063",
-"name": "Empire Haymarket",
-"lat": 51.5087,
-"lon": -0.1323,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Carlton_Theatre",
-"note": "Grade II listed building",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 202,
-"rank": 5.18
-},
-{
-"src": "wikidata-filming",
-"ref": "Q184619",
-"name": "New Scotland Yard",
-"lat": 51.50183,
-"lon": -0.12446,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Scotland_Yard",
-"note": "The Day of the Jackal (1973)",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 225,
-"rank": 5.18
-},
-{
-"src": "wikidata-filming",
-"ref": "Q214820",
-"name": "Whitehall",
-"lat": 51.50417,
-"lon": -0.12639,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Whitehall",
-"note": "Casino Royale (1967)",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 63,
-"rank": 5.18
-},
-{
-"src": "wikidata-filming",
-"ref": "Q5694616",
-"name": "Heaven",
-"lat": 51.5079,
-"lon": -0.1245,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Heaven_(nightclub)",
-"note": "Sweet Dreams (The Video Album) (1983)",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 197,
-"rank": 5.18
-},
-{
-"src": "wikidata-filming",
-"ref": "Q24883304",
-"name": "Westminster Reference Library",
-"lat": 51.50964,
-"lon": -0.1298,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/West_End_Arts_Library",
-"note": "Nowhere to Go (1958)",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 148,
-"rank": 5.18
+"route": 0.11,
+"gap_m": 237,
+"rank": 5.04
 },
 {
 "src": "wikidata-music-crime",
-"ref": "Q1868965",
-"name": "London Coliseum",
-"lat": 51.5097,
-"lon": -0.12639,
+"ref": "Q116507375",
+"name": "The Rock Garden",
+"lat": 51.5122,
+"lon": -0.1225,
 "borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/London_Coliseum",
-"note": "theatre, opened 1904",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 168,
-"rank": 5.18
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q3349143",
-"name": "Odeon West End",
-"lat": 51.5099,
-"lon": -0.1303,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Odeon_Luxe_West_End",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 189,
-"rank": 5.18
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q5043063",
-"name": "Empire Haymarket",
-"lat": 51.5087,
-"lon": -0.1323,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Carlton_Theatre",
-"note": "cinema, theatre, opened 1927",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 202,
-"rank": 5.18
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7077681",
-"name": "Odeon Haymarket",
-"lat": 51.5096,
-"lon": -0.1312,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Odeon_Haymarket",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 202,
-"rank": 5.18
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7137354",
-"name": "Paris Theatre",
-"lat": 51.50861,
-"lon": -0.13333,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Paris_Theatre",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.12,
-"gap_m": 172,
-"rank": 5.18
-},
-{
-"src": "wikidata-filming",
-"ref": "Q7748066",
-"name": "The London Studios",
-"lat": 51.50733,
-"lon": -0.11237,
-"borough": "Lambeth",
-"wiki": "https://en.wikipedia.org/wiki/The_London_Studios",
-"note": "only recent works",
-"flags": [
-"rule14"
-],
-"route": 0.26,
-"gap_m": 347,
-"rank": 5.1
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q16932600",
-"name": "Lewisham Odeon",
-"lat": 51.46394,
-"lon": -0.01212,
-"borough": "Lewisham",
-"wiki": "https://en.wikipedia.org/wiki/Lewisham_Odeon",
-"note": "cinema",
-"flags": [
-"rule14"
-],
-"route": 0.03,
-"gap_m": 992,
-"rank": 5.1
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q21008638",
-"name": "The Bedford",
-"lat": 51.44268,
-"lon": -0.14928,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/The_Bedford,_Balham",
+"wiki": "https://en.wikipedia.org/wiki/The_Rock_Garden",
 "note": "music venue",
 "flags": [
 "rule14"
 ],
-"route": 0.03,
-"gap_m": 1061,
-"rank": 5.1
+"route": 0.11,
+"gap_m": 117,
+"rank": 5.04
 },
 {
 "src": "wikidata-music-crime",
-"ref": "Q123059047",
-"name": "The Venue",
-"lat": 51.47582,
-"lon": -0.03659,
-"borough": "Lewisham",
-"wiki": "https://en.wikipedia.org/wiki/The_Venue_(New_Cross,_London)",
-"note": "music venue, nightclub, opened 1989",
+"ref": "Q7762206",
+"name": "The Sanctuary",
+"lat": 51.4742,
+"lon": -0.15389,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/The_Sanctuary_(recording_studio)",
+"note": "recording studio",
 "flags": [
 "rule14"
 ],
-"route": 0.03,
-"gap_m": 1183,
-"rank": 5.1
+"route": 0.02,
+"gap_m": 614,
+"rank": 4.91
 },
 {
 "src": "wikidata-heritage",
@@ -1369,9 +747,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 137,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-heritage",
@@ -1385,9 +763,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 101,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-filming",
@@ -1401,9 +779,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 136,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1417,9 +795,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 156,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1433,9 +811,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 148,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1449,9 +827,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 73,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1465,9 +843,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 98,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1481,9 +859,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 172,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1497,9 +875,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 154,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1513,9 +891,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 13,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1529,9 +907,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 116,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1545,9 +923,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 35,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1561,9 +939,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 137,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1577,9 +955,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 55,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1593,9 +971,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 77,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1609,9 +987,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 45,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1625,9 +1003,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 126,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1641,9 +1019,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 165,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1657,9 +1035,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 137,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1673,9 +1051,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 83,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1689,9 +1067,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 115,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1705,9 +1083,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 84,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1721,9 +1099,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 85,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1737,9 +1115,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 71,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1753,9 +1131,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 202,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1769,9 +1147,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 153,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1785,9 +1163,9 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 98,
-"rank": 5.04
+"rank": 4.9
 },
 {
 "src": "wikidata-music-crime",
@@ -1801,261 +1179,40 @@
 "flags": [
 "rule14"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 146,
-"rank": 5.04
+"rank": 4.9
 },
 {
-"src": "nhle-listed",
-"ref": 1357945,
-"name": "Numbers 24 And 25 (The Ballroom)",
-"lat": 51.481,
-"lon": -0.12352,
+"src": "wikidata-music-crime",
+"ref": "Q7336933",
+"name": "Ritzy Picturehouse",
+"lat": 51.4613,
+"lon": -0.1148,
 "borough": "Lambeth",
-"note": "grade II",
-"flags": [
-"rule14"
-],
-"route": 0.25,
-"gap_m": 500,
-"rank": 4.94
-},
-{
-"src": "nhle-listed",
-"ref": 1357169,
-"name": "Part Of The Devonshire Club",
-"lat": 51.50719,
-"lon": -0.14077,
-"borough": "Westminster",
-"note": "grade II*",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 258,
-"rank": 4.9
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q5054822",
-"name": "Cavalry and Guards Club",
-"lat": 51.5043,
-"lon": -0.14825,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Cavalry_and_Guards_Club",
-"note": "Grade II* listed building",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 45,
-"rank": 4.9
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q27083540",
-"name": "Curzon Mayfair Cinema",
-"lat": 51.50654,
-"lon": -0.14805,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Curzon_Mayfair_Cinema",
-"note": "Grade II listed building",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 210,
-"rank": 4.9
-},
-{
-"src": "wikidata-filming",
-"ref": "Q62408",
-"name": "Palace of Westminster",
-"lat": 51.49944,
-"lon": -0.12417,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
-"note": "Vengeance of the Zombies (1973)",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 159,
-"rank": 4.9
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q5467354",
-"name": "Forbidden London",
-"lat": 51.50833,
-"lon": -0.13694,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Forbidden_London",
-"note": "nightclub",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 254,
-"rank": 4.9
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q6733984",
-"name": "Mahiki",
-"lat": 51.5076,
-"lon": -0.1414,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Mahiki",
-"note": "nightclub",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 211,
-"rank": 4.9
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q27083540",
-"name": "Curzon Mayfair Cinema",
-"lat": 51.50654,
-"lon": -0.14805,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Curzon_Mayfair_Cinema",
+"wiki": "https://en.wikipedia.org/wiki/Ritzy_Cinema",
 "note": "cinema",
 "flags": [
 "rule14"
 ],
-"route": 0.1,
-"gap_m": 210,
-"rank": 4.9
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q101037017",
-"name": "Prince's Hall",
-"lat": 51.50858,
-"lon": -0.13769,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Prince%27s_Hall",
-"note": "concert hall, opened 1883, closed 1900",
-"flags": [
-"rule14"
-],
-"route": 0.1,
-"gap_m": 248,
-"rank": 4.9
-},
-{
-"src": "nhle-listed",
-"ref": 1065860,
-"name": "The Royal Automobile Club",
-"lat": 51.50612,
-"lon": -0.13483,
-"borough": "Westminster",
-"note": "grade II*",
-"flags": [
-"rule14"
-],
 "route": 0.09,
-"gap_m": 152,
-"rank": 4.76
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q931825",
-"name": "Carlton Club",
-"lat": 51.50583,
-"lon": -0.13889,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Carlton_Club",
-"note": "Grade II* listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 422,
-"rank": 4.76
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q615521",
-"name": "East India Club",
-"lat": 51.5071,
-"lon": -0.13661,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/East_India_Club",
-"note": "Grade II listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 246,
-"rank": 4.76
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q2171097",
-"name": "Royal Ocean Racing Club",
-"lat": 51.506,
-"lon": -0.14083,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Royal_Ocean_Racing_Club",
-"note": "Grade II listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 390,
-"rank": 4.76
-},
-{
-"src": "wikidata-heritage",
-"ref": "Q7115553",
-"name": "Oxford and Cambridge Club",
-"lat": 51.5056,
-"lon": -0.13648,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Oxford_and_Cambridge_Club",
-"note": "Grade II* listed building",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 280,
+"gap_m": 25,
 "rank": 4.76
 },
 {
 "src": "wikidata-music-crime",
-"ref": "Q7772189",
-"name": "The Venue",
-"lat": 51.4981,
-"lon": -0.1332,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/The_Venue_(Victoria_Street,_London)",
-"note": "music venue",
+"ref": "Q7735292",
+"name": "The Fridge",
+"lat": 51.4602,
+"lon": -0.1169,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/The_Fridge_(nightclub)",
+"note": "cinema, opened 1981",
 "flags": [
 "rule14"
 ],
 "route": 0.09,
-"gap_m": 145,
-"rank": 4.76
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7833171",
-"name": "Tramp",
-"lat": 51.5082,
-"lon": -0.1377,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Tramp_(nightclub)",
-"note": "nightclub, opened 1969",
-"flags": [
-"rule14"
-],
-"route": 0.09,
-"gap_m": 282,
+"gap_m": 0,
 "rank": 4.76
 },
 {
@@ -2073,6 +1230,86 @@
 "route": 0.09,
 "gap_m": 165,
 "rank": 4.76
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q26640476",
+"name": "Wimbledon Town Hall",
+"lat": 51.42079,
+"lon": -0.20508,
+"borough": "Merton",
+"wiki": "https://en.wikipedia.org/wiki/Wimbledon_Town_Hall",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.09,
+"gap_m": 273,
+"rank": 4.76
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q32269794",
+"name": "Empress Theatre of Varieties",
+"lat": 51.46216,
+"lon": -0.11637,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Empress_Theatre_(Brixton)",
+"note": "cinema, theatre, closed 1993",
+"flags": [
+"rule14"
+],
+"route": 0.09,
+"gap_m": 0,
+"rank": 4.76
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q16932600",
+"name": "Lewisham Odeon",
+"lat": 51.46394,
+"lon": -0.01212,
+"borough": "Lewisham",
+"wiki": "https://en.wikipedia.org/wiki/Lewisham_Odeon",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.01,
+"gap_m": 992,
+"rank": 4.73
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q21008638",
+"name": "The Bedford",
+"lat": 51.44268,
+"lon": -0.14928,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/The_Bedford,_Balham",
+"note": "music venue",
+"flags": [
+"rule14"
+],
+"route": 0.01,
+"gap_m": 1061,
+"rank": 4.73
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q123059047",
+"name": "The Venue",
+"lat": 51.47582,
+"lon": -0.03659,
+"borough": "Lewisham",
+"wiki": "https://en.wikipedia.org/wiki/The_Venue_(New_Cross,_London)",
+"note": "music venue, nightclub, opened 1989",
+"flags": [
+"rule14"
+],
+"route": 0.01,
+"gap_m": 1183,
+"rank": 4.73
 },
 {
 "src": "nhle-listed",
@@ -2260,7 +1497,7 @@
 "rule14"
 ],
 "route": 0.0,
-"gap_m": 1290,
+"gap_m": 1204,
 "rank": 4.55
 },
 {
@@ -2516,7 +1753,7 @@
 "rule14"
 ],
 "route": 0.0,
-"gap_m": 644,
+"gap_m": 616,
 "rank": 4.55
 },
 {
@@ -3108,7 +2345,7 @@
 "rule14"
 ],
 "route": 0.0,
-"gap_m": 1233,
+"gap_m": 1202,
 "rank": 4.55
 },
 {
@@ -3269,22 +2506,6 @@
 ],
 "route": 0.0,
 "gap_m": 599,
-"rank": 4.55
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q5191311",
-"name": "Crystal Palace Park Concert Platform",
-"lat": 51.424,
-"lon": -0.0691,
-"borough": "Bromley",
-"wiki": "https://en.wikipedia.org/wiki/Crystal_Palace_Bowl",
-"note": "music venue",
-"flags": [
-"rule14"
-],
-"route": 0.0,
-"gap_m": 735,
 "rank": 4.55
 },
 {
@@ -3524,7 +2745,7 @@
 "rule14"
 ],
 "route": 0.0,
-"gap_m": 1590,
+"gap_m": 710,
 "rank": 4.55
 },
 {
@@ -4790,39 +4011,791 @@
 "route": 0.0,
 "gap_m": 1321,
 "rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q122333843",
+"name": "The Bakery",
+"lat": 51.55318,
+"lon": -0.15861,
+"borough": "Camden",
+"wiki": "https://en.wikipedia.org/wiki/The_Bakery_(recording_studio)",
+"note": "recording studio",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 1431,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q124429642",
+"name": "Drumsheds",
+"lat": 51.608,
+"lon": -0.0468,
+"borough": "Enfield",
+"wiki": "https://en.wikipedia.org/wiki/Drumsheds",
+"note": "nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 4168,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q127867658",
+"name": "Alexandra Palace Theatre",
+"lat": 51.59446,
+"lon": -0.12965,
+"borough": "Haringey",
+"wiki": "https://en.wikipedia.org/wiki/Alexandra_Palace_Theatre",
+"note": "theatre",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 3322,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q128800225",
+"name": "Tileyard",
+"lat": 51.54264,
+"lon": -0.12376,
+"borough": "Islington",
+"wiki": "https://en.wikipedia.org/wiki/Tileyard",
+"note": "recording studio, opened 2011",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 1340,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q131539824",
+"name": "The Shacklewell Arms",
+"lat": 51.55241,
+"lon": -0.07139,
+"borough": "Hackney",
+"wiki": "https://en.wikipedia.org/wiki/Shacklewell_Arms",
+"note": "music venue",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 1235,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q131544844",
+"name": "Fold",
+"lat": 51.519,
+"lon": 0.0038,
+"borough": "Newham",
+"wiki": "https://en.wikipedia.org/wiki/Fold_(nightclub)",
+"note": "music venue, nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 1271,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q131933394",
+"name": "The Cause",
+"lat": 51.50445,
+"lon": 0.01729,
+"borough": "Newham",
+"wiki": "https://en.wikipedia.org/wiki/The_Cause_(London)",
+"note": "nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 692,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q135103349",
+"name": "Paper Dress Vintage",
+"lat": 51.54734,
+"lon": -0.05465,
+"borough": "Hackney",
+"wiki": "https://en.wikipedia.org/wiki/Paper_Dress_Vintage",
+"note": "music venue",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 2462,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q135855852",
+"name": "Philips Studios",
+"lat": 51.51373,
+"lon": -0.163,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Philips_Studios",
+"note": "recording studio",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 1020,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q138020271",
+"name": "The Arzner",
+"lat": 51.4977,
+"lon": -0.0807,
+"borough": "Southwark",
+"wiki": "https://en.wikipedia.org/wiki/The_Arzner",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 645,
+"rank": 4.55
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q29014",
+"name": "Millennium Dome",
+"lat": 51.50282,
+"lon": 0.00312,
+"borough": "Greenwich",
+"wiki": "https://en.wikipedia.org/wiki/Millennium_Dome",
+"note": "cinema, opened 2000",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 720,
+"rank": 4.55
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q14997016",
+"name": "Oriental Club",
+"lat": 51.5154,
+"lon": -0.1494,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Oriental_Club",
+"note": "Grade I listed building",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 360,
+"rank": 4.5
+},
+{
+"src": "wikidata-filming",
+"ref": "Q146891",
+"name": "Stockwell",
+"lat": 51.46806,
+"lon": -0.12056,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Stockwell",
+"note": "Blowup (1966); My Beautiful Laundrette (1985)",
+"flags": [
+"rule14"
+],
+"route": 0.0,
+"gap_m": 478,
+"rank": 4.5
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q16707735",
+"name": "Granada Theatre, Clapham Junction",
+"lat": 51.4621,
+"lon": -0.17331,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Granada_Theatre,_Clapham_Junction",
+"note": "Grade II* listed building",
+"flags": [
+"rule14"
+],
+"route": 0.07,
+"gap_m": 266,
+"rank": 4.48
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q16707735",
+"name": "Granada Theatre, Clapham Junction",
+"lat": 51.4621,
+"lon": -0.17331,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Granada_Theatre,_Clapham_Junction",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.07,
+"gap_m": 266,
+"rank": 4.48
+},
+{
+"src": "nhle-listed",
+"ref": 1357169,
+"name": "Part Of The Devonshire Club",
+"lat": 51.50719,
+"lon": -0.14077,
+"borough": "Westminster",
+"note": "grade II*",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 258,
+"rank": 4.34
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q1868965",
+"name": "London Coliseum",
+"lat": 51.5097,
+"lon": -0.12639,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/London_Coliseum",
+"note": "Grade II* listed building",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 168,
+"rank": 4.34
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q5043063",
+"name": "Empire Haymarket",
+"lat": 51.5087,
+"lon": -0.1323,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Carlton_Theatre",
+"note": "Grade II listed building",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 202,
+"rank": 4.34
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q5054822",
+"name": "Cavalry and Guards Club",
+"lat": 51.5043,
+"lon": -0.14825,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Cavalry_and_Guards_Club",
+"note": "Grade II* listed building",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 45,
+"rank": 4.34
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q27083540",
+"name": "Curzon Mayfair Cinema",
+"lat": 51.50654,
+"lon": -0.14805,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Curzon_Mayfair_Cinema",
+"note": "Grade II listed building",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 210,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q2166359",
+"name": "Wandsworth",
+"lat": 51.455,
+"lon": -0.192,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/Wandsworth",
+"note": "A Fish Called Wanda (1988)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 201,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q184619",
+"name": "New Scotland Yard",
+"lat": 51.50183,
+"lon": -0.12446,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Scotland_Yard",
+"note": "The Day of the Jackal (1973)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 225,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q214820",
+"name": "Whitehall",
+"lat": 51.50417,
+"lon": -0.12639,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Whitehall",
+"note": "Casino Royale (1967)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 63,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q5694616",
+"name": "Heaven",
+"lat": 51.5079,
+"lon": -0.1245,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Heaven_(nightclub)",
+"note": "Sweet Dreams (The Video Album) (1983)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 197,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q62408",
+"name": "Palace of Westminster",
+"lat": 51.49944,
+"lon": -0.12417,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+"note": "Vengeance of the Zombies (1973)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 159,
+"rank": 4.34
+},
+{
+"src": "wikidata-filming",
+"ref": "Q24883304",
+"name": "Westminster Reference Library",
+"lat": 51.50964,
+"lon": -0.1298,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/West_End_Arts_Library",
+"note": "Nowhere to Go (1958)",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 148,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q1868965",
+"name": "London Coliseum",
+"lat": 51.5097,
+"lon": -0.12639,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/London_Coliseum",
+"note": "theatre, opened 1904",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 168,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q3349143",
+"name": "Odeon West End",
+"lat": 51.5099,
+"lon": -0.1303,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Odeon_Luxe_West_End",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 189,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q5033672",
+"name": "Canterbury Music Hall",
+"lat": 51.4991,
+"lon": -0.1134,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Canterbury_Music_Hall",
+"note": "theatre, opened 1852",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 0,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q5043063",
+"name": "Empire Haymarket",
+"lat": 51.5087,
+"lon": -0.1323,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Carlton_Theatre",
+"note": "cinema, theatre, opened 1927",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 202,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q5467354",
+"name": "Forbidden London",
+"lat": 51.50833,
+"lon": -0.13694,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Forbidden_London",
+"note": "nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 254,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q6670485",
+"name": "BFI IMAX",
+"lat": 51.505,
+"lon": -0.11361,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/BFI_IMAX",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 182,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q6733984",
+"name": "Mahiki",
+"lat": 51.5076,
+"lon": -0.1414,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Mahiki",
+"note": "nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 211,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7077681",
+"name": "Odeon Haymarket",
+"lat": 51.5096,
+"lon": -0.1312,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Odeon_Haymarket",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 202,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7137354",
+"name": "Paris Theatre",
+"lat": 51.50861,
+"lon": -0.13333,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Paris_Theatre",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 172,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7601989",
+"name": "Starkers!",
+"lat": 51.4871,
+"lon": -0.1222,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Starkers!",
+"note": "nightclub, opened 2003",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 54,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7993784",
+"name": "Whirl-Y-Gig",
+"lat": 51.4843,
+"lon": -0.12546,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Whirl-Y-Gig",
+"note": "nightclub",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 190,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q27083540",
+"name": "Curzon Mayfair Cinema",
+"lat": 51.50654,
+"lon": -0.14805,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Curzon_Mayfair_Cinema",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 210,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7695794",
+"name": "Telecinema",
+"lat": 51.5053,
+"lon": -0.11528,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Telecinema",
+"note": "cinema, opened 1951, closed 1957",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 91,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q101037017",
+"name": "Prince's Hall",
+"lat": 51.50858,
+"lon": -0.13769,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Prince%27s_Hall",
+"note": "concert hall, opened 1883, closed 1900",
+"flags": [
+"rule14"
+],
+"route": 0.06,
+"gap_m": 248,
+"rank": 4.34
+},
+{
+"src": "nhle-listed",
+"ref": 1065860,
+"name": "The Royal Automobile Club",
+"lat": 51.50612,
+"lon": -0.13483,
+"borough": "Westminster",
+"note": "grade II*",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 152,
+"rank": 4.2
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q931825",
+"name": "Carlton Club",
+"lat": 51.50583,
+"lon": -0.13889,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Carlton_Club",
+"note": "Grade II* listed building",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 422,
+"rank": 4.2
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q615521",
+"name": "East India Club",
+"lat": 51.5071,
+"lon": -0.13661,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/East_India_Club",
+"note": "Grade II listed building",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 246,
+"rank": 4.2
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q2171097",
+"name": "Royal Ocean Racing Club",
+"lat": 51.506,
+"lon": -0.14083,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Royal_Ocean_Racing_Club",
+"note": "Grade II listed building",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 390,
+"rank": 4.2
+},
+{
+"src": "wikidata-heritage",
+"ref": "Q7115553",
+"name": "Oxford and Cambridge Club",
+"lat": 51.5056,
+"lon": -0.13648,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Oxford_and_Cambridge_Club",
+"note": "Grade II* listed building",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 280,
+"rank": 4.2
+},
+{
+"src": "wikidata-filming",
+"ref": "Q2321706",
+"name": "Kingston upon Thames",
+"lat": 51.4103,
+"lon": -0.2995,
+"borough": "Kingston upon Thames",
+"wiki": "https://en.wikipedia.org/wiki/Kingston_upon_Thames",
+"note": "Merry Christmas, Mr. Bean (1992)",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 237,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q511108",
+"name": "Royal National Theatre",
+"lat": 51.5071,
+"lon": -0.1141,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
+"note": "concert hall, opened 1963",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 0,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q647390",
+"name": "Royal Festival Hall",
+"lat": 51.50584,
+"lon": -0.11679,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
+"note": "concert hall",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 0,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q683076",
+"name": "BFI Southbank",
+"lat": 51.5072,
+"lon": -0.1157,
+"borough": "Lambeth",
+"wiki": "https://en.wikipedia.org/wiki/BFI_Southbank",
+"note": "cinema",
+"flags": [
+"rule14"
+],
+"route": 0.05,
+"gap_m": 0,
+"rank": 4.2
 }
 ],
 "rule3": [
-{
-"src": "nhle-listed",
-"ref": 1080416,
-"name": "Octagonal Central Office Building At Her Majesty'S Prison",
-"lat": 51.45177,
-"lon": -0.12517,
-"borough": "Lambeth",
-"note": "grade II",
-"flags": [
-"rule3"
-],
-"route": 1.03,
-"gap_m": 534,
-"rank": 12.65
-},
-{
-"src": "nhle-scheduled",
-"ref": 1002054,
-"name": "Remains of Winchester Palace, Clink Street and waterfront",
-"lat": 51.50682,
-"lon": -0.09101,
-"borough": "Southwark",
-"note": "scheduled monument",
-"flags": [
-"rule3"
-],
-"route": 0.27,
-"gap_m": 258,
-"rank": 8.32
-},
 {
 "src": "wikidata-heritage",
 "ref": "Q17549151",
@@ -4856,23 +4829,6 @@
 "rank": 8.1
 },
 {
-"src": "wikidata-filming",
-"ref": "Q386707",
-"name": "HM Prison Wandsworth",
-"lat": 51.45015,
-"lon": -0.17765,
-"borough": "Wandsworth",
-"wiki": "https://en.wikipedia.org/wiki/HM_Prison_Wandsworth",
-"note": "Q181086 (1971)",
-"flags": [
-"rule14",
-"rule3"
-],
-"route": 0.05,
-"gap_m": 1178,
-"rank": 7.8
-},
-{
 "src": "nhle-scheduled",
 "ref": 1002002,
 "name": "The London Greyfriars, site of, Newgate Street, Farringdon",
@@ -4883,9 +4839,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.22,
+"route": 0.21,
 "gap_m": 111,
-"rank": 7.52
+"rank": 7.36
 },
 {
 "src": "nhle-scheduled",
@@ -4898,41 +4854,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.22,
+"route": 0.21,
 "gap_m": 244,
-"rank": 7.52
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q2603875",
-"name": "Marshalsea",
-"lat": 51.5018,
-"lon": -0.0921,
-"borough": "Southwark",
-"wiki": "https://en.wikipedia.org/wiki/Marshalsea",
-"note": "prison",
-"flags": [
-"rule3"
-],
-"route": 0.27,
-"gap_m": 104,
-"rank": 7.28
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7723415",
-"name": "The Clink",
-"lat": 51.50708,
-"lon": -0.09193,
-"borough": "Southwark",
-"wiki": "https://en.wikipedia.org/wiki/The_Clink",
-"note": "prison",
-"flags": [
-"rule3"
-],
-"route": 0.27,
-"gap_m": 306,
-"rank": 7.28
+"rank": 7.36
 },
 {
 "src": "nhle-scheduled",
@@ -4951,22 +4875,6 @@
 },
 {
 "src": "wikidata-music-crime",
-"ref": "Q7571152",
-"name": "Southwark Crown Court",
-"lat": 51.5056,
-"lon": -0.0823,
-"borough": "Southwark",
-"wiki": "https://en.wikipedia.org/wiki/Southwark_Crown_Court",
-"note": "courthouse",
-"flags": [
-"rule3"
-],
-"route": 0.25,
-"gap_m": 268,
-"rank": 7.0
-},
-{
-"src": "wikidata-music-crime",
 "ref": "Q1194829",
 "name": "Old Bailey",
 "lat": 51.51583,
@@ -4977,9 +4885,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.22,
+"route": 0.21,
 "gap_m": 208,
-"rank": 6.58
+"rank": 6.44
 },
 {
 "src": "wikidata-music-crime",
@@ -4993,9 +4901,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.22,
+"route": 0.21,
 "gap_m": 220,
-"rank": 6.58
+"rank": 6.44
 },
 {
 "src": "wikidata-music-crime",
@@ -5014,6 +4922,23 @@
 "rank": 6.3
 },
 {
+"src": "wikidata-filming",
+"ref": "Q386707",
+"name": "HM Prison Wandsworth",
+"lat": 51.45015,
+"lon": -0.17765,
+"borough": "Wandsworth",
+"wiki": "https://en.wikipedia.org/wiki/HM_Prison_Wandsworth",
+"note": "Q181086 (1971)",
+"flags": [
+"rule14",
+"rule3"
+],
+"route": 0.02,
+"gap_m": 0,
+"rank": 5.4
+},
+{
 "src": "wikidata-heritage",
 "ref": "Q27085749",
 "name": "City of London Magistrates' Court",
@@ -5025,9 +4950,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.15,
+"route": 0.13,
 "gap_m": 76,
-"rank": 5.6
+"rank": 5.32
 },
 {
 "src": "wikidata-music-crime",
@@ -5041,9 +4966,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.15,
+"route": 0.13,
 "gap_m": 144,
-"rank": 5.6
+"rank": 5.32
 },
 {
 "src": "wikidata-music-crime",
@@ -5057,9 +4982,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.15,
+"route": 0.13,
 "gap_m": 75,
-"rank": 5.6
+"rank": 5.32
 },
 {
 "src": "wikidata-music-crime",
@@ -5073,9 +4998,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.15,
+"route": 0.13,
 "gap_m": 76,
-"rank": 5.6
+"rank": 5.32
 },
 {
 "src": "nhle-scheduled",
@@ -5108,21 +5033,6 @@
 "rank": 5.2
 },
 {
-"src": "nhle-listed",
-"ref": 1357244,
-"name": "Cannon Row Police Station",
-"lat": 51.50187,
-"lon": -0.12526,
-"borough": "Westminster",
-"note": "grade II*",
-"flags": [
-"rule3"
-],
-"route": 0.12,
-"gap_m": 220,
-"rank": 5.18
-},
-{
 "src": "wikidata-music-crime",
 "ref": "Q21014260",
 "name": "City of London Coroner's Court",
@@ -5150,41 +5060,24 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 176,
-"rank": 5.04
+"rank": 4.9
 },
 {
-"src": "wikidata-music-crime",
-"ref": "Q607542",
-"name": "Gatehouse Prison",
-"lat": 51.4992,
-"lon": -0.129,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Gatehouse_Prison",
-"note": "prison",
+"src": "nhle-scheduled",
+"ref": 1002054,
+"name": "Remains of Winchester Palace, Clink Street and waterfront",
+"lat": 51.50682,
+"lon": -0.09101,
+"borough": "Southwark",
+"note": "scheduled monument",
 "flags": [
 "rule3"
 ],
-"route": 0.09,
-"gap_m": 119,
-"rank": 4.76
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q7828322",
-"name": "Tothill Fields Bridewell",
-"lat": 51.4961,
-"lon": -0.13972,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Tothill_Fields_Bridewell",
-"note": "prison",
-"flags": [
-"rule3"
-],
-"route": 0.09,
-"gap_m": 422,
-"rank": 4.76
+"route": 0.05,
+"gap_m": 258,
+"rank": 4.8
 },
 {
 "src": "nhle-listed",
@@ -5395,22 +5288,6 @@
 },
 {
 "src": "wikidata-music-crime",
-"ref": "Q1775765",
-"name": "Millbank Prison",
-"lat": 51.4914,
-"lon": -0.12889,
-"borough": "Westminster",
-"wiki": "https://en.wikipedia.org/wiki/Millbank_Prison",
-"note": "prison, closed 1890",
-"flags": [
-"rule3"
-],
-"route": 0.0,
-"gap_m": 640,
-"rank": 4.55
-},
-{
-"src": "wikidata-music-crime",
 "ref": "Q28803216",
 "name": "Fulham Refuge",
 "lat": 51.47076,
@@ -5427,18 +5304,98 @@
 },
 {
 "src": "nhle-listed",
-"ref": 1385519,
-"name": "Watch House In St Johns Churchyard (Recreation Ground)",
-"lat": 51.50239,
-"lon": -0.07825,
-"borough": "Southwark",
-"note": "grade II",
+"ref": 1357244,
+"name": "Cannon Row Police Station",
+"lat": 51.50187,
+"lon": -0.12526,
+"borough": "Westminster",
+"note": "grade II*",
 "flags": [
 "rule3"
 ],
-"route": 0.25,
-"gap_m": 193,
-"rank": 3.8
+"route": 0.06,
+"gap_m": 220,
+"rank": 4.34
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q607542",
+"name": "Gatehouse Prison",
+"lat": 51.4992,
+"lon": -0.129,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Gatehouse_Prison",
+"note": "prison",
+"flags": [
+"rule3"
+],
+"route": 0.05,
+"gap_m": 119,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q2603875",
+"name": "Marshalsea",
+"lat": 51.5018,
+"lon": -0.0921,
+"borough": "Southwark",
+"wiki": "https://en.wikipedia.org/wiki/Marshalsea",
+"note": "prison",
+"flags": [
+"rule3"
+],
+"route": 0.05,
+"gap_m": 104,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7723415",
+"name": "The Clink",
+"lat": 51.50708,
+"lon": -0.09193,
+"borough": "Southwark",
+"wiki": "https://en.wikipedia.org/wiki/The_Clink",
+"note": "prison",
+"flags": [
+"rule3"
+],
+"route": 0.05,
+"gap_m": 306,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7828322",
+"name": "Tothill Fields Bridewell",
+"lat": 51.4961,
+"lon": -0.13972,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Tothill_Fields_Bridewell",
+"note": "prison",
+"flags": [
+"rule3"
+],
+"route": 0.05,
+"gap_m": 422,
+"rank": 4.2
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q7571152",
+"name": "Southwark Crown Court",
+"lat": 51.5056,
+"lon": -0.0823,
+"borough": "Southwark",
+"wiki": "https://en.wikipedia.org/wiki/Southwark_Crown_Court",
+"note": "courthouse",
+"flags": [
+"rule3"
+],
+"route": 0.04,
+"gap_m": 268,
+"rank": 4.06
 },
 {
 "src": "nhle-listed",
@@ -5451,9 +5408,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.02,
+"route": 0.01,
 "gap_m": 383,
-"rank": 3.78
+"rank": 3.64
 },
 {
 "src": "wikidata-music-crime",
@@ -5467,9 +5424,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.02,
+"route": 0.01,
 "gap_m": 233,
-"rank": 3.78
+"rank": 3.64
 },
 {
 "src": "wikidata-music-crime",
@@ -5483,25 +5440,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.02,
+"route": 0.01,
 "gap_m": 347,
-"rank": 3.78
-},
-{
-"src": "wikidata-music-crime",
-"ref": "Q1427716",
-"name": "Fleet Prison",
-"lat": 51.51611,
-"lon": -0.105,
-"borough": "City of London",
-"wiki": "https://en.wikipedia.org/wiki/Fleet_Prison",
-"note": "prison, opened 1197, closed 1846",
-"flags": [
-"rule3"
-],
-"route": 0.02,
-"gap_m": 121,
-"rank": 3.78
+"rank": 3.64
 },
 {
 "src": "wikidata-music-crime",
@@ -5520,6 +5461,22 @@
 "rank": 3.64
 },
 {
+"src": "wikidata-music-crime",
+"ref": "Q1427716",
+"name": "Fleet Prison",
+"lat": 51.51611,
+"lon": -0.105,
+"borough": "City of London",
+"wiki": "https://en.wikipedia.org/wiki/Fleet_Prison",
+"note": "prison, opened 1197, closed 1846",
+"flags": [
+"rule3"
+],
+"route": 0.01,
+"gap_m": 121,
+"rank": 3.64
+},
+{
 "src": "wikidata-heritage",
 "ref": "Q27082356",
 "name": "Lambeth Magistrates' Court",
@@ -5532,7 +5489,7 @@
 "rule3"
 ],
 "route": 0.0,
-"gap_m": 490,
+"gap_m": 60,
 "rank": 3.5
 },
 {
@@ -5740,7 +5697,23 @@
 "rule3"
 ],
 "route": 0.0,
-"gap_m": 490,
+"gap_m": 60,
+"rank": 3.5
+},
+{
+"src": "wikidata-music-crime",
+"ref": "Q1775765",
+"name": "Millbank Prison",
+"lat": 51.4914,
+"lon": -0.12889,
+"borough": "Westminster",
+"wiki": "https://en.wikipedia.org/wiki/Millbank_Prison",
+"note": "prison, closed 1890",
+"flags": [
+"rule3"
+],
+"route": 0.0,
+"gap_m": 454,
 "rank": 3.5
 },
 {
@@ -5760,18 +5733,18 @@
 },
 {
 "src": "nhle-listed",
-"ref": 1378397,
-"name": "Camberwell Police Station And Attached Lamp Bracket",
-"lat": 51.47386,
-"lon": -0.09106,
-"borough": "Southwark",
+"ref": 1080416,
+"name": "Octagonal Central Office Building At Her Majesty'S Prison",
+"lat": 51.45177,
+"lon": -0.12517,
+"borough": "Lambeth",
 "note": "grade II",
 "flags": [
 "rule3"
 ],
-"route": 0.03,
-"gap_m": 2035,
-"rank": 2.77
+"route": 0.14,
+"gap_m": 19,
+"rank": 2.96
 },
 {
 "src": "nhle-listed",
@@ -5784,9 +5757,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 156,
-"rank": 2.74
+"rank": 2.66
 },
 {
 "src": "nhle-listed",
@@ -5799,9 +5772,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 164,
-"rank": 2.74
+"rank": 2.66
 },
 {
 "src": "nhle-listed",
@@ -5814,9 +5787,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 148,
-"rank": 2.74
+"rank": 2.66
 },
 {
 "src": "nhle-listed",
@@ -5829,9 +5802,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 164,
-"rank": 2.74
+"rank": 2.66
 },
 {
 "src": "nhle-listed",
@@ -5844,9 +5817,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.11,
+"route": 0.1,
 "gap_m": 211,
-"rank": 2.74
+"rank": 2.66
 },
 {
 "src": "nhle-listed",
@@ -5925,6 +5898,21 @@
 },
 {
 "src": "nhle-listed",
+"ref": 1378397,
+"name": "Camberwell Police Station And Attached Lamp Bracket",
+"lat": 51.47386,
+"lon": -0.09106,
+"borough": "Southwark",
+"note": "grade II",
+"flags": [
+"rule3"
+],
+"route": 0.01,
+"gap_m": 1184,
+"rank": 2.57
+},
+{
+"src": "nhle-listed",
 "ref": 1065207,
 "name": "Former Police Station",
 "lat": 51.52181,
@@ -5951,21 +5939,6 @@
 ],
 "route": 0.0,
 "gap_m": 1320,
-"rank": 2.47
-},
-{
-"src": "nhle-listed",
-"ref": 1065534,
-"name": "Wandsworth Prison Prison Governor'S House (South East Of Main Gate)",
-"lat": 51.45017,
-"lon": -0.1765,
-"borough": "Wandsworth",
-"note": "grade II",
-"flags": [
-"rule3"
-],
-"route": 0.0,
-"gap_m": 1241,
 "rank": 2.47
 },
 {
@@ -6075,21 +6048,6 @@
 },
 {
 "src": "nhle-listed",
-"ref": 1184184,
-"name": "Wandsworth Prison Gatehouse",
-"lat": 51.45032,
-"lon": -0.17667,
-"borough": "Wandsworth",
-"note": "grade II",
-"flags": [
-"rule3"
-],
-"route": 0.0,
-"gap_m": 1221,
-"rank": 2.47
-},
-{
-"src": "nhle-listed",
 "ref": 1195491,
 "name": "Pentonville Prison, A, B, C And D Wings, And Chapel Wing",
 "lat": 51.54494,
@@ -6191,21 +6149,6 @@
 ],
 "route": 0.0,
 "gap_m": 2206,
-"rank": 2.47
-},
-{
-"src": "nhle-listed",
-"ref": 1249705,
-"name": "K2 Telephone Kiosk, Outside Magistrates Court",
-"lat": 51.49157,
-"lon": -0.10547,
-"borough": "Lambeth",
-"note": "grade II",
-"flags": [
-"rule3"
-],
-"route": 0.0,
-"gap_m": 509,
 "rank": 2.47
 },
 {
@@ -6525,6 +6468,21 @@
 },
 {
 "src": "nhle-listed",
+"ref": 1385519,
+"name": "Watch House In St Johns Churchyard (Recreation Ground)",
+"lat": 51.50239,
+"lon": -0.07825,
+"borough": "Southwark",
+"note": "grade II",
+"flags": [
+"rule3"
+],
+"route": 0.04,
+"gap_m": 193,
+"rank": 2.2
+},
+{
+"src": "nhle-listed",
 "ref": 1064723,
 "name": "2, Bridewell Place Ec4",
 "lat": 51.51333,
@@ -6534,9 +6492,9 @@
 "flags": [
 "rule3"
 ],
-"route": 0.02,
+"route": 0.01,
 "gap_m": 351,
-"rank": 2.05
+"rank": 1.98
 },
 {
 "src": "nhle-listed",
@@ -6549,9 +6507,39 @@
 "flags": [
 "rule3"
 ],
-"route": 0.02,
+"route": 0.01,
 "gap_m": 88,
-"rank": 2.05
+"rank": 1.98
+},
+{
+"src": "nhle-listed",
+"ref": 1065534,
+"name": "Wandsworth Prison Prison Governor'S House (South East Of Main Gate)",
+"lat": 51.45017,
+"lon": -0.1765,
+"borough": "Wandsworth",
+"note": "grade II",
+"flags": [
+"rule3"
+],
+"route": 0.0,
+"gap_m": 79,
+"rank": 1.9
+},
+{
+"src": "nhle-listed",
+"ref": 1184184,
+"name": "Wandsworth Prison Gatehouse",
+"lat": 51.45032,
+"lon": -0.17667,
+"borough": "Wandsworth",
+"note": "grade II",
+"flags": [
+"rule3"
+],
+"route": 0.0,
+"gap_m": 70,
+"rank": 1.9
 },
 {
 "src": "nhle-listed",
@@ -6611,6 +6599,21 @@
 ],
 "route": 0.0,
 "gap_m": 107,
+"rank": 1.9
+},
+{
+"src": "nhle-listed",
+"ref": 1249705,
+"name": "K2 Telephone Kiosk, Outside Magistrates Court",
+"lat": 51.49157,
+"lon": -0.10547,
+"borough": "Lambeth",
+"note": "grade II",
+"flags": [
+"rule3"
+],
+"route": 0.0,
+"gap_m": 82,
 "rank": 1.9
 },
 {

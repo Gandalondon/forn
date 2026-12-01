@@ -8,7 +8,7 @@ Play Store (needs Tony's Mac and Chrome on)
 - [ ] Internal testing with the signed .aab, then the location declaration video (item 2 below)
 - [ ] Listing: Tony to approve marketing/play-listing (privacy line fixed 26 Nov); maybe hidden history in the copy
 Content
-- [ ] Go bar: 75% central, 50% outer, 5+ finds a week (nightly area runs). 30 Nov with Bromley shipped: commuter 23%, outer 49% (3.3 a week); Lambeth (batch 19) takes the commuter to 72%
+- [ ] Go bar: 75% central, 50% outer, 5+ finds a week (nightly area runs). 1 Dec with the City and Greenwich shipped: commuter 73% of days out and 11.7 a week (2 points short), outer 60% (bar met) and 4.6 a week (0.4 short)
 - [x] Shorten the shipped cards over 150 characters, cut any second fact: shipped 30 Nov (batch 18 passed 12 of 12). The .long step-down rules kept as a safety net
 - [x] Six facts over the new limits: shipped fixed with batch 18 (30 Nov)
 - [ ] Credits in About and the privacy page once Historic England list data or OpenStreetMap facts ship (rule 17)
@@ -28,11 +28,27 @@ After launch
 - Knock-on: the 28/24px step-down adds two font sizes to the card while any long card remains; once all shipped cards are 150 characters or less, check none trigger it and remove the two .long rules.
 
 ## Open area review pages (nightly run reads these first)
-- None open. Closed 1 Dec: batch 19 (12 of 12 kept; Lambeth shipped). Nightly spot-check pages will be listed here.
-- Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
-- **From 30 Nov (Tony said yes): new areas ship once the automatic gate passes, two a night; each night adds one spot-check page of 12 shipped cards, which never blocks a run.** Rejected cards come out of spots.json at once. The nightly scheduled task was rewritten to match (RULES.md Reviews). Batch 19 is the last page that gates shipping.
+- **Spot check batch 20 (not blocking):** https://claude.ai/artifact/QSzYub7DQkymvpzVumqVQ7 : 12 random shipped City and Greenwich cards, four nights of three plus two older cards each (content/review/batch20-spotcheck.json). Answers land in the review-batch-20 collection (empty at publish, 1 Dec).
+- Closed 1 Dec: batch 19 (12 of 12 kept; Lambeth shipped). Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
+- **From 30 Nov (Tony said yes): new areas ship once the automatic gate passes, two a night; each night adds one spot-check page of 12 shipped cards, which never blocks a run.** Rejected cards come out of spots.json at once; 2 or more rejects of 12 and the pattern is fixed across that area. 5 or more pages waiting: one area a night.
 
-### Latest: Tue 1 Dec 2026, just after midnight (Tony reviewed batch 19)
+### Latest: Tue 1 Dec 2026, early hours (nightly area run 5, scheduled session: first ship-on-the-gate night)
+- **Shipped (Obtainium build): City of London (104 facts) and Greenwich (97 facts), 201 in all.** spots.json now 629; every card within the limits; no duplicate ids. Area files: content/facts/london-city-area18.json and london-greenwich-area19.json, source sentences in sources-london-city-area18.json and sources-london-greenwich-area19.json (Wikipedia raw text only, 429 articles fetched; points from Wikidata SPARQL by article title, approximate ones flagged "rough").
+- **Why these two:** re-ranked (tools/candidates/rank.py, run from its own folder; ranked.json and leads.json refreshed) put the City first for the go bar; Greenwich (Eltham, Blackheath, Woolwich) is the outer Londoner's eltham-blackheath route and the bare south-east.
+- **How:** four writers in parallel (City west and east, Greenwich west and east) with one brief (Tony's rejects of 30 Nov spelled out: rule 23, rule 7, one detail per card). Then the gate: lint clean apart from two hedges the sources share (cornhill-spend-a-penny "reputedly", rma-woolwich-snooker "said to"); checks.py --coords: 0 over the limits, every flagged name or number reread (all were sentence-start words or word forms such as twenty-one/21, Twelve/12); far points are district centroids marked rough, plus three Greenwich Park articles whose Wikidata coordinate is broken. **Blind rule 23 read** by a separate agent flagged 28 of 203: 26 rewritten (kind named: Cloth Fair a street, City Temple a Nonconformist church, Ludgate a City gate; stray details cut: Lady Fane's eloping mother, the Scottish Masons, Foot and Healey; jargon gone: sexton, livery hall, moneyer, railhead, Dissenters; garbled ones fixed: Wolfe and Montcalm, Gipsy Moth, Dan Leno, the Wat Tyler dagger), 2 dropped (woolwich-ferry-behemoth, st-lukes-charlton-ensign). Also dropped myself: st-alfeges-hospital-walker (medical jargon). Present tense fixed in knollys-rose-rent, walbrook-skulls, cornhill-spend-a-penny, old-bailey-lord-mayors-chair.
+- Scores: City 12 of 104 at 9+, Greenwich 9 of 97 (cap 1 in 5). Left out on purpose: the 1992 and 1993 City bombs, the 2019 Fishmongers' Hall attack, the 1975 Moorgate crash, Stephen Lawrence, Lee Rigby; firsts with one source softened to "one of the first" or dropped.
+- **Replay** (weeks 3 to 8): commuter 73% of days out, 11.7 finds a week (was 6.9; bar 75% and 5); outer Londoner 60% and 4.6 a week (was 49% and 3.4; bar 50% and 5); Tony 31% and 8.1. Left: the commuter's days out (weekends in Camden and the South Bank, not the City) and 0.4 finds a week for the outer Londoner (Croydon, Orpington, Chislehurst).
+- **Coverage:** City 120 facts, Greenwich 99. Still empty: Haringey, Barking and Dagenham; near-empty Hackney, Islington, Newham, Waltham Forest, Brent, Croydon.
+- tools/pipeline/checks.py now covers areas 18 and 19 and no longer reports already-shipped rewrites as problems.
+- **Open issues (knock-on check):**
+  - Same-spot clusters got bigger: Pudding Lane and the Monument (5 cards within 90m), Fleet Street by St Dunstan's (6 within 120m), Poultry and the Mansion House (5), the Old Royal Naval College (4), Liverpool Street (4). Different stories and topics, but one walk could make a whole night about one corner. The same-place penalty in the nightly mix (app change, 30 Nov note) matters more now: Tony to decide.
+  - Two people appear twice in different places: Fanny Wilkinson (St Alfege Park, Greenwich; St Mary's Gardens, Woolwich) and the Peasants' Revolt (John Ball on Blackheath; Richard II off Greenwich). Fine by the mix's topic spread, worth Tony's eye.
+  - Four Blackheath cards sit on the Lewisham side of the heath (the heath is split); counted as Greenwich's area.
+  - Years for a few cards are estimates where the source gives none (none of those years appear in a card): bart-great-widows-sixpences, bartholomew-fair-newgate-sack, st-dunstan-penny-laps, fleet-prison-rules-lodgings, rma-woolwich-snooker, shrewsbury-barrow-last-of-six, kidbrooke name.
+  - No new credits needed: everything is Wikipedia text and Wikidata points, as before.
+- **Next run:** Camden (the commuter's weekend days out, ranked second) and an outer patch for the outer Londoner's last 0.4 a week (Croydon, or Bromley's remaining candidates); then the bare north and east (Haringey, Hackney, Islington).
+
+### Earlier: Tue 1 Dec 2026, just after midnight (Tony reviewed batch 19)
 - **Shipped (Obtainium build):** batch 19 kept 12 of 12, so all 113 Lambeth and Clapham facts went in, plus guy-the-gorilla fixed (names Crystal Palace Park). spots.json now 428; every card within the limits.
 - **Replay** (weeks 3 to 8): commuter 73% of days out and 6.9 finds a week (bar 75%, 5); outer Londoner 49% and 3.4 (bar 50%, 5); Tony 32% and 8.0. Commuter 2 points short, outer 1 point and 1.6 finds a week short.
 - tools/coverage/coverage.py now counts drafted area files not yet shipped as waiting (it double-counted after shipping). Still empty: Haringey, Barking and Dagenham; near-empty north and east.

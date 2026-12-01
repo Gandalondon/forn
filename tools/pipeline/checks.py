@@ -7,7 +7,8 @@ from shapely.geometry import shape, Point
 
 SPOTS = "app/src/main/assets/spots.json"
 REWRITES = sorted(glob.glob("content/facts/rewrites-short*.json"))
-AREAS = ["content/facts/london-bromley-area16.json", "content/facts/london-lambeth-area17.json"]
+AREAS = ["content/facts/london-bromley-area16.json", "content/facts/london-lambeth-area17.json",
+         "content/facts/london-city-area18.json", "content/facts/london-greenwich-area19.json"]
 
 def dist(a, b):
     return math.hypot((a[0]-b[0])*111320, (a[1]-b[1])*111320*math.cos(math.radians(a[0])))
@@ -37,7 +38,7 @@ for g in glob.glob("content/facts/sources-*.json"):
 
 def head(t): print("\n== " + t)
 
-head(f"Set once batches 16, 17 and 18 ship: {len(merged)} facts ({len(shipped)} shipped, {len(rw)} rewritten)")
+head(f"Set with every drafted area added: {len(merged)} facts ({len(shipped)} shipped, {len(rw)} rewritten)")
 print("duplicate ids:", dup_ids or "none")
 
 head("Rewrites keep id, place, points, year, topic, score (step 2 rule)")
@@ -45,6 +46,7 @@ n = 0
 for i, r in rw.items():
     s = by_id.get(i)
     if not s: print(f"  {i}: not in spots.json"); n += 1; continue
+    if s["fact"] == r["fact"] and s["line"] == r["line"]: continue   # rewrite already shipped
     for k in ("place", "points", "year", "topic", "score"):
         if s.get(k) != r.get(k): print(f"  {i}: {k} changed {s.get(k)!r} -> {r.get(k)!r}"); n += 1
     if s["fact"] != r.get("old_fact") or s["line"] != r.get("old_line"): print(f"  {i}: old text doesn't match spots.json"); n += 1
@@ -99,7 +101,8 @@ def borough(p):
     for nm, g in boro:
         if g.contains(pt): return nm
     return None
-EXPECT = {"london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json": {"Lambeth", "Wandsworth"}}
+EXPECT = {"london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json": {"Lambeth", "Wandsworth"},
+          "london-city-area18.json": {"City of London"}, "london-greenwich-area19.json": {"Greenwich"}}
 counts = collections.Counter()
 for i, m in merged.items():
     for p in m["points"]:

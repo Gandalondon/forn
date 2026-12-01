@@ -1,0 +1,1982 @@
+[
+ {
+  "id": "lawrence-fountain-epping-barn",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Lawrence and Mary Magdalene Fountain, Carter Lane Gardens",
+  "points": [
+   [
+    51.5129,
+    -0.09735,
+    250
+   ]
+  ],
+  "line": "Did you know, an 1866 fountain by St Paul's spent years in pieces in a barn in Epping?",
+  "fact": "The St Lawrence and Mary Magdalene fountain by St Paul's was taken apart into 150 pieces in the 1970s, kept in a City vault, then a barn in Epping.",
+  "source": "Wikipedia: St Lawrence and Mary Magdalene Drinking Fountain",
+  "year": 1975,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "pye-corner-bodysnatchers",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Golden Boy of Pye Corner, Smithfield",
+  "points": [
+   [
+    51.5171,
+    -0.10187,
+    250
+   ]
+  ],
+  "line": "Did you know, bodysnatchers once laid out bodies in a Smithfield pub for hospital surgeons to price?",
+  "fact": "In the Fortune of War, a Smithfield pub, bodysnatchers laid bodies on benches, tagged with their names, for Saint Bartholomew's hospital surgeons.",
+  "source": "Wikipedia: Golden Boy of Pye Corner",
+  "year": 1820,
+  "topic": "crime",
+  "area": "city"
+ },
+ {
+  "id": "cock-tavern-crossed-road",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Ye Olde Cock Tavern, Fleet Street",
+  "points": [
+   [
+    51.5137,
+    -0.11056,
+    250
+   ]
+  ],
+  "line": "Did you know, Ye Olde Cock Tavern on Fleet Street moved across the road in the 1880s?",
+  "fact": "Ye Olde Cock Tavern, a Fleet Street pub, was rebuilt across the road in the 1880s, interior and all, when a Bank of England branch took its site.",
+  "source": "Wikipedia: Ye Olde Cock Tavern",
+  "year": 1886,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "telephone-house-cherubs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Telephone House, Temple",
+  "points": [
+   [
+    51.51157,
+    -0.10787,
+    250
+   ]
+  ],
+  "line": "Did you know, the cherubs on Telephone House by Temple Avenue are holding telephones?",
+  "fact": "Cherubs on Telephone House, built on Temple Avenue in 1902 for the National Telephone Company, hold telephone handsets.",
+  "source": "Wikipedia: Telephone House, London",
+  "year": 1902,
+  "topic": "design",
+  "area": "city"
+ },
+ {
+  "id": "apothecaries-medicine-works",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Apothecaries' Hall, Blackfriars",
+  "points": [
+   [
+    51.5129,
+    -0.10305,
+    250
+   ]
+  ],
+  "line": "Did you know, Apothecaries' Hall in Blackfriars made medicines for the navy and army until 1922?",
+  "fact": "From 1672 to 1922 the Society of Apothecaries made medicines at its Blackfriars hall, many of them for the navy, the army and the East India Company.",
+  "source": "Wikipedia: Apothecaries' Hall, London; Blackfriars, London",
+  "year": 1672,
+  "topic": "work",
+  "area": "city"
+ },
+ {
+  "id": "amen-corner-cnd",
+  "kind": "modern",
+  "score": 8,
+  "place": "Amen Corner, St Paul's",
+  "points": [
+   [
+    51.5145,
+    -0.1009,
+    250
+   ]
+  ],
+  "line": "Did you know, the Campaign for Nuclear Disarmament first met by Amen Corner, next to St Paul's?",
+  "fact": "The Campaign for Nuclear Disarmament first met in 1958 at founder John Collins's home on Amen Corner, a street just west of St Paul's Cathedral.",
+  "source": "Wikipedia: Amen Corner, London",
+  "year": 1958,
+  "topic": "politics",
+  "area": "city"
+ },
+ {
+  "id": "ave-maria-lane-germans",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Ave Maria Lane, St Paul's",
+  "points": [
+   [
+    51.5142,
+    -0.1008,
+    250
+   ]
+  ],
+  "line": "Did you know, in the 1690s Ave Maria Lane by St Paul's was where London's Germans met up?",
+  "fact": "A 1693 guide to London named Ave Maria Lane, by St Paul's Cathedral, as a meeting place for German expatriates, at the Latin Coffee-house.",
+  "source": "Wikipedia: Ave Maria Lane",
+  "year": 1693,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "bridewell-sondheim-pool",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bridewell Theatre, Blackfriars",
+  "points": [
+   [
+    51.5135,
+    -0.105,
+    250
+   ]
+  ],
+  "line": "Did you know, a Stephen Sondheim musical had its world premiere in an old swimming pool off Fleet Street?",
+  "fact": "The Bridewell Theatre, opened off Fleet Street in 1994 in an old swimming pool, gave the world premiere of Sondheim's musical Saturday Night in 1997.",
+  "source": "Wikipedia: Bridewell Theatre",
+  "year": 1997,
+  "topic": "music",
+  "area": "city"
+ },
+ {
+  "id": "cloth-fair-night-gates",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cloth Fair, Smithfield",
+  "points": [
+   [
+    51.5189,
+    -0.09966,
+    250
+   ]
+  ],
+  "line": "Did you know, Cloth Fair in Smithfield had its own gates, shut every night, until 1910?",
+  "fact": "Cloth Fair, a street by Smithfield, kept its own gates, shut at night, until 1910. Too small to pay for lights and sewers, it came under the City.",
+  "source": "Wikipedia: Cloth Fair",
+  "year": 1910,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "pauls-churchyard-foreign-books",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Paul's Churchyard, St Paul's",
+  "points": [
+   [
+    51.51378,
+    -0.09831,
+    350
+   ]
+  ],
+  "line": "Did you know, the book trade around St Paul's was first run mostly by booksellers from abroad?",
+  "fact": "St Paul's Churchyard became the centre of England's book trade, at first dominated by foreign booksellers. A 1484 law of Richard III's welcomed them.",
+  "source": "Wikipedia: St Paul's Churchyard; St Paul's Cathedral",
+  "year": 1484,
+  "topic": "books",
+  "area": "city"
+ },
+ {
+  "id": "st-benets-welsh-church",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Benet's Church, Paul's Wharf",
+  "points": [
+   [
+    51.51167,
+    -0.09927,
+    250
+   ]
+  ],
+  "line": "Did you know, Queen Victoria handed a Wren church on Paul's Wharf to London's Welsh in 1879?",
+  "fact": "St Benet's, a Wren church on Paul's Wharf, was nearly demolished in the late 1800s. In 1879 Queen Victoria gave it to Welsh Anglicans instead.",
+  "source": "Wikipedia: St Benet's, Paul's Wharf",
+  "year": 1879,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "queen-anne-statue-hastings",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Statue of Queen Anne, St Paul's",
+  "points": [
+   [
+    51.5137,
+    -0.0999,
+    250
+   ]
+  ],
+  "line": "Did you know, the original Queen Anne statue outside St Paul's ended up near Hastings?",
+  "fact": "St Paul's 1712 statue of Queen Anne was replaced by a copy in 1886. The original turned up in a stonemason's yard and went to a house near Hastings.",
+  "source": "Wikipedia: Statue of Queen Anne, St Paul's Churchyard",
+  "year": 1886,
+  "topic": "art",
+  "area": "city"
+ },
+ {
+  "id": "faith-church-cat-blitz",
+  "kind": "modern",
+  "score": 9,
+  "place": "St Augustine's tower, Watling Street",
+  "points": [
+   [
+    51.51348,
+    -0.09694,
+    250
+   ]
+  ],
+  "line": "Did you know, a church cat by St Paul's won a silver medal for guarding her kitten in the Blitz?",
+  "fact": "In the Blitz, Faith, the cat of St Augustine's church on Watling Street, hid her kitten in the cellar before a raid. She was given a silver medal.",
+  "source": "Wikipedia: St Augustine Watling Street",
+  "year": 1941,
+  "topic": "animals",
+  "area": "city"
+ },
+ {
+  "id": "st-mary-somerset-weavers",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Mary Somerset, Upper Thames Street",
+  "points": [
+   [
+    51.5114,
+    -0.09689,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1370 the Mayor kept two quarrelling groups of migrant weavers apart in separate churchyards?",
+  "fact": "In 1370, after disputes among migrant weavers, the Mayor sent the Brabant weavers to hire men in St Mary Somerset churchyard, apart from the Flemish.",
+  "source": "Wikipedia: St Mary Somerset",
+  "year": 1370,
+  "topic": "work",
+  "area": "city"
+ },
+ {
+  "id": "express-earth-caught-fire",
+  "kind": "modern",
+  "score": 8,
+  "place": "Daily Express Building, Fleet Street",
+  "points": [
+   [
+    51.5144,
+    -0.106,
+    250
+   ]
+  ],
+  "line": "Did you know, the Daily Express building on Fleet Street was in a 1961 science fiction film?",
+  "fact": "The Daily Express newspaper and its black glass Fleet Street building appeared in the 1961 science fiction film The Day the Earth Caught Fire.",
+  "source": "Wikipedia: Daily Express Building, London",
+  "year": 1961,
+  "topic": "film",
+  "area": "city"
+ },
+ {
+  "id": "anne-agnes-baltic-exiles",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Anne and St Agnes, Gresham Street",
+  "points": [
+   [
+    51.51639,
+    -0.09639,
+    250
+   ]
+  ],
+  "line": "Did you know, a bombed Wren church on Gresham Street was rebuilt for Estonian and Latvian exiles?",
+  "fact": "The church of St Anne and St Agnes, Gresham Street, was wrecked in the Blitz. Lutherans helped restore it, and in 1966 it reopened for Baltic exiles.",
+  "source": "Wikipedia: St Anne and St Agnes",
+  "year": 1966,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "staple-inn-parish-17",
+  "kind": "modern",
+  "score": 8,
+  "place": "Staple Inn, Holborn",
+  "points": [
+   [
+    51.518,
+    -0.11119,
+    250
+   ]
+  ],
+  "line": "Did you know, Staple Inn on High Holborn was its own parish, with 17 residents in 1921?",
+  "fact": "Staple Inn, the Tudor timber-fronted building on High Holborn, was its own parish until 1930. At the 1921 census it had 17 residents.",
+  "source": "Wikipedia: Staple Inn",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "tipperary-dublin-mooney",
+  "kind": "victorian",
+  "score": 7,
+  "place": "The Tipperary, Fleet Street",
+  "points": [
+   [
+    51.51406,
+    -0.10762,
+    250
+   ]
+  ],
+  "line": "Did you know, a Fleet Street pub was rebuilt by a Dublin firm, with shamrocks set in its floor?",
+  "fact": "The Tipperary, a Fleet Street pub, was rebuilt around 1895 by Mooney's, a Dublin pub firm. Shamrocks in its mosaic floor showed its Irish identity.",
+  "source": "Wikipedia: The Tipperary",
+  "year": 1895,
+  "topic": "shops",
+  "area": "city"
+ },
+ {
+  "id": "hoop-grapes-night-licence",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hoop and Grapes, Farringdon Street",
+  "points": [
+   [
+    51.51543,
+    -0.10501,
+    250
+   ]
+  ],
+  "line": "Did you know, a Farringdon Street pub could open from 2am to 5am, but only for newspaper and market workers?",
+  "fact": "The Hoop and Grapes pub on Farringdon Street opened 2am to 5am for newspaper and market workers. In 1894 the landlord was fined £5 for serving others.",
+  "source": "Wikipedia: Hoop and Grapes, Farringdon Street",
+  "year": 1894,
+  "topic": "work",
+  "area": "city"
+ },
+ {
+  "id": "mermaid-theatre-egg-adverts",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mermaid Theatre, Blackfriars",
+  "points": [
+   [
+    51.5113,
+    -0.10197,
+    250
+   ]
+  ],
+  "line": "Did you know, the Mermaid Theatre at Blackfriars was partly paid for with egg adverts?",
+  "fact": "Actor Bernard Miles and his wife Josephine Wilson opened the Mermaid Theatre at Blackfriars in 1959. His Egg Marketing Board ads helped pay for it.",
+  "source": "Wikipedia: Mermaid Theatre",
+  "year": 1959,
+  "topic": "art",
+  "area": "city"
+ },
+ {
+  "id": "rutland-house-opera-loophole",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Rutland House, Aldersgate Street",
+  "points": [
+   [
+    51.5191,
+    -0.09695,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1656 an opera got round the Puritan ban on plays, in a house off Aldersgate Street?",
+  "fact": "Puritan rulers banned plays but not music. So in 1656 the playwright William Davenant staged an opera, The Siege of Rhodes, in his Aldersgate house.",
+  "source": "Wikipedia: Rutland House",
+  "year": 1656,
+  "topic": "music",
+  "area": "city"
+ },
+ {
+  "id": "bread-street-bakers-1302",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Bread Street, Cheapside",
+  "points": [
+   [
+    51.5144,
+    -0.0966,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1302 London's bakers were only allowed to sell their bread on Bread Street?",
+  "fact": "In 1302 Edward I banned bakers from selling bread from their homes or bakeries. They could sell only on Bread Street, long the City's bread market.",
+  "source": "Wikipedia: Bread Street",
+  "year": 1302,
+  "topic": "shops",
+  "area": "city"
+ },
+ {
+  "id": "queenhithe-lavender-hill-mob",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queenhithe Dock, Queenhithe",
+  "points": [
+   [
+    51.511,
+    -0.097,
+    250
+   ]
+  ],
+  "line": "Did you know, Alec Guinness fell into the Thames at Queenhithe for the film The Lavender Hill Mob?",
+  "fact": "In the 1951 comedy The Lavender Hill Mob, the actor Alec Guinness falls from a wharf at Queenhithe into the Thames, rescued by two fake policemen.",
+  "source": "Wikipedia: Queenhithe",
+  "year": 1951,
+  "topic": "film",
+  "area": "city"
+ },
+ {
+  "id": "newgate-austalis-tile",
+  "kind": "roman",
+  "score": 9,
+  "place": "Newgate Street, Newgate",
+  "points": [
+   [
+    51.51617,
+    -0.10172,
+    250
+   ]
+  ],
+  "line": "Did you know, a Roman tile found at Newgate complains that someone called Austalis kept wandering off?",
+  "fact": "A Roman tile found by the site of Newgate, the City's old west gate, carries a fed-up note: \"Austalis has been going off on his own for 13 days\".",
+  "source": "Wikipedia: Newgate",
+  "year": 150,
+  "topic": "ancient",
+  "area": "city"
+ },
+ {
+  "id": "ludgate-agnes-foster-debtors",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Ludgate, Ludgate Hill",
+  "points": [
+   [
+    51.51397,
+    -0.10231,
+    250
+   ]
+  ],
+  "line": "Did you know, a mayor's widow stopped debtors in the Ludgate prison paying for their own food and beds?",
+  "fact": "Agnes Foster, widow of a Lord Mayor once held for debt over Ludgate, a City gate, ended the rule that its debtors paid for their own food and beds.",
+  "source": "Wikipedia: Ludgate",
+  "year": 1460,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "bartholomew-fair-newgate-sack",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Bartholomew Fair, Smithfield",
+  "points": [
+   [
+    51.51833,
+    -0.1,
+    300
+   ]
+  ],
+  "line": "Did you know, on the way to open Bartholomew Fair the Lord Mayor stopped for a drink at Newgate Prison?",
+  "fact": "On the way to open Smithfield's Bartholomew Fair, the Lord Mayor stopped at Newgate Prison for a cup of sack, a strong wine, from the governor.",
+  "source": "Wikipedia: Bartholomew Fair",
+  "year": 1700,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "maughan-house-of-converts",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Maughan Library, Chancery Lane",
+  "points": [
+   [
+    51.5153,
+    -0.1106,
+    250
+   ]
+  ],
+  "line": "Did you know, a Chancery Lane library stands where Henry III housed Jews who became Christians?",
+  "fact": "King's College London's Maughan Library on Chancery Lane stands where Henry III founded the House of the Converts in 1232, for Jews turned Christian.",
+  "source": "Wikipedia: Maughan Library",
+  "year": 1232,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "public-record-office-no-heating",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Maughan Library, Chancery Lane",
+  "points": [
+   [
+    51.5153,
+    -0.1106,
+    250
+   ]
+  ],
+  "line": "Did you know, the old Public Record Office on Chancery Lane was built with no heating at all?",
+  "fact": "To guard against fire, the Public Record Office on Chancery Lane, begun in 1851, had no heating. Records sat in closed cells on slate shelves.",
+  "source": "Wikipedia: Maughan Library",
+  "year": 1851,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "el-vino-women-at-bar",
+  "kind": "modern",
+  "score": 8,
+  "place": "El Vino, Fleet Street",
+  "points": [
+   [
+    51.514,
+    -0.1092,
+    250
+   ]
+  ],
+  "line": "Did you know, women weren't allowed to stand at the bar of El Vino on Fleet Street until 1982?",
+  "fact": "El Vino, a Fleet Street wine bar, served women but barred them from standing at the bar, until two women won a Court of Appeal case in 1982.",
+  "source": "Wikipedia: El Vino",
+  "year": 1982,
+  "topic": "law",
+  "area": "city"
+ },
+ {
+  "id": "child-bank-lady-fane",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Child & Co., Fleet Street",
+  "points": [
+   [
+    51.5135,
+    -0.1117,
+    250
+   ]
+  ],
+  "line": "Did you know, Fleet Street's Child & Co. bank had a woman senior partner from 1806 to 1867?",
+  "fact": "Lady Sarah Sophia Fane inherited Child & Co., a Fleet Street bank, and ran it herself as senior partner from 1806 to 1867.",
+  "source": "Wikipedia: Child & Co.",
+  "year": 1806,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "mrs-salmons-waxworks",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Prince Henry's Room, Fleet Street",
+  "points": [
+   [
+    51.5139,
+    -0.11083,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1711 Mrs Salmon's Waxworks opened in Prince Henry's Room on Fleet Street?",
+  "fact": "Mrs Salmon's Waxworks opened at 17 Fleet Street in 1711. Exhibits included Charles I's execution and a woman giving birth to 365 children at once.",
+  "source": "Wikipedia: Fleet Street; Prince Henry's Room",
+  "year": 1711,
+  "topic": "art",
+  "area": "city"
+ },
+ {
+  "id": "cheshire-cheese-polly-parrot",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ye Olde Cheshire Cheese, Fleet Street",
+  "points": [
+   [
+    51.51443,
+    -0.10721,
+    250
+   ]
+  ],
+  "line": "Did you know, when the parrot at Ye Olde Cheshire Cheese died in 1926, about 200 newspapers ran obituaries?",
+  "fact": "Polly, an African grey parrot, lived about 40 years in Ye Olde Cheshire Cheese, a Fleet Street pub. At its death in 1926, 200 papers ran obituaries.",
+  "source": "Wikipedia: Ye Olde Cheshire Cheese",
+  "year": 1926,
+  "topic": "animals",
+  "area": "city"
+ },
+ {
+  "id": "bart-great-widows-sixpences",
+  "kind": "stuart",
+  "score": 9,
+  "place": "St Bartholomew-the-Great, Smithfield",
+  "points": [
+   [
+    51.51887,
+    -0.09966,
+    250
+   ]
+  ],
+  "line": "Did you know, sixpences laid on a woman's grave at St Bartholomew-the-Great began a Good Friday gift to widows?",
+  "fact": "A woman's bequest put 21 sixpences on her gravestone at St Bartholomew-the-Great for 21 widows. It started a yearly Good Friday handout there.",
+  "source": "Wikipedia: St Bartholomew-the-Great",
+  "year": 1700,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "st-brides-pepys-gravedigger",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Bride's Church, Fleet Street",
+  "points": [
+   [
+    51.51378,
+    -0.10575,
+    250
+   ]
+  ],
+  "line": "Did you know, Samuel Pepys had to bribe the gravedigger at St Bride's to make room for his brother?",
+  "fact": "In 1664 the vaults of St Bride's Church, Fleet Street, were so full that Samuel Pepys bribed the gravedigger to squeeze bodies up to bury his brother.",
+  "source": "Wikipedia: St Bride's Church",
+  "year": 1664,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "st-pauls-suffragette-bomb",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Paul's Cathedral, St Paul's",
+  "points": [
+   [
+    51.51378,
+    -0.09831,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1913 a suffragette bomb was found ticking in St Paul's Cathedral?",
+  "fact": "On 8 May 1913 a suffragette bomb was heard ticking in St Paul's Cathedral as a sermon began, and found in time. It was partly made from a mustard tin.",
+  "source": "Wikipedia: St Paul's Cathedral",
+  "year": 1913,
+  "topic": "politics",
+  "area": "city"
+ },
+ {
+  "id": "st-dunstan-penny-laps",
+  "kind": "tudor",
+  "score": 8,
+  "place": "St Dunstan-in-the-West, Fleet Street",
+  "points": [
+   [
+    51.51425,
+    -0.11022,
+    250
+   ]
+  ],
+  "line": "Did you know, children were paid a penny a lap to run round St Dunstan-in-the-West?",
+  "fact": "After the Cordwainers' yearly service at St Dunstan-in-the-West, children got a penny for every lap of the church. Cordwainers worked fine leather.",
+  "source": "Wikipedia: St Dunstan-in-the-West; Bread Street",
+  "year": 1600,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "barbican-concrete-and-clay",
+  "kind": "modern",
+  "score": 8,
+  "place": "Barbican Estate, Barbican",
+  "points": [
+   [
+    51.51919,
+    -0.09461,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1965 a pop band filmed a promo on the Barbican Estate's building site?",
+  "fact": "In 1965 the pop band Unit 4 + 2 filmed a promotional video for their single Concrete and Clay on the building site of the Barbican Estate.",
+  "source": "Wikipedia: Barbican Estate",
+  "year": 1965,
+  "topic": "music",
+  "area": "city"
+ },
+ {
+  "id": "barbican-jewish-cemetery",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Barbican Estate, Barbican",
+  "points": [
+   [
+    51.51919,
+    -0.09461,
+    400
+   ]
+  ],
+  "line": "Did you know, much of the Barbican Estate stands on the cemetery of medieval London's Jews?",
+  "fact": "Most of the Barbican Estate's homes stand on the cemetery of London's Jews from before Edward I expelled them from England in 1290.",
+  "source": "Wikipedia: Barbican Estate; Maughan Library",
+  "year": 1290,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "bow-bells-curfew-9pm",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Mary-le-Bow, Cheapside",
+  "points": [
+   [
+    51.51371,
+    -0.09357,
+    250
+   ]
+  ],
+  "line": "Did you know, from 1363 St Mary-le-Bow rang the City's curfew bell at 9pm every night?",
+  "fact": "From 1363 St Mary-le-Bow's tower on Cheapside held the City's curfew bell. Rung at 9 pm each evening, it carried as far as Hackney Marshes.",
+  "source": "Wikipedia: St Mary-le-Bow",
+  "year": 1363,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "bracken-house-churchill-clock",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bracken House, Cannon Street",
+  "points": [
+   [
+    51.5124,
+    -0.09626,
+    250
+   ]
+  ],
+  "line": "Did you know, the clock on the old Financial Times building has Winston Churchill's face in the middle?",
+  "fact": "Bracken House, the old Financial Times building, has Churchill's face on its clock. Its namesake, Brendan Bracken, was Churchill's wartime friend.",
+  "source": "Wikipedia: Bracken House, London",
+  "year": 1958,
+  "topic": "design",
+  "area": "city"
+ },
+ {
+  "id": "jimmy-garlick-mummy",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St James Garlickhythe, Garlick Hill",
+  "points": [
+   [
+    51.5111,
+    -0.09376,
+    250
+   ]
+  ],
+  "line": "Did you know, an embalmed body nicknamed Jimmy Garlick was found in the vaults of St James Garlickhythe?",
+  "fact": "In 1855 a well-preserved embalmed man was found in the vaults of St James Garlickhythe. Nicknamed Jimmy Garlick, he was later shown in a glass case.",
+  "source": "Wikipedia: St James Garlickhythe",
+  "year": 1855,
+  "topic": "secrets",
+  "area": "city"
+ },
+ {
+  "id": "st-sepulchre-execution-bell",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Sepulchre-without-Newgate, Holborn Viaduct",
+  "points": [
+   [
+    51.51669,
+    -0.10235,
+    250
+   ]
+  ],
+  "line": "Did you know, a church handbell was rung outside condemned prisoners' cells at Newgate the night before execution?",
+  "fact": "From 1605 a handbell from the church of St Sepulchre-without-Newgate was rung outside each condemned cell in Newgate, the night before execution.",
+  "source": "Wikipedia: St Sepulchre-without-Newgate",
+  "year": 1605,
+  "topic": "crime",
+  "area": "city"
+ },
+ {
+  "id": "cole-abbey-two-worshippers",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Nicholas Cole Abbey, Queen Victoria Street",
+  "points": [
+   [
+    51.5119,
+    -0.09667,
+    250
+   ]
+  ],
+  "line": "Did you know, by 1881 the congregation at St Nicholas Cole Abbey was down to one man and one woman?",
+  "fact": "By May 1881 attendance at St Nicholas Cole Abbey, a Wren church on Queen Victoria Street, had fallen to one man and one woman.",
+  "source": "Wikipedia: St Nicholas Cole Abbey",
+  "year": 1881,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "old-bailey-lord-mayors-chair",
+  "kind": "modern",
+  "score": 9,
+  "place": "Old Bailey, Newgate",
+  "points": [
+   [
+    51.51583,
+    -0.10194,
+    250
+   ]
+  ],
+  "line": "Did you know, Old Bailey judges sitting alone kept the middle chair free in case the Lord Mayor turned up?",
+  "fact": "By custom a judge sitting alone at the Old Bailey, the Central Criminal Court, sat off-centre, keeping the middle chair for the Lord Mayor of London.",
+  "source": "Wikipedia: Old Bailey",
+  "year": 1907,
+  "topic": "law",
+  "area": "city"
+ },
+ {
+  "id": "blackfriars-french-actresses",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Blackfriars Theatre, Blackfriars",
+  "points": [
+   [
+    51.51278,
+    -0.1025,
+    250
+   ]
+  ],
+  "line": "Did you know, French actresses at the Blackfriars Theatre in 1629 were booed and pelted off the stage?",
+  "fact": "In 1629 women couldn't act on English stages. A French company's actresses at the Blackfriars Theatre were \"hissed, booed and pippin-pelted\".",
+  "source": "Wikipedia: Blackfriars Theatre",
+  "year": 1629,
+  "topic": "art",
+  "area": "city"
+ },
+ {
+  "id": "newgate-women-latrine-tower",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Newgate Prison, Old Bailey",
+  "points": [
+   [
+    51.51569,
+    -0.10192,
+    250
+   ]
+  ],
+  "line": "Did you know, women in Newgate Prison once had to walk through the men's quarters to reach a latrine?",
+  "fact": "In Newgate Prison women had no latrine of their own and had to cross the men's quarters to use one, until a women's tower was added in 1406.",
+  "source": "Wikipedia: Newgate Prison",
+  "year": 1406,
+  "topic": "crime",
+  "area": "city"
+ },
+ {
+  "id": "smithfield-pykrete-airstrips",
+  "kind": "modern",
+  "score": 9,
+  "place": "Smithfield Market, Smithfield",
+  "points": [
+   [
+    51.51869,
+    -0.10342,
+    300
+   ]
+  ],
+  "line": "Did you know, in the Second World War a cold store under Smithfield tested ice for floating airstrips?",
+  "fact": "In the Second World War a Smithfield cold store hosted secret tests of pykrete, ice mixed with wood pulp, for floating Atlantic airstrips.",
+  "source": "Wikipedia: Smithfield, London",
+  "year": 1943,
+  "topic": "science",
+  "area": "city"
+ },
+ {
+  "id": "temple-bar-hertfordshire-wood",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Temple Bar, Paternoster Square",
+  "points": [
+   [
+    51.5143,
+    -0.09955,
+    250
+   ]
+  ],
+  "line": "Did you know, Temple Bar, now by St Paul's, stood in a Hertfordshire wood from 1880 to 2003?",
+  "fact": "In 1878 Wren's Temple Bar gateway on Fleet Street came down in 2,700 stones. It stood in a Hertfordshire park until 2003, then came back by St Paul's.",
+  "source": "Wikipedia: Temple Bar Gate",
+  "year": 1880,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "city-temple-maude-royden",
+  "kind": "modern",
+  "score": 8,
+  "place": "City Temple, Holborn Viaduct",
+  "points": [
+   [
+    51.5171,
+    -0.10609,
+    250
+   ]
+  ],
+  "line": "Did you know, the City Temple took on a woman preacher whom the Church of England had barred?",
+  "fact": "In the First World War the City Temple, a Nonconformist church on Holborn Viaduct, hired Maude Royden as a preacher. The Church of England barred her.",
+  "source": "Wikipedia: City Temple, London",
+  "year": 1917,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "fleet-prison-rules-lodgings",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Fleet Prison, Farringdon Street",
+  "points": [
+   [
+    51.51611,
+    -0.105,
+    250
+   ]
+  ],
+  "line": "Did you know, prisoners of the Fleet could live outside its walls if they paid the keeper?",
+  "fact": "Fleet Prison, a debtors' jail by Farringdon Street, let inmates lodge outside its walls, in the Rules of the Fleet, if they paid the keeper.",
+  "source": "Wikipedia: Fleet Prison",
+  "year": 1700,
+  "topic": "crime",
+  "area": "city"
+ },
+ {
+  "id": "bank-of-england-women-investors",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Bank of England, Threadneedle Street",
+  "points": [
+   [
+    51.5142,
+    -0.0886,
+    400
+   ]
+  ],
+  "line": "Did you know, 12 per cent of the Bank of England's first investors in 1694 were women?",
+  "fact": "When the Bank of England was set up in 1694, partly to fund the navy, 12 per cent of its original subscribers were women.",
+  "source": "Wikipedia: Bank of England",
+  "year": 1694,
+  "topic": "people",
+  "area": "city",
+  "rough": true
+ },
+ {
+  "id": "baynards-castle-wedding-gift",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Baynard's Castle, Blackfriars",
+  "points": [
+   [
+    51.51139,
+    -0.1,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry VIII gave Baynard's Castle at Blackfriars to Katherine of Aragon the day before their wedding?",
+  "fact": "Henry VIII gave Baynard's Castle, a royal house at Blackfriars, to Katherine of Aragon on 10 June 1509, a day before they married.",
+  "source": "Wikipedia: Baynard's Castle",
+  "year": 1509,
+  "topic": "royals",
+  "area": "city"
+ },
+ {
+  "id": "wellington-statue-vent",
+  "kind": "modern",
+  "score": 7,
+  "place": "Duke of Wellington statue, Bank",
+  "points": [
+   [
+    51.5136,
+    -0.0882,
+    250
+   ]
+  ],
+  "line": "Did you know, the Duke of Wellington's statue at Bank stands on an air shaft for the Underground?",
+  "fact": "The base of the Duke of Wellington's statue outside the Royal Exchange became a ventilation shaft for Bank and Monument stations in 1994.",
+  "source": "Wikipedia: Equestrian statue of the Duke of Wellington, City of London",
+  "year": 1994,
+  "topic": "transport",
+  "area": "city"
+ },
+ {
+  "id": "wine-shades-tunnel",
+  "kind": "stuart",
+  "score": 7,
+  "place": "The Olde Wine Shades, Martin Lane",
+  "points": [
+   [
+    51.51048,
+    -0.08805,
+    250
+   ]
+  ],
+  "line": "Did you know, the Olde Wine Shades, a pub near Monument, once had its own tunnel down to the river?",
+  "fact": "The Olde Wine Shades, a pub on Martin Lane, began in 1663 as a merchant's house with a tunnel to the river, sealed after Blitz damage in 1940.",
+  "source": "Wikipedia: The Olde Wine Shades; Monument to the Great Fire of London",
+  "year": 1663,
+  "topic": "secrets",
+  "area": "city"
+ },
+ {
+  "id": "bevis-marks-bury",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Bevis Marks, Aldgate",
+  "points": [
+   [
+    51.515,
+    -0.0792,
+    250
+   ]
+  ],
+  "line": "Did you know, the Aldgate street Bevis Marks owes its name to a misread letter?",
+  "fact": "Bevis Marks, an Aldgate street, marked the edge of the Bury St Edmunds abbots' London estate. A scribe misread the r in Bury as a v, giving Bevis.",
+  "source": "Wikipedia: Bevis Marks",
+  "year": 1407,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "aldermanbury-missouri",
+  "kind": "modern",
+  "score": 9,
+  "place": "St Mary Aldermanbury garden, Aldermanbury",
+  "points": [
+   [
+    51.5165,
+    -0.09307,
+    250
+   ]
+  ],
+  "line": "Did you know, a bombed Wren church from Aldermanbury was rebuilt stone by stone in Missouri?",
+  "fact": "St Mary Aldermanbury, a bombed Wren church, was shipped as 7,000 numbered stones to Fulton, Missouri, where Churchill gave his Iron Curtain speech.",
+  "source": "Wikipedia: St Mary Aldermanbury",
+  "year": 1965,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "jonathans-rowdy-dealers",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Jonathan's Coffee House site, Change Alley",
+  "points": [
+   [
+    51.5129,
+    -0.087,
+    250
+   ]
+  ],
+  "line": "Did you know, London's stock market grew from rowdy dealers thrown out of the Royal Exchange?",
+  "fact": "In 1698 dealers banned from the Royal Exchange for rowdiness moved to Jonathan's Coffee House, Change Alley. Their market became the Stock Exchange.",
+  "source": "Wikipedia: Jonathan's Coffee-House",
+  "year": 1698,
+  "topic": "work",
+  "area": "city"
+ },
+ {
+  "id": "pattens-punishment-box",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Margaret Pattens, Eastcheap",
+  "points": [
+   [
+    51.51076,
+    -0.08298,
+    250
+   ]
+  ],
+  "line": "Did you know, a church on Eastcheap made wrongdoers sit in a box carved with the Devil's head?",
+  "fact": "St Margaret Pattens, a Wren church on Eastcheap, kept a punishment box carved with the Devil's head. Wrongdoers sat in it during the service.",
+  "source": "Wikipedia: St Margaret Pattens",
+  "year": 1687,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "billingsgate-roman-house",
+  "kind": "roman",
+  "score": 7,
+  "place": "Billingsgate Roman House, Lower Thames Street",
+  "points": [
+   [
+    51.5094,
+    -0.08329,
+    250
+   ]
+  ],
+  "line": "Did you know, a Roman house at Billingsgate was in use right up to the end of Roman Britain?",
+  "fact": "A Roman house with baths at Billingsgate, then on the Thames waterfront, stayed in use into the early 5th century, as Roman rule in Britain ended.",
+  "source": "Wikipedia: Billingsgate Roman House and Baths",
+  "year": 400,
+  "topic": "ancient",
+  "area": "city"
+ },
+ {
+  "id": "aldgate-pump-bones",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Aldgate Pump, Aldgate",
+  "points": [
+   [
+    51.51317,
+    -0.07789,
+    250
+   ]
+  ],
+  "line": "Did you know, the water of Aldgate Pump tasted good because its stream ran through graveyards?",
+  "fact": "Aldgate Pump's water was praised for its taste. The flavour came from rotting matter in graveyards and calcium from the bones of the dead.",
+  "source": "Wikipedia: Aldgate Pump",
+  "year": 1876,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "adelaide-house-putting",
+  "kind": "modern",
+  "score": 8,
+  "place": "Adelaide House, London Bridge",
+  "points": [
+   [
+    51.5091,
+    -0.0868,
+    250
+   ]
+  ],
+  "line": "Did you know, Adelaide House by London Bridge opened with an 18-hole putting course on its roof?",
+  "fact": "Adelaide House, an office block by London Bridge, opened in 1925 with a roof garden that held an 18-hole putting course, fruit trees and beehives.",
+  "source": "Wikipedia: Adelaide House",
+  "year": 1925,
+  "topic": "sport",
+  "area": "city"
+ },
+ {
+  "id": "staining-collapse",
+  "kind": "stuart",
+  "score": 7,
+  "place": "All Hallows Staining tower, Mark Lane",
+  "points": [
+   [
+    51.51156,
+    -0.08044,
+    250
+   ]
+  ],
+  "line": "Did you know, All Hallows Staining church survived the Great Fire, then fell down five years later?",
+  "fact": "All Hallows Staining, a church on Mark Lane, survived the Great Fire in 1666, then fell down in 1671. Its many burials were thought to blame.",
+  "source": "Wikipedia: All Hallows Staining",
+  "year": 1671,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "great-eastern-sea-water",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Great Eastern Hotel, Liverpool Street",
+  "points": [
+   [
+    51.51747,
+    -0.08147,
+    250
+   ]
+  ],
+  "line": "Did you know, Liverpool Street's Great Eastern Hotel had fresh sea water brought in by train for baths?",
+  "fact": "The Great Eastern Hotel, opened in 1884 beside Liverpool Street station, had a daily supply of fresh sea water brought in by train for guests' baths.",
+  "source": "Wikipedia: Andaz London Liverpool Street by Hyatt",
+  "year": 1884,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "great-eastern-temples",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great Eastern Hotel, Liverpool Street",
+  "points": [
+   [
+    51.51747,
+    -0.08147,
+    250
+   ]
+  ],
+  "line": "Did you know, the Great Eastern Hotel at Liverpool Street was built with an Egyptian temple in its basement?",
+  "fact": "Liverpool Street's Great Eastern Hotel, built by the railway, had two Masonic temples: an Egyptian one in the basement and a Grecian one upstairs.",
+  "source": "Wikipedia: Andaz London Liverpool Street by Hyatt",
+  "year": 1920,
+  "topic": "secrets",
+  "area": "city"
+ },
+ {
+  "id": "fishmongers-tyler-dagger",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Fishmongers' Hall, London Bridge",
+  "points": [
+   [
+    51.5093,
+    -0.08769,
+    250
+   ]
+  ],
+  "line": "Did you know, the dagger at Fishmongers' Hall wasn't the one that killed the rebel Wat Tyler?",
+  "fact": "Fishmongers' Hall by London Bridge held a dagger long thought to have killed the rebel Wat Tyler in 1381. It was in the City armoury long before.",
+  "source": "Wikipedia: Fishmongers' Hall",
+  "year": 1381,
+  "topic": "secrets",
+  "area": "city"
+ },
+ {
+  "id": "pudding-lane-offal",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Pudding Lane, Monument",
+  "points": [
+   [
+    51.5102,
+    -0.0853,
+    250
+   ]
+  ],
+  "line": "Did you know, Pudding Lane is named after butchers' offal, not puddings?",
+  "fact": "Pudding Lane, where the Great Fire began, was named by Eastcheap butchers who carted offal, called pudding, down it to waste barges on the river.",
+  "source": "Wikipedia: Pudding Lane",
+  "year": 1300,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "pudding-lane-one-way",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Pudding Lane, Monument",
+  "points": [
+   [
+    51.5102,
+    -0.0853,
+    250
+   ]
+  ],
+  "line": "Did you know, Pudding Lane became one of the world's first one-way streets in 1617?",
+  "fact": "In 1617 carts on Pudding Lane and 16 other lanes near Thames Street were ordered one way only. Nobody copied it until Albemarle Street in 1800.",
+  "source": "Wikipedia: Pudding Lane",
+  "year": 1617,
+  "topic": "transport",
+  "area": "city"
+ },
+ {
+  "id": "jamaica-caelia-edlyne",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Jamaica Wine House, St Michael's Alley",
+  "points": [
+   [
+    51.513,
+    -0.08561,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1728 an advert seeking a runaway African woman took replies at a Cornhill coffee house?",
+  "fact": "In 1728 a paper sought Caelia Edlyne, an African woman of about 25 who had left her master. Replies went to the Jamaica Coffee House, Cornhill.",
+  "source": "Wikipedia: Jamaica Wine House",
+  "year": 1728,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "pasqua-rosee-coffee",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Jamaica Wine House, St Michael's Alley",
+  "points": [
+   [
+    51.513,
+    -0.08561,
+    250
+   ]
+  ],
+  "line": "Did you know, one of London's first coffee houses opened in an alley off Cornhill in 1652?",
+  "fact": "In 1652 Pasqua Rosée, servant of a merchant trading in Ottoman goods, opened one of London's first coffee houses in St Michael's Alley, off Cornhill.",
+  "source": "Wikipedia: Cornhill, London; Jamaica Wine House",
+  "year": 1652,
+  "topic": "shops",
+  "area": "city"
+ },
+ {
+  "id": "old-jewry-ritual-bath",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Old Jewry, Bank",
+  "points": [
+   [
+    51.5148,
+    -0.0918,
+    350
+   ]
+  ],
+  "line": "Did you know, a medieval ritual bath used by Jews was found near Old Jewry in 2001?",
+  "fact": "In 2001 a ritual bath used by medieval Jews was found near Old Jewry, at Milk Street. It fell out of use after England expelled its Jews in 1290.",
+  "source": "Wikipedia: Old Jewry",
+  "year": 1290,
+  "topic": "religion",
+  "area": "city",
+  "rough": true
+ },
+ {
+  "id": "cannon-street-candles",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Cannon Street, City of London",
+  "points": [
+   [
+    51.5115,
+    -0.0895,
+    300
+   ]
+  ],
+  "line": "Did you know, Cannon Street is named after candle-makers, not cannons?",
+  "fact": "In 1190 Cannon Street was Candelwrichstrete, after its candle-makers. Cockney speech wore the name down until it settled as Cannon Street.",
+  "source": "Wikipedia: Cannon Street",
+  "year": 1190,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "gracechurch-school-bus",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Gracechurch Street, City of London",
+  "points": [
+   [
+    51.5122,
+    -0.0847,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the first school buses ran to a Quaker meeting house on Gracechurch Street?",
+  "fact": "After 1824 one of the first school buses ran between a Quaker girls' school in Stoke Newington and the Quaker meeting house on Gracechurch Street.",
+  "source": "Wikipedia: Gracechurch Street",
+  "year": 1824,
+  "topic": "transport",
+  "area": "city"
+ },
+ {
+  "id": "knollys-rose-rent",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Seething Lane Gardens, Tower Hill",
+  "points": [
+   [
+    51.51056,
+    -0.07917,
+    250
+   ]
+  ],
+  "line": "Did you know, a footbridge built over Seething Lane in 1381 was charged a rent of one rose a year?",
+  "fact": "In 1381 Sir Robert Knollys's wife built a footbridge over Seething Lane. The City charged a rose a year, later a June custom for the Lord Mayor.",
+  "source": "Wikipedia: Seething Lane",
+  "year": 1381,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "undershaft-maypole",
+  "kind": "tudor",
+  "score": 8,
+  "place": "St Andrew Undershaft, St Mary Axe",
+  "points": [
+   [
+    51.51366,
+    -0.08131,
+    250
+   ]
+  ],
+  "line": "Did you know, St Andrew Undershaft church is named after a maypole that a mob burnt in 1547?",
+  "fact": "St Andrew Undershaft, a church on St Mary Axe, is named after a maypole raised opposite it each spring. In 1547 a mob sawed it up and burnt it.",
+  "source": "Wikipedia: St Andrew Undershaft",
+  "year": 1547,
+  "topic": "traditions",
+  "area": "city"
+ },
+ {
+  "id": "ethelburga-shop-porch",
+  "kind": "tudor",
+  "score": 8,
+  "place": "St Ethelburga's, Bishopsgate",
+  "points": [
+   [
+    51.51552,
+    -0.08212,
+    250
+   ]
+  ],
+  "line": "Did you know, tiny St Ethelburga's church on Bishopsgate once had two shops built across its front?",
+  "fact": "St Ethelburga's, a tiny church on Bishopsgate, put a wooden porch with two shops across its front in the 16th century to raise money. It went in 1932.",
+  "source": "Wikipedia: St Ethelburga's Bishopsgate",
+  "year": 1550,
+  "topic": "shops",
+  "area": "city"
+ },
+ {
+  "id": "boydell-pump-dousing",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Olave Old Jewry tower, Old Jewry",
+  "points": [
+   [
+    51.5145,
+    -0.09131,
+    250
+   ]
+  ],
+  "line": "Did you know, a Lord Mayor soaked his head under a church pump in Old Jewry at 5am every morning?",
+  "fact": "John Boydell, publisher and Lord Mayor, went to the pump at St Olave Old Jewry at 5am daily, hung his wig on it and soaked his head under the spout.",
+  "source": "Wikipedia: St Olave's Church, Old Jewry",
+  "year": 1800,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "dutch-church-strangers",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Dutch Church, Austin Friars",
+  "points": [
+   [
+    51.51551,
+    -0.08567,
+    250
+   ]
+  ],
+  "line": "Did you know, about 5,000 of London's 100,000 people were Dutch in 1570?",
+  "fact": "In 1570 about 5,000 of London's 100,000 people were Dutch, many of them Protestant refugees. Their church was at Austin Friars, granted in 1550.",
+  "source": "Wikipedia: Dutch Church, Austin Friars",
+  "year": 1570,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "hallows-wall-hermits",
+  "kind": "medieval",
+  "score": 8,
+  "place": "All Hallows-on-the-Wall, London Wall",
+  "points": [
+   [
+    51.5166,
+    -0.08433,
+    250
+   ]
+  ],
+  "line": "Did you know, hermits once lived in cells inside All Hallows-on-the-Wall church?",
+  "fact": "All Hallows-on-the-Wall, a church first built on a bastion of London's Roman wall, became known for the hermits who lived in cells inside it.",
+  "source": "Wikipedia: All Hallows-on-the-Wall",
+  "year": 1150,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "hallows-wall-early-trains",
+  "kind": "victorian",
+  "score": 7,
+  "place": "All Hallows-on-the-Wall, London Wall",
+  "points": [
+   [
+    51.5166,
+    -0.08433,
+    250
+   ]
+  ],
+  "line": "Did you know, a London Wall church held early services for workers catching cheap early trains?",
+  "fact": "City workers, maids among them, took early trains to dodge peak fares. All Hallows-on-the-Wall held services for them and put up refreshment tents.",
+  "source": "Wikipedia: All Hallows-on-the-Wall",
+  "year": 1900,
+  "topic": "work",
+  "area": "city"
+ },
+ {
+  "id": "merchant-taylors-kitchen",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Merchant Taylors' Hall, Threadneedle Street",
+  "points": [
+   [
+    51.5139,
+    -0.08508,
+    250
+   ]
+  ],
+  "line": "Did you know, the kitchen of the tailors' company hall off Threadneedle Street dates back to 1425?",
+  "fact": "The Great Kitchen of Merchant Taylors' Hall, home of the City tailors' company off Threadneedle Street, dates from 1425. It survived the 1940 bombs.",
+  "source": "Wikipedia: Merchant Taylors' Hall, London",
+  "year": 1425,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "compter-naked-wager",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Poultry Compter site, Poultry",
+  "points": [
+   [
+    51.5137,
+    -0.0906,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1799 a man ran naked from Cornhill to Cheapside for a 10-guinea bet?",
+  "fact": "In 1799 a naked man arrested at Mansion House was jailed in the Poultry Compter. He was on a 10-guinea bet to run naked from Cornhill to Cheapside.",
+  "source": "Wikipedia: Poultry Compter",
+  "year": 1799,
+  "topic": "crime",
+  "area": "city"
+ },
+ {
+  "id": "compter-jonathan-strong",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Poultry Compter site, Poultry",
+  "points": [
+   [
+    51.5137,
+    -0.0906,
+    250
+   ]
+  ],
+  "line": "Did you know, a young black man was sold for £30 while held in a Poultry jail in 1765?",
+  "fact": "In 1765 Jonathan Strong, a black youth from Barbados, was sold for £30 while in the Poultry Compter jail. The campaigner Granville Sharp freed him.",
+  "source": "Wikipedia: Poultry Compter",
+  "year": 1765,
+  "topic": "law",
+  "area": "city"
+ },
+ {
+  "id": "trinity-square-un",
+  "kind": "modern",
+  "score": 8,
+  "place": "10 Trinity Square, Tower Hill",
+  "points": [
+   [
+    51.51033,
+    -0.07829,
+    250
+   ]
+  ],
+  "line": "Did you know, the United Nations held a reception for its first meeting at an office on Tower Hill?",
+  "fact": "In 1946 the United Nations held the reception for its first meeting in the board room of 10 Trinity Square, Tower Hill, the port authority's offices.",
+  "source": "Wikipedia: 10 Trinity Square",
+  "year": 1946,
+  "topic": "politics",
+  "area": "city"
+ },
+ {
+  "id": "mappin-webb-finial",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mappin & Webb site, Bank",
+  "points": [
+   [
+    51.51329,
+    -0.09057,
+    250
+   ]
+  ],
+  "line": "Did you know, the turret top of a Bank jeweller's shop ended up at a Frank Lloyd Wright house?",
+  "fact": "The turret top of Bank's Mappin & Webb jewellers, pulled down in 1994, ended up at Kentuck Knob, a house by the architect Frank Lloyd Wright.",
+  "source": "Wikipedia: Mappin & Webb Building",
+  "year": 1994,
+  "topic": "buildings",
+  "area": "city"
+ },
+ {
+  "id": "cornhill-spend-a-penny",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Cornhill, City of London",
+  "points": [
+   [
+    51.5135,
+    -0.0865,
+    250
+   ]
+  ],
+  "line": "Did you know, an underground public toilet opened beneath Cornhill in 1855?",
+  "fact": "In 1855 a public toilet, one of the first underground, opened beneath Cornhill. It cost a penny, reputedly the origin of the saying spend a penny.",
+  "source": "Wikipedia: Cornhill, London",
+  "year": 1855,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "eastcheap-saxon-penny",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Eastcheap, Monument",
+  "points": [
+   [
+    51.51083,
+    -0.08611,
+    250
+   ]
+  ],
+  "line": "Did you know, Eastcheap is named on a Saxon penny made between 1035 and 1037?",
+  "fact": "Eastcheap's name first shows up on a London penny of King Harold I, made between 1035 and 1037. Its maker stamped it Eadwold on East Cheap.",
+  "source": "Wikipedia: Eastcheap",
+  "year": 1036,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "mincing-lane-nuns",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Mincing Lane, City of London",
+  "points": [
+   [
+    51.5108,
+    -0.08167,
+    250
+   ]
+  ],
+  "line": "Did you know, Mincing Lane is named after nuns?",
+  "fact": "Mincing Lane comes from Mynchen Lane, after the mynchens, or nuns, of St Helen's Bishopsgate who held houses there. It was Menechinelane in 1273.",
+  "source": "Wikipedia: Mincing Lane",
+  "year": 1273,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "minster-court-dalmatians",
+  "kind": "modern",
+  "score": 7,
+  "place": "Minster Court, Mincing Lane",
+  "points": [
+   [
+    51.511,
+    -0.0815,
+    250
+   ]
+  ],
+  "line": "Did you know, Minster Court on Mincing Lane played Cruella De Vil's fashion house in 101 Dalmatians?",
+  "fact": "Minster Court, a pink granite office block on Mincing Lane, was the outside of Cruella De Vil's fashion house in Disney's 1996 film 101 Dalmatians.",
+  "source": "Wikipedia: Mincing Lane",
+  "year": 1996,
+  "topic": "film",
+  "area": "city"
+ },
+ {
+  "id": "petticoat-lane-bells",
+  "kind": "modern",
+  "score": 8,
+  "place": "Middlesex Street, Aldgate",
+  "points": [
+   [
+    51.5162,
+    -0.077,
+    400
+   ]
+  ],
+  "line": "Did you know, police once drove down Petticoat Lane with bells ringing to break up its market?",
+  "fact": "In the 1930s police cars and fire engines drove down Petticoat Lane with bells ringing to break up its market. An Act of Parliament saved it in 1936.",
+  "source": "Wikipedia: Petticoat Lane Market",
+  "year": 1935,
+  "topic": "shops",
+  "area": "city",
+  "rough": true
+ },
+ {
+  "id": "walbrook-skulls",
+  "kind": "roman",
+  "score": 9,
+  "place": "Blomfield Street, Liverpool Street",
+  "points": [
+   [
+    51.5176,
+    -0.0844,
+    400
+   ]
+  ],
+  "line": "Did you know, huge numbers of Roman heads were dumped in the buried Walbrook stream at Blomfield Street?",
+  "fact": "The Walbrook, a stream that ran where Blomfield Street was later laid, took huge numbers of Roman-era human heads. Building work kept uncovering them.",
+  "source": "Wikipedia: Coleman Street",
+  "year": 150,
+  "topic": "ancient",
+  "area": "city",
+  "rough": true
+ },
+ {
+  "id": "mansion-house-dissenter-fines",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Mansion House, Bank",
+  "points": [
+   [
+    51.51325,
+    -0.08936,
+    250
+   ]
+  ],
+  "line": "Did you know, the Mansion House was paid for by fining non-Anglicans elected as sheriff?",
+  "fact": "The Mansion House was paid for by a trick. From 1748 the City fined anyone refusing office, then elected non-Anglicans as sheriff, who couldn't serve.",
+  "source": "Wikipedia: Mansion House, London",
+  "year": 1748,
+  "topic": "politics",
+  "area": "city"
+ },
+ {
+  "id": "mansion-house-birdcage",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mansion House, Bank",
+  "points": [
+   [
+    51.51325,
+    -0.08936,
+    250
+   ]
+  ],
+  "line": "Did you know, the Mansion House had a women's prison cell nicknamed the birdcage?",
+  "fact": "The Lord Mayor's Mansion House had its own court and cells, the women's one nicknamed the birdcage. The suffragette Sylvia Pankhurst was held there.",
+  "source": "Wikipedia: Mansion House, London",
+  "year": 1910,
+  "topic": "law",
+  "area": "city"
+ },
+ {
+  "id": "monument-telescope",
+  "kind": "stuart",
+  "score": 9,
+  "place": "The Monument, Monument",
+  "points": [
+   [
+    51.51014,
+    -0.08594,
+    250
+   ]
+  ],
+  "line": "Did you know, the Monument to the Great Fire was built to double as a giant telescope?",
+  "fact": "The Monument to the Great Fire doubled as a telescope pointing straight up, with a lab below. Traffic on Fish Street Hill shook it too much to work.",
+  "source": "Wikipedia: Monument to the Great Fire of London",
+  "year": 1677,
+  "topic": "science",
+  "area": "city"
+ },
+ {
+  "id": "monument-roger-moore",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Monument, Monument",
+  "points": [
+   [
+    51.51014,
+    -0.08594,
+    250
+   ]
+  ],
+  "line": "Did you know, Roger Moore's character held a secret meeting on top of the Monument in a 1970 film?",
+  "fact": "In the 1970 film The Man Who Haunted Himself, the actor Roger Moore's character met a company rival in secret on the Monument's viewing platform.",
+  "source": "Wikipedia: Monument to the Great Fire of London",
+  "year": 1970,
+  "topic": "film",
+  "area": "city"
+ },
+ {
+  "id": "electra-house-department-eh",
+  "kind": "modern",
+  "score": 8,
+  "place": "Electra House, Moorgate",
+  "points": [
+   [
+    51.51772,
+    -0.0882,
+    250
+   ]
+  ],
+  "line": "Did you know, a Moorgate telegraph office was the base of a secret wartime propaganda unit?",
+  "fact": "In the Second World War, Electra House, a telegraph office at 84 Moorgate, held Department EH, a secret unit for propaganda and spying on embassies.",
+  "source": "Wikipedia: Electra House",
+  "year": 1939,
+  "topic": "secrets",
+  "area": "city"
+ },
+ {
+  "id": "mounsey-organist",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Peter upon Cornhill, Cornhill",
+  "points": [
+   [
+    51.5132,
+    -0.08458,
+    250
+   ]
+  ],
+  "line": "Did you know, a 14-year-old girl became organist of St Peter upon Cornhill and kept the job 48 years?",
+  "fact": "In 1834 Elizabeth Mounsey became organist of St Peter upon Cornhill, a Wren church, at the age of 14. She held the post for 48 years, until 1882.",
+  "source": "Wikipedia: St Peter upon Cornhill",
+  "year": 1834,
+  "topic": "music",
+  "area": "city"
+ },
+ {
+  "id": "bevis-marks-portuguese",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Bevis Marks Synagogue, Aldgate",
+  "points": [
+   [
+    51.5145,
+    -0.07905,
+    250
+   ]
+  ],
+  "line": "Did you know, sermons at Bevis Marks Synagogue were given in Portuguese until 1833?",
+  "fact": "Bevis Marks Synagogue, opened in 1701 for Jews who had fled Spain and Portugal, held its sermons in Portuguese until 1833, then switched to English.",
+  "source": "Wikipedia: Bevis Marks Synagogue",
+  "year": 1833,
+  "topic": "religion",
+  "area": "city"
+ },
+ {
+  "id": "all-hallows-saxon-arch",
+  "kind": "saxon",
+  "score": 8,
+  "place": "All Hallows-by-the-Tower, Tower Hill",
+  "points": [
+   [
+    51.50944,
+    -0.07944,
+    250
+   ]
+  ],
+  "line": "Did you know, clearing bomb damage at All Hallows-by-the-Tower uncovered an arch made of Roman tiles?",
+  "fact": "Bomb clearance at All Hallows-by-the-Tower in 1940 revealed an arch of reused Roman tiles, built some time between the 7th century and the Normans.",
+  "source": "Wikipedia: All Hallows-by-the-Tower",
+  "year": 700,
+  "topic": "ancient",
+  "area": "city"
+ },
+ {
+  "id": "olave-pepys-stairs",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Olave's, Hart Street",
+  "points": [
+   [
+    51.51084,
+    -0.07969,
+    250
+   ]
+  ],
+  "line": "Did you know, Samuel Pepys built his own way into St Olave's church so he wouldn't get rained on?",
+  "fact": "In 1660 the diarist Samuel Pepys added a gallery to St Olave's, Hart Street, with outside stairs from his navy office, so he could get to church dry.",
+  "source": "Wikipedia: St Olave's Church, Hart Street",
+  "year": 1660,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "olave-mother-goose",
+  "kind": "tudor",
+  "score": 7,
+  "place": "St Olave's, Hart Street",
+  "points": [
+   [
+    51.51084,
+    -0.07969,
+    250
+   ]
+  ],
+  "line": "Did you know, a church on Hart Street recorded the burial of a Mother Goose in 1586?",
+  "fact": "In 1586 the registers of St Olave's, a church on Hart Street, recorded the burial of a Mother Goose, the name of the pantomime character.",
+  "source": "Wikipedia: St Olave's Church, Hart Street",
+  "year": 1586,
+  "topic": "names",
+  "area": "city"
+ },
+ {
+  "id": "botolph-aldgate-island",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Botolph's Aldgate, Aldgate",
+  "points": [
+   [
+    51.5139,
+    -0.07611,
+    250
+   ]
+  ],
+  "line": "Did you know, St Botolph's Aldgate was nicknamed the Church of Prostitutes?",
+  "fact": "St Botolph's Aldgate, a church on a traffic island, was nicknamed the Church of Prostitutes. Women walked round it to avoid arrest on street corners.",
+  "source": "Wikipedia: St Botolph's Aldgate",
+  "year": 1890,
+  "topic": "everyday",
+  "area": "city"
+ },
+ {
+  "id": "liverpool-street-mansun",
+  "kind": "modern",
+  "score": 7,
+  "place": "Liverpool Street station, Liverpool Street",
+  "points": [
+   [
+    51.5179,
+    -0.0821,
+    300
+   ]
+  ],
+  "line": "Did you know, a band's music video dropped £25,000 in £5 notes on commuters at Liverpool Street?",
+  "fact": "For the band Mansun's video for the song Taxloss, the director Roman Coppola had £25,000 in £5 notes dropped on commuters at Liverpool Street station.",
+  "source": "Wikipedia: Liverpool Street station",
+  "year": 1997,
+  "topic": "music",
+  "area": "city"
+ },
+ {
+  "id": "liverpool-street-kindertransport",
+  "kind": "modern",
+  "score": 7,
+  "place": "Liverpool Street station, Liverpool Street",
+  "points": [
+   [
+    51.5179,
+    -0.0821,
+    300
+   ]
+  ],
+  "line": "Did you know, thousands of Jewish refugee children first set foot in London at Liverpool Street station?",
+  "fact": "In the late 1930s thousands of Jewish child refugees arrived in London at Liverpool Street station, rescued on the Kindertransport before the war.",
+  "source": "Wikipedia: Liverpool Street station",
+  "year": 1938,
+  "topic": "people",
+  "area": "city"
+ },
+ {
+  "id": "lloyds-adam-room",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Lloyd's building, Lime Street",
+  "points": [
+   [
+    51.51306,
+    -0.0825,
+    250
+   ]
+  ],
+  "line": "Did you know, a dining room from 1763 was rebuilt on the 11th floor of the Lloyd's building?",
+  "fact": "When the Lloyd's insurance building opened in 1986, its 11th floor held a 1763 dining room by Robert Adam, moved piece by piece from across the road.",
+  "source": "Wikipedia: Lloyd's building",
+  "year": 1763,
+  "topic": "buildings",
+  "area": "city"
+ }
+]

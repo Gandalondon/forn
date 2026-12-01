@@ -1,0 +1,1888 @@
+[
+ {
+  "id": "naval-college-jason-reactor",
+  "kind": "modern",
+  "score": 9,
+  "place": "Old Royal Naval College, Greenwich",
+  "points": [
+   [
+    51.48288,
+    -0.00607,
+    300
+   ]
+  ],
+  "line": "Did you know, the Royal Naval College in Greenwich had its own reactor until 1996?",
+  "fact": "From 1962 to 1996 the Royal Naval College in Greenwich ran a small training reactor, called JASON, inside its King William building.",
+  "source": "Wikipedia: Greenwich",
+  "year": 1962,
+  "topic": "science",
+  "area": "greenwich"
+ },
+ {
+  "id": "greenwich-hospital-kidd",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Old Royal Naval College, Greenwich",
+  "points": [
+   [
+    51.48336,
+    -0.00673,
+    350
+   ]
+  ],
+  "line": "Did you know, a hanged pirate's fortune helped pay for Greenwich's home for old sailors?",
+  "fact": "In 1705 the estates of the pirate Captain William Kidd, recently hanged, raised £6,472 for Greenwich Hospital, the navy's home for old sailors.",
+  "source": "Wikipedia: Greenwich Hospital, London",
+  "year": 1705,
+  "topic": "crime",
+  "area": "greenwich"
+ },
+ {
+  "id": "george-ii-statue-marble",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Statue of George II, Greenwich",
+  "points": [
+   [
+    51.4837,
+    -0.0059,
+    250
+   ]
+  ],
+  "line": "Did you know, the marble for Greenwich's statue of George II was seized from a French ship?",
+  "fact": "The marble statue of George II at the Old Royal Naval College was cut from stone seized from a French ship. It was meant for a statue of Louis XIV.",
+  "source": "Wikipedia: Statue of George II, Greenwich",
+  "year": 1735,
+  "topic": "art",
+  "area": "greenwich"
+ },
+ {
+  "id": "placentia-peacocks",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Palace of Placentia, Greenwich",
+  "points": [
+   [
+    51.48222,
+    -0.00667,
+    300
+   ]
+  ],
+  "line": "Did you know, the royal peacocks at Greenwich Palace were moved because their calls disturbed Anne Boleyn?",
+  "fact": "At Greenwich Palace, coops for the peacocks and a pelican were moved further away, because their cries disturbed Anne Boleyn in the mornings.",
+  "source": "Wikipedia: Palace of Placentia",
+  "year": 1533,
+  "topic": "animals",
+  "area": "greenwich"
+ },
+ {
+  "id": "queens-house-road-bridge",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Queen's House, Greenwich",
+  "points": [
+   [
+    51.4812,
+    -0.00378,
+    300
+   ]
+  ],
+  "line": "Did you know, the Queen's House in Greenwich was first planned as a bridge over the London to Dover road?",
+  "fact": "The Queen's House in Greenwich, begun in 1616, was first planned as a pavilion bridging the London to Dover road, which ran through the royal park.",
+  "source": "Wikipedia: Queen's House",
+  "year": 1616,
+  "topic": "design",
+  "area": "greenwich"
+ },
+ {
+  "id": "st-alfege-storm-collapse",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Alfege Church, Greenwich",
+  "points": [
+   [
+    51.48047,
+    -0.00967,
+    250
+   ]
+  ],
+  "line": "Did you know, Greenwich's medieval parish church fell down in a storm, weakened by its own graves?",
+  "fact": "In 1710 a storm brought down the medieval St Alfege Church in Greenwich. Its foundations had been weakened by burials inside and around it.",
+  "source": "Wikipedia: St Alfege Church, Greenwich",
+  "year": 1710,
+  "topic": "buildings",
+  "area": "greenwich"
+ },
+ {
+  "id": "st-alfege-park-wilkinson",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Alfege Park, Greenwich",
+  "points": [
+   [
+    51.4806,
+    -0.0103,
+    300
+   ]
+  ],
+  "line": "Did you know, St Alfege Park in Greenwich was a churchyard until 1889?",
+  "fact": "St Alfege Park was one of St Alfege Church's two Greenwich churchyards. In 1889 the gardener Fanny Wilkinson made it a garden and planted 500 trees.",
+  "source": "Wikipedia: St Alfege Church, Greenwich",
+  "year": 1889,
+  "topic": "nature",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "spanish-galleon-uniform",
+  "kind": "modern",
+  "score": 7,
+  "place": "Spanish Galleon, Greenwich",
+  "points": [
+   [
+    51.48167,
+    -0.00988,
+    250
+   ]
+  ],
+  "line": "Did you know, an old sailor's uniform turned up in the cellar of Greenwich's Spanish Galleon pub?",
+  "fact": "When the Spanish Galleon, a Greenwich pub built in 1836, was renovated in 1985, a well-preserved sailor's uniform was discovered in its cellar.",
+  "source": "Wikipedia: Spanish Galleon, Greenwich",
+  "year": 1985,
+  "topic": "secrets",
+  "area": "greenwich"
+ },
+ {
+  "id": "greenwich-market-charter",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Greenwich Market, Greenwich",
+  "points": [
+   [
+    51.4818,
+    -0.0088,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1700 Greenwich's market rights were handed to the naval hospital for 1,000 years?",
+  "fact": "In 1700 the charter to run Greenwich's two weekly markets was assigned for 1,000 years to Greenwich Hospital, the home for old sailors.",
+  "source": "Wikipedia: Greenwich; Greenwich Hospital, London",
+  "year": 1700,
+  "topic": "shops",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "trafalgar-tavern-seamen",
+  "kind": "modern",
+  "score": 8,
+  "place": "Trafalgar Tavern, Greenwich",
+  "points": [
+   [
+    51.48457,
+    -0.00427,
+    250
+   ]
+  ],
+  "line": "Did you know, Greenwich's Trafalgar Tavern was once a home for old merchant seamen?",
+  "fact": "In 1915 Greenwich's Trafalgar Tavern pub closed and became a home for old merchant seamen, then a working men's club and a centre for the unemployed.",
+  "source": "Wikipedia: Trafalgar Tavern",
+  "year": 1915,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "trafalgar-tavern-architect",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Trafalgar Tavern, Greenwich",
+  "points": [
+   [
+    51.48457,
+    -0.00427,
+    250
+   ]
+  ],
+  "line": "Did you know, the architect of Greenwich's Trafalgar Tavern took the site from the publican who hired him?",
+  "fact": "In 1830 the architect Joseph Kay, hired to extend a Greenwich fishermen's tavern, sabotaged the plans, took the site and built the Trafalgar Tavern.",
+  "source": "Wikipedia: Trafalgar Tavern",
+  "year": 1830,
+  "topic": "buildings",
+  "area": "greenwich"
+ },
+ {
+  "id": "trinity-hospital-norfolk",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Trinity Hospital, Greenwich",
+  "points": [
+   [
+    51.4853,
+    -0.00195,
+    250
+   ]
+  ],
+  "line": "Did you know, Greenwich's riverside almshouses took in poor men from Norfolk as well as Greenwich?",
+  "fact": "From 1613 the Trinity Hospital almshouses in Greenwich housed 12 poor men of Greenwich and eight from Norfolk, so were also called Norfolk College.",
+  "source": "Wikipedia: Trinity Hospital, Greenwich",
+  "year": 1613,
+  "topic": "everyday",
+  "area": "greenwich"
+ },
+ {
+  "id": "power-station-chimneys",
+  "kind": "modern",
+  "score": 8,
+  "place": "Greenwich Power Station, Greenwich",
+  "points": [
+   [
+    51.485,
+    -0.001,
+    300
+   ]
+  ],
+  "line": "Did you know, Greenwich Power Station's chimneys were kept lower because the Royal Observatory objected?",
+  "fact": "Greenwich Power Station was built right under the Prime Meridian. After the Royal Observatory objected, its later chimneys were built lower.",
+  "source": "Wikipedia: Greenwich Power Station",
+  "year": 1910,
+  "topic": "science",
+  "area": "greenwich"
+ },
+ {
+  "id": "foot-tunnel-dock-workers",
+  "kind": "modern",
+  "score": 7,
+  "place": "Greenwich foot tunnel, Greenwich",
+  "points": [
+   [
+    51.4833,
+    -0.0102,
+    250
+   ]
+  ],
+  "line": "Did you know, the Greenwich foot tunnel was dug so workers could walk under the Thames to the docks?",
+  "fact": "The Greenwich foot tunnel opened in 1902 so workers south of the Thames could reach the Isle of Dogs docks and shipyards without an unreliable ferry.",
+  "source": "Wikipedia: Greenwich foot tunnel",
+  "year": 1902,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "cutty-sark-tow-skipper",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cutty Sark, Greenwich",
+  "points": [
+   [
+    51.48278,
+    -0.00972,
+    250
+   ]
+  ],
+  "line": "Did you know, the Cutty Sark's skipper on her last trip to Greenwich had sailed in her as a boy?",
+  "fact": "The skipper who took the clipper Cutty Sark to her Greenwich dry dock in 1954 was 83. He had been round the world in her three times by the age of 17.",
+  "source": "Wikipedia: Cutty Sark",
+  "year": 1954,
+  "topic": "people",
+  "area": "greenwich"
+ },
+ {
+  "id": "gipsy-moth-dire-straits",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gipsy Moth IV, Greenwich",
+  "points": [
+   [
+    51.4826,
+    -0.0093,
+    250
+   ]
+  ],
+  "line": "Did you know, the band Dire Straits sang about a famous yacht laid up in a Greenwich dry dock?",
+  "fact": "From 1968 Gipsy Moth IV, the yacht Francis Chichester sailed alone round the world, sat in a Greenwich dry dock. The band Dire Straits sang of it.",
+  "source": "Wikipedia: Gipsy Moth IV; Greenwich",
+  "year": 1968,
+  "topic": "music",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "dan-leno-greenwich-dash",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Old Greenwich Theatre, Greenwich",
+  "points": [
+   [
+    51.47809,
+    -0.01082,
+    250
+   ]
+  ],
+  "line": "Did you know, a star booked in Greenwich and Brighton on the same night made both by special train?",
+  "fact": "In 1895 the performer Dan Leno, double-booked in Greenwich and Brighton, got from one stage to the other in 90 minutes by cab and special train.",
+  "source": "Wikipedia: Greenwich Theatre",
+  "year": 1895,
+  "topic": "comedy",
+  "area": "greenwich"
+ },
+ {
+  "id": "greenwich-fair-tumbling",
+  "kind": "georgian",
+  "score": 9,
+  "place": "One Tree Hill, Greenwich Park",
+  "points": [
+   [
+    51.4785,
+    -0.0005,
+    400
+   ]
+  ],
+  "line": "Did you know, crowds at Greenwich's fair used to tumble down the hills of Greenwich Park?",
+  "fact": "From 1730 to 1857 about 250,000 Londoners came to the twice-yearly Greenwich fair. On holidays, Greenwich Park's hills were used for mass tumbling.",
+  "source": "Wikipedia: Greenwich Park",
+  "year": 1730,
+  "topic": "traditions",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "greenwich-park-allotments",
+  "kind": "modern",
+  "score": 8,
+  "place": "Greenwich Park, Greenwich",
+  "points": [
+   [
+    51.4803,
+    -0.0035,
+    300
+   ]
+  ],
+  "line": "Did you know, Greenwich Park was dug up into vegetable plots for local families in 1918?",
+  "fact": "In 1918, 139 vegetable plots for local families were laid out in Greenwich Park, just south of the Queen's House. The park got the land back in 1921.",
+  "source": "Wikipedia: Greenwich Park",
+  "year": 1918,
+  "topic": "everyday",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "greenwich-park-roman-temple",
+  "kind": "roman",
+  "score": 8,
+  "place": "Greenwich Park, Greenwich",
+  "points": [
+   [
+    51.4795,
+    0.003,
+    300
+   ]
+  ],
+  "line": "Did you know, a Roman villa or temple stood on the east side of Greenwich Park?",
+  "fact": "A Roman villa or temple stood in Greenwich Park, between the Vanbrugh and Maze Hill gates. When the site was dug in 1902, 300 coins were found.",
+  "source": "Wikipedia: Greenwich",
+  "year": 100,
+  "topic": "ancient",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "time-ball-one-oclock",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Royal Observatory, Greenwich",
+  "points": [
+   [
+    51.47783,
+    -0.00139,
+    250
+   ]
+  ],
+  "line": "Did you know, the Greenwich time ball dropped at 1pm because astronomers were busy at noon?",
+  "fact": "The Royal Observatory's time ball, put up in 1833, dropped at 1pm, not noon. At noon the astronomers were busy timing the Sun crossing the meridian.",
+  "source": "Wikipedia: Royal Observatory, Greenwich",
+  "year": 1833,
+  "topic": "science",
+  "area": "greenwich"
+ },
+ {
+  "id": "shepherd-clock-noon-day",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Shepherd Gate Clock, Greenwich",
+  "points": [
+   [
+    51.47797,
+    -0.00138,
+    200
+   ]
+  ],
+  "line": "Did you know, the 24-hour clock at the Royal Observatory's gate first started each day at noon?",
+  "fact": "The Shepherd Gate Clock outside the Royal Observatory, put up in 1852, first showed astronomers' time, in which each day began at noon, not midnight.",
+  "source": "Wikipedia: Shepherd Gate Clock",
+  "year": 1852,
+  "topic": "science",
+  "area": "greenwich"
+ },
+ {
+  "id": "wolfe-statue-montcalm",
+  "kind": "modern",
+  "score": 8,
+  "place": "Statue of James Wolfe, Greenwich Park",
+  "points": [
+   [
+    51.4779,
+    -0.001,
+    250
+   ]
+  ],
+  "line": "Did you know, James Wolfe's statue in Greenwich Park was unveiled by a descendant of the general he fought?",
+  "fact": "In 1930 James Wolfe's statue in Greenwich Park was unveiled by the Marquis de Montcalm, descended from the general who fought Wolfe at Quebec.",
+  "source": "Wikipedia: Statue of James Wolfe; Greenwich Park",
+  "year": 1930,
+  "topic": "war",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "rangers-house-tea-rooms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ranger's House, Blackheath",
+  "points": [
+   [
+    51.4734,
+    -0.00161,
+    300
+   ]
+  ],
+  "line": "Did you know, the Ranger's House mansion by Greenwich Park was once council tea rooms?",
+  "fact": "Ranger's House, a Georgian mansion by Greenwich Park, was bought by the London County Council in 1902 and became a council sports club and tea rooms.",
+  "source": "Wikipedia: Ranger's House",
+  "year": 1902,
+  "topic": "everyday",
+  "area": "greenwich"
+ },
+ {
+  "id": "vanbrugh-castle-bastille",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Vanbrugh Castle, Maze Hill",
+  "points": [
+   [
+    51.4803,
+    0.0048,
+    250
+   ]
+  ],
+  "line": "Did you know, Vanbrugh Castle in Greenwich was claimed to be modelled on the prison its architect was held in?",
+  "fact": "The architect John Vanbrugh built Vanbrugh Castle on Maze Hill as his home around 1719. Some claimed it copied the Bastille, where he had been jailed.",
+  "source": "Wikipedia: Vanbrugh Castle; Maze Hill",
+  "year": 1719,
+  "topic": "buildings",
+  "area": "greenwich"
+ },
+ {
+  "id": "maze-hill-rescue-home",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mayfield Lodge, Maze Hill",
+  "points": [
+   [
+    51.4807,
+    0.0048,
+    250
+   ]
+  ],
+  "line": "Did you know, old maps marked a 'female reformatory' next to Vanbrugh Castle on Maze Hill?",
+  "fact": "Mayfield Lodge, next to Vanbrugh Castle on Maze Hill, became a Rescue Society for Females home in 1861. On maps it was marked 'female reformatory'.",
+  "source": "Wikipedia: Maze Hill",
+  "year": 1861,
+  "topic": "everyday",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "miller-hospital-round-wards",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Miller Hospital, Greenwich High Road",
+  "points": [
+   [
+    51.47528,
+    -0.02111,
+    250
+   ]
+  ],
+  "line": "Did you know, a Greenwich hospital opened in 1884 with round wards, so germs had no corners to gather in?",
+  "fact": "The Miller Memorial Hospital in Greenwich, opened in 1884, had round wards, so there were no corners where stale air and germs could gather.",
+  "source": "Wikipedia: Miller General Hospital",
+  "year": 1884,
+  "topic": "design",
+  "area": "greenwich"
+ },
+ {
+  "id": "woodlands-belgian-refugees",
+  "kind": "modern",
+  "score": 8,
+  "place": "Woodlands House, Westcombe Park",
+  "points": [
+   [
+    51.4796,
+    0.01628,
+    250
+   ]
+  ],
+  "line": "Did you know, Woodlands House in Westcombe Park took in Belgian refugees during the First World War?",
+  "fact": "During the First World War, Woodlands House, a Georgian villa in Westcombe Park, was a hostel for Belgian refugees.",
+  "source": "Wikipedia: Woodlands House",
+  "year": 1914,
+  "topic": "people",
+  "area": "greenwich"
+ },
+ {
+  "id": "peachum-road-lavinia-fenton",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Peachum Road, Westcombe Park",
+  "points": [
+   [
+    51.48402,
+    0.01846,
+    500
+   ]
+  ],
+  "line": "Did you know, Peachum Road in Westcombe Park is named after a part played by an actress?",
+  "fact": "Peachum Road in Westcombe Park is named after Polly Peachum, a stage role of the actress Lavinia Fenton, who died at Westcombe Manor in 1760.",
+  "source": "Wikipedia: Westcombe Park",
+  "year": 1760,
+  "topic": "names",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "highcombe-congreve-rocket",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Highcombe House, Charlton Road",
+  "points": [
+   [
+    51.47988,
+    0.02735,
+    250
+   ]
+  ],
+  "line": "Did you know, the rocket in 'the rockets' red glare' was invented by a man who lived on Charlton Road?",
+  "fact": "Sir William Congreve lived at Highcombe House on Charlton Road in the 1820s. His Congreve rocket inspired a line in the song The Star-Spangled Banner.",
+  "source": "Wikipedia: Highcombe House",
+  "year": 1826,
+  "topic": "invention",
+  "area": "greenwich"
+ },
+ {
+  "id": "rectory-field-blythe",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Rectory Field, Charlton Road",
+  "points": [
+   [
+    51.47806,
+    0.02806,
+    300
+   ]
+  ],
+  "line": "Did you know, a Deptford lad was talent-spotted bowling practice balls at Blackheath's Rectory Field?",
+  "fact": "In 1897 Deptford-raised Colin Blythe was spotted bowling in practice at Rectory Field, a Blackheath ground. He later played 19 Tests for England.",
+  "source": "Wikipedia: Rectory Field",
+  "year": 1897,
+  "topic": "sport",
+  "area": "greenwich"
+ },
+ {
+  "id": "blackheath-fc-fa-walkout",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Blackheath, the heath",
+  "points": [
+   [
+    51.47,
+    0.009,
+    600
+   ]
+  ],
+  "line": "Did you know, a Blackheath club's walkout from the Football Association helped split football from rugby?",
+  "fact": "Blackheath Football Club, a rugby club, helped found the Football Association in 1863 but quit weeks later over its rules. Other rugby clubs followed.",
+  "source": "Wikipedia: Blackheath F.C.",
+  "year": 1863,
+  "topic": "sport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "blackheath-palatine-refugees",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Blackheath, the heath",
+  "points": [
+   [
+    51.471,
+    0.006,
+    600
+   ]
+  ],
+  "line": "Did you know, army tents on Blackheath housed thousands of German refugees in 1709?",
+  "fact": "In 1709 army tents went up on Blackheath for many of the 15,000 or so German refugees who fled to England. Most later settled in America or Ireland.",
+  "source": "Wikipedia: Blackheath, London",
+  "year": 1709,
+  "topic": "people",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "blackheath-john-ball",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Blackheath, the heath",
+  "points": [
+   [
+    51.469,
+    0.003,
+    600
+   ]
+  ],
+  "line": "Did you know, the rebel priest John Ball preached to the Peasants' Revolt army on Blackheath?",
+  "fact": "In 1381 the radical priest John Ball preached to the Peasants' Revolt rebels on Blackheath, asking who was a gentleman when Adam dug and Eve spun.",
+  "source": "Wikipedia: Peasants' Revolt",
+  "year": 1381,
+  "topic": "politics",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "blackheath-lucky-saturday",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Blackheath, the heath",
+  "points": [
+   [
+    51.4705,
+    -0.001,
+    600
+   ]
+  ],
+  "line": "Did you know, Henry VII attacked the Cornish rebels camped on Blackheath on his 'lucky day'?",
+  "fact": "In 1497 Henry VII let it be known he would attack the Cornish rebels on Blackheath on Monday 19 June. He struck on Saturday the 17th, his lucky day.",
+  "source": "Wikipedia: Battle of Deptford Bridge",
+  "year": 1497,
+  "topic": "war",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "richard-ii-greenwich-river",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Greenwich riverside, Greenwich",
+  "points": [
+   [
+    51.4835,
+    -0.0085,
+    300
+   ]
+  ],
+  "line": "Did you know, the boy king Richard II sailed to Greenwich to meet rebels in 1381 but wouldn't step ashore?",
+  "fact": "In 1381 Richard II, 14, sailed to Greenwich to meet the Peasants' Revolt rebels. He wouldn't land, they wouldn't talk until he did, so he went back.",
+  "source": "Wikipedia: Peasants' Revolt",
+  "year": 1381,
+  "topic": "royals",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "east-greenwich-manor-charters",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Greenwich town centre, Greenwich",
+  "points": [
+   [
+    51.4815,
+    -0.006,
+    600
+   ]
+  ],
+  "line": "Did you know, colonists in New England held their land as part of a royal manor in Greenwich?",
+  "fact": "Royal charters for New England said colonists held their land \"as of his Majesty's manor of East Greenwich\", as if America were part of a royal manor.",
+  "source": "Wikipedia: Greenwich",
+  "year": 1620,
+  "topic": "law",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "peninsula-gunpowder-magazine",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Greenwich Peninsula, Greenwich",
+  "points": [
+   [
+    51.496,
+    -0.002,
+    500
+   ]
+  ],
+  "line": "Did you know, the government's main gunpowder store was on the Greenwich Peninsula until residents complained?",
+  "fact": "From 1695 the government's main gunpowder magazine stood on the Greenwich Peninsula, until residents petitioned Parliament and it moved to Purfleet.",
+  "source": "Wikipedia: Greenwich Peninsula",
+  "year": 1695,
+  "topic": "war",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "peninsula-dutch-drained",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Greenwich Peninsula, Greenwich",
+  "points": [
+   [
+    51.4981,
+    0.00632,
+    600
+   ]
+  ],
+  "line": "Did you know, Dutch engineers drained the marshes the Millennium Dome was built on?",
+  "fact": "The Greenwich Peninsula, where the Millennium Dome was built, was once Greenwich Marshes. Dutch engineers drained it in the 16th century for pasture.",
+  "source": "Wikipedia: Greenwich Peninsula",
+  "year": 1550,
+  "topic": "nature",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "dome-bond-film",
+  "kind": "modern",
+  "score": 8,
+  "place": "Millennium Dome, Greenwich Peninsula",
+  "points": [
+   [
+    51.50282,
+    0.00312,
+    350
+   ]
+  ],
+  "line": "Did you know, James Bond tumbled down the outside of the Millennium Dome in a 1999 film?",
+  "fact": "The World Is Not Enough, the 1999 James Bond film, opens with Bond falling down the outside of the Millennium Dome and hurting his shoulder.",
+  "source": "Wikipedia: Millennium Dome",
+  "year": 1999,
+  "topic": "film",
+  "area": "greenwich"
+ },
+ {
+  "id": "dome-blue-peter-capsule",
+  "kind": "modern",
+  "score": 8,
+  "place": "Millennium Dome, Greenwich Peninsula",
+  "points": [
+   [
+    51.50282,
+    0.00312,
+    350
+   ]
+  ],
+  "line": "Did you know, a Blue Peter time capsule buried under the Millennium Dome was dug up by accident?",
+  "fact": "In 1998 presenters of the children's show Blue Peter buried a time capsule under the Millennium Dome for 2050. It was dug up by mistake in 2017.",
+  "source": "Wikipedia: Millennium Dome",
+  "year": 1998,
+  "topic": "secrets",
+  "area": "greenwich"
+ },
+ {
+  "id": "east-greenwich-heavy-industry",
+  "kind": "modern",
+  "score": 7,
+  "place": "East Greenwich, Greenwich",
+  "points": [
+   [
+    51.486,
+    0.004,
+    600
+   ]
+  ],
+  "line": "Did you know, in 1967 East Greenwich supplied the workers for an eighth of London's heavy industry?",
+  "fact": "In 1967 The Times reported that working-class East Greenwich, by the Blackwall Tunnel, supplied the workers for an eighth of London's heavy industry.",
+  "source": "Wikipedia: Greenwich",
+  "year": 1967,
+  "topic": "work",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "blackwall-tunnel-skeleton",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Blackwall Tunnel, Greenwich Peninsula",
+  "points": [
+   [
+    51.501,
+    0.001,
+    400
+   ]
+  ],
+  "line": "Did you know, the men digging the first Blackwall Tunnel found an elephant's tusk and a staked skeleton?",
+  "fact": "The men who dug the first Blackwall Tunnel, from 1892 to 1897, found an elephant's tusk and a human skeleton with a stake through its middle.",
+  "source": "Wikipedia: Blackwall Tunnel",
+  "year": 1895,
+  "topic": "secrets",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "blackwall-tunnel-bends",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Blackwall Tunnel, Greenwich Peninsula",
+  "points": [
+   [
+    51.501,
+    0.001,
+    400
+   ]
+  ],
+  "line": "Did you know, some say the old Blackwall Tunnel's sharp bends were meant to stop horses bolting?",
+  "fact": "The first Blackwall Tunnel, opened in 1897, bends sharply to meet wharves and miss a sewer. Some sources say the bends also kept horses from bolting.",
+  "source": "Wikipedia: Blackwall Tunnel",
+  "year": 1897,
+  "topic": "transport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "angerstein-wharf-barrier-boulders",
+  "kind": "modern",
+  "score": 7,
+  "place": "Angerstein Wharf, Charlton",
+  "points": [
+   [
+    51.4934,
+    0.02103,
+    300
+   ]
+  ],
+  "line": "Did you know, boulders for the Thames Barrier came in by rail to Charlton's Angerstein Wharf?",
+  "fact": "In the 1970s boulders from Staffordshire for the Thames Barrier came by rail to Angerstein Wharf, an industrial site on the river at Charlton.",
+  "source": "Wikipedia: Angerstein Wharf",
+  "year": 1975,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "morden-college-merchants",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Morden College, Blackheath",
+  "points": [
+   [
+    51.4695,
+    0.0192,
+    300
+   ]
+  ],
+  "line": "Did you know, Blackheath's Morden College was built as a home for merchants ruined by the sea?",
+  "fact": "In 1695 the philanthropist Sir John Morden founded Morden College in Blackheath as a home for merchants ruined by the perils of the sea.",
+  "source": "Wikipedia: Morden College",
+  "year": 1695,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "paragon-no-fishmongers",
+  "kind": "georgian",
+  "score": 8,
+  "place": "The Paragon, Blackheath",
+  "points": [
+   [
+    51.4693,
+    0.01372,
+    300
+   ]
+  ],
+  "line": "Did you know, schoolmasters and fishmongers were barred from living in Blackheath's grand Paragon crescent?",
+  "fact": "John Cator, the landowner, kept the Paragon, a crescent of 14 large Blackheath houses, exclusive by refusing to lease to schoolmasters or fishmongers.",
+  "source": "Wikipedia: The Paragon, Blackheath",
+  "year": 1806,
+  "topic": "everyday",
+  "area": "greenwich"
+ },
+ {
+  "id": "our-ladye-pensioners",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Our Ladye Star of the Sea, Croom's Hill",
+  "points": [
+   [
+    51.4763,
+    -0.0061,
+    250
+   ]
+  ],
+  "line": "Did you know, Greenwich's Catholic church on Croom's Hill began as a mission to 500 old sailors?",
+  "fact": "Our Ladye Star of the Sea, a Catholic church on Croom's Hill, began as a 1793 mission to about 500 Catholic pensioners at Greenwich's naval hospital.",
+  "source": "Wikipedia: Our Ladye Star of the Sea",
+  "year": 1793,
+  "topic": "religion",
+  "area": "greenwich"
+ },
+ {
+  "id": "greenwich-park-station-1917",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Stockwell Street, Greenwich",
+  "points": [
+   [
+    51.4797,
+    -0.01,
+    300
+   ]
+  ],
+  "line": "Did you know, Greenwich once had a second station, called Greenwich Park, that closed in 1917?",
+  "fact": "Greenwich Park station opened on Stockwell Street, by Crooms Hill, in 1888. Most people kept using the older Greenwich station, so it closed in 1917.",
+  "source": "Wikipedia: Greenwich Park; Crooms Hill",
+  "year": 1888,
+  "topic": "transport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "woolwich-racs-twenty-workers",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Royal Arsenal Co-operative Society, Plumstead",
+  "points": [
+   [
+    51.48699,
+    0.07981,
+    500
+   ]
+  ],
+  "line": "Did you know, a Co-op with half a million members began with Royal Arsenal workers buying food in Plumstead?",
+  "fact": "In 1868 Royal Arsenal workers bought food together in a Plumstead house. Their Royal Arsenal Co-operative Society reached half a million members.",
+  "source": "Wikipedia: Royal Arsenal",
+  "year": 1868,
+  "topic": "shops",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "royal-arsenal-silk-stockings",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Arsenal, Woolwich",
+  "points": [
+   [
+    51.49118,
+    0.06994,
+    350
+   ]
+  ],
+  "line": "Did you know, after the war Woolwich's Royal Arsenal made machines for knitting silk stockings?",
+  "fact": "After the Second World War the Royal Arsenal, Woolwich's arms works, built knitting frames for the silk stockings trade until 1952.",
+  "source": "Wikipedia: Royal Arsenal",
+  "year": 1950,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "dial-square-danskin",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Dial Arch, Royal Arsenal, Woolwich",
+  "points": [
+   [
+    51.4918,
+    0.0685,
+    300
+   ]
+  ],
+  "line": "Did you know, the football club Arsenal began as a Woolwich works team, and a Scot bought its first ball?",
+  "fact": "The football club Arsenal began in 1886 as Dial Square, a Royal Arsenal workers' team in Woolwich. A Scot, David Danskin, bought its first ball.",
+  "source": "Wikipedia: History of Arsenal F.C. (1886–1966); Royal Arsenal",
+  "year": 1886,
+  "topic": "sport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "woolwich-auto-stacker",
+  "kind": "modern",
+  "score": 9,
+  "place": "Beresford Street, Woolwich",
+  "points": [
+   [
+    51.4925,
+    0.066,
+    400
+   ]
+  ],
+  "line": "Did you know, Princess Margaret opened a car park in Woolwich that never worked?",
+  "fact": "The Auto Stacker, a car park on the old Empire Theatre site in Woolwich, was opened by Princess Margaret in 1961. It never worked.",
+  "source": "Wikipedia: Woolwich",
+  "year": 1961,
+  "topic": "transport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "beresford-square-illegal-market",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Beresford Square, Woolwich",
+  "points": [
+   [
+    51.49134,
+    0.06962,
+    300
+   ]
+  ],
+  "line": "Did you know, Woolwich's market in Beresford Square was illegal until 1879?",
+  "fact": "Woolwich's market drifted to the Royal Arsenal's gate in Beresford Square. The police kept clearing it away until it was made legal in 1879.",
+  "source": "Wikipedia: Woolwich",
+  "year": 1879,
+  "topic": "shops",
+  "area": "greenwich"
+ },
+ {
+  "id": "woolwich-dockyard-malaria-pay",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Woolwich Dockyard, Woolwich",
+  "points": [
+   [
+    51.49444,
+    0.05611,
+    400
+   ]
+  ],
+  "line": "Did you know, Woolwich Dockyard paid its workers up to a third extra because of the malarial marshes?",
+  "fact": "In the 18th century malarial marshes made Woolwich Dockyard unpopular, so its workers earned up to a third more than in other naval towns.",
+  "source": "Wikipedia: Woolwich; Woolwich Dockyard",
+  "year": 1750,
+  "topic": "work",
+  "area": "greenwich"
+ },
+ {
+  "id": "woolwich-dockyard-church-eltham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Woolwich Dockyard, Woolwich",
+  "points": [
+   [
+    51.4938,
+    0.057,
+    350
+   ]
+  ],
+  "line": "Did you know, Woolwich Dockyard's church was taken down and rebuilt in Eltham?",
+  "fact": "Woolwich Dockyard's church of 1856, built for its workers and marines, was taken apart in 1932 and rebuilt in Eltham as St Barnabas's.",
+  "source": "Wikipedia: Woolwich Dockyard",
+  "year": 1932,
+  "topic": "religion",
+  "area": "greenwich"
+ },
+ {
+  "id": "woolwich-ghent-abbots",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Old Woolwich, Woolwich",
+  "points": [
+   [
+    51.493,
+    0.0592,
+    500
+   ]
+  ],
+  "line": "Did you know, Woolwich was once ruled by abbots in Ghent, which is why the Domesday Book leaves it out?",
+  "fact": "From the 10th to the 12th century the abbots of St Peter's Abbey in Ghent held Woolwich, so the Domesday Book left it out.",
+  "source": "Wikipedia: St Mary Magdalene Woolwich; Woolwich",
+  "year": 950,
+  "topic": "religion",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "granada-woolwich-beatles",
+  "kind": "modern",
+  "score": 8,
+  "place": "Granada Cinema, Woolwich",
+  "points": [
+   [
+    51.4932,
+    0.06188,
+    250
+   ]
+  ],
+  "line": "Did you know, the band the Beatles played Woolwich's Granada cinema in 1963, on tour with the singer Roy Orbison?",
+  "fact": "The Granada, a 1937 cinema on Powis Street, Woolwich, also put on concerts. In 1963 the band the Beatles played there with the singer Roy Orbison.",
+  "source": "Wikipedia: Granada Cinema, Woolwich",
+  "year": 1963,
+  "topic": "music",
+  "area": "greenwich"
+ },
+ {
+  "id": "gurdwara-woolwich-methodist",
+  "kind": "modern",
+  "score": 8,
+  "place": "Gurdwara Sahib, Woolwich",
+  "points": [
+   [
+    51.49039,
+    0.0626,
+    250
+   ]
+  ],
+  "line": "Did you know, a Woolwich gurdwara began as an 1816 Methodist chapel for the soldiers of the garrison?",
+  "fact": "Gurdwara Sahib Woolwich was built in 1816 as a Methodist chapel for the garrison. By 1977 hardly anyone came, and local Sikhs bought it.",
+  "source": "Wikipedia: Gurdwara Sahib Woolwich",
+  "year": 1977,
+  "topic": "religion",
+  "area": "greenwich"
+ },
+ {
+  "id": "garrison-church-lamb-mosaic",
+  "kind": "modern",
+  "score": 8,
+  "place": "St George's Garrison Church, Woolwich",
+  "points": [
+   [
+    51.48537,
+    0.06311,
+    250
+   ]
+  ],
+  "line": "Did you know, a mosaic rescued from a bombed Woolwich church ended up in one of its toilets?",
+  "fact": "A flying bomb gutted St George's Garrison Church, Woolwich, in 1944. Its Lamb of God mosaic was pulled from the rubble and ended up in a toilet.",
+  "source": "Wikipedia: St George's Garrison Church, Woolwich",
+  "year": 1944,
+  "topic": "art",
+  "area": "greenwich"
+ },
+ {
+  "id": "rotunda-wellington-ballroom",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Rotunda, Woolwich Common",
+  "points": [
+   [
+    51.4842,
+    0.053,
+    300
+   ]
+  ],
+  "line": "Did you know, Woolwich's Rotunda began as a temporary ballroom for a party for the Duke of Wellington?",
+  "fact": "The Rotunda on Woolwich Common began in 1814 as a tent-shaped ballroom at the Prince Regent's Carlton House, for a party for the Duke of Wellington.",
+  "source": "Wikipedia: Rotunda, Woolwich",
+  "year": 1814,
+  "topic": "buildings",
+  "area": "greenwich"
+ },
+ {
+  "id": "st-marys-gardens-fanny-wilkinson",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary's Gardens, Woolwich",
+  "points": [
+   [
+    51.4932,
+    0.0588,
+    250
+   ]
+  ],
+  "line": "Did you know, Woolwich's old churchyard was made into a park by one of Britain's first women landscape gardeners?",
+  "fact": "In 1893 Fanny Wilkinson, one of Britain's first women landscape gardeners, made the churchyard of St Mary Magdalene, Woolwich, into a park.",
+  "source": "Wikipedia: St Mary Magdalene Woolwich",
+  "year": 1893,
+  "topic": "nature",
+  "area": "greenwich"
+ },
+ {
+  "id": "red-barracks-national-health",
+  "kind": "modern",
+  "score": 7,
+  "place": "Red Barracks, Woolwich",
+  "points": [
+   [
+    51.48953,
+    0.05417,
+    300
+   ]
+  ],
+  "line": "Did you know, a Woolwich military hospital was used for a 1973 comedy film just before it was knocked down?",
+  "fact": "The Red Barracks in Woolwich, built as a Royal Marine hospital, was used to film the 1973 comedy The National Health, then demolished in 1975.",
+  "source": "Wikipedia: Red Barracks, Woolwich",
+  "year": 1973,
+  "topic": "film",
+  "area": "greenwich"
+ },
+ {
+  "id": "woolwich-midwives-1905",
+  "kind": "modern",
+  "score": 8,
+  "place": "British Hospital for Mothers and Babies, Woolwich",
+  "points": [
+   [
+    51.4904,
+    0.05012,
+    500
+   ]
+  ],
+  "line": "Did you know, three midwives opened a six-bed home in Woolwich in 1905 to make midwifery a profession?",
+  "fact": "In 1905 the midwives Alice Gregory, Lelia Parnell and Maud Cashmore opened a six-bed home in Woolwich to train midwives as professionals.",
+  "source": "Wikipedia: British Hospital for Mothers and Babies",
+  "year": 1905,
+  "topic": "work",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "rma-woolwich-snooker",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Royal Military Academy, Woolwich",
+  "points": [
+   [
+    51.475,
+    0.0575,
+    350
+   ]
+  ],
+  "line": "Did you know, the game snooker is said to be named after slang for new cadets at a Woolwich academy?",
+  "fact": "The cue game snooker is said to be named after snooks, slang for new cadets at the Royal Military Academy, Woolwich, which trained army officers.",
+  "source": "Wikipedia: Royal Military Academy, Woolwich",
+  "year": 1875,
+  "topic": "sport",
+  "area": "greenwich"
+ },
+ {
+  "id": "ra-barracks-honour-cannons",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Royal Artillery Barracks, Woolwich",
+  "points": [
+   [
+    51.4828,
+    0.05972,
+    350
+   ]
+  ],
+  "line": "Did you know, the bronze woman at Woolwich's Royal Artillery Barracks was cast from captured Russian cannons?",
+  "fact": "The 1861 Crimean War memorial at Woolwich's Royal Artillery Barracks, a bronze woman named Honour, was cast from Russian cannons taken at Sebastopol.",
+  "source": "Wikipedia: Woolwich Common",
+  "year": 1861,
+  "topic": "war",
+  "area": "greenwich"
+ },
+ {
+  "id": "ra-barracks-families-1841",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Royal Artillery Barracks, Woolwich",
+  "points": [
+   [
+    51.484,
+    0.061,
+    350
+   ]
+  ],
+  "line": "Did you know, in 1841 hundreds of women and children lived inside Woolwich's Royal Artillery Barracks?",
+  "fact": "The 1841 census found 759 women and children living among the soldiers in Woolwich's Royal Artillery Barracks. Married soldiers had no homes.",
+  "source": "Wikipedia: Royal Artillery Barracks",
+  "year": 1841,
+  "topic": "everyday",
+  "area": "greenwich"
+ },
+ {
+  "id": "woolwich-common-nuclear-lab",
+  "kind": "modern",
+  "score": 9,
+  "place": "Woolwich Common, Woolwich",
+  "points": [
+   [
+    51.4795,
+    0.056,
+    500
+   ]
+  ],
+  "line": "Did you know, parts for Britain's early nuclear weapons were made in a laboratory on Woolwich Common?",
+  "fact": "In the early 1950s a laboratory by Ha-ha Road on Woolwich Common made and tested parts for Britain's early nuclear weapons.",
+  "source": "Wikipedia: Woolwich Common",
+  "year": 1952,
+  "topic": "secrets",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "siemens-woolwich-pluto",
+  "kind": "modern",
+  "score": 8,
+  "place": "Siemens Brothers, Woolwich",
+  "points": [
+   [
+    51.495,
+    0.047,
+    500
+   ]
+  ],
+  "line": "Did you know, a Woolwich cable factory designed the wartime pipeline that carried petrol under the sea to France?",
+  "fact": "Siemens Brothers' cable works in Woolwich adapted a sea cable to carry petrol, testing it under the Thames. It became PLUTO, the pipeline to France.",
+  "source": "Wikipedia: Siemens Brothers",
+  "year": 1944,
+  "topic": "war",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "charlton-garden-house-lavatory",
+  "kind": "modern",
+  "score": 8,
+  "place": "Charlton House, Charlton",
+  "points": [
+   [
+    51.4812,
+    0.03611,
+    250
+   ]
+  ],
+  "line": "Did you know, a garden house at Charlton House, often credited to the architect Inigo Jones, became a public toilet?",
+  "fact": "Charlton House's brick garden house of about 1630, often credited to the architect Inigo Jones, became a public lavatory between the world wars.",
+  "source": "Wikipedia: Garden house at Charlton House",
+  "year": 1925,
+  "topic": "buildings",
+  "area": "greenwich"
+ },
+ {
+  "id": "maryon-park-blowup",
+  "kind": "modern",
+  "score": 8,
+  "place": "Maryon Park, Charlton",
+  "points": [
+   [
+    51.489,
+    0.043,
+    350
+   ]
+  ],
+  "line": "Did you know, the key scene of the 1966 film Blowup was shot in Charlton's Maryon Park?",
+  "fact": "The director Michelangelo Antonioni shot several scenes of his 1966 film Blowup in Maryon Park, Charlton, including its central murder scene.",
+  "source": "Wikipedia: Maryon Park; Charlton, London",
+  "year": 1966,
+  "topic": "film",
+  "area": "greenwich"
+ },
+ {
+  "id": "valley-party-1990",
+  "kind": "modern",
+  "score": 9,
+  "place": "The Valley, Charlton",
+  "points": [
+   [
+    51.48767,
+    0.03899,
+    400
+   ]
+  ],
+  "line": "Did you know, Charlton Athletic fans set up a political party to get their stadium, the Valley, rebuilt?",
+  "fact": "When the council blocked rebuilding the Valley, Charlton Athletic's ground, fans formed the Valley Party. In 1990 it won 15,000 votes and got its way.",
+  "source": "Wikipedia: The Valley (London)",
+  "year": 1990,
+  "topic": "politics",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "charlton-horn-fair-abolished",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hornfair Park, Charlton",
+  "points": [
+   [
+    51.47588,
+    0.03898,
+    400
+   ]
+  ],
+  "line": "Did you know, Charlton's Horn Fair got so rowdy that the Home Secretary abolished it in 1872?",
+  "fact": "Charlton's Horn Fair, held every 18 October and recalled in the name Hornfair Park, was so lawless that the Home Secretary abolished it in 1872.",
+  "source": "Wikipedia: Charlton, London; Charlton Horn Fair",
+  "year": 1872,
+  "topic": "traditions",
+  "area": "greenwich"
+ },
+ {
+  "id": "charlton-svevo-paint",
+  "kind": "modern",
+  "score": 7,
+  "place": "Charlton Church Lane, Charlton",
+  "points": [
+   [
+    51.4845,
+    0.0365,
+    400
+   ]
+  ],
+  "line": "Did you know, the Italian writer Italo Svevo lived in Charlton, making paint for Royal Navy ships?",
+  "fact": "The Italian writer Italo Svevo lived on Charlton Church Lane from 1903 to 1913, setting up a factory making underwater paint for Royal Navy ships.",
+  "source": "Wikipedia: Charlton, London",
+  "year": 1903,
+  "topic": "books",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "severndroog-paris-survey",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Severndroog Castle, Shooter's Hill",
+  "points": [
+   [
+    51.4666,
+    0.0599,
+    300
+   ]
+  ],
+  "line": "Did you know, Severndroog Castle helped link Greenwich and Paris by survey, which led to the Ordnance Survey?",
+  "fact": "From 1784 surveyors used Severndroog Castle, a folly on Shooter's Hill, to link Greenwich and Paris by survey. Their work led to the Ordnance Survey.",
+  "source": "Wikipedia: Severndroog Castle",
+  "year": 1784,
+  "topic": "science",
+  "area": "greenwich"
+ },
+ {
+  "id": "shooters-hill-robin-hood-breakfast",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Shooter's Hill",
+  "points": [
+   [
+    51.467,
+    0.066,
+    600
+   ]
+  ],
+  "line": "Did you know, Henry VIII breakfasted in a Shooter's Hill wood with guards dressed as Robin Hood's men?",
+  "fact": "In May 1515 Henry VIII and Catherine of Aragon had breakfast in a wood on Shooter's Hill, with royal guards dressed as Robin Hood and his men.",
+  "source": "Wikipedia: Shooters Hill",
+  "year": 1515,
+  "topic": "royals",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "shooters-hill-ypres-milestone",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ Church, Shooter's Hill",
+  "points": [
+   [
+    51.4689,
+    0.0654,
+    500
+   ]
+  ],
+  "line": "Did you know, an old milestone on Shooter's Hill also gives the distance to Ypres?",
+  "fact": "An old milestone by Christ Church, Shooter's Hill, shows the miles to London Bridge. A later plate for the Battle of Ypres adds 130 miles to Ypres.",
+  "source": "Wikipedia: Shooters Hill",
+  "year": 1918,
+  "topic": "war",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "royal-herbert-kate-bush",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Herbert Hospital, Shooter's Hill",
+  "points": [
+   [
+    51.4708,
+    0.0507,
+    300
+   ]
+  ],
+  "line": "Did you know, the singer Kate Bush filmed a music video in the empty Royal Herbert Hospital on Shooter's Hill?",
+  "fact": "In 1986 the singer Kate Bush filmed her Experiment IV video in the Royal Herbert Hospital on Shooter's Hill, an army hospital empty since 1977.",
+  "source": "Wikipedia: Royal Herbert Hospital",
+  "year": 1986,
+  "topic": "music",
+  "area": "greenwich"
+ },
+ {
+  "id": "royal-herbert-luftwaffe-ward",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Herbert Hospital, Shooter's Hill",
+  "points": [
+   [
+    51.4715,
+    0.0515,
+    300
+   ]
+  ],
+  "line": "Did you know, shot-down German airmen had their own ward at the Royal Herbert Hospital on Shooter's Hill?",
+  "fact": "In World War Two the Royal Herbert, an army hospital on Shooter's Hill, treated shot-down German Luftwaffe crews as prisoners in a ward of their own.",
+  "source": "Wikipedia: Royal Herbert Hospital",
+  "year": 1940,
+  "topic": "war",
+  "area": "greenwich"
+ },
+ {
+  "id": "brook-hospital-care-by-parent",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brook General Hospital, Shooter's Hill",
+  "points": [
+   [
+    51.4721,
+    0.0476,
+    300
+   ]
+  ],
+  "line": "Did you know, a Shooter's Hill hospital was letting parents help nurse their sick children back in 1971?",
+  "fact": "In 1971 Brook General Hospital, Shooter's Hill, opened a colourful children's unit where parents were encouraged to care for their own children.",
+  "source": "Wikipedia: Brook General Hospital",
+  "year": 1971,
+  "topic": "everyday",
+  "area": "greenwich"
+ },
+ {
+  "id": "shrewsbury-barrow-last-of-six",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Shrewsbury Barrow, Shooter's Hill",
+  "points": [
+   [
+    51.47471,
+    0.07024,
+    250
+   ]
+  ],
+  "line": "Did you know, a Bronze Age burial mound sits on a street corner on Shooter's Hill, the last of six?",
+  "fact": "The mound at Brinklow Crescent and Plum Lane, Shooter's Hill, is a Bronze Age burial mound. Five others nearby were lost to housing in the 1930s.",
+  "source": "Wikipedia: Shrewsbury Barrow",
+  "year": -1500,
+  "topic": "ancient",
+  "area": "greenwich"
+ },
+ {
+  "id": "oxleas-wood-road-protest",
+  "kind": "modern",
+  "score": 8,
+  "place": "Oxleas Wood, Shooter's Hill",
+  "points": [
+   [
+    51.4665,
+    0.07,
+    500
+   ]
+  ],
+  "line": "Did you know, over 3,000 people pledged civil disobedience to stop a road being built through Oxleas Wood?",
+  "fact": "A new river crossing was planned through Oxleas Wood. Over 3,000 people pledged civil disobedience to save it, and in 1993 the plan was dropped.",
+  "source": "Wikipedia: Oxleas Wood",
+  "year": 1993,
+  "topic": "politics",
+  "area": "greenwich"
+ },
+ {
+  "id": "plumstead-ancient-trackway",
+  "kind": "prehistory",
+  "score": 9,
+  "place": "Belmarsh, Plumstead",
+  "points": [
+   [
+    51.4941,
+    0.0891,
+    500
+   ]
+  ],
+  "line": "Did you know, a wooden path nearly 6,000 years old was found in a peat bog by Belmarsh Prison?",
+  "fact": "In 2009 archaeologists digging a peat bog beside Belmarsh Prison in Plumstead found an ancient wooden trackway, nearly 6,000 years old.",
+  "source": "Wikipedia: Plumstead",
+  "year": -4000,
+  "topic": "ancient",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "abbey-wood-closing-time",
+  "kind": "modern",
+  "score": 8,
+  "place": "Abbey Arms, Abbey Wood",
+  "points": [
+   [
+    51.4905,
+    0.1195,
+    400
+   ]
+  ],
+  "line": "Did you know, Abbey Wood drinkers swapped pubs every night to get an extra half hour in London?",
+  "fact": "Abbey Wood's Harrow Inn was in Kent, where pubs shut at 10.30pm, so each night its drinkers moved to the Abbey Arms, in London, which closed at 11.",
+  "source": "Wikipedia: Abbey Wood",
+  "year": 1950,
+  "topic": "everyday",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "abbey-wood-east-london-cemetery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Thames marshes, Abbey Wood",
+  "points": [
+   [
+    51.496,
+    0.112,
+    600
+   ]
+  ],
+  "line": "Did you know, Abbey Wood was picked to be the single burial ground for all of east London?",
+  "fact": "In an 1850 burial crisis, a plan passed to shut London's old burial grounds and bury east London's dead by the Thames at Abbey Wood. It was dropped.",
+  "source": "Wikipedia: Abbey Wood",
+  "year": 1850,
+  "topic": "everyday",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "bostall-estate-no-pubs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bostall Estate, Abbey Wood",
+  "points": [
+   [
+    51.4855,
+    0.115,
+    500
+   ]
+  ],
+  "line": "Did you know, the Royal Arsenal's Co-op built a whole estate in Abbey Wood without a single pub?",
+  "fact": "Abbey Wood's Bostall Estate, built by the Royal Arsenal Co-operative Society from 1900, had a school and shops but, like much housing then, no pubs.",
+  "source": "Wikipedia: Abbey Wood",
+  "year": 1900,
+  "topic": "everyday",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "thamesmead-swedish-lakes",
+  "kind": "modern",
+  "score": 8,
+  "place": "Thamesmead",
+  "points": [
+   [
+    51.501,
+    0.105,
+    600
+   ]
+  ],
+  "line": "Did you know, Thamesmead got its lakes and canals because water was thought to calm young people?",
+  "fact": "Thamesmead's lakes and canals were an idea borrowed from estates in Sweden, where water was thought to cut vandalism and crime among the young.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1967,
+  "topic": "design",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "thamesmead-aphex-twin",
+  "kind": "modern",
+  "score": 8,
+  "place": "Thamesmead",
+  "points": [
+   [
+    51.4985,
+    0.11,
+    600
+   ]
+  ],
+  "line": "Did you know, the video for Aphex Twin's track Come to Daddy was shot among Thamesmead's concrete blocks?",
+  "fact": "In 1997 the video for Come to Daddy, by the electronic musician Aphex Twin, was shot among Thamesmead's concrete housing.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1997,
+  "topic": "music",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "thamesmead-vietnamese-refugees",
+  "kind": "modern",
+  "score": 7,
+  "place": "Thamesmead",
+  "points": [
+   [
+    51.503,
+    0.098,
+    600
+   ]
+  ],
+  "line": "Did you know, Vietnamese refugees made a home in Thamesmead in the late 1970s?",
+  "fact": "In the late 1970s, after the Fall of Saigon, Vietnamese refugees formed a small community in Thamesmead, then a mostly white, working-class estate.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1978,
+  "topic": "people",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "progress-estate-ten-months",
+  "kind": "modern",
+  "score": 7,
+  "place": "Progress Estate, Well Hall",
+  "points": [
+   [
+    51.459,
+    0.052,
+    500
+   ]
+  ],
+  "line": "Did you know, Well Hall's Progress Estate was built in under a year for Royal Arsenal munitions workers?",
+  "fact": "The government built Well Hall's Progress Estate between February and December 1915, for the flood of wartime workers at Woolwich's Royal Arsenal.",
+  "source": "Wikipedia: Eltham; Well Hall",
+  "year": 1915,
+  "topic": "buildings",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "eltham-sunday-cricket-1654",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Eltham",
+  "points": [
+   [
+    51.45148,
+    0.05177,
+    600
+   ]
+  ],
+  "line": "Did you know, three men were prosecuted in Eltham in 1654 for playing cricket on a Sunday?",
+  "fact": "In 1654 three Eltham men were taken to court for playing cricket on a Sunday. The case is one of the earliest records of the sport.",
+  "source": "Wikipedia: Eltham",
+  "year": 1654,
+  "topic": "sport",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "eltham-palace-lemur",
+  "kind": "modern",
+  "score": 8,
+  "place": "Eltham Palace, Eltham",
+  "points": [
+   [
+    51.4471,
+    0.0484,
+    300
+   ]
+  ],
+  "line": "Did you know, a pet lemur had its own room at Eltham Palace?",
+  "fact": "From 1933 Stephen and Virginia Courtauld, who built a modern home at Eltham Palace, kept a pet lemur, Mah-Jongg, with his own room upstairs.",
+  "source": "Wikipedia: Eltham Palace",
+  "year": 1935,
+  "topic": "animals",
+  "area": "greenwich"
+ },
+ {
+  "id": "bob-hope-theatre-eltham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bob Hope Theatre, Eltham",
+  "points": [
+   [
+    51.45074,
+    0.04758,
+    250
+   ]
+  ],
+  "line": "Did you know, the star Bob Hope, born in Eltham, saved the town's little theatre with money from golf?",
+  "fact": "When Eltham Little Theatre lost its lease in 1979, Eltham-born star Bob Hope raised £58,000 from golf to save it. In 1982 it was renamed after him.",
+  "source": "Wikipedia: The Bob Hope Theatre",
+  "year": 1982,
+  "topic": "people",
+  "area": "greenwich"
+ },
+ {
+  "id": "eltham-gallipoli-chapel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Holy Trinity Church, Eltham",
+  "points": [
+   [
+    51.44835,
+    0.06446,
+    250
+   ]
+  ],
+  "line": "Did you know, an Eltham vicar wounded at Gallipoli turned part of his church into a memorial chapel?",
+  "fact": "Henry Hall, vicar of Holy Trinity, Eltham, was wounded at Gallipoli as an army chaplain. Back home he made a side chapel into a Gallipoli memorial.",
+  "source": "Wikipedia: Church of Holy Trinity, Eltham",
+  "year": 1917,
+  "topic": "war",
+  "area": "greenwich"
+ },
+ {
+  "id": "new-eltham-cold-war-blockhouse",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Eltham Library, New Eltham",
+  "points": [
+   [
+    51.4377,
+    0.07037,
+    500
+   ]
+  ],
+  "line": "Did you know, a windowless Cold War control centre was built behind New Eltham library?",
+  "fact": "In 1954 a windowless blockhouse went up behind New Eltham library as part of London's Cold War civil defences, the control centre for Woolwich.",
+  "source": "Wikipedia: New Eltham",
+  "year": 1954,
+  "topic": "secrets",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "kidbrooke-kites-name",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Kidbrooke",
+  "points": [
+   [
+    51.4652,
+    0.0429,
+    600
+   ]
+  ],
+  "line": "Did you know, Kidbrooke means the brook where kites were seen?",
+  "fact": "Kidbrooke takes its name from the Kyd Brook, a stream whose Saxon name meant the brook where kites, the birds of prey, were seen.",
+  "source": "Wikipedia: Kidbrooke",
+  "year": 700,
+  "topic": "names",
+  "area": "greenwich",
+  "rough": true
+ },
+ {
+  "id": "plumstead-windmill-stage-collapse",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Plumstead Common Windmill, Plumstead",
+  "points": [
+   [
+    51.48172,
+    0.08412,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1827 the stage round Plumstead Common's windmill collapsed under crowds watching a mock battle?",
+  "fact": "In 1827 a crowd packed onto the stage, a first-floor ledge round Plumstead Common's windmill, to watch a mock battle. It collapsed, hurting several.",
+  "source": "Wikipedia: Plumstead Common Windmill",
+  "year": 1827,
+  "topic": "everyday",
+  "area": "greenwich"
+ }
+]
