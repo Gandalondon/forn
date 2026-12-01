@@ -28,8 +28,8 @@ After launch
 - Knock-on: the 28/24px step-down adds two font sizes to the card while any long card remains; once all shipped cards are 150 characters or less, check none trigger it and remove the two .long rules.
 
 ## Open area review pages (nightly run reads these first)
-- **Spot check batch 20 (not blocking):** https://claude.ai/artifact/QSzYub7DQkymvpzVumqVQ7 : 12 random shipped City and Greenwich cards, four nights of three plus two older cards each (content/review/batch20-spotcheck.json). Answers land in the review-batch-20 collection (empty at publish, 1 Dec).
-- Closed 1 Dec: batch 19 (12 of 12 kept; Lambeth shipped). Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
+- None open. Closed 1 Dec, 14:05: spot check batch 20 (City and Greenwich): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled.
+- Closed 1 Dec, earlier: batch 19 (12 of 12 kept; Lambeth shipped). Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
 - **From 30 Nov (Tony said yes): new areas ship once the automatic gate passes, two a night; each night adds one spot-check page of 12 shipped cards, which never blocks a run.** Rejected cards come out of spots.json at once; 2 or more rejects of 12 and the pattern is fixed across that area. 5 or more pages waiting: one area a night.
 
 ### Latest: Tue 1 Dec 2026, early hours (nightly area run 5, scheduled session: first ship-on-the-gate night)
