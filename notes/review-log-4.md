@@ -36,3 +36,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - 12 of 12 new kept, 8 of 8 older kept, all four nights rated good. No notes, no comments.
 - Nothing pulled from spots.json. Reject rate: 20: 0 of 12.
 - Read: the gate with the blind rule 23 read (28 of 203 fixed or dropped before shipping) is holding at Tony's bar. Keep the same brief and gate for the next areas.
+
+## 2 Dec 2026, early hours: nightly run 6 (no pages to answer)
+- No page was open (batch 20 closed 12 of 12), so nothing from Tony to log. Camden (122) and Croydon (114) shipped on the automatic gate; spot check batch 21 published (not blocking).
+- Writing followed the same brief as 1 Dec (every card names its place, subject and kind; one detail; no jargon). The blind read flagged 23 of 236 (10%, down from 14% on 1 Dec): mostly unexplained names or terms (Gorsedd, the Nest, Aintree, an atmospheric railway) and stray second details. All fixed before shipping.

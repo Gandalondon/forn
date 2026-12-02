@@ -1,0 +1,79 @@
+import json, sys, glob, os, re
+S = os.path.dirname(os.path.abspath(__file__))
+PATCH, cmd = sys.argv[1], sys.argv[2]
+boro = PATCH.split("-")[0]
+meta = {x["title"]: x for x in json.load(open(f"{S}/{boro}-keep.json"))}
+raw = {}
+for f in glob.glob(f"{S}/raw-{boro}-*/raw.json"):
+    raw.update(json.load(open(f)))
+def inpatch(x):
+    la = x["lat"]
+    if PATCH == "camden-s": return la < 51.530
+    if PATCH == "camden-m": return 51.530 <= la < 51.552
+    if PATCH == "camden-n": return la >= 51.552
+    if PATCH == "croydon-n": return la >= 51.368
+    if PATCH == "croydon-s": return la < 51.368
+arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
+def clean(t):
+    t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)
+    t = re.sub(r"\{\|.*?\|\}", "", t, flags=re.S)
+    t = re.sub(r"\n{3,}", "\n\n", t)
+    return t.strip()
+if cmd == "list":
+    for t, m in sorted(arts.items()):
+        print(f"{t} | {len(raw[t])} chars | {m['lat']:.5f}, {m['lng']:.5f} | {', '.join(m['types'][:3])}")
+    print(len(arts), "articles")
+elif cmd == "show":
+    t = sys.argv[3]
+    if t not in raw: print("not found; titles are case-sensitive, use list"); sys.exit(1)
+    m = meta.get(t, {})
+    print(f"== {t} ({m.get('lat')}, {m.get('lng')})\n"); print(clean(raw[t]))
+elif cmd == "check":
+    facts = json.load(open(f"{S}/out-{PATCH}-facts.json")); src = json.load(open(f"{S}/out-{PATCH}-sources.json"))
+    def toks(t): return re.findall(r"[a-z0-9']+", t.lower())
+    def copied(ours, s):
+        a = toks(re.sub(r'["“][^"”]*["”]', " ", ours)); b = " " + " ".join(toks(s)) + " "; best = 0
+        for i in range(len(a)):
+            for j in range(i + best + 1, len(a) + 1):
+                if " " + " ".join(a[i:j]) + " " in b: best = j - i
+                else: break
+        return best
+    STOP = {"Did", "The", "A", "An", "It", "It's", "In", "For", "One", "When", "Its", "This", "Two", "Three", "After", "Before",
+            "Until", "From", "On", "At", "By", "His", "Her", "Their", "They", "He", "She", "Most", "Some", "Only", "Every", "Each",
+            "There", "That", "Then", "With", "Over", "Under", "Near", "London's", "Today", "During", "Both", "As", "Of"}
+    ids = set(); n9 = 0
+    for f in facts:
+        p = []
+        if f["id"] in ids: p.append("duplicate id")
+        ids.add(f["id"])
+        w = len(f["fact"].split())
+        if w > 35 or len(f["fact"]) > 150: p.append(f"card {w} words {len(f['fact'])} chars (max 35/150)")
+        if len(f["line"].split()) > 20 or len(f["line"]) > 120: p.append(f"line {len(f['line'].split())} words {len(f['line'])} chars (max 20/120)")
+        if not f["line"].startswith("Did you know, ") or not f["line"].endswith("?"): p.append("line form")
+        both = f["fact"] + " " + f["line"][14:]
+        for pat in [r"\b(you|your|described as|allegedly|reportedly|famously|iconic|legendary)\b", r"\w'd\b", "—", "!", r"\bhere\b"]:
+            if re.search(pat, both, re.I): p.append("banned: " + pat)
+        if "?" in f["fact"]: p.append("? in card")
+        if re.search(r"\b(may have|might have|possibly|probably|said to|reputedly)\b", both, re.I): p.append("hedge: check the source hedges too")
+        if re.search(r"\b(still|today|now|currently)\b", f["fact"], re.I): p.append("stale word? (rule 20)")
+        s = src.get(f["id"])
+        if not s: p.append("no source sentences")
+        else:
+            st = " ".join(s)
+            a = f["source"].replace("Wikipedia: ", "")
+            if a in raw:
+                body = re.sub(r"\s+", " ", raw[a])
+                for x in s:
+                    if re.sub(r"\s+", " ", x).strip() not in body: p.append("sentence not verbatim in article: " + x[:60])
+            else: p.append("source title not an article in the set: " + a)
+            c = copied(f["fact"], st)
+            if c > 9: p.append(f"copies {c} words in a row (max 9)")
+            tk = re.findall(r"\b\d[\d,]*\b|\b[A-Z][a-zA-Z'’]+\b", both)
+            flat = st.replace(",", "")
+            miss = sorted({t for t in tk if t not in STOP and t.replace(",", "") not in flat and t.rstrip("'s").replace("’s", "") not in st})
+            if miss: p.append("not in saved source: " + ", ".join(miss))
+        if f.get("score", 0) >= 9: n9 += 1
+        for k in ("id", "kind", "score", "place", "points", "line", "fact", "source", "year", "topic", "area"):
+            if k not in f: p.append("missing key " + k)
+        if p: print(f["id"], "::", "; ".join(p))
+    print(f"{len(facts)} cards, {n9} scored 9+ (max {len(facts)//5})")

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "cs-coldbath-fields-jury-boat-trip",
+  "before": "In 1833 a shopkeepers' jury ruled a policeman's killing in a Calthorpe Street riot justifiable. Radicals rewarded them with a Thames boat trip.",
+  "after": "In 1833 a policeman was killed in a Calthorpe Street riot. A shopkeepers' jury ruled it justifiable; Radicals gave them a Thames boat trip."
+ },
+ {
+  "id": "cs-sardinian-embassy-chapel",
+  "before": "London Catholics who risked arrest at services went to the Sardinian Embassy's chapel by Lincoln's Inn Fields, which served as a stand-in cathedral.",
+  "after": "When Catholic services risked arrest, London Catholics went to the Sardinian Embassy's chapel by Lincoln's Inn Fields, a stand-in cathedral."
+ },
+ {
+  "id": "cs-bleeding-heart-yard-pub-sign",
+  "before": "Bleeding Heart Yard in Holborn was probably named after an old pub sign of the Virgin Mary's heart pierced by five swords, not a murdered lady.",
+  "after": "Bleeding Heart Yard in Holborn was probably named after an old pub sign of the Virgin Mary's heart pierced by five swords."
+ },
+ {
+  "id": "cs-albany-street-steam-carriage",
+  "before": "In 1829 one of the steam carriages built in a former eye hospital on Albany Street, near Regent's Park, drove from London to Bath and back.",
+  "after": "In 1829 a steam carriage built in a former eye hospital on Albany Street, near Regent's Park, drove from London to Bath and back."
+ },
+ {
+  "id": "cs-saville-theatre-epstein",
+  "before": "In 1965 the Beatles' manager Brian Epstein took over the Saville Theatre on Shaftesbury Avenue for rock shows. Jimi Hendrix played there in 1967.",
+  "after": "In 1965 the Beatles' manager Brian Epstein took over the Saville Theatre on Shaftesbury Avenue for rock shows."
+ },
+ {
+  "id": "cm-gorsedd-primrose-hill",
+  "before": "The Welsh bards' Gorsedd first met on Primrose Hill on 21 June 1792, at a midsummer ceremony set up by the poet Iolo Morganwg to copy Druidic rites.",
+  "after": "The Gorsedd, a gathering of Welsh bards, first met on Primrose Hill on 21 June 1792, in a rite set up by the poet Iolo Morganwg to copy the Druids."
+ },
+ {
+  "id": "cm-washington-pub-sussex",
+  "before": "The Washington, a Belsize Park pub, has George Washington painted over its door, but it's named after Washington in Sussex, its first landlord's home.",
+  "after": "The Washington, a Belsize Park pub, was named not after George Washington but after Washington in Sussex, its first landlord's home."
+ },
+ {
+  "id": "cm-south-hampstead-synagogue-hut",
+  "before": "In 1939 Eton College outbid the Jewish congregation of what became South Hampstead Synagogue for a vicarage, so it prayed in a hut in the garden.",
+  "after": "In 1939 Eton College outbid the congregation of what became South Hampstead Synagogue for a vicarage, so the congregation prayed in a garden hut."
+ },
+ {
+  "id": "cm-madness-2-tone-holts",
+  "before": "The band Madness signed their first record deal at 2 Tone Records, upstairs from Holts, a Camden Town boot shop popular with punks and skinheads.",
+  "after": "The band Madness signed their first record deal at 2 Tone Records, upstairs from Holts, a Camden Town boot shop."
+ },
+ {
+  "id": "cm-inter-action-centre",
+  "before": "The architect Cedric Price talked English Heritage out of listing his Inter-Action Centre in Kentish Town, and backed its demolition in 2003.",
+  "after": "The architect Cedric Price talked English Heritage out of listing his Inter-Action Centre, a Kentish Town building, and backed its demolition in 2003."
+ },
+ {
+  "id": "cm-st-michaels-queenhithe",
+  "before": "St Michael's, Camden Town's parish church, is named after St Michael Queenhithe, a London church torn down in 1876 to fund the Camden mission.",
+  "after": "St Michael's, Camden Town's parish church, is named after St Michael Queenhithe, a London church torn down in 1876 to help fund it."
+ },
+ {
+  "id": "cn-wabe-isadora-duncan",
+  "before": "The dancer Isadora Duncan performed at The Wabe, a Redington Road house, to raise funds for votes for women. Its owner was the explorer Mina Hubbard.",
+  "after": "The dancer Isadora Duncan performed at The Wabe, a Redington Road house, to raise funds for votes for women."
+ },
+ {
+  "id": "cn-gatehouse-toll-gate",
+  "before": "The Gatehouse pub in Highgate is on the site of a fourteenth-century toll gate where everyone had to pay. The gate gave Highgate its name.",
+  "after": "Highgate takes its name from an arched gateway on a fourteenth-century toll road, where everyone passing through had to pay."
+ },
+ {
+  "id": "crn-woodside-racecourse",
+  "before": "Woodside had a racecourse from 1866 to 1890, and its jump races were second only to Aintree's in prestige. It closed after local complaints.",
+  "after": "Woodside had a racecourse from 1866 to 1890, and its jump races were second only to Aintree's, the Grand National course, in prestige."
+ },
+ {
+  "id": "crn-nest-platform-tickets",
+  "before": "Crystal Palace fans used to watch games at the Nest from Platform 1 of Selhurst station next door: a platform ticket was cheaper than getting in.",
+  "after": "Crystal Palace fans once watched games at the Nest, their ground, from Selhurst station's platform: a platform ticket was cheaper than getting in."
+ },
+ {
+  "id": "crn-mosque-derby-road",
+  "before": "Croydon Mosque, on London Road since 1978, grew from informal prayer meetings held in the 1960s in a basement at 32 Derby Road, West Croydon.",
+  "after": "Croydon Mosque, on London Road from 1978, grew from informal prayer meetings held in the 1960s in a basement at 32 Derby Road, West Croydon."
+ },
+ {
+  "id": "crn-norwood-new-town-wall",
+  "before": "Norwood New Town in Upper Norwood was built from 1840 as a walled estate, keeping its workers apart from the big houses. The wall came down in 1930.",
+  "after": "Norwood New Town in Upper Norwood was built from 1840 as a walled estate for workers, kept apart from the big houses. The wall came down in 1930."
+ },
+ {
+  "id": "crn-vanguard-way",
+  "before": "The Vanguard Way, a walk from East Croydon station to Newhaven, is named after a rambling club who once rode home in a crowded train's guard's van.",
+  "after": "The Vanguard Way, a walk from East Croydon station to Newhaven, is named after a rambling club who once rode home in a crowded train's guard's van."
+ },
+ {
+  "id": "crn-pumping-station-railway",
+  "before": "The 1851 engine house of Croydon's Surrey Street pumping station was rebuilt from the old atmospheric railway's engine house, bought for £250.",
+  "after": "The 1851 engine house of Croydon's Surrey Street pumping station was rebuilt from an old railway engine house, bought for £250."
+ },
+ {
+  "id": "crs-swan-sugarloaf-name",
+  "before": "A South Croydon farmhouse became the Swan and Sugarloaf because locals mistook the crook on Archbishop Whitgift's coat of arms for a swan's neck.",
+  "after": "A South Croydon farmhouse became the Swan and Sugarloaf pub because locals mistook the crook on Archbishop Whitgift's coat of arms for a swan's neck."
+ },
+ {
+  "id": "crs-stoats-nest-quarry-webbing",
+  "before": "Stoats Nest Quarry in Coulsdon lost trade in 1902 when the Army swapped leather kit for webbing, as much of its lime went to tanneries.",
+  "after": "Much of Stoats Nest Quarry's lime went to tanneries, so the Coulsdon quarry lost trade in 1902 when the Army swapped leather kit for webbing."
+ },
+ {
+  "id": "crs-kenley-reach-for-the-sky",
+  "before": "RAF Kenley was a location for the film Reach for the Sky (1956), about Douglas Bader, who had been posted to Kenley shortly before his 1931 accident.",
+  "after": "RAF Kenley was a location for the film Reach for the Sky (1956), about Douglas Bader, who had once been posted to Kenley."
+ },
+ {
+  "id": "crs-addington-trecothick-name",
+  "before": "James Ivers, heir to Addington Palace, had to take the surname Trecothick to inherit it from its builder, a Lord Mayor of London raised in Boston.",
+  "after": "James Ivers had to take the surname Trecothick to inherit Addington Palace from its builder, a Lord Mayor of London raised in Boston."
+ },
+ {
+  "id": "crs-airport-plough-lane-flag",
+  "before": "Plough Lane, a public road, ran across Croydon Airport. When planes needed it, a man with a red flag held up the traffic, and later a gate.",
+  "after": "Plough Lane, a public road, ran across Croydon Airport. When planes needed it, a man with a red flag held up the traffic; later, a gate did."
+ }
+]

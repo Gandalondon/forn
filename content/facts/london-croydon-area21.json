@@ -1,0 +1,2199 @@
+[
+ {
+  "id": "crn-addiscombe-india-roads",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Outram Road, Addiscombe",
+  "points": [
+   [
+    51.381,
+    -0.0663,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, five Addiscombe streets are named after men who ran British India?",
+  "fact": "Outram, Havelock, Elgin, Clyde and Canning Roads in Addiscombe honour men who ran British India, on the East India Company's officer school site.",
+  "source": "Wikipedia: Addiscombe",
+  "year": 1863,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-addiscombe-peter-great",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Mulberry Lane, Addiscombe",
+  "points": [
+   [
+    51.381,
+    -0.0663,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Peter the Great of Russia stayed at a mansion in Addiscombe?",
+  "fact": "Peter the Great of Russia stayed at Addiscombe Place, a mansion built in 1703 on what became the corner of Outram Road and Mulberry Lane.",
+  "source": "Wikipedia: Addiscombe",
+  "year": 1703,
+  "topic": "royals",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-bingham-road-rebel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bingham Road, Addiscombe",
+  "points": [
+   [
+    51.379,
+    -0.0731,
+    300
+   ]
+  ],
+  "line": "Did you know, an Addiscombe railway station starred in a 1961 Tony Hancock film?",
+  "fact": "Bingham Road, a railway station in Addiscombe that closed in 1983, played Fortune Green South in the 1961 Tony Hancock film The Rebel.",
+  "source": "Wikipedia: Bingham Road railway station",
+  "year": 1961,
+  "topic": "film",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-woodside-racecourse",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Ashburton Playing Fields, Woodside",
+  "points": [
+   [
+    51.3844,
+    -0.0546,
+    600
+   ]
+  ],
+  "line": "Did you know, Woodside once had a racecourse second only to Aintree for jump racing?",
+  "fact": "Woodside had a racecourse from 1866 to 1890, and its jump races were second only to Aintree's, the Grand National course, in prestige.",
+  "source": "Wikipedia: Croydon",
+  "year": 1866,
+  "topic": "sport",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crn-brickfields-hooter",
+  "kind": "modern",
+  "score": 6,
+  "place": "Brickfields Meadow, Woodside",
+  "points": [
+   [
+    51.3902,
+    -0.0728,
+    400
+   ]
+  ],
+  "line": "Did you know, a Woodside brickworks hooter once told the whole area when lunch began?",
+  "fact": "Brickfields Meadow in Woodside was a brickworks until 1974. Its hooter could be heard all over the area, marking the start and end of the lunch break.",
+  "source": "Wikipedia: Ashburton, London",
+  "year": 1974,
+  "topic": "work",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-big-apple-beatles",
+  "kind": "modern",
+  "score": 7,
+  "place": "Surrey Street, Croydon",
+  "points": [
+   [
+    51.3724,
+    -0.10112,
+    250
+   ]
+  ],
+  "line": "Did you know, the Beatles' record label made a Croydon record shop change its name?",
+  "fact": "Big Apple Records, a 1992 shop in Surrey Street's fruit and veg market, was first named Apple Records, until the Beatles' label threatened to sue.",
+  "source": "Wikipedia: Big Apple Records",
+  "year": 1992,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-ashcroft-betjeman",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ashcroft Theatre, Croydon",
+  "points": [
+   [
+    51.3722,
+    -0.0953,
+    250
+   ]
+  ],
+  "line": "Did you know, John Betjeman wrote a monologue for the opening of a Croydon theatre?",
+  "fact": "The Ashcroft Theatre, named after Croydon-born Peggy Ashcroft, opened in 1962 with a monologue by John Betjeman called Local Girl Makes Good.",
+  "source": "Wikipedia: Ashcroft Theatre",
+  "year": 1962,
+  "topic": "art",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-town-hall-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Croydon Town Hall, Croydon",
+  "points": [
+   [
+    51.3722,
+    -0.09972,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon Town Hall was built on a railway station that kept failing?",
+  "fact": "Croydon Town Hall sits on the site of Central Croydon, a station that opened in 1868, shut in 1871, reopened in 1886 and closed for good in 1890.",
+  "source": "Wikipedia: Central Croydon railway station",
+  "year": 1890,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-park-hill-water-tower",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Park Hill Recreation Ground, Park Hill",
+  "points": [
+   [
+    51.37111,
+    -0.08861,
+    400
+   ]
+  ],
+  "line": "Did you know, a Croydon water tower once charged a penny to climb it for the view?",
+  "fact": "The 1867 water tower in Park Hill Recreation Ground, Croydon, opened to the public in 1889 as a viewing platform. It cost a penny to go up.",
+  "source": "Wikipedia: Cotelands",
+  "year": 1889,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-cenotaph-letter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Croydon Cenotaph, Croydon",
+  "points": [
+   [
+    51.37228,
+    -0.09936,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon's war memorial includes a mother holding a letter about her wounded husband?",
+  "fact": "One bronze figure on Croydon's 1921 war memorial in Katharine Street is a woman holding a child and a letter, seemingly news of her husband's wounds.",
+  "source": "Wikipedia: Croydon Cenotaph",
+  "year": 1921,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-nest-platform-tickets",
+  "kind": "modern",
+  "score": 8,
+  "place": "Selhurst Depot, Selhurst",
+  "points": [
+   [
+    51.39104,
+    -0.08586,
+    300
+   ]
+  ],
+  "line": "Did you know, football fans once watched Crystal Palace from a Selhurst station platform?",
+  "fact": "Crystal Palace fans once watched games at the Nest, their ground, from Selhurst station's platform: a platform ticket was cheaper than getting in.",
+  "source": "Wikipedia: Croydon Common Athletic Ground",
+  "year": 1920,
+  "topic": "sport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-minster-no-water",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Croydon Minster, Old Town",
+  "points": [
+   [
+    51.3727,
+    -0.1061,
+    300
+   ]
+  ],
+  "line": "Did you know, Croydon's parish church burned down because the water was off for the night?",
+  "fact": "When Croydon Minster caught fire in 1867, firemen found the water supply switched off for the night. By the time it came on, the church was lost.",
+  "source": "Wikipedia: Surrey Street Pumping Station, Croydon",
+  "year": 1867,
+  "topic": "religion",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-palace-laundry",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Old Palace, Old Town",
+  "points": [
+   [
+    51.37228,
+    -0.10564,
+    300
+   ]
+  ],
+  "line": "Did you know, the Archbishop of Canterbury's Croydon palace ended up as a laundry?",
+  "fact": "After the Archbishops of Canterbury sold Croydon Palace in 1780, their Old Town home of 500 years became a calico printing works, then a laundry.",
+  "source": "Wikipedia: Croydon Palace",
+  "year": 1780,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-mosque-derby-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Croydon Mosque, Thornton Heath",
+  "points": [
+   [
+    51.3895,
+    -0.1124,
+    300
+   ]
+  ],
+  "line": "Did you know, Croydon Mosque started out in a West Croydon basement?",
+  "fact": "Croydon Mosque, on London Road from 1978, grew from informal prayer meetings held in the 1960s in a basement at 32 Derby Road, West Croydon.",
+  "source": "Wikipedia: Croydon Mosque",
+  "year": 1965,
+  "topic": "religion",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-croydon-b-sewage",
+  "kind": "modern",
+  "score": 7,
+  "place": "IKEA, Purley Way",
+  "points": [
+   [
+    51.3788,
+    -0.12106,
+    400
+   ]
+  ],
+  "line": "Did you know, a Croydon power station was cooled with water from a sewage farm?",
+  "fact": "Croydon B power station, whose Purley Way site later became IKEA, cooled its steam with water from the Beddington sewage farm.",
+  "source": "Wikipedia: Croydon power stations",
+  "year": 1950,
+  "topic": "science",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-croydon-b-brazil",
+  "kind": "modern",
+  "score": 7,
+  "place": "Valley Park, Purley Way",
+  "points": [
+   [
+    51.3788,
+    -0.12106,
+    400
+   ]
+  ],
+  "line": "Did you know, Terry Gilliam filmed Brazil in a disused Croydon power station?",
+  "fact": "After it closed in 1984, Croydon B power station on Purley Way stood empty and was used to film parts of Terry Gilliam's 1985 film Brazil.",
+  "source": "Wikipedia: Croydon power stations",
+  "year": 1985,
+  "topic": "film",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-itv-beaulieu",
+  "kind": "modern",
+  "score": 7,
+  "place": "Croydon transmitter, Upper Norwood",
+  "points": [
+   [
+    51.4097,
+    -0.08583,
+    400
+   ]
+  ],
+  "line": "Did you know, ITV's London signal came from an Upper Norwood mast when it launched in 1955?",
+  "fact": "When ITV began broadcasting in London on 22 September 1955, its signal went out from a mast on Beaulieu Heights in Upper Norwood.",
+  "source": "Wikipedia: Croydon transmitting station",
+  "year": 1955,
+  "topic": "science",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-dog-bull-pound",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Dog & Bull, Surrey Street",
+  "points": [
+   [
+    51.37306,
+    -0.10167,
+    250
+   ]
+  ],
+  "line": "Did you know, a Croydon pub yard was once a pound for stray cattle?",
+  "fact": "The yard of the Dog & Bull, a pub on Surrey Street, Croydon, was once a pound for stray animals and cattle, when the street was called Butcher's Row.",
+  "source": "Wikipedia: Dog & Bull",
+  "year": 1750,
+  "topic": "animals",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-dog-bull-jazz",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dog & Bull, Surrey Street",
+  "points": [
+   [
+    51.37306,
+    -0.10167,
+    250
+   ]
+  ],
+  "line": "Did you know, a Surrey Street pub had a weekly jazz night with the same band for six years?",
+  "fact": "In the 1970s jazz saxophonist Don Weller and his band Major Surgery played the Dog & Bull, a Surrey Street pub in Croydon, every week for six years.",
+  "source": "Wikipedia: Dog & Bull",
+  "year": 1975,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-surrey-street-the-bill",
+  "kind": "modern",
+  "score": 6,
+  "place": "Surrey Street, Croydon",
+  "points": [
+   [
+    51.3727,
+    -0.10125,
+    300
+   ]
+  ],
+  "line": "Did you know, the TV police drama The Bill was often filmed in Croydon?",
+  "fact": "The TV police drama The Bill was set in East London, but many of its street scenes were filmed in Croydon, around Surrey Street.",
+  "source": "Wikipedia: Croydon",
+  "year": 1990,
+  "topic": "film",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-fairfield-damned",
+  "kind": "modern",
+  "score": 9,
+  "place": "Fairfield Halls, Croydon",
+  "points": [
+   [
+    51.37222,
+    -0.09583,
+    300
+   ]
+  ],
+  "line": "Did you know, two members of the punk band the Damned cleaned toilets at a Croydon concert hall?",
+  "fact": "Rat Scabies and Captain Sensible of the punk band the Damned once cleaned the toilets at Fairfield Halls, Croydon's concert hall.",
+  "source": "Wikipedia: Fairfield Halls",
+  "year": 1975,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-grangewood-bay-windows",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grangewood Park, South Norwood",
+  "points": [
+   [
+    51.404,
+    -0.09,
+    400
+   ]
+  ],
+  "line": "Did you know, a South Norwood park's flower beds trace the bay windows of a lost mansion?",
+  "fact": "In Grangewood Park, South Norwood, the foundations of a Victorian mansion demolished in 1960 were made into a garden, bay windows as flower beds.",
+  "source": "Wikipedia: Grangewood Park",
+  "year": 1960,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-grangewood-whitehors",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Grangewood Park, South Norwood",
+  "points": [
+   [
+    51.404,
+    -0.09,
+    400
+   ]
+  ],
+  "line": "Did you know, a South Norwood wood was named after a medieval king's shield-bearer?",
+  "fact": "Grangewood Park in South Norwood was once Whitehorse Wood, named after Walter Whitehors, shield-bearer to Edward III, who owned the manor from 1368.",
+  "source": "Wikipedia: Grangewood Park",
+  "year": 1368,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-grants-french-aristocrats",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grants, Croydon",
+  "points": [
+   [
+    51.37314,
+    -0.10049,
+    250
+   ]
+  ],
+  "line": "Did you know, French aristocrats flew into Croydon just to buy suits?",
+  "fact": "French aristocrats used to fly into Croydon just to buy a suit at Grants, the department store on Croydon's High Street.",
+  "source": "Wikipedia: Grants of Croydon",
+  "year": 1925,
+  "topic": "shops",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-kennards-zoo",
+  "kind": "modern",
+  "score": 9,
+  "place": "Kennards, North End",
+  "points": [
+   [
+    51.3744,
+    -0.1007,
+    250
+   ]
+  ],
+  "line": "Did you know, a Croydon department store once showed cheetahs in its restaurant?",
+  "fact": "Kennards, a North End department store in Croydon, had its own zoo. It added two lions in 1930 and later showed cheetahs in its restaurant.",
+  "source": "Wikipedia: Kennards",
+  "year": 1930,
+  "topic": "animals",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-lunar-house-apollo",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lunar House, Croydon",
+  "points": [
+   [
+    51.37833,
+    -0.09833,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon's immigration office tower is named after the Moon landing?",
+  "fact": "Lunar House, the Home Office immigration tower on Wellesley Road in Croydon, was named after the 1969 Apollo 11 Moon landing.",
+  "source": "Wikipedia: Lunar House",
+  "year": 1970,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-tom-norman-grave",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mitcham Road Cemetery, Croydon",
+  "points": [
+   [
+    51.3912,
+    -0.1254,
+    400
+   ]
+  ],
+  "line": "Did you know, the Elephant Man's showman is buried in a Croydon cemetery?",
+  "fact": "Tom Norman, the showman who managed Joseph Merrick, the Elephant Man, is buried in Mitcham Road Cemetery in Croydon.",
+  "source": "Wikipedia: Mitcham Road Cemetery",
+  "year": 1930,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-bethlem-monks-orchard",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bethlem Royal Hospital, Monks Orchard",
+  "points": [
+   [
+    51.3818,
+    -0.0541,
+    500
+   ]
+  ],
+  "line": "Did you know, the Bethlem psychiatric hospital moved to a Croydon country estate in the 1920s?",
+  "fact": "Bethlem Royal Hospital, a mental health hospital, moved to Monks Orchard after long outgrowing its Lambeth home. The estate was bought in 1924.",
+  "source": "Wikipedia: Monks Orchard",
+  "year": 1924,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-monks-orchard-name",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Monks Orchard, Monks Orchard",
+  "points": [
+   [
+    51.3818,
+    -0.0541,
+    500
+   ]
+  ],
+  "line": "Did you know, Monks Orchard is named after a family, not monks?",
+  "fact": "Monks Orchard has nothing to do with monks. It's named after the Monk family of Addington, who owned a farm and a wood there in the 1600s.",
+  "source": "Wikipedia: Monks Orchard",
+  "year": 1650,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-museum-lifetimes",
+  "kind": "modern",
+  "score": 8,
+  "place": "Museum of Croydon, Croydon",
+  "points": [
+   [
+    51.3722,
+    -0.0994,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon's museum avoided the words Croydon, museum and history in its name?",
+  "fact": "When the Museum of Croydon was planned, research found the words Croydon, museum and history all put people off, so it opened in 1995 as Lifetimes.",
+  "source": "Wikipedia: Museum of Croydon",
+  "year": 1995,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-no1-croydon-harding",
+  "kind": "modern",
+  "score": 9,
+  "place": "No. 1 Croydon, East Croydon",
+  "points": [
+   [
+    51.3749,
+    -0.091,
+    250
+   ]
+  ],
+  "line": "Did you know, a Croydon tower block was built around a solicitor who refused to move out?",
+  "fact": "Kathleen Harding, a solicitor, refused to leave her Victorian house, so No. 1 Croydon, the tower by East Croydon station, went up around it in 1970.",
+  "source": "Wikipedia: No. 1 Croydon",
+  "year": 1970,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-norbury-races",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Lonesome Farm, Norbury",
+  "points": [
+   [
+    51.4092,
+    -0.1083,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, rowdy race crowds in Norbury helped get horse racing banned near London?",
+  "fact": "The Streatham Races, held on Norbury farmland, drew crowds so rowdy that locals lobbied for an 1879 law banning horse racing near Westminster.",
+  "source": "Wikipedia: Norbury",
+  "year": 1879,
+  "topic": "sport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-norbury-trams",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Road, Norbury",
+  "points": [
+   [
+    51.4092,
+    -0.1083,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, tram passengers heading for London once had to change at Norbury?",
+  "fact": "Croydon and London trams ran on different systems, so from 1901 passengers heading for London had to change trams at Norbury.",
+  "source": "Wikipedia: Norbury",
+  "year": 1901,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-norbury-roman-road",
+  "kind": "roman",
+  "score": 8,
+  "place": "Hepworth Road, Norbury",
+  "points": [
+   [
+    51.4092,
+    -0.1083,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an intact stretch of Roman road was dug up in Norbury in 1961?",
+  "fact": "A Roman road from London to Brighton ran through Norbury. In 1961 an intact stretch, 32 feet wide, was dug up at Hepworth Road.",
+  "source": "Wikipedia: Norbury",
+  "year": 100,
+  "topic": "ancient",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-norwood-new-town-wall",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Norwood New Town, Upper Norwood",
+  "points": [
+   [
+    51.42,
+    -0.092,
+    400
+   ]
+  ],
+  "line": "Did you know, part of Upper Norwood was walled off to keep its workers apart?",
+  "fact": "Norwood New Town in Upper Norwood was built from 1840 as a walled estate for workers, kept apart from the big houses. The wall came down in 1930.",
+  "source": "Wikipedia: Norwood New Town",
+  "year": 1840,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-surrey-iron-railway",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Reeves Corner, Old Town",
+  "points": [
+   [
+    51.373,
+    -0.105,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a horse-drawn railway from Wandsworth once ended at Reeves Corner?",
+  "fact": "Reeves Corner in Croydon was the end of the Surrey Iron Railway, a horse-drawn line from Wandsworth that opened in 1803 as an early public railway.",
+  "source": "Wikipedia: Croydon",
+  "year": 1803,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-purley-way-lido",
+  "kind": "modern",
+  "score": 8,
+  "place": "Purley Way Lido, Waddon",
+  "points": [
+   [
+    51.3793,
+    -0.12105,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an old lido's diving board ended up in a Purley Way garden centre?",
+  "fact": "Purley Way Lido in Waddon closed in 1979, but its diving board was left standing in the middle of a garden centre.",
+  "source": "Wikipedia: Purley Way",
+  "year": 1979,
+  "topic": "sport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-queens-road-traders",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Queen's Road Cemetery, Croydon",
+  "points": [
+   [
+    51.3896,
+    -0.1009,
+    300
+   ]
+  ],
+  "line": "Did you know, a Croydon cemetery has a corner named after a street market?",
+  "fact": "Croydon's street traders have their own corner of Queen's Road Cemetery, known as Surrey Street after their market.",
+  "source": "Wikipedia: Queen's Road Cemetery",
+  "year": 1861,
+  "topic": "work",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-beulah-spa-fanque",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Spa Wood, Upper Norwood",
+  "points": [
+   [
+    51.4119,
+    -0.09299,
+    400
+   ]
+  ],
+  "line": "Did you know, a circus star from a Beatles song once walked a tightrope in Upper Norwood?",
+  "fact": "In 1834 the black circus star Pablo Fanque, later sung about by the Beatles, walked a tightrope at Beulah Spa, a pleasure garden in Upper Norwood.",
+  "source": "Wikipedia: Upper Norwood",
+  "year": 1834,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-beulah-hill-survey",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Beulah Hill, Upper Norwood",
+  "points": [
+   [
+    51.4196,
+    -0.0877,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Beulah Hill helped measure the distance from Greenwich to Paris?",
+  "fact": "Beulah Hill in Upper Norwood was a sighting point in the 1780s survey that measured the exact distance between the Greenwich and Paris observatories.",
+  "source": "Wikipedia: Upper Norwood",
+  "year": 1784,
+  "topic": "science",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-zola-upper-norwood",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Queen's Hotel, Upper Norwood",
+  "points": [
+   [
+    51.4196,
+    -0.0877,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the French novelist Émile Zola lived in exile in an Upper Norwood hotel?",
+  "fact": "The French novelist Émile Zola spent October 1898 to June 1899 in exile, staying at the Queen's Hotel on Church Road, Upper Norwood.",
+  "source": "Wikipedia: Upper Norwood",
+  "year": 1898,
+  "topic": "books",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-comper-swift",
+  "kind": "modern",
+  "score": 8,
+  "place": "Beulah Hill, Upper Norwood",
+  "points": [
+   [
+    51.4196,
+    -0.0877,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a light aircraft was designed in an Upper Norwood back garden?",
+  "fact": "The aviator Nicholas Comper designed the Comper Swift, a small monoplane, in the back garden of his father's house at 67 Beulah Hill, Upper Norwood.",
+  "source": "Wikipedia: Upper Norwood",
+  "year": 1930,
+  "topic": "invention",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-wandle-park-riot",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Wandle Park, Broad Green",
+  "points": [
+   [
+    51.3744,
+    -0.1113,
+    400
+   ]
+  ],
+  "line": "Did you know, banning Croydon's fair at the last minute sparked a riot where Wandle Park lies?",
+  "fact": "When Croydon's pleasure fair on Stubbs Mead, the meadow that became Wandle Park, was banned at the last minute, a riot broke out.",
+  "source": "Wikipedia: Wandle Park, Croydon",
+  "year": 1868,
+  "topic": "traditions",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-warehouse-cabaret",
+  "kind": "modern",
+  "score": 7,
+  "place": "Warehouse Theatre, East Croydon",
+  "points": [
+   [
+    51.3749,
+    -0.0938,
+    300
+   ]
+  ],
+  "line": "Did you know, Lenny Henry and French & Saunders played cabaret in a small Croydon theatre?",
+  "fact": "Croydon's Warehouse Theatre, in a Victorian cement warehouse, ran cabaret nights with Lenny Henry, French & Saunders, Rik Mayall and Ben Elton.",
+  "source": "Wikipedia: Warehouse Theatre",
+  "year": 1980,
+  "topic": "comedy",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-west-croydon-canal",
+  "kind": "georgian",
+  "score": 8,
+  "place": "West Croydon station, West Croydon",
+  "points": [
+   [
+    51.3783,
+    -0.1025,
+    250
+   ]
+  ],
+  "line": "Did you know, West Croydon station was built on the end of an old canal?",
+  "fact": "West Croydon station was built on the end basin of the Croydon Canal, which ran from 1809 to 1836 and was then drained for the railway.",
+  "source": "Wikipedia: West Croydon station",
+  "year": 1809,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-whitgift-no-roof",
+  "kind": "modern",
+  "score": 7,
+  "place": "Whitgift Centre, Croydon",
+  "points": [
+   [
+    51.37583,
+    -0.10056,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon's Whitgift Centre had no roof for its first two decades?",
+  "fact": "For its first two decades, the Whitgift Centre in Croydon had no roof, leaving its shops open to the weather.",
+  "source": "Wikipedia: Whitgift Centre",
+  "year": 1970,
+  "topic": "shops",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-norwood-atmospheric",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Norwood Junction, South Norwood",
+  "points": [
+   [
+    51.3972,
+    -0.075,
+    300
+   ]
+  ],
+  "line": "Did you know, trains at Norwood Junction were once driven along by air pressure?",
+  "fact": "In the 1840s trains at Norwood Junction ran on air pressure: a pumping station on Portland Road sucked air from a pipe between the rails.",
+  "source": "Wikipedia: Norwood Junction railway station",
+  "year": 1845,
+  "topic": "invention",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-vanguard-way",
+  "kind": "modern",
+  "score": 8,
+  "place": "Vanguard Way, East Croydon",
+  "points": [
+   [
+    51.37528,
+    -0.09108,
+    300
+   ]
+  ],
+  "line": "Did you know, a long walk from East Croydon is named after a train's guard's van?",
+  "fact": "The Vanguard Way, a walk from East Croydon station to Newhaven, is named after a rambling club who once rode home in a crowded train's guard's van.",
+  "source": "Wikipedia: Vanguard Way",
+  "year": 1981,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-country-park-rubble",
+  "kind": "modern",
+  "score": 8,
+  "place": "South Norwood Country Park, South Norwood",
+  "points": [
+   [
+    51.39639,
+    -0.05667,
+    500
+   ]
+  ],
+  "line": "Did you know, a hill in South Norwood Country Park is made of bomb rubble?",
+  "fact": "The big hill behind Croydon Sports Arena in South Norwood Country Park is wartime rubble from Croydon buildings bombed in the blitz.",
+  "source": "Wikipedia: South Norwood Country Park",
+  "year": 1941,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-shirley-windmill-april-fool",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shirley Windmill, Shirley",
+  "points": [
+   [
+    51.36889,
+    -0.05488,
+    300
+   ]
+  ],
+  "line": "Did you know, schoolchildren once put Shirley Windmill up for sale as an April Fool?",
+  "fact": "In 1971 pupils at a Shirley school placed an April Fool's advert in The Times offering Shirley Windmill for sale. The headmaster got four calls.",
+  "source": "Wikipedia: Shirley Windmill",
+  "year": 1971,
+  "topic": "traditions",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-shirley-poppy",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St John's Church, Shirley",
+  "points": [
+   [
+    51.3813,
+    -0.0543,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Shirley poppy was bred by Shirley's own vicar?",
+  "fact": "The Shirley poppy, a popular garden flower, was bred by William Wilks, the vicar of Shirley in Croydon.",
+  "source": "Wikipedia: Shirley, London",
+  "year": 1880,
+  "topic": "nature",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-pickles",
+  "kind": "modern",
+  "score": 9,
+  "place": "Beulah Hill, Upper Norwood",
+  "points": [
+   [
+    51.4196,
+    -0.0877,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the stolen World Cup was found under a bush on Beulah Hill by a dog?",
+  "fact": "The football World Cup trophy, stolen in 1966 from a stamp show in Westminster, was found under a bush on Beulah Hill by a dog called Pickles.",
+  "source": "Wikipedia: South Norwood",
+  "year": 1966,
+  "topic": "crime",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-greyhound-fairfax",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St George's Walk, Croydon",
+  "points": [
+   [
+    51.3731,
+    -0.09833,
+    250
+   ]
+  ],
+  "line": "Did you know, a Croydon inn was a Civil War general's headquarters?",
+  "fact": "The Greyhound, an inn on Croydon's High Street from 1493 or earlier until 1962, was Parliamentarian general Thomas Fairfax's Civil War base.",
+  "source": "Wikipedia: Croydon",
+  "year": 1645,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-greyhound-gigs",
+  "kind": "modern",
+  "score": 9,
+  "place": "St George's House, Croydon",
+  "points": [
+   [
+    51.3731,
+    -0.0971,
+    250
+   ]
+  ],
+  "line": "Did you know, Jimi Hendrix and Led Zeppelin played a Croydon pub?",
+  "fact": "The Greyhound, a pub on Park Lane in Croydon, hosted Jimi Hendrix, Led Zeppelin and David Bowie, and saw Electric Light Orchestra's debut in 1972.",
+  "source": "Wikipedia: Croydon",
+  "year": 1972,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-croydon-crocus",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Town centre, Croydon",
+  "points": [
+   [
+    51.37361,
+    -0.10028,
+    600
+   ]
+  ],
+  "line": "Did you know, Croydon's name most likely means crocus valley?",
+  "fact": "Most experts think the name Croydon comes from Old English for crocus valley, a sign the town once grew saffron crocuses.",
+  "source": "Wikipedia: Croydon",
+  "year": 809,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-park-lane-saxon-cemetery",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Park Lane, Croydon",
+  "points": [
+   [
+    51.3741,
+    -0.0968,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a pagan Saxon cemetery lay where a busy Croydon road runs?",
+  "fact": "A big pagan Saxon cemetery, in use between the 5th and 7th centuries, lay on the ground that became Park Lane in central Croydon.",
+  "source": "Wikipedia: Croydon",
+  "year": 550,
+  "topic": "ancient",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-austen-watsons",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Town centre, Croydon",
+  "points": [
+   [
+    51.37361,
+    -0.10028,
+    600
+   ]
+  ],
+  "line": "Did you know, a Jane Austen character praised Croydon as a lively place?",
+  "fact": "In Jane Austen's unfinished novel The Watsons, the heroine is urged to visit Croydon, because \"there is always something lively going on at Croydon\".",
+  "source": "Wikipedia: Croydon",
+  "year": 1804,
+  "topic": "books",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-pumping-station-railway",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Surrey Street Pumping Station, Croydon",
+  "points": [
+   [
+    51.37214,
+    -0.10209,
+    250
+   ]
+  ],
+  "line": "Did you know, Croydon's 1851 waterworks were built from a railway engine house?",
+  "fact": "The 1851 engine house of Croydon's Surrey Street pumping station was rebuilt from an old railway engine house, bought for £250.",
+  "source": "Wikipedia: Surrey Street Pumping Station, Croydon",
+  "year": 1851,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-biggin-wood-epps",
+  "kind": "modern",
+  "score": 7,
+  "place": "Biggin Wood, Norbury",
+  "points": [
+   [
+    51.41556,
+    -0.1075,
+    400
+   ]
+  ],
+  "line": "Did you know, Biggin Wood was sold to the council on condition it stayed a bird sanctuary?",
+  "fact": "Biggin Wood was saved in 1939 when the council bought it from a descendant of cocoa maker James Epps, on condition it stayed a bird sanctuary.",
+  "source": "Wikipedia: Biggin Wood",
+  "year": 1939,
+  "topic": "nature",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-east-croydon-ashby",
+  "kind": "modern",
+  "score": 8,
+  "place": "East Croydon station, East Croydon",
+  "points": [
+   [
+    51.3752,
+    -0.0923,
+    250
+   ]
+  ],
+  "line": "Did you know, an East Croydon foreman held a man down beside the live rail as an express went by?",
+  "fact": "In 1958 East Croydon foreman Thomas Ashby jumped onto the tracks and held a fallen passenger away from the live rail as an express passed.",
+  "source": "Wikipedia: East Croydon station",
+  "year": 1958,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-st-marys-chapel",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Handcroft Road, Broad Green",
+  "points": [
+   [
+    51.3866,
+    -0.107,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Broad Green Catholic chapel and its priest were attacked in the 1840s?",
+  "fact": "In 1841 a Catholic chapel opened on Handcroft Road in Broad Green. The chapel and its priest were then attacked by anti-Catholic locals.",
+  "source": "Wikipedia: St Mary's Church, Croydon",
+  "year": 1841,
+  "topic": "religion",
+  "area": "croydon"
+ },
+ {
+  "id": "crn-mayday-workhouse",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Croydon University Hospital, Thornton Heath",
+  "points": [
+   [
+    51.39,
+    -0.11,
+    400
+   ]
+  ],
+  "line": "Did you know, Croydon's main hospital began as a workhouse infirmary?",
+  "fact": "Croydon University Hospital in Thornton Heath began in 1885 as the infirmary of the Croydon Workhouse on Mayday Road.",
+  "source": "Wikipedia: Croydon University Hospital",
+  "year": 1885,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-swan-sugarloaf-name",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Swan and Sugarloaf, South Croydon",
+  "points": [
+   [
+    51.3532,
+    -0.0962,
+    600
+   ]
+  ],
+  "line": "Did you know, the Swan and Sugarloaf in South Croydon got its name from a misread coat of arms?",
+  "fact": "A South Croydon farmhouse became the Swan and Sugarloaf pub because locals mistook the crook on Archbishop Whitgift's coat of arms for a swan's neck.",
+  "source": "Wikipedia: South Croydon",
+  "year": 1590,
+  "topic": "names",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-haling-park-armada",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Haling Park, South Croydon",
+  "points": [
+   [
+    51.3532,
+    -0.0962,
+    600
+   ]
+  ],
+  "line": "Did you know, the admiral who faced the Spanish Armada lived where Whitgift School stands in South Croydon?",
+  "fact": "Whitgift School's grounds at Haling Park, South Croydon, were once home to Lord Howard of Effingham, the admiral sent against the Spanish Armada.",
+  "source": "Wikipedia: South Croydon",
+  "year": 1588,
+  "topic": "war",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-emmanuel-watney",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Emmanuel Church, South Croydon",
+  "points": [
+   [
+    51.3532,
+    -0.0962,
+    600
+   ]
+  ],
+  "line": "Did you know, a South Croydon church was paid for by a brewing family?",
+  "fact": "Emmanuel Church in South Croydon, opened in 1897, was paid for by the Watney sisters, whose family ran a brewery.",
+  "source": "Wikipedia: South Croydon",
+  "year": 1897,
+  "topic": "religion",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-birdhurst-rise-arsenic",
+  "kind": "modern",
+  "score": 8,
+  "place": "Birdhurst Rise, Croydon",
+  "points": [
+   [
+    51.36194,
+    -0.08944,
+    300
+   ]
+  ],
+  "line": "Did you know, three people in one Croydon household were poisoned with arsenic and the killer was never found?",
+  "fact": "Three of one Birdhurst Rise household in Croydon died of arsenic in 1928 and 1929, thought to be in beer, soup and tonic. The case was never solved.",
+  "source": "Wikipedia: Croydon poisonings",
+  "year": 1929,
+  "topic": "crime",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-spencer-road-halt",
+  "kind": "modern",
+  "score": 6,
+  "place": "Spencer Road Halt, South Croydon",
+  "points": [
+   [
+    51.362,
+    -0.0877,
+    300
+   ]
+  ],
+  "line": "Did you know, an alley in South Croydon hides the site of a forgotten railway halt?",
+  "fact": "An alley between Spencer Road and Birdhurst Rise in South Croydon hides the site of a railway halt: two wooden platforms, used only from 1906 to 1915.",
+  "source": "Wikipedia: Spencer Road Halt railway station",
+  "year": 1906,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-croham-hurst-sea-pebbles",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Croham Hurst, South Croydon",
+  "points": [
+   [
+    51.3509,
+    -0.07732,
+    500
+   ]
+  ],
+  "line": "Did you know, the hilltop of Croham Hurst in South Croydon was once the floor of a sea?",
+  "fact": "The top of Croham Hurst in South Croydon is strewn with round pebbles, shaped 50 million years ago when the hill was the floor of a shallow sea.",
+  "source": "Wikipedia: Croham Hurst",
+  "year": -50000000,
+  "topic": "nature",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-coombe-harvey-tunnels",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Coombe House, Coombe",
+  "points": [
+   [
+    51.3633,
+    -0.0696,
+    500
+   ]
+  ],
+  "line": "Did you know, the man who described blood circulation had tunnels dug in Coombe to think in the dark?",
+  "fact": "William Harvey, who described how blood circulates, had tunnels dug at his family's house in Coombe, Croydon, so he could think in the dark.",
+  "source": "Wikipedia: Coombe, Croydon",
+  "year": 1620,
+  "topic": "science",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-oaks-road-maberly",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Oaks Road, Coombe",
+  "points": [
+   [
+    51.3633,
+    -0.0696,
+    550
+   ]
+  ],
+  "line": "Did you know, a Coombe landowner shut the main road in 1803 just for his privacy?",
+  "fact": "Oaks Road in Coombe, Croydon, exists because John Maberly of Shirley House closed the old main road, Oaks Lane, in 1803 to keep his privacy.",
+  "source": "Wikipedia: Coombe, Croydon",
+  "year": 1803,
+  "topic": "everyday",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-coombe-cliff-conservatory",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Coombe Cliff, Coombe Road",
+  "points": [
+   [
+    51.3675,
+    -0.09667,
+    600
+   ]
+  ],
+  "line": "Did you know, the Horniman Museum's glass conservatory first stood in a Croydon garden?",
+  "fact": "The Victorian conservatory rebuilt at the Horniman Museum in Forest Hill in 1987 first stood on Coombe Road, Croydon, at the Horniman family's house.",
+  "source": "Wikipedia: Coombe, Croydon",
+  "year": 1894,
+  "topic": "buildings",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-ruskin-house-temperance",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Ruskin House, Coombe Road",
+  "points": [
+   [
+    51.3675,
+    -0.09667,
+    300
+   ]
+  ],
+  "line": "Did you know, Croydon's Ruskin House began as a dry refuge from the pubs for trade unionists?",
+  "fact": "Croydon's trade unions once met in pubs. Georgina King Lewis, a temperance campaigner, founded Ruskin House as an alcohol-free base for them.",
+  "source": "Wikipedia: Ruskin House",
+  "year": 1900,
+  "topic": "politics",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-cane-hill-bowie-cover",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cane Hill, Coulsdon",
+  "points": [
+   [
+    51.3128,
+    -0.14906,
+    400
+   ]
+  ],
+  "line": "Did you know, a Coulsdon psychiatric hospital appeared on a David Bowie album cover?",
+  "fact": "A drawing of Cane Hill, a psychiatric hospital in Coulsdon, was on the US cover of the David Bowie album The Man Who Sold the World in 1970.",
+  "source": "Wikipedia: Cane Hill Hospital",
+  "year": 1970,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-cane-hill-chaplin-mother",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cane Hill, Coulsdon",
+  "points": [
+   [
+    51.3128,
+    -0.14906,
+    400
+   ]
+  ],
+  "line": "Did you know, Charlie Chaplin's mother was a patient at a Coulsdon psychiatric hospital?",
+  "fact": "Hannah Chaplin, Charlie Chaplin's mother, was admitted several times to Cane Hill, a psychiatric hospital in Coulsdon.",
+  "source": "Wikipedia: Cane Hill Hospital",
+  "year": 1900,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-cane-hill-harriet-thornton",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cane Hill, Coulsdon",
+  "points": [
+   [
+    51.3128,
+    -0.14906,
+    400
+   ]
+  ],
+  "line": "Did you know, two MPs won a woman's release from a Coulsdon psychiatric hospital in 1956, on camera?",
+  "fact": "In 1956 two MPs won Harriet Thornton's release from Cane Hill, a Coulsdon psychiatric hospital. A Pathé newsreel filmed her leaving in celebration.",
+  "source": "Wikipedia: Cane Hill Hospital",
+  "year": 1956,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-smitham-bottom-renamed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brighton Road, Coulsdon",
+  "points": [
+   [
+    51.3211,
+    -0.1386,
+    500
+   ]
+  ],
+  "line": "Did you know, Coulsdon's town centre was called Smitham Bottom until the Post Office renamed it?",
+  "fact": "Coulsdon's town centre was called Smitham Bottom until 1905, when the Post Office renamed it Coulsdon despite strong opposition from residents.",
+  "source": "Wikipedia: Coulsdon",
+  "year": 1905,
+  "topic": "names",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-smitham-bottom-boxing",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Smitham Bottom, Coulsdon",
+  "points": [
+   [
+    51.3211,
+    -0.1386,
+    500
+   ]
+  ],
+  "line": "Did you know, Coulsdon's town centre once hosted bare-knuckle boxing fights?",
+  "fact": "Coulsdon's town centre, once called Smitham Bottom, hosted bare-knuckle boxing fights, with bouts on record in 1788 and 1792.",
+  "source": "Wikipedia: Coulsdon",
+  "year": 1788,
+  "topic": "sport",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-stoats-nest-quarry-webbing",
+  "kind": "modern",
+  "score": 7,
+  "place": "Stoats Nest Quarry, Marlpit Lane, Coulsdon",
+  "points": [
+   [
+    51.3211,
+    -0.1386,
+    600
+   ]
+  ],
+  "line": "Did you know, a change in Army kit hit a Coulsdon chalk quarry in 1902?",
+  "fact": "Much of Stoats Nest Quarry's lime went to tanneries, so the Coulsdon quarry lost trade in 1902 when the Army swapped leather kit for webbing.",
+  "source": "Wikipedia: Coulsdon",
+  "year": 1902,
+  "topic": "work",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-reedham-orphanage",
+  "kind": "modern",
+  "score": 6,
+  "place": "Reedham station, Purley",
+  "points": [
+   [
+    51.3313,
+    -0.1233,
+    300
+   ]
+  ],
+  "line": "Did you know, Reedham station in Purley takes its name from a home for fatherless children?",
+  "fact": "Reedham station in Purley is named after an orphanage, the Reedham Asylum for Fatherless Children, which stood nearby and closed in 1980.",
+  "source": "Wikipedia: Reedham railway station (London)",
+  "year": 1911,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-purley-pear-trees",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Purley",
+  "points": [
+   [
+    51.3373,
+    -0.1141,
+    600
+   ]
+  ],
+  "line": "Did you know, Purley is probably named after pear trees?",
+  "fact": "The name Purley probably means a clearing where pear trees grew, from the Anglo Saxon words for pear and clearing.",
+  "source": "Wikipedia: Purley, London",
+  "year": 1200,
+  "topic": "names",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-verdun-shrapnel",
+  "kind": "modern",
+  "score": 9,
+  "place": "Promenade de Verdun, Purley",
+  "points": [
+   [
+    51.33668,
+    -0.13597,
+    350
+   ]
+  ],
+  "line": "Did you know, the French soil shipped to a Purley avenue was full of shrapnel and bullets?",
+  "fact": "The poplars of Promenade de Verdun in Purley were planted in 10 tonnes of soil from Armentières, France. It yielded two sacks of shrapnel and bullets.",
+  "source": "Wikipedia: Promenade de Verdun War Memorial",
+  "year": 1922,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-terry-and-june",
+  "kind": "modern",
+  "score": 6,
+  "place": "Church Road, Purley",
+  "points": [
+   [
+    51.3373,
+    -0.1141,
+    600
+   ]
+  ],
+  "line": "Did you know, the sitcom Terry and June was set in Purley?",
+  "fact": "The sitcom Terry and June, starring Terry Scott and June Whitfield, was set in a house on the edge of Purley and Wallington, near St Mark's Church.",
+  "source": "Wikipedia: Purley, London",
+  "year": 1980,
+  "topic": "film",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-binge-elizabethan-serenade",
+  "kind": "modern",
+  "score": 6,
+  "place": "Smitham Bottom Lane, Purley",
+  "points": [
+   [
+    51.3373,
+    -0.1141,
+    600
+   ]
+  ],
+  "line": "Did you know, the tune Elizabethan Serenade was written in a Purley house?",
+  "fact": "The composer Ronald Binge wrote his tune Elizabethan Serenade at 18 Smitham Bottom Lane, Purley, where he and his wife Vera lived in the 1950s.",
+  "source": "Wikipedia: Purley, London",
+  "year": 1951,
+  "topic": "music",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-kenley-raid-1940",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Kenley, Kenley",
+  "points": [
+   [
+    51.30347,
+    -0.09467,
+    500
+   ]
+  ],
+  "line": "Did you know, RAF Kenley was back in action a day after a massive Luftwaffe raid in 1940?",
+  "fact": "The Luftwaffe tried to wipe out RAF Kenley, a Battle of Britain fighter base, in a huge raid on 18 August 1940. A day later it was working again.",
+  "source": "Wikipedia: Kenley",
+  "year": 1940,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-kenley-reach-for-the-sky",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Kenley, Kenley",
+  "points": [
+   [
+    51.30347,
+    -0.09467,
+    500
+   ]
+  ],
+  "line": "Did you know, the Douglas Bader film Reach for the Sky was shot at RAF Kenley?",
+  "fact": "RAF Kenley was a location for the film Reach for the Sky (1956), about Douglas Bader, who had once been posted to Kenley.",
+  "source": "Wikipedia: RAF Kenley",
+  "year": 1956,
+  "topic": "film",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-kenley-donahue",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Kenley, Kenley",
+  "points": [
+   [
+    51.30347,
+    -0.09467,
+    500
+   ]
+  ],
+  "line": "Did you know, an American pilot fought the Battle of Britain from RAF Kenley?",
+  "fact": "Arthur Donahue, a pilot from Minnesota, flew from RAF Kenley in 1940 as one of only seven Americans to fight in the Battle of Britain.",
+  "source": "Wikipedia: RAF Kenley",
+  "year": 1940,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-riddlesdown-hall-court",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Riddlesdown Common, Kenley",
+  "points": [
+   [
+    51.3236,
+    -0.09265,
+    600
+   ]
+  ],
+  "line": "Did you know, one landowner saved Riddlesdown Common by taking the lord of the manor to court?",
+  "fact": "Riddlesdown Common in Kenley stayed open land thanks to William Hall, who refused to sell to the lord of the manor and beat him in court in 1877.",
+  "source": "Wikipedia: Riddlesdown Common",
+  "year": 1877,
+  "topic": "law",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-farthing-downs-saxon-graves",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Farthing Downs, Coulsdon",
+  "points": [
+   [
+    51.308,
+    -0.138,
+    600
+   ]
+  ],
+  "line": "Did you know, Anglo-Saxon leaders were buried on Coulsdon's downs along fields already ancient in their day?",
+  "fact": "Anglo-Saxons buried their leaders in mounds on Farthing Downs in Coulsdon, lined up along the banks of Iron Age fields that were already ancient.",
+  "source": "Wikipedia: Farthing Downs",
+  "year": 650,
+  "topic": "ancient",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-sanderstead-court-plymouth",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Sanderstead Court, Sanderstead",
+  "points": [
+   [
+    51.336,
+    -0.073,
+    300
+   ]
+  ],
+  "line": "Did you know, a boy raised at Sanderstead Court helped govern the Plymouth Colony in Massachusetts?",
+  "fact": "John Atwood grew up at Sanderstead Court, a manor house in Sanderstead, and in 1638 became assistant governor of the Plymouth Colony in Massachusetts.",
+  "source": "Wikipedia: Sanderstead",
+  "year": 1638,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-sanderstead-north-african-pottery",
+  "kind": "roman",
+  "score": 7,
+  "place": "Atwood School, Sanderstead",
+  "points": [
+   [
+    51.3358,
+    -0.0818,
+    600
+   ]
+  ],
+  "line": "Did you know, Roman-era pottery from North Africa turned up under a Sanderstead school?",
+  "fact": "In the 1980s, digs at Atwood School in Sanderstead found round huts of a Romano-British farm, with pottery from North Africa.",
+  "source": "Wikipedia: Sanderstead",
+  "year": 200,
+  "topic": "ancient",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-sanderstead-station-suffragette",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sanderstead station, Sanderstead",
+  "points": [
+   [
+    51.3484,
+    -0.094,
+    300
+   ]
+  ],
+  "line": "Did you know, a suffragette was the main suspect when Sanderstead station was set on fire in 1913?",
+  "fact": "Sanderstead station was set on fire in 1913, and the main suspect was a suffragette, Elsie Duval.",
+  "source": "Wikipedia: Sanderstead railway station",
+  "year": 1913,
+  "topic": "politics",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-sanderstead-kiddicraft",
+  "kind": "modern",
+  "score": 6,
+  "place": "Sanderstead",
+  "points": [
+   [
+    51.3358,
+    -0.0818,
+    600
+   ]
+  ],
+  "line": "Did you know, the inventor of an interlocking plastic toy brick was born in Sanderstead?",
+  "fact": "Hilary Page, born in Sanderstead in 1904, invented Kiddicraft, an interlocking plastic toy brick.",
+  "source": "Wikipedia: Sanderstead",
+  "year": 1904,
+  "topic": "invention",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-sanderstead-domesday-slaves",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Sanderstead",
+  "points": [
+   [
+    51.3358,
+    -0.0818,
+    600
+   ]
+  ],
+  "line": "Did you know, Sanderstead had slaves when the Domesday Book was written?",
+  "fact": "Sanderstead's entry in the Domesday Book of 1086 counts 26 people, 4 of them slaves.",
+  "source": "Wikipedia: Sanderstead",
+  "year": 1086,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-selsdon-park-queen-mother",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Selsdon Park, Selsdon",
+  "points": [
+   [
+    51.3391,
+    -0.0615,
+    400
+   ]
+  ],
+  "line": "Did you know, an ancestor of King Charles III turned a Selsdon farm into a manor house?",
+  "fact": "In 1810 the banker George Smith turned a Selsdon farm into a manor house, Selsdon Park. He was a great-great-grandfather of the Queen Mother.",
+  "source": "Wikipedia: Selsdon",
+  "year": 1810,
+  "topic": "royals",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-selsdon-man",
+  "kind": "modern",
+  "score": 7,
+  "place": "Selsdon Park Hotel, Selsdon",
+  "points": [
+   [
+    51.3391,
+    -0.0615,
+    400
+   ]
+  ],
+  "line": "Did you know, a 1970 meeting in a Selsdon hotel gave rise to the phrase Selsdon Man?",
+  "fact": "In 1970 Conservative leaders met at the Selsdon Park Hotel to agree a free-market manifesto. Labour's Harold Wilson dubbed the approach Selsdon Man.",
+  "source": "Wikipedia: Selsdon",
+  "year": 1970,
+  "topic": "politics",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-selsdon-wood-saved",
+  "kind": "modern",
+  "score": 6,
+  "place": "Selsdon Wood, Selsdon",
+  "points": [
+   [
+    51.3383,
+    -0.0463,
+    600
+   ]
+  ],
+  "line": "Did you know, it took 10 years of fundraising to save Selsdon Wood from housing?",
+  "fact": "When the Selsdon estate was to be built over in the 1920s, five campaigners spent 10 years raising public money to buy Selsdon Wood and save it.",
+  "source": "Wikipedia: Selsdon Wood",
+  "year": 1925,
+  "topic": "nature",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-hodgson-selsdon-teacher",
+  "kind": "modern",
+  "score": 7,
+  "place": "Selsdon High school, Selsdon",
+  "points": [
+   [
+    51.3453,
+    -0.0535,
+    600
+   ]
+  ],
+  "line": "Did you know, a future England football manager taught PE at a Selsdon school?",
+  "fact": "In 1975 Roy Hodgson, later manager of the England football team, taught PE and English at Selsdon High, a secondary school in Selsdon.",
+  "source": "Wikipedia: Selsdon",
+  "year": 1975,
+  "topic": "sport",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-addington-dillegrout",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Addington Palace, Addington",
+  "points": [
+   [
+    51.3575,
+    -0.04083,
+    400
+   ]
+  ],
+  "line": "Did you know, Addington's lords of the manor had to cook a chicken porridge for each coronation?",
+  "fact": "The lords of Addington manor had an odd duty: cooking dillegrout, a spiced chicken porridge, to be served at each new monarch's coronation.",
+  "source": "Wikipedia: Addington Palace",
+  "year": 1500,
+  "topic": "traditions",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-addington-palace-choirboys",
+  "kind": "modern",
+  "score": 6,
+  "place": "Addington Palace, Addington",
+  "points": [
+   [
+    51.3575,
+    -0.04083,
+    400
+   ]
+  ],
+  "line": "Did you know, choirboys for the 1953 coronation lived at Addington Palace?",
+  "fact": "In 1953 choirboys from across Britain lived at Addington Palace, brought together to sing at Queen Elizabeth II's coronation.",
+  "source": "Wikipedia: Addington Palace",
+  "year": 1953,
+  "topic": "music",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-addington-trecothick-name",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Addington Palace, Addington",
+  "points": [
+   [
+    51.3575,
+    -0.04083,
+    400
+   ]
+  ],
+  "line": "Did you know, a man from Boston changed his surname to inherit Addington Palace?",
+  "fact": "James Ivers had to take the surname Trecothick to inherit Addington Palace from its builder, a Lord Mayor of London raised in Boston.",
+  "source": "Wikipedia: Addington Palace",
+  "year": 1774,
+  "topic": "people",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-st-marys-addington-thatch",
+  "kind": "medieval",
+  "score": 6,
+  "place": "St Mary's Church, Addington",
+  "points": [
+   [
+    51.3585,
+    -0.03225,
+    300
+   ]
+  ],
+  "line": "Did you know, an Addington church still shows the shape of its old thatched roof?",
+  "fact": "The south aisle of St Mary's Church in Addington is narrow, with a falling roofline, because it once had a thatched roof.",
+  "source": "Wikipedia: St Mary's Church, Addington",
+  "year": 1220,
+  "topic": "buildings",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-addington-boleyn-myth",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Addington village",
+  "points": [
+   [
+    51.3583,
+    -0.0305,
+    500
+   ]
+  ],
+  "line": "Did you know, Addington's story of Henry VIII wooing Anne Boleyn mixes her up with her aunt?",
+  "fact": "Addington's tale of Henry VIII courting Anne Boleyn at a hunting lodge is false. The Anne Boleyn whose family owned nearby Wickham Court was her aunt.",
+  "source": "Wikipedia: Addington, London",
+  "year": 1530,
+  "topic": "royals",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-new-addington-little-siberia",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Addington",
+  "points": [
+   [
+    51.3427,
+    -0.0167,
+    600
+   ]
+  ],
+  "line": "Did you know, the New Addington estate was once nicknamed Little Siberia?",
+  "fact": "New Addington, a 1930s estate on Croydon's edge, was nicknamed Little Siberia: colder than the rest of Croydon, and cut off from shops and jobs.",
+  "source": "Wikipedia: New Addington",
+  "year": 1939,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-plough-lane-flag",
+  "kind": "modern",
+  "score": 9,
+  "place": "Plough Lane, Croydon Airport",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    500
+   ]
+  ],
+  "line": "Did you know, cars crossing Croydon Airport were once stopped by a man waving a red flag?",
+  "fact": "Plough Lane, a public road, ran across Croydon Airport. When planes needed it, a man with a red flag held up the traffic; later, a gate did.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1920,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-franco-flight",
+  "kind": "modern",
+  "score": 9,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    500
+   ]
+  ],
+  "line": "Did you know, the flight that fetched Franco before the Spanish Civil War began at Croydon Airport?",
+  "fact": "In July 1936 a small plane left Croydon Airport for the Canary Islands to collect Francisco Franco, helping to start the Spanish Civil War.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1936,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-gold-robbery",
+  "kind": "modern",
+  "score": 8,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    500
+   ]
+  ],
+  "line": "Did you know, gold bullion stolen from Croydon Airport in 1935 was never found?",
+  "fact": "In 1935 thieves stole £21,000 of gold bullion at Croydon Airport. Three men were charged and only one was sentenced. The gold was never recovered.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1935,
+  "topic": "crime",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-lindbergh-crowd",
+  "kind": "modern",
+  "score": 7,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    500
+   ]
+  ],
+  "line": "Did you know, over 100,000 people turned out to meet Charles Lindbergh at Croydon Airport?",
+  "fact": "When Charles Lindbergh flew the Spirit of St. Louis into Croydon Airport in 1927, more than 100,000 people turned out to greet him.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1927,
+  "topic": "transport",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-raid-wrong-target",
+  "kind": "modern",
+  "score": 8,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    500
+   ]
+  ],
+  "line": "Did you know, Croydon Airport was bombed in 1940 by planes aiming for a different airfield?",
+  "fact": "On 15 August 1940, fighter-bombers meant for RAF Kenley hit Croydon Airport, four miles further north, by mistake, destroying its armoury.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1940,
+  "topic": "war",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-airport-spitfire-cross",
+  "kind": "modern",
+  "score": 7,
+  "place": "Roundshaw estate, Croydon Airport",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    600
+   ]
+  ],
+  "line": "Did you know, a Spitfire propeller became a church cross on the old Croydon Airport?",
+  "fact": "A church on the Roundshaw estate, on the old Croydon Airport, has a cross cut from the propeller of a Spitfire based there in the Second World War.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1940,
+  "topic": "war",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-airport-george-vi-wings",
+  "kind": "modern",
+  "score": 7,
+  "place": "Croydon Airport, Purley Way",
+  "points": [
+   [
+    51.35636,
+    -0.11682,
+    600
+   ]
+  ],
+  "line": "Did you know, the future George VI learned to fly at the airfield that became Croydon Airport?",
+  "fact": "In 1919 the future George VI earned his pilot's wings at Beddington Aerodrome, one of the two airfields joined to make Croydon Airport.",
+  "source": "Wikipedia: Croydon Airport",
+  "year": 1919,
+  "topic": "royals",
+  "area": "croydon",
+  "rough": true
+ },
+ {
+  "id": "crs-water-palace-wave-pool",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Colonnades, Purley Way",
+  "points": [
+   [
+    51.356,
+    -0.115,
+    300
+   ]
+  ],
+  "line": "Did you know, Purley Way had an indoor water park with a wave machine in the 1990s?",
+  "fact": "Croydon Water Palace, a Purley Way water park with a wave pool, a lazy river and four slides, opened in 1990 and closed with money troubles in 1996.",
+  "source": "Wikipedia: Croydon Water Palace",
+  "year": 1990,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-duppas-hill-workhouse",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Duppas Hill, Waddon",
+  "points": [
+   [
+    51.36722,
+    -0.10972,
+    400
+   ]
+  ],
+  "line": "Did you know, Duppas Hill park in Croydon was once the site of the town's workhouse?",
+  "fact": "Croydon's workhouse for the poor opened on Duppas Hill in Waddon in the 1720s, and stayed until 1866, when it moved to Thornton Heath.",
+  "source": "Wikipedia: Duppas Hill",
+  "year": 1727,
+  "topic": "everyday",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-duppas-hill-baseball",
+  "kind": "modern",
+  "score": 6,
+  "place": "Duppas Hill, Waddon",
+  "points": [
+   [
+    51.36722,
+    -0.10972,
+    400
+   ]
+  ],
+  "line": "Did you know, American and Canadian soldiers played baseball on Duppas Hill in Croydon?",
+  "fact": "In World War II, Duppas Hill park in Waddon hosted a baseball game between American and Canadian soldiers.",
+  "source": "Wikipedia: Duppas Hill",
+  "year": 1943,
+  "topic": "sport",
+  "area": "croydon"
+ },
+ {
+  "id": "crs-coombe-roman-urns",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Coombe",
+  "points": [
+   [
+    51.3633,
+    -0.0696,
+    600
+   ]
+  ],
+  "line": "Did you know, people digging in Coombe found a great number of Roman urns in 1722?",
+  "fact": "In 1722 people digging in the hamlet of Coombe, near Croydon, turned up a great number of Roman urns.",
+  "source": "Wikipedia: Coombe, Croydon",
+  "year": 1722,
+  "topic": "ancient",
+  "area": "croydon",
+  "rough": true
+ }
+]
