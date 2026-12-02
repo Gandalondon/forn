@@ -14,6 +14,12 @@ def inpatch(x):
     if PATCH == "croydon-n": return la >= 51.368
     if PATCH == "croydon-s": return la < 51.368
     ln = x["lng"]
+    if PATCH == "newham-s": return la < 51.515
+    if PATCH == "newham-m": return 51.515 <= la < 51.538
+    if PATCH == "newham-n": return la >= 51.538
+    if PATCH == "nelon-wfs": return x.get("wf") and la < 51.585
+    if PATCH == "nelon-wfn": return x.get("wf") and la >= 51.585
+    if PATCH == "nelon-rb": return not x.get("wf")
     if PATCH == "haringey-w": return ln < -0.12
     if PATCH == "haringey-m": return -0.12 <= ln < -0.09
     if PATCH == "haringey-e": return ln >= -0.09

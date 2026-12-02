@@ -11,7 +11,8 @@ AREAS = ["content/facts/london-bromley-area16.json", "content/facts/london-lambe
          "content/facts/london-city-area18.json", "content/facts/london-greenwich-area19.json",
          "content/facts/london-camden-area20.json", "content/facts/london-croydon-area21.json",
          "content/facts/london-haringey-area22.json", "content/facts/london-barking-havering-area23.json",
-         "content/facts/london-hackney-area24.json", "content/facts/london-islington-area25.json"]
+         "content/facts/london-hackney-area24.json", "content/facts/london-islington-area25.json",
+         "content/facts/london-newham-area26.json", "content/facts/london-walthamforest-redbridge-area27.json"]
 
 def dist(a, b):
     return math.hypot((a[0]-b[0])*111320, (a[1]-b[1])*111320*math.cos(math.radians(a[0])))
@@ -108,7 +109,8 @@ EXPECT = {"london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json
           "london-city-area18.json": {"City of London"}, "london-greenwich-area19.json": {"Greenwich"},
           "london-camden-area20.json": {"Camden"}, "london-croydon-area21.json": {"Croydon"},
           "london-haringey-area22.json": {"Haringey"}, "london-barking-havering-area23.json": {"Barking and Dagenham", "Havering"},
-          "london-hackney-area24.json": {"Hackney"}, "london-islington-area25.json": {"Islington"}}
+          "london-hackney-area24.json": {"Hackney"}, "london-islington-area25.json": {"Islington"},
+          "london-newham-area26.json": {"Newham"}, "london-walthamforest-redbridge-area27.json": {"Waltham Forest", "Redbridge"}}
 counts = collections.Counter()
 for i, m in merged.items():
     for p in m["points"]:

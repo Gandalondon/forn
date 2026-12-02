@@ -1,0 +1,2100 @@
+[
+ {
+  "id": "nh-s-full-metal-jacket-gasworks",
+  "kind": "modern",
+  "score": 9,
+  "place": "Beckton Gas Works site, Beckton",
+  "points": [
+   [
+    51.51,
+    0.08,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Stanley Kubrick blew up Beckton's old gasworks to play a city in Vietnam?",
+  "fact": "For the 1987 war film Full Metal Jacket, Stanley Kubrick's crew painted Vietnamese script on Beckton Gas Works, then blew it up to play Huế, a city.",
+  "source": "Wikipedia: Beckton",
+  "year": 1987,
+  "topic": "film",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-nineteen-eighty-four-gasworks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Beckton Gas Works site, Beckton",
+  "points": [
+   [
+    51.51,
+    0.08,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Beckton Gas Works played the Proletarian Zones in the film of Nineteen Eighty-Four?",
+  "fact": "Beckton Gas Works played the Proletarian Zones in the 1984 film of George Orwell's novel Nineteen Eighty-Four.",
+  "source": "Wikipedia: Beckton",
+  "year": 1984,
+  "topic": "film",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-beckton-alps-ski-slope",
+  "kind": "modern",
+  "score": 8,
+  "place": "Beckton Alps, Beckton",
+  "points": [
+   [
+    51.5146,
+    0.0673,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a toxic gasworks spoil heap in Beckton became a ski slope opened by Princess Diana?",
+  "fact": "The Beckton Alps, a toxic spoil heap from Beckton Gas Works, was landscaped in the 1980s. Part became a ski slope opened by Diana, Princess of Wales.",
+  "source": "Wikipedia: Beckton",
+  "year": 1985,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-cyprus-estate-name",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cyprus, Beckton",
+  "points": [
+   [
+    51.5097,
+    0.06306,
+    500
+   ]
+  ],
+  "line": "Did you know, part of Beckton is called Cyprus after the island the United Kingdom acquired in 1878?",
+  "fact": "Cyprus, an area of Beckton, takes its name from an 1881 estate for Royal Albert Dock workers, named as the United Kingdom took Cyprus in 1878.",
+  "source": "Wikipedia: Cyprus, London",
+  "year": 1881,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-eisenhower-drive-prefabs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Eisenhower Drive, Beckton",
+  "points": [
+   [
+    51.5146,
+    0.0673,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Eisenhower Drive is the last of Beckton's postwar streets named after war heroes?",
+  "fact": "After the Second World War, the streets of prefab homes in Beckton were named after generals and war heroes. Only Eisenhower Drive outlived the 1980s.",
+  "source": "Wikipedia: Beckton",
+  "year": 1946,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-gallions-hotel-last-night",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Gallions Hotel, Beckton",
+  "points": [
+   [
+    51.5066,
+    0.0771,
+    300
+   ]
+  ],
+  "line": "Did you know, colonial officials often spent their last night in Britain at a Beckton hotel?",
+  "fact": "Many colonial officials leaving for the British Empire spent their last night in Britain at the Gallions Hotel, by the Royal Docks in Beckton.",
+  "source": "Wikipedia: Beckton",
+  "year": 1885,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-beckton-named-after-beck",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Beckton",
+  "points": [
+   [
+    51.5146,
+    0.0673,
+    600
+   ]
+  ],
+  "line": "Did you know, Beckton is named after Simon Adams Beck, who ran a gas company?",
+  "fact": "Beckton is named after Simon Adams Beck, head of the Gas Light and Coke Company when it started building Beckton Gas Works in 1868.",
+  "source": "Wikipedia: Beckton",
+  "year": 1868,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-tropical-medicine-seamens-hospital",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Albert Dock Seamen's Hospital, Custom House",
+  "points": [
+   [
+    51.512,
+    0.03767,
+    300
+   ]
+  ],
+  "line": "Did you know, the London School of Tropical Medicine began in 1899 in a docks hospital for sailors?",
+  "fact": "The London School of Tropical Medicine was founded in 1899 inside the Albert Dock Seamen's Hospital, a hospital for merchant sailors.",
+  "source": "Wikipedia: Albert Dock Seamen's Hospital",
+  "year": 1899,
+  "topic": "science",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-banana-steam-engines",
+  "kind": "modern",
+  "score": 8,
+  "place": "Custom House engine shed, Custom House",
+  "points": [
+   [
+    51.50964,
+    0.02589,
+    400
+   ]
+  ],
+  "line": "Did you know, Custom House's dock railway kept steam engines until 1963 to ripen bananas?",
+  "fact": "Custom House's dock railway kept a few steam engines until 1963 for banana trains, as their steam heated pipes that ripened the fruit on the way.",
+  "source": "Wikipedia: Custom House station",
+  "year": 1963,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-mabel-knowles-mission",
+  "kind": "modern",
+  "score": 7,
+  "place": "Church of the Ascension, Custom House",
+  "points": [
+   [
+    51.51124,
+    0.03735,
+    300
+   ]
+  ],
+  "line": "Did you know, a writer of more than 300 books ran a mission church in the Victoria Docks?",
+  "fact": "Mabel Knowles, who wrote more than 300 books, also ran the St Luke's mission church in London's Victoria Docks for 25 years from about 1924.",
+  "source": "Wikipedia: Church of the Ascension, Victoria Docks",
+  "year": 1924,
+  "topic": "books",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-thames-fc-469-crowd",
+  "kind": "modern",
+  "score": 8,
+  "place": "West Ham Stadium site, Custom House",
+  "points": [
+   [
+    51.5144,
+    0.03474,
+    400
+   ]
+  ],
+  "line": "Did you know, only 469 people watched a Football League match in Custom House in 1930?",
+  "fact": "Only 469 people watched Thames Association FC play Luton Town at West Ham Stadium in Custom House in 1930, in a ground that could hold 120,000.",
+  "source": "Wikipedia: West Ham Stadium",
+  "year": 1930,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-speedway-street-names",
+  "kind": "modern",
+  "score": 7,
+  "place": "West Ham Stadium site, Custom House",
+  "points": [
+   [
+    51.5144,
+    0.03474,
+    400
+   ]
+  ],
+  "line": "Did you know, some Custom House streets are named after speedway riders?",
+  "fact": "Young Road, Croombs Road and Lawson Close in Custom House are named after speedway riders from West Ham Stadium, which stood on the site until 1972.",
+  "source": "Wikipedia: West Ham Stadium",
+  "year": 1972,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-greyhound-track-wooden-floor",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Ham Stadium site, Custom House",
+  "points": [
+   [
+    51.5144,
+    0.03474,
+    400
+   ]
+  ],
+  "line": "Did you know, a Custom House greyhound track was built on a raised wooden floor?",
+  "fact": "The greyhound track at West Ham Stadium in Custom House was turf laid on a wooden base raised twelve inches off the ground, which made it very fast.",
+  "source": "Wikipedia: West Ham Stadium",
+  "year": 1928,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-gallions-reach-galyons",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Gallions Reach, Beckton",
+  "points": [
+   [
+    51.504,
+    0.082,
+    600
+   ]
+  ],
+  "line": "Did you know, Gallions Reach on the Thames is named after a 14th-century riverside family?",
+  "fact": "Gallions Reach, a stretch of the Thames between Woolwich and Thamesmead, is named after the Galyons, a 14th-century family with property along it.",
+  "source": "Wikipedia: Gallions Reach",
+  "year": 1350,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-drew-school-roof-classrooms",
+  "kind": "modern",
+  "score": 6,
+  "place": "London City Airport DLR station, Silvertown",
+  "points": [
+   [
+    51.50366,
+    0.04824,
+    300
+   ]
+  ],
+  "line": "Did you know, London City Airport DLR station replaced a primary school with classrooms on its roof?",
+  "fact": "Before London City Airport DLR station was built, its site in Silvertown held Drew Primary School, over 100 years old, with classrooms on its roof.",
+  "source": "Wikipedia: London City Airport DLR station",
+  "year": 2005,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-city-airport-steep-approach",
+  "kind": "modern",
+  "score": 7,
+  "place": "London City Airport, Silvertown",
+  "points": [
+   [
+    51.50528,
+    0.05528,
+    600
+   ]
+  ],
+  "line": "Did you know, planes first landed at London City Airport at more than twice the usual angle?",
+  "fact": "When London City Airport opened in 1987, its short runway and noise rules meant planes came down at 7.5 degrees, against a normal 3 degrees.",
+  "source": "Wikipedia: London City Airport",
+  "year": 1987,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-millennium-flour-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Millennium Mills, Silvertown",
+  "points": [
+   [
+    51.5054,
+    0.0303,
+    400
+   ]
+  ],
+  "line": "Did you know, Millennium Mills in Silvertown is named after a prize-winning flour?",
+  "fact": "Millennium Mills, a Silvertown flour mill, took its name from Millennium Flour, which won a bakers' prize in 1899 and sold well in mining districts.",
+  "source": "Wikipedia: Millennium Mills",
+  "year": 1905,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-jarre-painted-mills-white",
+  "kind": "modern",
+  "score": 8,
+  "place": "Millennium Mills, Silvertown",
+  "points": [
+   [
+    51.5054,
+    0.0303,
+    400
+   ]
+  ],
+  "line": "Did you know, Jean-Michel Jarre had a Silvertown flour mill painted white for one concert?",
+  "fact": "The musician Jean-Michel Jarre had Millennium Mills in Silvertown painted white to project lights onto for his 1988 concert Destination Docklands.",
+  "source": "Wikipedia: Millennium Mills",
+  "year": 1988,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-smiths-ask-video",
+  "kind": "modern",
+  "score": 7,
+  "place": "Royal Victoria Dock north side, Custom House",
+  "points": [
+   [
+    51.5075,
+    0.02972,
+    400
+   ]
+  ],
+  "line": "Did you know, the Smiths' video for Ask was shot beside Royal Victoria Dock?",
+  "fact": "The film-maker Derek Jarman shot the video for the band the Smiths' 1986 song Ask on the north side of Royal Victoria Dock.",
+  "source": "Wikipedia: Millennium Mills",
+  "year": 1986,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-brazil-cws-mill",
+  "kind": "modern",
+  "score": 7,
+  "place": "CWS flour mill site, Silvertown",
+  "points": [
+   [
+    51.5054,
+    0.0303,
+    400
+   ]
+  ],
+  "line": "Did you know, a Silvertown flour mill played a vast office of clerks in the film Brazil?",
+  "fact": "The Cooperative Wholesale Society's old flour mill in Silvertown played the Department of Records, a vast pool of clerks, in the 1985 film Brazil.",
+  "source": "Wikipedia: Millennium Mills",
+  "year": 1985,
+  "topic": "film",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-north-woolwich-in-kent",
+  "kind": "medieval",
+  "score": 9,
+  "place": "North Woolwich",
+  "points": [
+   [
+    51.501,
+    0.058,
+    600
+   ]
+  ],
+  "line": "Did you know, North Woolwich, on the Essex bank of the Thames, was part of Kent?",
+  "fact": "North Woolwich is on the Essex bank of the Thames but was part of Kent until 1889, most likely so a Norman sheriff could tax the ferry on both sides.",
+  "source": "Wikipedia: North Woolwich",
+  "year": 1086,
+  "topic": "politics",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-harland-wolff-launch-children",
+  "kind": "modern",
+  "score": 6,
+  "place": "Gallions Point, North Woolwich",
+  "points": [
+   [
+    51.501,
+    0.058,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, North Woolwich schoolchildren were invited to watch new ships launched?",
+  "fact": "Harland & Wolff's shipyard at Gallions Point in North Woolwich often invited children from Storey Street primary school to watch new ships launched.",
+  "source": "Wikipedia: North Woolwich",
+  "year": 1930,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-prince-regent-lane-ferry",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Prince Regent Lane, Custom House",
+  "points": [
+   [
+    51.5093,
+    0.0337,
+    400
+   ]
+  ],
+  "line": "Did you know, Prince Regent Lane in Custom House was built in 1811 to reach a ferry to Charlton?",
+  "fact": "Prince Regent Lane in Custom House was built in 1811 and named after the Prince Regent, later George IV. It led to a ferry over to Charlton.",
+  "source": "Wikipedia: Prince Regent DLR station",
+  "year": 1811,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-ronan-point-newspaper",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ronan Point site, Canning Town",
+  "points": [
+   [
+    51.5136,
+    0.0226,
+    300
+   ]
+  ],
+  "line": "Did you know, a Canning Town tower block was found stuffed with newspaper where concrete should have been?",
+  "fact": "When Ronan Point, a Canning Town tower block that partly collapsed in 1968, came down in 1986, holes meant for concrete held rubbish and newspaper.",
+  "source": "Wikipedia: Ronan Point",
+  "year": 1986,
+  "topic": "buildings",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-royal-victoria-dock-1860-trade",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Royal Victoria Dock, Royal Docks",
+  "points": [
+   [
+    51.5058,
+    0.02971,
+    600
+   ]
+  ],
+  "line": "Did you know, five years after opening, Royal Victoria Dock handled double the London Docks' shipping?",
+  "fact": "By 1860, five years after opening, Royal Victoria Dock handled 850,000 tons a year, double the London Docks and four times St Katharine Docks.",
+  "source": "Wikipedia: Royal Victoria Dock",
+  "year": 1860,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-tate-lyle-never-met",
+  "kind": "modern",
+  "score": 8,
+  "place": "Tate & Lyle refinery, Silvertown",
+  "points": [
+   [
+    51.5,
+    0.03,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Henry Tate and Abram Lyle were bitter rivals who never met?",
+  "fact": "Henry Tate and Abram Lyle ran rival sugar refineries in Silvertown but never met. Their firms merged as Tate & Lyle in 1921, after both men had died.",
+  "source": "Wikipedia: Silvertown",
+  "year": 1921,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-silvers-rubber-strike",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Silver's rubber works, Silvertown",
+  "points": [
+   [
+    51.5,
+    0.03,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, most of Silvertown's 3,000 rubber workers went on strike for twelve weeks in 1889?",
+  "fact": "In 1889, most of the 3,000 workers at Silver's rubber works in Silvertown struck for higher pay. After twelve weeks, they were starved back to work.",
+  "source": "Wikipedia: Silvertown",
+  "year": 1889,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-silvertown-way-flyover",
+  "kind": "modern",
+  "score": 7,
+  "place": "Silvertown Way, Silvertown",
+  "points": [
+   [
+    51.5,
+    0.03,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Silvertown Way was built because dock bridges and rail crossings kept cutting Silvertown off?",
+  "fact": "Silvertown Way, one of the earliest urban flyovers, went up in the early 1930s because dock bridges and level crossings kept cutting Silvertown off.",
+  "source": "Wikipedia: Silvertown",
+  "year": 1934,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-silvertown-explosion-secret-report",
+  "kind": "modern",
+  "score": 8,
+  "place": "Brunner Mond works site, Silvertown",
+  "points": [
+   [
+    51.501,
+    0.03,
+    400
+   ]
+  ],
+  "line": "Did you know, the report on the 1917 Silvertown explosion was kept from the public until the 1950s?",
+  "fact": "An inquiry into the 1917 Silvertown explosion found the factory's site was wrong for making TNT. Its report was kept from the public until the 1950s.",
+  "source": "Wikipedia: Silvertown explosion",
+  "year": 1917,
+  "topic": "war",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-thames-barrier-cooker-taps",
+  "kind": "modern",
+  "score": 9,
+  "place": "Thames Barrier, Silvertown",
+  "points": [
+   [
+    51.49778,
+    0.03667,
+    400
+   ]
+  ],
+  "line": "Did you know, the Thames Barrier's gates were inspired by the taps on a gas cooker?",
+  "fact": "The Thames Barrier's rotating gates were Charles Draper's idea. He based them on the taps of his gas cooker and built a model at his parents' house.",
+  "source": "Wikipedia: Thames Barrier",
+  "year": 1969,
+  "topic": "invention",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-thames-barrier-sand-kite",
+  "kind": "modern",
+  "score": 7,
+  "place": "Thames Barrier, Silvertown",
+  "points": [
+   [
+    51.49778,
+    0.03667,
+    400
+   ]
+  ],
+  "line": "Did you know, a dredging ship once sank on top of one of the Thames Barrier's gates?",
+  "fact": "In thick fog in 1997, the dredger Sand Kite hit a Thames Barrier pier and sank on top of one of the gates, leaving it covered in gravel.",
+  "source": "Wikipedia: Thames Barrier",
+  "year": 1997,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-tate-institute-no-politics",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Tate Institute, Silvertown",
+  "points": [
+   [
+    51.5024,
+    0.047,
+    250
+   ]
+  ],
+  "line": "Did you know, Henry Tate opened a Silvertown hall in 1887 that kept out politics and religious divides?",
+  "fact": "Henry Tate opened the Tate Institute in Silvertown in 1887 as a community hall kept free of politics and religious sects.",
+  "source": "Wikipedia: Tate Institute",
+  "year": 1887,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-st-johns-school-hall",
+  "kind": "modern",
+  "score": 6,
+  "place": "St John's Church, North Woolwich",
+  "points": [
+   [
+    51.5007,
+    0.05869,
+    300
+   ]
+  ],
+  "line": "Did you know, after the Blitz a North Woolwich church met in a school hall until 1968?",
+  "fact": "The Blitz destroyed St John's Church in North Woolwich on 7 September 1940. Its congregation worshipped in the old infants' school hall until 1968.",
+  "source": "Wikipedia: St John's Church, North Woolwich",
+  "year": 1940,
+  "topic": "religion",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-s-silvertown-station-airport-name",
+  "kind": "modern",
+  "score": 6,
+  "place": "Silvertown station site, Silvertown",
+  "points": [
+   [
+    51.5019,
+    0.0452,
+    300
+   ]
+  ],
+  "line": "Did you know, Silvertown station took London City Airport's name in 1987, then dropped it in 2001?",
+  "fact": "In 1987, Silvertown station was renamed Silvertown and London City Airport. It went back to plain Silvertown in 2001, as few air passengers used it.",
+  "source": "Wikipedia: Silvertown railway station",
+  "year": 1987,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-all-saints-big-ben-clock",
+  "kind": "victorian",
+  "score": 8,
+  "place": "All Saints Church, West Ham",
+  "points": [
+   [
+    51.5365,
+    0.00869,
+    300
+   ]
+  ],
+  "line": "Did you know, a West Ham church clock was the trial model for Big Ben?",
+  "fact": "The tower clock of All Saints Church, West Ham's old parish church, was made in 1857 as the prototype for Big Ben.",
+  "source": "Wikipedia: All Saints Church, West Ham",
+  "year": 1857,
+  "topic": "design",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-abbey-647-burials",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stratford Market Depot, West Ham",
+  "points": [
+   [
+    51.5333,
+    0.0,
+    400
+   ]
+  ],
+  "line": "Did you know, building a Jubilee line depot in West Ham dug up 647 medieval burials?",
+  "fact": "A Jubilee line depot dig in West Ham in the 1990s found 647 burials from Stratford Langthorne Abbey, later reburied at an abbey in Leicestershire.",
+  "source": "Wikipedia: Stratford Langthorne Abbey",
+  "year": 1993,
+  "topic": "secrets",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-abbey-own-ale",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Stratford Langthorne Abbey, West Ham",
+  "points": [
+   [
+    51.5333,
+    0.0,
+    400
+   ]
+  ],
+  "line": "Did you know, monks visiting a West Ham abbey had to bring their own ale to stay longer?",
+  "fact": "In 1218 Stratford Langthorne, a West Ham abbey, let visiting monks stay three days. A year later they could stay longer if they brought their own ale.",
+  "source": "Wikipedia: Stratford Langthorne Abbey",
+  "year": 1219,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-abbey-gardens-gatehouse",
+  "kind": "modern",
+  "score": 7,
+  "place": "Abbey Gardens, Bakers Row, West Ham",
+  "points": [
+   [
+    51.5329,
+    0.0036,
+    250
+   ]
+  ],
+  "line": "Did you know, a West Ham community garden sits on a buried abbey gatehouse?",
+  "fact": "Abbey Gardens, a community garden on Bakers Row in West Ham, sits on the gatehouse of Stratford Langthorne Abbey, found by a dig in 2008.",
+  "source": "Wikipedia: Stratford Langthorne Abbey",
+  "year": 2008,
+  "topic": "ancient",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-west-ham-station-football",
+  "kind": "modern",
+  "score": 8,
+  "place": "West Ham station, West Ham",
+  "points": [
+   [
+    51.52861,
+    0.00472,
+    300
+   ]
+  ],
+  "line": "Did you know, West Ham station was built because of a works football team?",
+  "fact": "West Ham station was built for football. Thames Ironworks' boss Arnold Hills got it opened in 1901, on empty marsh, for his works team's ground.",
+  "source": "Wikipedia: West Ham station",
+  "year": 1901,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-memorial-grounds-100000",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Memorial Grounds, West Ham",
+  "points": [
+   [
+    51.5281,
+    0.0103,
+    350
+   ]
+  ],
+  "line": "Did you know, West Ham United once played at a West Ham stadium built for 100,000 people?",
+  "fact": "Before the Boleyn Ground, West Ham United played at the Memorial Grounds in West Ham, a stadium for 100,000 with a cycle track and swimming pool.",
+  "source": "Wikipedia: Memorial Grounds",
+  "year": 1897,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-hermit-road-floodlights",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hermit Road, Canning Town",
+  "points": [
+   [
+    51.52324,
+    0.0134,
+    300
+   ]
+  ],
+  "line": "Did you know, West Ham United's forerunners tried floodlit football in Canning Town in 1896?",
+  "fact": "In 1896 Thames Ironworks, later West Ham United, played Woolwich Arsenal under floodlights rigged by works engineers at Hermit Road, Canning Town.",
+  "source": "Wikipedia: Hermit Road",
+  "year": 1896,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-upton-park-fc-olympic-gold",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Upton Park",
+  "points": [
+   [
+    51.533,
+    0.03647,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an Upton Park football club won Olympic gold in 1900?",
+  "fact": "Upton Park FC, a local football club with no link to West Ham United, won gold for Great Britain at the 1900 Olympics.",
+  "source": "Wikipedia: Upton Park, London",
+  "year": 1900,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-upton-park-name-marketing",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Upton Park",
+  "points": [
+   [
+    51.533,
+    0.03647,
+    600
+   ]
+  ],
+  "line": "Did you know, the Park in Upton Park was added to sell houses?",
+  "fact": "Upton Park was never a park. An 1880s housing estate added Park to Upton's name for marketing, and its developers paid for the station.",
+  "source": "Wikipedia: Upton Park, London",
+  "year": 1880,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-boleyn-castle-gold-leather",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Green Street House, Upton Park",
+  "points": [
+   [
+    51.53145,
+    0.03777,
+    300
+   ]
+  ],
+  "line": "Did you know, an Upton Park mansion's owner is said to have burnt its wall hangings for the gold?",
+  "fact": "Green Street House, an Upton Park mansion called Boleyn Castle, had gold-embossed leather hangings. An owner is said to have burnt them for the gold.",
+  "source": "Wikipedia: Green Street House",
+  "year": 1760,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-henry-wives-roads",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cleves Road, Upton Park",
+  "points": [
+   [
+    51.53145,
+    0.03777,
+    350
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Upton Park has streets named after Henry VIII's wives?",
+  "fact": "Parr Road, Cleves Road and Seymour Road in Upton Park are named after Henry VIII's wives, as a mansion nearby was linked to Anne Boleyn.",
+  "source": "Wikipedia: Green Street House",
+  "year": 1900,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-green-street-boundary",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Green Street, Upton Park",
+  "points": [
+   [
+    51.5353,
+    0.03444,
+    500
+   ]
+  ],
+  "line": "Did you know, Green Street is older than the two Hams it divides?",
+  "fact": "Green Street in Upton Park is older than East Ham and West Ham: it was chosen as the line between them when the Manor of Ham was split.",
+  "source": "Wikipedia: Green Street, Newham",
+  "year": 1000,
+  "topic": "ancient",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-boleyn-ground-flying-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Boleyn Ground, Upton Park",
+  "points": [
+   [
+    51.53194,
+    0.03944,
+    300
+   ]
+  ],
+  "line": "Did you know, a flying bomb hit West Ham United's pitch in 1944?",
+  "fact": "In 1944 a V-1 flying bomb hit the Boleyn Ground's pitch in Upton Park. West Ham United then won nine games in a row at other grounds during repairs.",
+  "source": "Wikipedia: Boleyn Ground",
+  "year": 1944,
+  "topic": "war",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-billy-graham-boleyn",
+  "kind": "modern",
+  "score": 7,
+  "place": "Boleyn Ground, Upton Park",
+  "points": [
+   [
+    51.53194,
+    0.03944,
+    300
+   ]
+  ],
+  "line": "Did you know, a preacher's crowd overflowed onto West Ham United's pitch in 1989?",
+  "fact": "In 1989 the evangelist Billy Graham handed out more tickets than the Boleyn Ground in Upton Park had seats, so his crowd was let onto the pitch.",
+  "source": "Wikipedia: Boleyn Ground",
+  "year": 1989,
+  "topic": "religion",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-champions-statue-grimace",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Champions statue, Upton Park",
+  "points": [
+   [
+    51.53012,
+    0.03792,
+    250
+   ]
+  ],
+  "line": "Did you know, the World Cup statue in Upton Park leaves out a pained face?",
+  "fact": "The Champions, an Upton Park statue copied from a 1966 World Cup photo, leaves out Ray Wilson's grimace: he was taking most of Bobby Moore's weight.",
+  "source": "Wikipedia: World Cup Sculpture",
+  "year": 2003,
+  "topic": "art",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-memorial-church-bells",
+  "kind": "modern",
+  "score": 7,
+  "place": "Memorial Community Church, Plaistow",
+  "points": [
+   [
+    51.52314,
+    0.02386,
+    250
+   ]
+  ],
+  "line": "Did you know, a Plaistow church's bells carry the names of 169 local men lost in the war?",
+  "fact": "The bells of Memorial Community Church, a Baptist church in Plaistow, were cast with the names of 169 local men killed in the First World War.",
+  "source": "Wikipedia: Memorial Community Church",
+  "year": 1926,
+  "topic": "war",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-turpin-plaistow-oxen",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Plaistow",
+  "points": [
+   [
+    51.5243,
+    0.0245,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Dick Turpin's crimes are said to have begun with two oxen in Plaistow?",
+  "fact": "The highwayman Dick Turpin is said to have started his crimes in Plaistow in 1730, stealing two oxen from his employer, a Mr Giles.",
+  "source": "Wikipedia: Plaistow, Newham",
+  "year": 1730,
+  "topic": "crime",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-human-league-orange-house",
+  "kind": "modern",
+  "score": 8,
+  "place": "First Avenue, Plaistow",
+  "points": [
+   [
+    51.5243,
+    0.0245,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Human League filmed a pop video around an all-orange house in Plaistow?",
+  "fact": "The band the Human League shot the video for their song (Keep Feeling) Fascination at an all-orange house on First Avenue, Plaistow.",
+  "source": "Wikipedia: Plaistow, Newham",
+  "year": 1983,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-gandhi-sewerbank-walks",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Greenway, Plaistow",
+  "points": [
+   [
+    51.52556,
+    0.02262,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Gandhi took dawn walks along a sewer bank to Plaistow?",
+  "fact": "In 1931 Gandhi often walked before sunrise along the Sewerbank, the raised sewer path from Stratford to Plaistow later renamed the Greenway.",
+  "source": "Wikipedia: Greenway footpath, London",
+  "year": 1931,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-katial-gandhi-chaplin",
+  "kind": "modern",
+  "score": 9,
+  "place": "Beckton Road, Canning Town",
+  "points": [
+   [
+    51.515,
+    0.026,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Gandhi met Charlie Chaplin at a doctor's surgery in Canning Town?",
+  "fact": "Gandhi met Charlie Chaplin at the Beckton Road surgery of Chuni Lal Katial, an Indian-born doctor who worked in Canning Town.",
+  "source": "Wikipedia: Canning Town",
+  "year": 1931,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-draughtboard-alley",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Crown Street, Canning Town",
+  "points": [
+   [
+    51.515,
+    0.026,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Canning Town had a large black community long before Windrush?",
+  "fact": "African sailors settled in Canning Town long before Windrush. Streets around Crown Street there were called Draughtboard Alley for their ethnic mix.",
+  "source": "Wikipedia: Canning Town",
+  "year": 1890,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-bridge-house-pub-gigs",
+  "kind": "modern",
+  "score": 8,
+  "place": "23 Barking Road, Canning Town",
+  "points": [
+   [
+    51.51754,
+    0.01137,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Iron Maiden and the Police played a Canning Town pub?",
+  "fact": "The Bridge House, a pub at 23 Barking Road in Canning Town, was a 1970s and 1980s music venue where the Police, Depeche Mode and Iron Maiden played.",
+  "source": "Wikipedia: Canning Town",
+  "year": 1978,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-canning-town-ditch-houses",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Canning Town",
+  "points": [
+   [
+    51.515,
+    0.026,
+    600
+   ]
+  ],
+  "line": "Did you know, new Canning Town houses once drained into pits under their own windows?",
+  "fact": "In 1857 a writer in Charles Dickens' magazine found new Canning Town houses backing onto marsh ditches, draining into cesspools under their windows.",
+  "source": "Wikipedia: Canning Town",
+  "year": 1857,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-london-over-the-border",
+  "kind": "victorian",
+  "score": 8,
+  "place": "West Ham",
+  "points": [
+   [
+    51.5347,
+    0.00769,
+    600
+   ]
+  ],
+  "line": "Did you know, West Ham's factories came from a law that pushed them out of London?",
+  "fact": "West Ham boomed because of an 1844 law that barred dangerous, smelly industries from London, whose edge was the River Lea. They moved just across it.",
+  "source": "Wikipedia: West Ham",
+  "year": 1844,
+  "topic": "law",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-thorne-gasworkers-union",
+  "kind": "victorian",
+  "score": 7,
+  "place": "105 Barking Road, Canning Town",
+  "points": [
+   [
+    51.51754,
+    0.01137,
+    250
+   ]
+  ],
+  "line": "Did you know, a Canning Town meeting in 1889 launched a union 20,000 strong?",
+  "fact": "In 1889 the trade unionist Will Thorne rallied workers on the site of 105 Barking Road, Canning Town, and founded a gas workers' union 20,000 strong.",
+  "source": "Wikipedia: 105 Barking Road",
+  "year": 1889,
+  "topic": "politics",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-parsons-womens-minimum-wage",
+  "kind": "modern",
+  "score": 7,
+  "place": "105 Barking Road, Canning Town",
+  "points": [
+   [
+    51.51754,
+    0.01137,
+    250
+   ]
+  ],
+  "line": "Did you know, suffragettes demanded a £1 minimum wage for women in Canning Town in 1914?",
+  "fact": "In 1914 the suffragettes Daisy Parsons and Sylvia Pankhurst held a Canning Town Public Hall meeting calling for women to earn at least £1 a week.",
+  "source": "Wikipedia: 105 Barking Road",
+  "year": 1914,
+  "topic": "politics",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-raindance-circus-tent",
+  "kind": "modern",
+  "score": 7,
+  "place": "Jenkins Lane, Beckton",
+  "points": [
+   [
+    51.52278,
+    0.07806,
+    400
+   ]
+  ],
+  "line": "Did you know, the Raindance raves began in a circus tent in Beckton?",
+  "fact": "Raindance, one of the best known rave promoters of the late 1980s, held its first party in a circus tent on Jenkins Lane, Beckton, in 1989.",
+  "source": "Wikipedia: Raindance (rave music promoter)",
+  "year": 1989,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-beckton-sewage-ebb-tide",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Beckton Sewage Treatment Works, Beckton",
+  "points": [
+   [
+    51.52067,
+    0.08663,
+    500
+   ]
+  ],
+  "line": "Did you know, Beckton's first sewage works just let London's waste out on the ebb tide?",
+  "fact": "Beckton's sewage works began in 1864 with no treatment: reservoirs held six hours of sewage, then let it into the Thames as the tide went out.",
+  "source": "Wikipedia: Beckton Sewage Treatment Works",
+  "year": 1864,
+  "topic": "science",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-congreve-rocket-factory",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Bromley-by-Bow gasholders, West Ham",
+  "points": [
+   [
+    51.525,
+    -0.0038,
+    300
+   ]
+  ],
+  "line": "Did you know, West Ham's Victorian gasholders stand where a rocket factory once was?",
+  "fact": "Before the Bromley-by-Bow gasholders went up in West Ham, their marshy site by the River Lea held William Congreve's factory for his Congreve rockets.",
+  "source": "Wikipedia: Bromley-by-Bow gasholders",
+  "year": 1810,
+  "topic": "war",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-pudding-mill-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Pudding Mill Lane, Stratford",
+  "points": [
+   [
+    51.5341,
+    -0.0138,
+    300
+   ]
+  ],
+  "line": "Did you know, Pudding Mill Lane is named after a mill shaped like a pudding?",
+  "fact": "Pudding Mill Lane in Stratford is named after the Pudding Mill River, itself named after a local water mill believed to be shaped like a pudding.",
+  "source": "Wikipedia: Pudding Mill Lane DLR station",
+  "year": 1300,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-three-mills-gin",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Three Mills, Mill Meads",
+  "points": [
+   [
+    51.5273,
+    -0.00757,
+    300
+   ]
+  ],
+  "line": "Did you know, the Three Mills by the River Lea once fed London's gin palaces?",
+  "fact": "The Three Mills on the River Lea ground grain for London's gin trade, and gin was distilled on the site from about 1730 until 1941.",
+  "source": "Wikipedia: Three Mills",
+  "year": 1730,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-big-brother-3-mills",
+  "kind": "modern",
+  "score": 7,
+  "place": "3 Mills Studios, Three Mills",
+  "points": [
+   [
+    51.52722,
+    -0.00583,
+    300
+   ]
+  ],
+  "line": "Did you know, the first Big Brother was made at Three Mills?",
+  "fact": "The first two series of Big Brother, the Channel 4 show, were made at 3 Mills Studios, on the site of an old distillery at Three Mills.",
+  "source": "Wikipedia: 3 Mills Studios",
+  "year": 2000,
+  "topic": "film",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-bobby-moore-flanders-field",
+  "kind": "modern",
+  "score": 8,
+  "place": "Flanders Field, East Ham",
+  "points": [
+   [
+    51.5323,
+    0.0554,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bobby Moore was spotted as a boy on an East Ham playing field?",
+  "fact": "England captain Bobby Moore played as a boy on Flanders Field, an East Ham playing field, where West Ham United scouts spotted him.",
+  "source": "Wikipedia: East Ham",
+  "year": 1950,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-scarfe-steadman-east-ham",
+  "kind": "modern",
+  "score": 6,
+  "place": "Newham College, East Ham",
+  "points": [
+   [
+    51.5319,
+    0.0547,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Gerald Scarfe and Ralph Steadman went to the same East Ham college?",
+  "fact": "The newspaper cartoonists Gerald Scarfe and Ralph Steadman were both students at East Ham Technical College.",
+  "source": "Wikipedia: Newham College of Further Education",
+  "year": 1955,
+  "topic": "art",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-st-bartholomew-in-the-ruins",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Bartholomew's Church, East Ham",
+  "points": [
+   [
+    51.53252,
+    0.0523,
+    250
+   ]
+  ],
+  "line": "Did you know, an East Ham church met in a hut inside its own bombed shell?",
+  "fact": "After bombs gutted St Bartholomew's Church, East Ham, in 1941, its congregation met in a wooden hut in the shell until the hut burned down in 1947.",
+  "source": "Wikipedia: St Bartholomew's Church, East Ham",
+  "year": 1941,
+  "topic": "religion",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-m-west-ham-pals-butterflies",
+  "kind": "modern",
+  "score": 7,
+  "place": "West Ham",
+  "points": [
+   [
+    51.5347,
+    0.00769,
+    600
+   ]
+  ],
+  "line": "Did you know, West Ham's First World War volunteers were nicknamed the Butterflies?",
+  "fact": "The West Ham Pals, local volunteers of the First World War, were nicknamed the Butterflies after their leader, Colonel Papillon: French for butterfly.",
+  "source": "Wikipedia: West Ham",
+  "year": 1915,
+  "topic": "war",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-two-puddings-butchers-shop",
+  "kind": "modern",
+  "score": 7,
+  "place": "Two Puddings, Stratford Broadway",
+  "points": [
+   [
+    51.54039,
+    0.00132,
+    300
+   ]
+  ],
+  "line": "Did you know, a pub on Stratford Broadway was nicknamed the Butcher's Shop for its fights?",
+  "fact": "In the 1940s and 1950s, the Two Puddings, a pub on Stratford Broadway, was known as the Butcher's Shop for its fighting and spilt blood.",
+  "source": "Wikipedia: Two Puddings",
+  "year": 1950,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-two-puddings-devils-kitchen",
+  "kind": "modern",
+  "score": 8,
+  "place": "Two Puddings, Stratford Broadway",
+  "points": [
+   [
+    51.54039,
+    0.00132,
+    300
+   ]
+  ],
+  "line": "Did you know, a room above a Stratford pub is believed to have been one of the UK's first discos?",
+  "fact": "On the first floor of the Two Puddings, a Stratford Broadway pub, was a room called the Devil's Kitchen, thought to be one of the UK's first discos.",
+  "source": "Wikipedia: Two Puddings",
+  "year": 1965,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-cart-horses-iron-maiden",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cart and Horses, Maryland Point, Stratford",
+  "points": [
+   [
+    51.54583,
+    0.00444,
+    300
+   ]
+  ],
+  "line": "Did you know, Iron Maiden were banned from the Stratford pub where they first played?",
+  "fact": "The heavy metal band Iron Maiden first played the Cart and Horses, a Stratford pub, in 1976. After a row at a gig in 1977, the pub banned them.",
+  "source": "Wikipedia: Cart and Horses",
+  "year": 1977,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-spotted-dog-royal-hounds",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Spotted Dog, Upton Lane, Forest Gate",
+  "points": [
+   [
+    51.54199,
+    0.02286,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry VIII's hounds may have been kennelled behind a Forest Gate pub?",
+  "fact": "A 1921 book claimed a barn behind the Spotted Dog, a pub on Upton Lane in Forest Gate, had once held the kennels for Henry VIII's royal hounds.",
+  "source": "Wikipedia: Spotted Dog, Forest Gate",
+  "year": 1540,
+  "topic": "royals",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-old-spotted-dog-floodlights",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Spotted Dog Ground, Forest Gate",
+  "points": [
+   [
+    51.54222,
+    0.02139,
+    350
+   ]
+  ],
+  "line": "Did you know, West Ham's World Cup winners played the first floodlit match at a Forest Gate ground?",
+  "fact": "In 1966, West Ham brought its World Cup winning stars to the Old Spotted Dog Ground in Forest Gate for the ground's first match under floodlights.",
+  "source": "Wikipedia: The Old Spotted Dog Ground",
+  "year": 1966,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-fothergill-plants-for-fees",
+  "kind": "georgian",
+  "score": 7,
+  "place": "West Ham Park, West Ham",
+  "points": [
+   [
+    51.5392,
+    0.01778,
+    600
+   ]
+  ],
+  "line": "Did you know, the doctor whose garden became West Ham Park took rare plants as payment?",
+  "fact": "John Fothergill, a doctor who made a big botanical garden on land that became West Ham Park, often took rare plants instead of his fees.",
+  "source": "Wikipedia: West Ham Park",
+  "year": 1770,
+  "topic": "nature",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-lister-upton-house",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Upton House, Lancaster Road, Upton Lane",
+  "points": [
+   [
+    51.5395,
+    0.0232,
+    300
+   ]
+  ],
+  "line": "Did you know, the surgeon Joseph Lister was born in a house on Upton Lane?",
+  "fact": "The surgeon Joseph Lister was born in 1827 at Upton House, on the corner of Upton Lane and Lancaster Road. The house was pulled down in 1967.",
+  "source": "Wikipedia: Upton House, Newham",
+  "year": 1827,
+  "topic": "science",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-rothschild-mausoleum",
+  "kind": "victorian",
+  "score": 7,
+  "place": "West Ham Jewish Cemetery, West Ham",
+  "points": [
+   [
+    51.55287,
+    0.01226,
+    400
+   ]
+  ],
+  "line": "Did you know, a Rothschild built a domed marble tomb in West Ham for his young wife?",
+  "fact": "In West Ham Jewish Cemetery, Ferdinand von Rothschild built a domed marble tomb in 1866 for his wife Evelina, who died in childbirth aged 27.",
+  "source": "Wikipedia: Rothschild Mausoleum",
+  "year": 1866,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-stratford-martyrs",
+  "kind": "tudor",
+  "score": 7,
+  "place": "St John's churchyard, Stratford Broadway",
+  "points": [
+   [
+    51.54155,
+    0.00257,
+    300
+   ]
+  ],
+  "line": "Did you know, a spire on Stratford Broadway remembers 13 Protestants burned together in 1556?",
+  "fact": "The tall spire in St John's churchyard on Stratford Broadway remembers 11 men and 2 women burned together in 1556 for their Protestant beliefs.",
+  "source": "Wikipedia: Stratford Martyrs Memorial",
+  "year": 1556,
+  "topic": "religion",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-st-johns-forest-prison",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St John's Church, Stratford Broadway",
+  "points": [
+   [
+    51.54183,
+    0.00292,
+    300
+   ]
+  ],
+  "line": "Did you know, St John's Church on Stratford Broadway stands where a forest prison once was?",
+  "fact": "Before St John's Church went up on Stratford Broadway, the site held a prison for people who broke the laws of Epping Forest, then a royal forest.",
+  "source": "Wikipedia: St John's Church, Stratford",
+  "year": 1620,
+  "topic": "law",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-bark-psychosis-crypt",
+  "kind": "modern",
+  "score": 6,
+  "place": "St John's Church, Stratford Broadway",
+  "points": [
+   [
+    51.54183,
+    0.00292,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1990s band rehearsed and recorded in a Stratford church crypt?",
+  "fact": "From 1988 to 1994, the band Bark Psychosis rehearsed in the crypt of St John's Church on Stratford Broadway and recorded their first album Hex there.",
+  "source": "Wikipedia: St John's Church, Stratford",
+  "year": 1994,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-st-francis-napoleon-painting",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Francis of Assisi Church, The Grove, Stratford",
+  "points": [
+   [
+    51.54464,
+    0.00376,
+    300
+   ]
+  ],
+  "line": "Did you know, a Stratford church's altarpiece holds a painting Napoleon looted from Spain?",
+  "fact": "The altarpiece of St Francis of Assisi Church in Stratford, added in 1931, centres on a painting Napoleon looted from a Franciscan church in Spain.",
+  "source": "Wikipedia: St Francis of Assisi Church, Stratford",
+  "year": 1931,
+  "topic": "art",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-st-barnabas-crisis",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Barnabas' Church, Manor Park",
+  "points": [
+   [
+    51.54371,
+    0.05537,
+    300
+   ]
+  ],
+  "line": "Did you know, the charity Crisis at Christmas was planned in a Manor Park vicarage?",
+  "fact": "In the 1970s, the charity Crisis at Christmas held its early planning meetings in the vicarage of St Barnabas, a Manor Park church.",
+  "source": "Wikipedia: St Barnabas' Church, Manor Park",
+  "year": 1972,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-st-marks-cowshed",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Mark's Church, Lorne Road, Forest Gate",
+  "points": [
+   [
+    51.55286,
+    0.03282,
+    300
+   ]
+  ],
+  "line": "Did you know, a Forest Gate church began by holding its services in a rented cowshed?",
+  "fact": "St Mark's Church on Lorne Road in Forest Gate started out holding its services in a rented cowshed, until land for a proper church was bought in 1888.",
+  "source": "Wikipedia: St Mark's Church, Forest Gate",
+  "year": 1888,
+  "topic": "religion",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-king-of-prussia",
+  "kind": "modern",
+  "score": 7,
+  "place": "King Edward VII pub, Stratford Broadway",
+  "points": [
+   [
+    51.54183,
+    0.00292,
+    300
+   ]
+  ],
+  "line": "Did you know, a pub on Stratford Broadway was called the King of Prussia until 1914?",
+  "fact": "The King Edward VII pub on Stratford Broadway was the King of Prussia until 1914, when a German Emperor's title became an awkward name in wartime.",
+  "source": "Wikipedia: Stratford, London",
+  "year": 1914,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-hudson-town",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Stratford New Town, Stratford",
+  "points": [
+   [
+    51.5423,
+    -0.00256,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Stratford New Town was first named after a railway boss later exposed for fraud?",
+  "fact": "Stratford New Town began as Hudson Town, named after the Railway King George Hudson, until his bribery and fraud came out in 1849.",
+  "source": "Wikipedia: Stratford, London",
+  "year": 1849,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-works-record-engine",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Stratford Works, Stratford",
+  "points": [
+   [
+    51.5442,
+    -0.0096,
+    400
+   ]
+  ],
+  "line": "Did you know, Stratford's railway works once built a steam engine in 9 hours 47 minutes?",
+  "fact": "In 1891, Stratford Works, the railway works on the later Westfield site, built a steam engine from bare frames in 9 hours 47 minutes.",
+  "source": "Wikipedia: Stratford Works",
+  "year": 1891,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-works-elephant-van",
+  "kind": "modern",
+  "score": 7,
+  "place": "Stratford Works, Stratford",
+  "points": [
+   [
+    51.5442,
+    -0.0096,
+    400
+   ]
+  ],
+  "line": "Did you know, Stratford's railway works built an elephant van in 1912?",
+  "fact": "In 1912, Stratford Works, the Great Eastern Railway's works, built an elephant van. How many elephants it ever carried is not known.",
+  "source": "Wikipedia: Stratford Works",
+  "year": 1912,
+  "topic": "animals",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-hinged-chimneys",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Stratford station, Stratford",
+  "points": [
+   [
+    51.54111,
+    -0.00278,
+    300
+   ]
+  ],
+  "line": "Did you know, some engines at Stratford station needed hinged chimneys to fit under a bridge?",
+  "fact": "Until 1896, a bridge at Stratford station was so low that many steam engines running on the low-level line beneath it had hinged chimneys.",
+  "source": "Wikipedia: Stratford station",
+  "year": 1896,
+  "topic": "transport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-penny-lane-angel-lane",
+  "kind": "modern",
+  "score": 9,
+  "place": "Stratford Centre, Stratford",
+  "points": [
+   [
+    51.5416,
+    0.0,
+    300
+   ]
+  ],
+  "line": "Did you know, the Beatles filmed part of their Penny Lane promo in Stratford?",
+  "fact": "The Beatles' promo film for Penny Lane was partly shot in Angel Lane, Stratford, a street knocked down in the late 1960s for the Stratford Centre.",
+  "source": "Wikipedia: Stratford, London",
+  "year": 1967,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-e20-walford",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queen Elizabeth Olympic Park, Stratford",
+  "points": [
+   [
+    51.5459,
+    -0.00925,
+    600
+   ]
+  ],
+  "line": "Did you know, the Olympic Park's E20 postcode was first used for Walford in EastEnders?",
+  "fact": "Before Royal Mail gave the Olympic Park the E20 postcode, it had only been used on screen, as the postcode of Walford in the BBC soap EastEnders.",
+  "source": "Wikipedia: Stratford, London",
+  "year": 2011,
+  "topic": "film",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-forest-gate-name",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Woodford Road, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Forest Gate is named after a real gate that kept cattle off the main road?",
+  "fact": "Forest Gate is named after a real gate across Woodford Road that stopped cattle straying from Wanstead Flats onto the main road. It came down in 1881.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 1690,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-saxon-pendant",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Sprowston Road, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, sewer diggers in Forest Gate found a gold Anglo-Saxon pendant in 1875?",
+  "fact": "In 1875, sewer diggers in Forest Gate found a gold and garnet Anglo-Saxon pendant, later given to the Ashmolean Museum in Oxford.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 600,
+  "topic": "ancient",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-rock-against-racism",
+  "kind": "modern",
+  "score": 7,
+  "place": "Princess Alice, Romford Road, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, one of the first Rock Against Racism concerts was held in a Forest Gate pub?",
+  "fact": "One of the first Rock Against Racism concerts was held in 1976 at the Princess Alice, a pub where Romford Road meets Woodgrange Road in Forest Gate.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 1976,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-purple-haze",
+  "kind": "modern",
+  "score": 9,
+  "place": "Upper Cut Club, Woodgrange Road, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Jimi Hendrix is said to have written Purple Haze in a Forest Gate club?",
+  "fact": "Jimi Hendrix is said to have written the song Purple Haze in December 1966 at the Upper Cut Club, a music club on Woodgrange Road in Forest Gate.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 1966,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-depeche-mode-sebert-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sebert Road, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Depeche Mode started recording at a studio on a Forest Gate street?",
+  "fact": "The band Depeche Mode started out recording at a small studio run by John Bassett on Sebert Road in Forest Gate.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 1980,
+  "topic": "music",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-senrab",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wanstead Flats, Forest Gate",
+  "points": [
+   [
+    51.5508,
+    0.02739,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, John Terry and Jermain Defoe came through a Forest Gate Sunday league club?",
+  "fact": "Senrab, a Forest Gate Sunday league club with pitches on Wanstead Flats, produced John Terry, Sol Campbell, Jermain Defoe and Ledley King.",
+  "source": "Wikipedia: Forest Gate",
+  "year": 1995,
+  "topic": "sport",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-wanstead-park-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Wanstead Park station, Forest Gate",
+  "points": [
+   [
+    51.5518,
+    0.0264,
+    300
+   ]
+  ],
+  "line": "Did you know, Wanstead Park station is in neither Wanstead nor Wanstead Park?",
+  "fact": "Wanstead Park station is in Forest Gate, not Wanstead, and sits by Wanstead Flats rather than Wanstead Park. It was going to be called Forest Gate.",
+  "source": "Wikipedia: Wanstead Park railway station",
+  "year": 1894,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-maryland-name",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Maryland Point, Stratford",
+  "points": [
+   [
+    51.5423,
+    -0.0018,
+    600
+   ]
+  ],
+  "line": "Did you know, Stratford's Maryland may be named after the American colony of Maryland?",
+  "fact": "Maryland, in Stratford, may be named after the American colony, through a rich merchant who came home and built there, though the origin is uncertain.",
+  "source": "Wikipedia: Maryland, London",
+  "year": 1696,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-hitchcock-fishmonger",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Leytonstone Road, Stratford",
+  "points": [
+   [
+    51.5423,
+    -0.0018,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Alfred Hitchcock's grandfather ran a fishmonger's on Leytonstone Road?",
+  "fact": "Charles Hitchcock, grandfather of the film director Alfred Hitchcock, ran a fishmonger's at 20 Leytonstone Road in Maryland, Stratford.",
+  "source": "Wikipedia: Maryland, London",
+  "year": 1880,
+  "topic": "shops",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-temple-mills-gunpowder",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Temple Mills",
+  "points": [
+   [
+    51.55,
+    -0.014,
+    600
+   ]
+  ],
+  "line": "Did you know, a gunpowder maker blew up two of the mills at Temple Mills in 1690?",
+  "fact": "Peter Pain, a refugee from Dieppe making gunpowder for the government, died in 1690 when two of the Temple Mills, old water mills, blew up with him.",
+  "source": "Wikipedia: Temple Mills",
+  "year": 1690,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-pentonville-five",
+  "kind": "modern",
+  "score": 8,
+  "place": "Chobham Farm, Temple Mills",
+  "points": [
+   [
+    51.55,
+    -0.014,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 1972 picket at Temple Mills led to the jailing of the Pentonville Five?",
+  "fact": "A 1972 picket at Chobham Farm, a Temple Mills meat store, led to the jailing of five trade unionists, the Pentonville Five, and a political crisis.",
+  "source": "Wikipedia: Temple Mills",
+  "year": 1972,
+  "topic": "politics",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-manor-garden-allotments",
+  "kind": "modern",
+  "score": 7,
+  "place": "Manor Garden Allotments, Olympic Park",
+  "points": [
+   [
+    51.5481,
+    -0.01667,
+    500
+   ]
+  ],
+  "line": "Did you know, allotments where the Olympic Park was built grew on a Victorian rubbish heap?",
+  "fact": "From 1924, locals grew vegetables at the Manor Garden Allotments on a Victorian rubbish heap, until it was cleared for the Olympic Park in 2007.",
+  "source": "Wikipedia: Manor Garden Allotments",
+  "year": 1924,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-city-cemetery-million",
+  "kind": "victorian",
+  "score": 7,
+  "place": "City of London Cemetery, Manor Park",
+  "points": [
+   [
+    51.56,
+    0.048,
+    600
+   ]
+  ],
+  "line": "Did you know, close to 1 million people are buried in one Manor Park cemetery?",
+  "fact": "With remains moved from over 30 old London churchyards, the City of London Cemetery in Manor Park holds close to 1 million people.",
+  "source": "Wikipedia: City of London Cemetery and Crematorium",
+  "year": 1856,
+  "topic": "everyday",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-edith-thompson",
+  "kind": "modern",
+  "score": 7,
+  "place": "City of London Cemetery, Manor Park",
+  "points": [
+   [
+    51.56,
+    0.048,
+    600
+   ]
+  ],
+  "line": "Did you know, a woman hanged in 1923 was reburied in Manor Park in 2018?",
+  "fact": "Edith Thompson, hanged in 1923 for her husband's murder, was reburied beside her parents at the City of London Cemetery in Manor Park in 2018.",
+  "source": "Wikipedia: City of London Cemetery and Crematorium",
+  "year": 1923,
+  "topic": "crime",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-sarah-chapman",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Manor Park Cemetery, Manor Park",
+  "points": [
+   [
+    51.55305,
+    0.03853,
+    400
+   ]
+  ],
+  "line": "Did you know, a leader of the 1888 matchgirls' strike is buried in Manor Park?",
+  "fact": "Sarah Chapman, the trade unionist who led the 1888 matchgirls' strike at Bryant & May, is buried in Manor Park Cemetery.",
+  "source": "Wikipedia: Manor Park Cemetery and Crematorium",
+  "year": 1888,
+  "topic": "work",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-plashet-fry",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Plashet, East Ham",
+  "points": [
+   [
+    51.5427,
+    0.0481,
+    600
+   ]
+  ],
+  "line": "Did you know, the prison reformer Elizabeth Fry once lived at Plashet House in East Ham?",
+  "fact": "The prison reformer Elizabeth Fry lived at Plashet House in East Ham from 1809 to 1829. The house was knocked down in the 1880s for terraced streets.",
+  "source": "Wikipedia: Plashet",
+  "year": 1809,
+  "topic": "people",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-langthorne-thorn",
+  "kind": "saxon",
+  "score": 8,
+  "place": "London Aquatics Centre, Stratford",
+  "points": [
+   [
+    51.53972,
+    -0.01056,
+    400
+   ]
+  ],
+  "line": "Did you know, Stratford's old name came from a thorn tree thought to have stood near the Aquatics Centre?",
+  "fact": "Stratford was once called Stretford Langthorne, after a thorn tree recorded in 958 that is thought to have stood near the London Aquatics Centre.",
+  "source": "Wikipedia: Stratford, London",
+  "year": 958,
+  "topic": "names",
+  "area": "Newham"
+ },
+ {
+  "id": "nh-n-west-ham-borough",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Stratford Town Hall, Stratford",
+  "points": [
+   [
+    51.5406,
+    0.0017,
+    300
+   ]
+  ],
+  "line": "Did you know, West Ham became a borough in 1886 mainly to avoid being swallowed by London?",
+  "fact": "In 1886, West Ham, which took in Stratford, became a borough mainly to stop itself being absorbed into a larger London.",
+  "source": "Wikipedia: County Borough of West Ham",
+  "year": 1886,
+  "topic": "politics",
+  "area": "Newham"
+ }
+]
