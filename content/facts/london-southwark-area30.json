@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "sw-a-mint-sunday-gentlemen",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Mint Street, Borough",
+  "points": [
+   [
+    51.502,
+    -0.096,
+    350
+   ]
+  ],
+  "line": "Did you know, debtors hiding in Southwark's Mint slum could only safely go out on Sundays?",
+  "fact": "In the Mint, a slum off Borough High Street, hiding debtors went out only on Sundays, when debts couldn't be collected. They were Sunday gentlemen.",
+  "source": "Wikipedia: Liberty of the Mint",
+  "year": 1700,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-forty-elephants",
+  "kind": "modern",
+  "score": 9,
+  "place": "Elephant and Castle",
+  "points": [
+   [
+    51.495,
+    -0.101,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an all-female shoplifting gang called the Forty Elephants worked from the Elephant and Castle?",
+  "fact": "The Forty Elephants, an all-female gang of shoplifters, worked out of the Elephant and Castle area of south London.",
+  "source": "Wikipedia: Elephant and Castle",
+  "year": 1920,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-lgsm-heygate",
+  "kind": "modern",
+  "score": 8,
+  "place": "Heygate Estate, Elephant and Castle",
+  "points": [
+   [
+    51.4931,
+    -0.09611,
+    400
+   ]
+  ],
+  "line": "Did you know, the group Lesbians and Gays Support the Miners began in a Heygate Estate flat in 1984?",
+  "fact": "Lesbians and Gays Support the Miners, a campaign group, was formed in 1984 in a council flat on the Heygate Estate at Elephant and Castle.",
+  "source": "Wikipedia: Elephant and Castle",
+  "year": 1984,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-southwark-martyrs-tabernacle",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Metropolitan Tabernacle, Elephant and Castle",
+  "points": [
+   [
+    51.49417,
+    -0.10111,
+    300
+   ]
+  ],
+  "line": "Did you know, the Southwark Martyrs were burnt at the stake where the Metropolitan Tabernacle stands?",
+  "fact": "In May 1557 three men, the Southwark Martyrs, were burnt at the stake on the site of the Metropolitan Tabernacle, a chapel at Elephant and Castle.",
+  "source": "Wikipedia: Elephant and Castle",
+  "year": 1557,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-lant-street-roman-dna",
+  "kind": "roman",
+  "score": 8,
+  "place": "Lant Street, Borough",
+  "points": [
+   [
+    51.5012,
+    -0.09616,
+    300
+   ]
+  ],
+  "line": "Did you know, Roman burials found on Lant Street included people with north African ancestry?",
+  "fact": "DNA from a Roman cemetery dug up on Lant Street, Borough, in the late 2010s showed that four of the 18 people tested had north African ancestry.",
+  "source": "Wikipedia: Lant Street",
+  "year": 200,
+  "topic": "ancient",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-hollands-leaguer-moat",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Holland's Leaguer site, Bankside",
+  "points": [
+   [
+    51.50793,
+    -0.1033,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bankside brothel owner raised her drawbridge and tipped the king's soldiers into the moat?",
+  "fact": "When soldiers came in 1631 to shut Holland's Leaguer, a Bankside brothel, Bess Holland raised the drawbridge and they fell in the moat.",
+  "source": "Wikipedia: Holland's Leaguer (brothel)",
+  "year": 1631,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-beargarden-fireworks",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Beargarden site, Bankside",
+  "points": [
+   [
+    51.50833,
+    -0.09556,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bankside bear-baiting ring once showered its crowd with apples and pears from a burning rose?",
+  "fact": "In 1584 a German visitor to the Beargarden, a Bankside baiting ring, saw a rocket light a rose fixed overhead. Apples and pears fell out on the crowd.",
+  "source": "Wikipedia: Beargarden",
+  "year": 1584,
+  "topic": "traditions",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-hope-plays-and-bears",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Hope Theatre site, Bankside",
+  "points": [
+   [
+    51.5083,
+    -0.09556,
+    300
+   ]
+  ],
+  "line": "Did you know, the Hope theatre on Bankside put on plays some days and bear baiting on others?",
+  "fact": "The Hope, a 1614 Bankside theatre, had a removable stage: it put on plays four days a week, with bear baiting on Tuesdays and Thursdays.",
+  "source": "Wikipedia: Hope Theatre",
+  "year": 1614,
+  "topic": "traditions",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-clink-licensed-brothels",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Liberty of the Clink, Bankside",
+  "points": [
+   [
+    51.5067,
+    -0.09167,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1161 a bishop was given the power to license brothels in Southwark?",
+  "fact": "In 1161 Henry II let the Bishop of Winchester license brothels on the bishop's Southwark land, the Clink. The women were called Winchester Geese.",
+  "source": "Wikipedia: Liberty of the Clink",
+  "year": 1161,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-marshalsea-coffee-shop",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Marshalsea, Borough High Street",
+  "points": [
+   [
+    51.5018,
+    -0.0921,
+    300
+   ]
+  ],
+  "line": "Did you know, a long-term prisoner in the Marshalsea debtors' prison ran its coffee shop in 1729?",
+  "fact": "In the Marshalsea, a debtors' prison on Borough High Street, inmates ran shops. In 1729 a long-term prisoner, Sarah Bradshaw, ran its coffee shop.",
+  "source": "Wikipedia: Marshalsea",
+  "year": 1729,
+  "topic": "work",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-marshalsea-thrown-out",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Marshalsea, Borough High Street",
+  "points": [
+   [
+    51.5018,
+    -0.0921,
+    300
+   ]
+  ],
+  "line": "Did you know, debtors in the Marshalsea prison could be punished by being thrown out?",
+  "fact": "The Marshalsea debtors' prison on Borough High Street kept creditors away, so expulsion was a punishment. In 1801 a debtor was thrown out for noise.",
+  "source": "Wikipedia: Marshalsea",
+  "year": 1801,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-horsemonger-roof-gallows",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Newington Gardens, Newington Causeway",
+  "points": [
+   [
+    51.4977,
+    -0.096,
+    300
+   ]
+  ],
+  "line": "Did you know, a Newington park was once a gaol that hanged people on its gatehouse roof?",
+  "fact": "Newington Gardens, a park off Newington Causeway, was Horsemonger Lane Gaol. Until 1868 its gallows went up on the gatehouse roof.",
+  "source": "Wikipedia: Horsemonger Lane Gaol",
+  "year": 1850,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-dog-and-duck-highwaymen",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Dog and Duck site, St George's Fields",
+  "points": [
+   [
+    51.49556,
+    -0.10861,
+    300
+   ]
+  ],
+  "line": "Did you know, highwaymen drank at a tavern on the site of the Imperial War Museum before riding out?",
+  "fact": "Highwaymen drank at the Dog and Duck, a tavern where the Imperial War Museum stands, before riding out. At dusk women came out to wish them success.",
+  "source": "Wikipedia: Dog and Duck, St George's Fields",
+  "year": 1780,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-riot-act-st-georges-fields",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St George's Fields, Southwark",
+  "points": [
+   [
+    51.499,
+    -0.105,
+    500
+   ]
+  ],
+  "line": "Did you know, the phrase reading the Riot Act took hold after a Southwark protest in 1768?",
+  "fact": "The phrase reading the Riot Act stuck after 1768, when it was read to a crowd on St George's Fields, Southwark, before troops fired.",
+  "source": "Wikipedia: Massacre of St George's Fields",
+  "year": 1768,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-st-georges-circus-obliss",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St George's Circus, Southwark",
+  "points": [
+   [
+    51.4986,
+    -0.105,
+    300
+   ]
+  ],
+  "line": "Did you know, the area round the St George's Circus obelisk was known locally as the obliss?",
+  "fact": "The area round the obelisk at St George's Circus was known locally as the obliss. On trams and buses, people asked for a tuppeny to the obliss.",
+  "source": "Wikipedia: St George's Circus",
+  "year": 1900,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-albion-mills-blake",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Albion Mills site, Blackfriars Bridge",
+  "points": [
+   [
+    51.5083,
+    -0.10278,
+    300
+   ]
+  ],
+  "line": "Did you know, a burnt-out Southwark flour mill inspired William Blake's dark satanic mills?",
+  "fact": "The burnt-out shell of Albion Mills, a steam-powered flour mill by Blackfriars Bridge, inspired the dark satanic mills in a poem by William Blake.",
+  "source": "Wikipedia: Albion Mills, Southwark",
+  "year": 1791,
+  "topic": "books",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-bankside-richard-iii",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tate Modern, Bankside",
+  "points": [
+   [
+    51.5071,
+    -0.0985,
+    350
+   ]
+  ],
+  "line": "Did you know, Bankside Power Station played the Tower of London in a 1995 film?",
+  "fact": "Before it became Tate Modern, Bankside Power Station stood in for the Tower of London in the 1995 film Richard III.",
+  "source": "Wikipedia: Bankside Power Station",
+  "year": 1995,
+  "topic": "film",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-anchor-pub-hiding-places",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Anchor, Bankside",
+  "points": [
+   [
+    51.50726,
+    -0.09293,
+    250
+   ]
+  ],
+  "line": "Did you know, repairs at a Bankside pub uncovered hiding places probably used by smugglers?",
+  "fact": "In the early 19th century, repairs at the Anchor, a Bankside pub, found clever hiding places behind an oak beam, probably for river pirates' loot.",
+  "source": "Wikipedia: The Anchor, Bankside",
+  "year": 1810,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-cardinal-cap-alley",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Cardinal Cap Alley, Bankside",
+  "points": [
+   [
+    51.5081,
+    -0.0976,
+    250
+   ]
+  ],
+  "line": "Did you know, a Bankside alley once led to a brothel owned by a cardinal?",
+  "fact": "Cardinal Cap Alley, Bankside, led to a brothel called the Cardinal's Cap, after its owner Henry Beaufort, Bishop of Winchester and a cardinal.",
+  "source": "Wikipedia: Cardinal Cap Alley",
+  "year": 1420,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-rose-hazelnut-floor",
+  "kind": "tudor",
+  "score": 7,
+  "place": "The Rose, Park Street",
+  "points": [
+   [
+    51.5072,
+    -0.09547,
+    250
+   ]
+  ],
+  "line": "Did you know, the Rose playhouse had a floor of hazelnut shells so hard it took a pickaxe?",
+  "fact": "The floor of the Rose, a Bankside playhouse of 1587, was packed with hazelnut shells from a soap works. 400 years on, archaeologists needed a pickaxe.",
+  "source": "Wikipedia: The Rose (theatre)",
+  "year": 1592,
+  "topic": "buildings",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-swan-englands-joy-hoax",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Swan theatre site, Bankside",
+  "points": [
+   [
+    51.50694,
+    -0.10306,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bankside theatre was wrecked in 1602 when a sold-out play never happened?",
+  "fact": "In 1602 a hoaxer sold out the Swan, a Bankside theatre, for a play honouring Queen Elizabeth that never happened. The cheated crowd wrecked it.",
+  "source": "Wikipedia: The Swan (theatre)",
+  "year": 1602,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-surrey-chapel-no-corners",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Surrey Chapel site, Blackfriars Road",
+  "points": [
+   [
+    51.50391,
+    -0.1045,
+    300
+   ]
+  ],
+  "line": "Did you know, a round chapel on Blackfriars Road was meant to leave the Devil no corners to hide in?",
+  "fact": "Surrey Chapel on Blackfriars Road, built in 1783, was round. Its pastor Rowland Hill is said to have remarked this kept the Devil out of corners.",
+  "source": "Wikipedia: Surrey Chapel, Southwark",
+  "year": 1783,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-kirkaldy-tay-bridge",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kirkaldy Testing Museum, Southwark Street",
+  "points": [
+   [
+    51.50596,
+    -0.10157,
+    250
+   ]
+  ],
+  "line": "Did you know, a Southwark Street testing works helped explain the 1879 Tay Bridge collapse?",
+  "fact": "In 1880 David Kirkaldy's works on Southwark Street tested parts of the collapsed Tay railway bridge. Its cast iron proved far weaker than supposed.",
+  "source": "Wikipedia: Kirkaldy Testing Museum",
+  "year": 1880,
+  "topic": "science",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-rotunda-lottery-museum",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Blackfriars Rotunda site, Blackfriars Bridge",
+  "points": [
+   [
+    51.5079,
+    -0.10476,
+    300
+   ]
+  ],
+  "line": "Did you know, a whole museum was won in a lottery and moved to a rotunda by Blackfriars Bridge?",
+  "fact": "In 1787 a man opened the Blackfriars Rotunda, by Blackfriars Bridge, to show a museum. He won it in a lottery, with a ticket his late wife bought.",
+  "source": "Wikipedia: Blackfriars Rotunda",
+  "year": 1787,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-southwark-bridge-lock-stock",
+  "kind": "modern",
+  "score": 6,
+  "place": "Southwark Bridge, Bankside",
+  "points": [
+   [
+    51.50889,
+    -0.09444,
+    300
+   ]
+  ],
+  "line": "Did you know, the film Lock, Stock and Two Smoking Barrels ends on Southwark Bridge?",
+  "fact": "The film Lock, Stock and Two Smoking Barrels ends with one of its heroes leaning over Southwark Bridge, about to drop antique guns in the Thames.",
+  "source": "Wikipedia: Southwark Bridge",
+  "year": 1998,
+  "topic": "film",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-blackwing-depeche-mode",
+  "kind": "modern",
+  "score": 8,
+  "place": "Blackwing Studios, Southwark",
+  "points": [
+   [
+    51.5032,
+    -0.09782,
+    250
+   ]
+  ],
+  "line": "Did you know, Depeche Mode made their first album inside a bomb-damaged Southwark church?",
+  "fact": "The band Depeche Mode recorded its first album, Speak & Spell, at Blackwing Studios, inside All Hallows, a Blitz-damaged Southwark church.",
+  "source": "Wikipedia: Blackwing Studios",
+  "year": 1981,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-coronet-teddy-boy-riot",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Coronet, New Kent Road",
+  "points": [
+   [
+    51.4948,
+    -0.0989,
+    300
+   ]
+  ],
+  "line": "Did you know, Teddy Boys rioted at an Elephant and Castle showing of Blackboard Jungle in 1956?",
+  "fact": "In 1956 Teddy Boys rioted at a showing of Blackboard Jungle in the Elephant and Castle cinema later called the Coronet, sparking riots nationwide.",
+  "source": "Wikipedia: The Coronet",
+  "year": 1956,
+  "topic": "film",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-faraday-memorial-glass",
+  "kind": "modern",
+  "score": 7,
+  "place": "Michael Faraday Memorial, Elephant and Castle",
+  "points": [
+   [
+    51.495,
+    -0.10056,
+    250
+   ]
+  ],
+  "line": "Did you know, the Faraday Memorial at Elephant and Castle hides an Underground substation?",
+  "fact": "The Michael Faraday Memorial at Elephant and Castle was drawn in glass to show the Northern line transformer inside. A fear of vandals made it steel.",
+  "source": "Wikipedia: Michael Faraday Memorial",
+  "year": 1961,
+  "topic": "design",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-pullens-barricades",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pullens buildings, Walworth",
+  "points": [
+   [
+    51.4894,
+    -0.1005,
+    300
+   ]
+  ],
+  "line": "Did you know, squatters and tenants barricaded Walworth's Pullens flats in the 1980s to stop their demolition?",
+  "fact": "In the 1980s tenants and squatters barricaded Walworth's Pullens estate, Victorian tenements, against police and bailiffs, saving it from demolition.",
+  "source": "Wikipedia: Pullens buildings",
+  "year": 1985,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-ada-lewis-womens-hostel",
+  "kind": "modern",
+  "score": 6,
+  "place": "Driscoll House, New Kent Road",
+  "points": [
+   [
+    51.4938,
+    -0.0905,
+    300
+   ]
+  ],
+  "line": "Did you know, a New Kent Road hostel opened in 1913 as one of London's first hostels for women?",
+  "fact": "Driscoll House on New Kent Road opened in 1913 as Ada Lewis House, one of London's first hostels for women, named after a philanthropist's widow.",
+  "source": "Wikipedia: Driscoll House",
+  "year": 1913,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-sick-building-health-hq",
+  "kind": "modern",
+  "score": 7,
+  "place": "Metro Central Heights, Newington Causeway",
+  "points": [
+   [
+    51.49581,
+    -0.09924,
+    250
+   ]
+  ],
+  "line": "Did you know, the Health Department's Elephant and Castle headquarters was notorious for sick building syndrome?",
+  "fact": "Alexander Fleming House at Elephant and Castle, the Health Department's head office, had sick building syndrome. Its staff left in the early 1990s.",
+  "source": "Wikipedia: Metro Central Heights",
+  "year": 1990,
+  "topic": "buildings",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-newington-butts-hamlet",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Newington Butts Theatre site, Elephant and Castle",
+  "points": [
+   [
+    51.49497,
+    -0.1008,
+    300
+   ]
+  ],
+  "line": "Did you know, the first recorded performance of a Hamlet play took place by the Elephant and Castle?",
+  "fact": "In June 1594 an early version of Hamlet was staged at Newington Butts Theatre, a playhouse where Elephant and Castle's southern roundabout is.",
+  "source": "Wikipedia: Newington Butts Theatre",
+  "year": 1594,
+  "topic": "books",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-surrey-theatre-ballet",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Surrey Theatre site, Blackfriars Road",
+  "points": [
+   [
+    51.499,
+    -0.105,
+    300
+   ]
+  ],
+  "line": "Did you know, a Blackfriars Road theatre added ballet to Shakespeare's plays to stay within the law?",
+  "fact": "Only two London theatres could legally stage plain spoken drama, so the Surrey Theatre on Blackfriars Road put a ballet in every play, even Macbeth.",
+  "source": "Wikipedia: Surrey Theatre",
+  "year": 1809,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-royal-circus-word",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Surrey Theatre site, Blackfriars Road",
+  "points": [
+   [
+    51.499,
+    -0.105,
+    300
+   ]
+  ],
+  "line": "Did you know, the word circus for a show was coined on Blackfriars Road in 1782?",
+  "fact": "The composer Charles Dibdin coined the word circus for a show of horsemanship and drama when he opened the Royal Circus on Blackfriars Road in 1782.",
+  "source": "Wikipedia: Surrey Theatre",
+  "year": 1782,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-alice-ayres-fire",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Union Street, Borough",
+  "points": [
+   [
+    51.5036,
+    -0.09806,
+    400
+   ]
+  ],
+  "line": "Did you know, Alice Ayres died saving her three nieces from a Union Street fire in 1885?",
+  "fact": "In April 1885 Alice Ayres saved her three nieces from a fire at an oil and paint shop on Union Street, off Borough High Street, but lost her own life.",
+  "source": "Wikipedia: Union Street, London",
+  "year": 1885,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-borough-tunnel-shelter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Borough station, Borough High Street",
+  "points": [
+   [
+    51.50111,
+    -0.09389,
+    300
+   ]
+  ],
+  "line": "Did you know, disused railway tunnels at Borough became a public air-raid shelter in the Second World War?",
+  "fact": "In the Second World War, old railway tunnels by Borough station became a public air-raid shelter, with six entrances along Borough High Street.",
+  "source": "Wikipedia: Borough tube station",
+  "year": 1940,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-white-hart-jack-cade",
+  "kind": "medieval",
+  "score": 7,
+  "place": "White Hart Yard, Borough High Street",
+  "points": [
+   [
+    51.50462,
+    -0.09005,
+    250
+   ]
+  ],
+  "line": "Did you know, Jack Cade's rebels made a Borough High Street inn their headquarters in 1450?",
+  "fact": "In 1450 the White Hart, a coaching inn on Borough High Street, was the headquarters of the rebel leader Jack Cade.",
+  "source": "Wikipedia: White Hart, Southwark",
+  "year": 1450,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-agincourt-church-steps",
+  "kind": "medieval",
+  "score": 7,
+  "place": "St George the Martyr, Borough High Street",
+  "points": [
+   [
+    51.50126,
+    -0.09267,
+    250
+   ]
+  ],
+  "line": "Did you know, Henry V was welcomed home from Agincourt on the steps of a Borough High Street church?",
+  "fact": "In 1415 Henry V, back from Agincourt, was welcomed by London's aldermen on the steps of St George the Martyr, a church on Borough High Street.",
+  "source": "Wikipedia: St George the Martyr, Southwark",
+  "year": 1415,
+  "topic": "royals",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-borough-market-flying-leasehold",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Borough Market, Southwark Street",
+  "points": [
+   [
+    51.50556,
+    -0.09083,
+    300
+   ]
+  ],
+  "line": "Did you know, the railway only leases the air over Borough Market, and pays up whenever it widens?",
+  "fact": "The railway over Borough Market got only a flying leasehold, lasting while trains ran, so each viaduct widening meant paying the market's trustees.",
+  "source": "Wikipedia: Borough Market",
+  "year": 1862,
+  "topic": "transport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-boars-head-fastolf",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Boar's Head Inn site, Borough High Street",
+  "points": [
+   [
+    51.5019,
+    -0.0927,
+    300
+   ]
+  ],
+  "line": "Did you know, a Southwark inn belonged to the man who inspired Shakespeare's Falstaff?",
+  "fact": "The Boar's Head, a Southwark inn, belonged to Sir John Fastolf, the knight who inspired Shakespeare's comic character Falstaff.",
+  "source": "Wikipedia: Boar's Head Inn, Southwark",
+  "year": 1450,
+  "topic": "books",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-elephant-name-myth",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Elephant and Castle",
+  "points": [
+   [
+    51.495,
+    -0.101,
+    500
+   ]
+  ],
+  "line": "Did you know, the story that the Elephant and Castle was named after Eleanor of Castile is a myth?",
+  "fact": "Elephant and Castle wasn't named after Eleanor of Castile, a local historian found. The pub name, recorded from 1765, was probably picked at random.",
+  "source": "Wikipedia: Elephant and Castle",
+  "year": 1765,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-welsh-chapel-ginshop-jones",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Borough Welsh Chapel, Southwark Bridge Road",
+  "points": [
+   [
+    51.50299,
+    -0.0968,
+    250
+   ]
+  ],
+  "line": "Did you know, London's Welsh Congregational chapel traces back to a publican preacher called Ginshop Jones?",
+  "fact": "The Borough Welsh Chapel, Southwark Bridge Road, grew from Welsh services begun in 1774 by Edward Jones, a publican preacher nicknamed Ginshop Jones.",
+  "source": "Wikipedia: Borough Welsh Congregational Chapel",
+  "year": 1774,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-a-great-fire-refuge",
+  "kind": "stuart",
+  "score": 6,
+  "place": "St George's Fields, Southwark",
+  "points": [
+   [
+    51.49861,
+    -0.105,
+    600
+   ]
+  ],
+  "line": "Did you know, poorer citizens fleeing the Great Fire of London took refuge on Southwark's St George's Fields?",
+  "fact": "During the Great Fire of London, poorer citizens fled to St George's Fields, open meadows in Southwark, with whatever goods they could save.",
+  "source": "Wikipedia: St George's Fields",
+  "year": 1666,
+  "topic": "everyday",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-market-overt-stolen",
+  "kind": "modern",
+  "score": 9,
+  "place": "Bermondsey Market, Bermondsey Square",
+  "points": [
+   [
+    51.4974,
+    -0.0811,
+    300
+   ]
+  ],
+  "line": "Did you know, until 1995 stolen goods sold at Bermondsey Market before sunrise became the buyer's by law?",
+  "fact": "Until 1995 an old law covered Bermondsey Market, an antiques market: anything sold there before sunrise, even stolen goods, became the buyer's.",
+  "source": "Wikipedia: Bermondsey Market",
+  "year": 1995,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-abbey-stone-petrol-station",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tower Bridge Road, Bermondsey",
+  "points": [
+   [
+    51.4975,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, Bermondsey Abbey's consecration stone turned up in a petrol station's foundations in 1932?",
+  "fact": "In 1932 a workman found the consecration stone of Bermondsey Abbey, a monastery, in a petrol station's foundations on Tower Bridge Road.",
+  "source": "Wikipedia: Bermondsey Abbey",
+  "year": 1932,
+  "topic": "secrets",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-woodville-abbey-death",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Bermondsey Abbey site, Bermondsey",
+  "points": [
+   [
+    51.4975,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, the mother of the two princes lost in the Tower of London died at Bermondsey Abbey?",
+  "fact": "Edward IV's widow Elizabeth Woodville, whose sons vanished in the Tower of London, spent her last five years at Bermondsey Abbey, dying there in 1492.",
+  "source": "Wikipedia: Bermondsey Abbey",
+  "year": 1492,
+  "topic": "royals",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-black-hand-gang-battalion",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bermondsey",
+  "points": [
+   [
+    51.492,
+    -0.065,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Bermondsey street gang gave its name to a whole World War I battalion?",
+  "fact": "Bermondsey's World War I battalion took men from the Black Hand Gang, a street gang. They raided trenches so well the battalion got the gang's name.",
+  "source": "Wikipedia: Bermondsey (parish)",
+  "year": 1916,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-wee-willie-harris-puddings",
+  "kind": "modern",
+  "score": 6,
+  "place": "Peek Freans site, Bermondsey",
+  "points": [
+   [
+    51.492,
+    -0.065,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a rock 'n' roll singer once mixed puddings at Bermondsey's biscuit factory?",
+  "fact": "Wee Willie Harris, the singer billed as \"Britain's wild man of rock 'n' roll\", once mixed puddings at Peek Freans, the big Bermondsey biscuit factory.",
+  "source": "Wikipedia: Bermondsey (parish)",
+  "year": 1957,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-blue-anchor-canning",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Blue Anchor Lane, Bermondsey",
+  "points": [
+   [
+    51.4924,
+    -0.0636,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, one of the world's first food canning businesses opened in Bermondsey in 1812?",
+  "fact": "In 1812 the firm Donkin, Hall and Gamble set up one of the world's first food canning businesses on Blue Anchor Lane in Bermondsey.",
+  "source": "Wikipedia: Bermondsey (parish)",
+  "year": 1812,
+  "topic": "invention",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-bricklayers-arms-fee-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bricklayers Arms station site, Old Kent Road",
+  "points": [
+   [
+    51.4925,
+    -0.0822,
+    400
+   ]
+  ],
+  "line": "Did you know, a whole station was built off the Old Kent Road to win a row over fees?",
+  "fact": "In 1844 two railways built Bricklayers Arms station, Old Kent Road, to dodge the Greenwich line's London Bridge fees. It worked: the terms got better.",
+  "source": "Wikipedia: Bricklayers Arms railway station",
+  "year": 1844,
+  "topic": "transport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-butlers-wharf-x-ray-spex",
+  "kind": "modern",
+  "score": 7,
+  "place": "Butler's Wharf, Shad Thames",
+  "points": [
+   [
+    51.50368,
+    -0.07386,
+    300
+   ]
+  ],
+  "line": "Did you know, the band X-Ray Spex filmed a music video on the roof of a Shad Thames warehouse?",
+  "fact": "In 1978 the band X-Ray Spex shot the video for their song Identity inside Butler's Wharf, a riverside warehouse by Tower Bridge, and up on its roof.",
+  "source": "Wikipedia: Butler's Wharf",
+  "year": 1978,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-butlers-wharf-daleks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Butler's Wharf, Shad Thames",
+  "points": [
+   [
+    51.50368,
+    -0.07386,
+    300
+   ]
+  ],
+  "line": "Did you know, Doctor Who filmed Dalek stories at Butler's Wharf by Tower Bridge in 1964 and 1984?",
+  "fact": "The TV series Doctor Who filmed twice at Butler's Wharf, a Shad Thames warehouse: once in 1964 and again in 1984.",
+  "source": "Wikipedia: Butler's Wharf",
+  "year": 1964,
+  "topic": "film",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-condemned-hole-burning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Condemned Hole, Rotherhithe",
+  "points": [
+   [
+    51.49779,
+    -0.03318,
+    300
+   ]
+  ],
+  "line": "Did you know, customs men burnt seized tobacco and banned books at a Rotherhithe yard called the Condemned Hole?",
+  "fact": "Until 1962 HM Customs ran the Condemned Hole, a riverside site in Rotherhithe where seized tobacco, food and illicit books were burnt.",
+  "source": "Wikipedia: Condemned Hole",
+  "year": 1962,
+  "topic": "law",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-cuckolds-point-horns",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Cuckold's Point, Rotherhithe",
+  "points": [
+   [
+    51.5046,
+    -0.0329,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1562 butchers put up a maypole covered in horns at Cuckold's Point, Rotherhithe?",
+  "fact": "In 1562 butchers and fishermen put up a maypole hung with horns at Cuckold's Point, Rotherhithe. Horns were the badge of a man whose wife cheated.",
+  "source": "Wikipedia: Cuckold's Point",
+  "year": 1562,
+  "topic": "traditions",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-thames-tunnel-shaft-sunk",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Brunel Museum, Rotherhithe",
+  "points": [
+   [
+    51.5016,
+    -0.053,
+    300
+   ]
+  ],
+  "line": "Did you know, the Thames Tunnel's shaft at Rotherhithe was built above ground, then sunk into the earth?",
+  "fact": "The Thames Tunnel's shaft at Rotherhithe began as a brick tower, built 42 feet high above ground. It was then sunk into the earth by its own weight.",
+  "source": "Wikipedia: Brunel Museum",
+  "year": 1825,
+  "topic": "invention",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-thames-tunnel-brunel-rescue",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Brunel Museum, Rotherhithe",
+  "points": [
+   [
+    51.5016,
+    -0.053,
+    300
+   ]
+  ],
+  "line": "Did you know, a foreman saved Isambard Kingdom Brunel's life in the Thames Tunnel shaft at Rotherhithe?",
+  "fact": "When a collapse flooded the Thames Tunnel shaft at Rotherhithe, a foreman dragged Isambard Kingdom Brunel out through a passage, saving his life.",
+  "source": "Wikipedia: Brunel Museum",
+  "year": 1828,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-devon-mansions-hanover",
+  "kind": "modern",
+  "score": 7,
+  "place": "Devon Mansions, Tooley Street",
+  "points": [
+   [
+    51.501,
+    -0.07546,
+    300
+   ]
+  ],
+  "line": "Did you know, Devon Mansions on Tooley Street dropped its first name in World War I for sounding German?",
+  "fact": "Devon Mansions, workers' flats on Tooley Street from 1875, began as the Hanover Buildings. In World War I they were renamed to drop the German name.",
+  "source": "Wikipedia: Devon Mansions",
+  "year": 1915,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-east-street-whistle",
+  "kind": "modern",
+  "score": 7,
+  "place": "East Street Market, Walworth",
+  "points": [
+   [
+    51.4894,
+    -0.08889,
+    300
+   ]
+  ],
+  "line": "Did you know, East Street Market traders once raced for their pitches when a policeman blew a whistle?",
+  "fact": "Until 1927 East Street Market in Walworth had no fixed pitches. At 8am a policeman blew a whistle and the traders rushed to grab the best spots.",
+  "source": "Wikipedia: East Street Market",
+  "year": 1920,
+  "topic": "shops",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-greenland-dock-whalers",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Greenland Dock, Rotherhithe",
+  "points": [
+   [
+    51.49439,
+    -0.04024,
+    500
+   ]
+  ],
+  "line": "Did you know, Rotherhithe's Greenland Dock is named after whaling ships that boiled blubber beside it?",
+  "fact": "Rotherhithe's Greenland Dock is named after the Greenland whaling ships that used it from the 1720s, boiling blubber into oil on its south side.",
+  "source": "Wikipedia: Greenland Dock",
+  "year": 1720,
+  "topic": "work",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-holy-trinity-vicar-rowing-boat",
+  "kind": "modern",
+  "score": 7,
+  "place": "Holy Trinity Church, Rotherhithe",
+  "points": [
+   [
+    51.50048,
+    -0.03473,
+    300
+   ]
+  ],
+  "line": "Did you know, Rotherhithe's vicar escaped his burning church in 1940 by rowing boat?",
+  "fact": "When bombs hit Holy Trinity Church, Rotherhithe, on 7 September 1940, vicar Joseph Thrift got everyone out, then escaped by rowing boat to Stepney.",
+  "source": "Wikipedia: Holy Trinity Church, Rotherhithe",
+  "year": 1940,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-dickens-estate-no-sikes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dickens Estate, Bermondsey",
+  "points": [
+   [
+    51.5013,
+    -0.0706,
+    300
+   ]
+  ],
+  "line": "Did you know, Bermondsey's Dickens Estate named its houses after Dickens characters, all but Bill Sikes?",
+  "fact": "In 1934 the Dickens Estate on Jacob's Island, Bermondsey, named houses after Dickens characters, all but Bill Sikes, who dies there in Oliver Twist.",
+  "source": "Wikipedia: Jacob's Island",
+  "year": 1934,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-kingsley-water-carts",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Jacob's Island, Bermondsey",
+  "points": [
+   [
+    51.5013,
+    -0.0706,
+    300
+   ]
+  ],
+  "line": "Did you know, the novelist Charles Kingsley paid for water-carts to bring clean water to a Bermondsey slum?",
+  "fact": "In 1849, after cholera hit Jacob's Island, a Bermondsey slum, the novelist Charles Kingsley and friends paid for water-carts of clean drinking water.",
+  "source": "Wikipedia: Jacob's Island",
+  "year": 1849,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-edward-iii-manor-pottery",
+  "kind": "stuart",
+  "score": 7,
+  "place": "King Edward III manor house, Rotherhithe",
+  "points": [
+   [
+    51.50042,
+    -0.05955,
+    300
+   ]
+  ],
+  "line": "Did you know, Edward III's riverside manor house in Rotherhithe ended up as a pottery?",
+  "fact": "King Edward III's moated manor house in Rotherhithe, built around 1350, became a pottery in the 17th century, then part of a warehouse.",
+  "source": "Wikipedia: King Edward III manor house",
+  "year": 1650,
+  "topic": "buildings",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-lavender-pond-timber",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lavender Pond, Rotherhithe",
+  "points": [
+   [
+    51.5058,
+    -0.03779,
+    300
+   ]
+  ],
+  "line": "Did you know, Rotherhithe's Lavender Pond is left from a dock pond where timber was kept afloat?",
+  "fact": "Lavender Pond in Rotherhithe is a scrap of a far bigger dock pond, where timber was left floating so it wouldn't dry out and crack.",
+  "source": "Wikipedia: Lavender Pond",
+  "year": 1900,
+  "topic": "work",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-mandela-way-tank",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mandela Way, Bermondsey",
+  "points": [
+   [
+    51.493,
+    -0.0827,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bermondsey scrap dealer parked a Soviet tank on his land as a protest against the council?",
+  "fact": "From 1995 a Soviet T-34 tank sat on Mandela Way, Bermondsey. Refused planning permission, a scrap dealer left it on his plot, aimed at the council.",
+  "source": "Wikipedia: Mandela Way T-34 Tank",
+  "year": 1995,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-paterson-park-speedway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Paterson Park, Bermondsey",
+  "points": [
+   [
+    51.489,
+    -0.068,
+    400
+   ]
+  ],
+  "line": "Did you know, Paterson Park in Bermondsey began as bombed railway sidings where children raced bikes?",
+  "fact": "Paterson Park in Bermondsey was railway sidings until wartime bombs hit. The bomb site became a children's playground, with a cycle speedway track.",
+  "source": "Wikipedia: Paterson Park",
+  "year": 1946,
+  "topic": "sport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-neckinger-noose",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Saviour's Dock, Bermondsey",
+  "points": [
+   [
+    51.5022,
+    -0.071,
+    300
+   ]
+  ],
+  "line": "Did you know, the River Neckinger in Bermondsey is probably named after a hangman's noose?",
+  "fact": "Bermondsey's buried River Neckinger is thought to be named after the devil's neckcloth, a noose. In the 17th century pirates were hanged at its mouth.",
+  "source": "Wikipedia: River Neckinger",
+  "year": 1650,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-canutes-trench",
+  "kind": "saxon",
+  "score": 8,
+  "place": "New Kent Road, Bricklayers Arms",
+  "points": [
+   [
+    51.49433,
+    -0.08697,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, in 1016 the Danish invader Cnut dug a trench through Southwark to get round London Bridge?",
+  "fact": "The River Neckinger by the New Kent Road was once called Canute's Trench, after the trench Cnut dug in 1016 to get his boats round London Bridge.",
+  "source": "Wikipedia: River Neckinger",
+  "year": 1016,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-haakon-norwegian-church",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Olav's Norwegian Church, Rotherhithe",
+  "points": [
+   [
+    51.50083,
+    -0.05222,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Norway's king broadcast to his occupied country from a Rotherhithe church in World War II?",
+  "fact": "In World War II King Haakon VII broadcast to occupied Norway from Saint Olav's Norwegian Church, Rotherhithe, where his exiled family worshipped.",
+  "source": "Wikipedia: Rotherhithe",
+  "year": 1941,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-quebec-yard-timber-fire",
+  "kind": "modern",
+  "score": 7,
+  "place": "Surrey Docks, Rotherhithe",
+  "points": [
+   [
+    51.495,
+    -0.03833,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, on the Blitz's first day over a million tonnes of timber burned in Rotherhithe's docks?",
+  "fact": "On 7 September 1940, the first day of the Blitz, bombs set the Surrey Docks ablaze. Over a million tonnes of timber burned in Quebec Yard.",
+  "source": "Wikipedia: Rotherhithe",
+  "year": 1940,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-china-hall-playhouse",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Lower Road, Rotherhithe",
+  "points": [
+   [
+    51.49583,
+    -0.04889,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Rotherhithe pub was once the way into a riverside theatre that Samuel Pepys went to?",
+  "fact": "The China Hall, a pub on Lower Road in Rotherhithe, was once the entrance to a riverside playhouse. The diarist Samuel Pepys went and wrote about it.",
+  "source": "Wikipedia: Rotherhithe",
+  "year": 1665,
+  "topic": "art",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-shad-thames-spice-bricks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shad Thames, Bermondsey",
+  "points": [
+   [
+    51.5019,
+    -0.0725,
+    300
+   ]
+  ],
+  "line": "Did you know, Shad Thames warehouses were named after the spices they held, like cinnamon and clove?",
+  "fact": "Shad Thames warehouses were named after what they held, like cinnamon and clove. The first residents were said to smell the spices in the bricks.",
+  "source": "Wikipedia: Shad Thames",
+  "year": 1985,
+  "topic": "everyday",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-maggie-blakes-cause",
+  "kind": "modern",
+  "score": 6,
+  "place": "Maggie Blake's Cause, Shad Thames",
+  "points": [
+   [
+    51.5019,
+    -0.0725,
+    300
+   ]
+  ],
+  "line": "Did you know, a Shad Thames alley is named after a woman who won public access to the river?",
+  "fact": "Maggie Blake's Cause, an alley from Shad Thames to the river, honours Maggie Blake, a local activist who helped win public access to the riverside.",
+  "source": "Wikipedia: Shad Thames",
+  "year": 1990,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-south-dock-mulberry",
+  "kind": "modern",
+  "score": 9,
+  "place": "South Dock, Rotherhithe",
+  "points": [
+   [
+    51.49342,
+    -0.03577,
+    400
+   ]
+  ],
+  "line": "Did you know, Rotherhithe's South Dock was drained in 1944 to build parts of the D-Day harbours?",
+  "fact": "In 1944 South Dock in Rotherhithe was drained, and concrete sections of the Mulberry Harbours, used on D-Day, were built on its floor.",
+  "source": "Wikipedia: South Dock, Rotherhithe",
+  "year": 1944,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-boulton-forbidden-wedding",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Mary's Church, Rotherhithe",
+  "points": [
+   [
+    51.50141,
+    -0.05394,
+    300
+   ]
+  ],
+  "line": "Did you know, Matthew Boulton travelled to Rotherhithe in 1760 to marry his first wife's sister?",
+  "fact": "In 1760 Birmingham industrialist Matthew Boulton came to St Mary's, Rotherhithe, to marry Anne, his first wife's sister. Church law forbade the match.",
+  "source": "Wikipedia: St Mary's Church, Rotherhithe",
+  "year": 1760,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-temeraire-communion-table",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary's Church, Rotherhithe",
+  "points": [
+   [
+    51.50141,
+    -0.05394,
+    300
+   ]
+  ],
+  "line": "Did you know, a Rotherhithe church got furniture made from the warship Turner painted on its last journey?",
+  "fact": "St Mary's Church, Rotherhithe, got a communion table and two bishop's chairs from the warship Temeraire, which Turner painted on its last journey.",
+  "source": "Wikipedia: St Mary's Church, Rotherhithe",
+  "year": 1838,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-matilda-beeton-workhouse",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Olave's Hospital site, Rotherhithe",
+  "points": [
+   [
+    51.4967,
+    -0.05417,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1865 Rotherhithe Workhouse was attacked in print for having just one paid nurse?",
+  "fact": "In 1865 the medical journal The Lancet attacked Rotherhithe Workhouse, which had one paid nurse. Nurse Matilda Beeton told of vermin-ridden patients.",
+  "source": "Wikipedia: St Olave's Hospital",
+  "year": 1865,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-surrey-docks-farm-smallpox",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Surrey Docks Farm, Rotherhithe",
+  "points": [
+   [
+    51.4997,
+    -0.0339,
+    300
+   ]
+  ],
+  "line": "Did you know, the riverside site of Rotherhithe's city farm once took in smallpox patients?",
+  "fact": "From 1883 South Wharf, where Surrey Docks Farm in Rotherhithe moved in 1986, was a station for transferring smallpox and fever patients.",
+  "source": "Wikipedia: Surrey Docks Farm",
+  "year": 1883,
+  "topic": "science",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-ambulance-station-mary-chain",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ambulance Station, Old Kent Road",
+  "points": [
+   [
+    51.48824,
+    -0.07714,
+    300
+   ]
+  ],
+  "line": "Did you know, the Jesus and Mary Chain won a record deal at a squatted Old Kent Road fire station?",
+  "fact": "In 1984 the Scottish band the Jesus and Mary Chain played a squatted fire station on the Old Kent Road. A label boss saw them there and signed them.",
+  "source": "Wikipedia: Ambulance Station, Southwark",
+  "year": 1984,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-ambulance-station-bjork",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ambulance Station, Old Kent Road",
+  "points": [
+   [
+    51.48824,
+    -0.07714,
+    300
+   ]
+  ],
+  "line": "Did you know, a teenage Björk once sang at a squatted fire station on the Old Kent Road?",
+  "fact": "In the mid-1980s a teenage Björk, the singer, sang with the band Kukl at the Ambulance Station, a squatted old fire station on the Old Kent Road.",
+  "source": "Wikipedia: Ambulance Station, Southwark",
+  "year": 1984,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-horsleydown-ragamuffin-man",
+  "kind": "modern",
+  "score": 7,
+  "place": "St John Horsleydown site, Bermondsey",
+  "points": [
+   [
+    51.5019,
+    -0.07833,
+    300
+   ]
+  ],
+  "line": "Did you know, the band Manfred Mann filmed a 1969 promo in a bombed church in Bermondsey?",
+  "fact": "The bombed shell of St John Horsleydown, a Bermondsey church, was the backdrop to the band Manfred Mann's 1969 promo for Ragamuffin Man.",
+  "source": "Wikipedia: St John Horsleydown",
+  "year": 1969,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-b-hunter-jet-tower-bridge",
+  "kind": "modern",
+  "score": 8,
+  "place": "Tower Bridge, Bermondsey",
+  "points": [
+   [
+    51.5056,
+    -0.07583,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1968 an RAF pilot flew a jet fighter under the top span of Tower Bridge?",
+  "fact": "On 5 April 1968 RAF pilot Alan Pollock flew a Hawker Hunter jet under Tower Bridge's top span, protesting that the RAF's 50th birthday went unmarked.",
+  "source": "Wikipedia: Hawker Hunter Tower Bridge incident",
+  "year": 1968,
+  "topic": "transport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-flora-gardens-cat-chariot",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Royal Flora Gardens, Wyndham Road, Camberwell",
+  "points": [
+   [
+    51.47861,
+    -0.10083,
+    300
+   ]
+  ],
+  "line": "Did you know, a showman at a Camberwell pleasure garden drove a chariot pulled by cats?",
+  "fact": "At the Royal Flora Gardens, a pleasure garden on Wyndham Road, Camberwell, a showman called Mr W Kite drove round in a chariot pulled by cats.",
+  "source": "Wikipedia: Royal Flora Gardens",
+  "year": 1851,
+  "topic": "animals",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-denmark-hill-waiting-room-church",
+  "kind": "modern",
+  "score": 9,
+  "place": "Denmark Hill station, Denmark Hill",
+  "points": [
+   [
+    51.4683,
+    -0.0894,
+    300
+   ]
+  ],
+  "line": "Did you know, a church once held its services in a waiting room at Denmark Hill station?",
+  "fact": "In the 1920s Denmark Hill station's waiting room was a church, the Mystical Church of the Comforter. The station's porters worked to its hymns.",
+  "source": "Wikipedia: Denmark Hill railway station",
+  "year": 1920,
+  "topic": "religion",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-picture-gallery-poland",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Dulwich Picture Gallery, Dulwich",
+  "points": [
+   [
+    51.44611,
+    -0.08639,
+    300
+   ]
+  ],
+  "line": "Did you know, the paintings that founded Dulwich Picture Gallery were bought for the king of Poland?",
+  "fact": "Two dealers spent five years buying paintings for the king of Poland. By 1795 Poland had been carved up, so the art went to Dulwich Picture Gallery.",
+  "source": "Wikipedia: Dulwich Picture Gallery",
+  "year": 1795,
+  "topic": "art",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-rembrandt-stolen-four-times",
+  "kind": "modern",
+  "score": 8,
+  "place": "Dulwich Picture Gallery, Dulwich",
+  "points": [
+   [
+    51.44611,
+    -0.08639,
+    300
+   ]
+  ],
+  "line": "Did you know, a Rembrandt portrait at Dulwich Picture Gallery was stolen four times?",
+  "fact": "A small Rembrandt portrait at Dulwich Picture Gallery was stolen four times. It turned up once on a bicycle and once under a graveyard bench.",
+  "source": "Wikipedia: Dulwich Picture Gallery",
+  "year": 1983,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-half-moon-u2-island",
+  "kind": "modern",
+  "score": 8,
+  "place": "Half Moon, Herne Hill",
+  "points": [
+   [
+    51.45275,
+    -0.10089,
+    300
+   ]
+  ],
+  "line": "Did you know, the boss of Island Records first saw U2 play in a Herne Hill pub?",
+  "fact": "In June 1980 the founder of Island Records first saw the band U2 at the Half Moon, a Herne Hill pub, with perhaps 12 people watching. He signed them.",
+  "source": "Wikipedia: Half Moon, Herne Hill",
+  "year": 1980,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-ivy-house-pub-rock",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Ivy House, Nunhead",
+  "points": [
+   [
+    51.45821,
+    -0.05212,
+    300
+   ]
+  ],
+  "line": "Did you know, Joe Strummer and Elvis Costello played a Nunhead pub in its pub rock days?",
+  "fact": "In the 1970s pub rock boom the Newlands Tavern in Nunhead, later the Ivy House, hosted Joe Strummer's band the 101ers and Elvis Costello's Flip City.",
+  "source": "Wikipedia: The Ivy House",
+  "year": 1975,
+  "topic": "music",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-addington-square-dancing-bears",
+  "kind": "modern",
+  "score": 8,
+  "place": "Addington Square, Camberwell",
+  "points": [
+   [
+    51.481,
+    -0.092,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1960s gang kept two dancing bears at its club on a Camberwell square?",
+  "fact": "In the 1960s the Richardson Gang, rivals of the Kray twins, ran a club on Addington Square, Camberwell, with two dancing bears, which once escaped.",
+  "source": "Wikipedia: Addington Square",
+  "year": 1965,
+  "topic": "crime",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-caroline-gardens-trafalgar-widow",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Caroline Gardens, Peckham",
+  "points": [
+   [
+    51.47938,
+    -0.06033,
+    300
+   ]
+  ],
+  "line": "Did you know, Caroline Gardens in Peckham is named after the widow of a sailor at Trafalgar?",
+  "fact": "Caroline Gardens, old charity homes in Peckham, is named after Caroline Secker. Her husband is said to have caught Nelson as he fell at Trafalgar.",
+  "source": "Wikipedia: Caroline Gardens",
+  "year": 1805,
+  "topic": "people",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-st-giles-porch-bins",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Giles' Church, Camberwell",
+  "points": [
+   [
+    51.473,
+    -0.0869,
+    400
+   ]
+  ],
+  "line": "Did you know, a medieval church porch in Camberwell ended up holding a youth club's bins?",
+  "fact": "A medieval porch from Camberwell's old St Giles' Church, burned in 1841, stands in the former vicarage garden on Benhill Road. It came to hold bins.",
+  "source": "Wikipedia: St Giles' Church, Camberwell",
+  "year": 1841,
+  "topic": "buildings",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-heinz-railway-arches",
+  "kind": "modern",
+  "score": 8,
+  "place": "Railway arches, Peckham",
+  "points": [
+   [
+    51.4714,
+    -0.0625,
+    600
+   ]
+  ],
+  "line": "Did you know, Heinz first made food in the UK in Peckham railway arches?",
+  "fact": "In 1905 the food firm Heinz bought a condiment maker's works in 19 Peckham railway arches. It became Heinz's first place of manufacture in the UK.",
+  "source": "Wikipedia: Peckham",
+  "year": 1905,
+  "topic": "work",
+  "area": "Southwark",
+  "rough": true
+ },
+ {
+  "id": "sw-c-tilling-bus-stops",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Peckham",
+  "points": [
+   [
+    51.4714,
+    -0.0625,
+    600
+   ]
+  ],
+  "line": "Did you know, Thomas Tilling's Peckham buses of 1851 used set stops to keep to time?",
+  "fact": "In 1851 Thomas Tilling began a horse bus service from Peckham to London. His buses used agreed stops, so they could keep to a timetable.",
+  "source": "Wikipedia: Peckham",
+  "year": 1851,
+  "topic": "transport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-canal-to-portsmouth",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Grand Surrey Canal, Peckham",
+  "points": [
+   [
+    51.4714,
+    -0.0625,
+    600
+   ]
+  ],
+  "line": "Did you know, the canal that ended in Peckham was meant to reach Portsmouth?",
+  "fact": "A branch of the Grand Surrey Canal was planned to run from the Thames to Portsmouth. Its builders ran out of money in 1826, so it stopped at Peckham.",
+  "source": "Wikipedia: Peckham",
+  "year": 1826,
+  "topic": "transport",
+  "area": "Southwark",
+  "rough": true
+ },
+ {
+  "id": "sw-c-peckham-experiment",
+  "kind": "modern",
+  "score": 7,
+  "place": "Queens Road, Peckham",
+  "points": [
+   [
+    51.4714,
+    -0.0625,
+    600
+   ]
+  ],
+  "line": "Did you know, 950 Peckham families once joined a health experiment run like a sports club?",
+  "fact": "In the 1930s the Pioneer Health Centre on Queens Road, Peckham, enrolled 950 families at a shilling a week in a sort of sports club, to study health.",
+  "source": "Wikipedia: Peckham",
+  "year": 1935,
+  "topic": "science",
+  "area": "Southwark",
+  "rough": true
+ },
+ {
+  "id": "sw-c-only-fools-bristol",
+  "kind": "modern",
+  "score": 7,
+  "place": "Peckham",
+  "points": [
+   [
+    51.4714,
+    -0.0625,
+    600
+   ]
+  ],
+  "line": "Did you know, the Peckham sitcom Only Fools and Horses was mostly filmed in Bristol?",
+  "fact": "The sitcom Only Fools and Horses was set in Peckham from 1981 to 1991, but most of its scenes were filmed in Bristol and other parts of London.",
+  "source": "Wikipedia: Peckham",
+  "year": 1981,
+  "topic": "film",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-rye-italian-pow-camp",
+  "kind": "modern",
+  "score": 7,
+  "place": "Peckham Rye Common, Peckham Rye",
+  "points": [
+   [
+    51.45824,
+    -0.06121,
+    600
+   ]
+  ],
+  "line": "Did you know, Peckham Rye Common held a camp for Italian prisoners of war?",
+  "fact": "During World War II part of Peckham Rye Common, the open grass south of Peckham, became a camp for Italian prisoners of war.",
+  "source": "Wikipedia: Peckham Rye",
+  "year": 1943,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-blake-angels-rye",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Peckham Rye",
+  "points": [
+   [
+    51.45824,
+    -0.06121,
+    600
+   ]
+  ],
+  "line": "Did you know, William Blake said he saw a tree full of angels on Peckham Rye?",
+  "fact": "In the 1760s the artist William Blake said he had visions on Peckham Rye. The first was a tree full of angels, bright wings on every bough like stars.",
+  "source": "Wikipedia: Peckham Rye",
+  "year": 1767,
+  "topic": "art",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-dulwich-flying-bombs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Dulwich",
+  "points": [
+   [
+    51.4457,
+    -0.0779,
+    600
+   ]
+  ],
+  "line": "Did you know, wartime misinformation may have drawn flying bombs onto Dulwich?",
+  "fact": "Dulwich took many V-1 and V-2 flying bombs in World War II, perhaps as the British gave out hit locations four miles north, to spare central London.",
+  "source": "Wikipedia: Dulwich",
+  "year": 1944,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-crown-greyhound-two-pubs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "The Crown and Greyhound, Dulwich Village",
+  "points": [
+   [
+    51.44936,
+    -0.08468,
+    300
+   ]
+  ],
+  "line": "Did you know, Dulwich Village once had facing pubs, one for farm workers and one for the middle class?",
+  "fact": "Until the 1890s Dulwich Village had two facing pubs: the Crown for farmhands, the Greyhound for the middle class. Both became the Crown and Greyhound.",
+  "source": "Wikipedia: The Crown and Greyhound",
+  "year": 1897,
+  "topic": "everyday",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-champion-hill-olympics",
+  "kind": "modern",
+  "score": 7,
+  "place": "Champion Hill, East Dulwich",
+  "points": [
+   [
+    51.46123,
+    -0.08406,
+    300
+   ]
+  ],
+  "line": "Did you know, Dulwich Hamlet's football ground hosted an Olympic match in 1948?",
+  "fact": "At the 1948 Olympics, Champion Hill, the home ground of Dulwich Hamlet football club in East Dulwich, staged a match between Mexico and South Korea.",
+  "source": "Wikipedia: Champion Hill",
+  "year": 1948,
+  "topic": "sport",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-dawsons-heights-spoil-tip",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dawson's Heights, East Dulwich",
+  "points": [
+   [
+    51.44714,
+    -0.06725,
+    300
+   ]
+  ],
+  "line": "Did you know, an East Dulwich housing estate was built on a heap of railway spoil?",
+  "fact": "Dawson's Heights, an East Dulwich housing estate finished in 1972, stands on a tip of earth dug out for a railway.",
+  "source": "Wikipedia: Dawson's Heights",
+  "year": 1972,
+  "topic": "buildings",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-kingswood-bovril-castle",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kingswood House, West Dulwich",
+  "points": [
+   [
+    51.4305,
+    -0.08182,
+    300
+   ]
+  ],
+  "line": "Did you know, the inventor of Bovril lived in a West Dulwich mansion known as Bovril Castle?",
+  "fact": "From 1891 Kingswood House, West Dulwich, belonged to John Lawson Johnston, Bovril's inventor. He added battlements, so it was nicknamed Bovril Castle.",
+  "source": "Wikipedia: Kingswood House",
+  "year": 1891,
+  "topic": "names",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-pissarro-coxs-walk",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cox's Walk, Sydenham Hill Wood",
+  "points": [
+   [
+    51.4359,
+    -0.0671,
+    500
+   ]
+  ],
+  "line": "Did you know, Camille Pissarro painted a steam train from a footbridge in Sydenham Hill Wood?",
+  "fact": "In 1871 the painter Camille Pissarro painted a steam train on the line to Lordship Lane, seen from the Cox's Walk footbridge in Sydenham Hill Wood.",
+  "source": "Wikipedia: Sydenham Hill Wood",
+  "year": 1871,
+  "topic": "art",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-herne-tavern-river-peck",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Herne Tavern, East Dulwich",
+  "points": [
+   [
+    51.4534,
+    -0.0623,
+    300
+   ]
+  ],
+  "line": "Did you know, the buried River Peck flows under an East Dulwich pub's old stable?",
+  "fact": "The buried River Peck runs under the old stable of the Herne Tavern, an East Dulwich pub. A glass floor panel was put in to mark its course.",
+  "source": "Wikipedia: Herne Tavern",
+  "year": 1850,
+  "topic": "nature",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-one-tree-hill-golf-fences",
+  "kind": "victorian",
+  "score": 7,
+  "place": "One Tree Hill, Honor Oak",
+  "points": [
+   [
+    51.4515,
+    -0.0513,
+    400
+   ]
+  ],
+  "line": "Did you know, locals tore down a golf club's fences to keep One Tree Hill open?",
+  "fact": "In 1896 a golf club fenced off One Tree Hill in Honor Oak. After big protests the fences were torn down, and in 1905 the council bought the hill.",
+  "source": "Wikipedia: One Tree Hill, Honor Oak",
+  "year": 1896,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-nunhead-fireworks-pub",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Pyrotechnists Arms, Nunhead",
+  "points": [
+   [
+    51.4622,
+    -0.0508,
+    500
+   ]
+  ],
+  "line": "Did you know, a Nunhead pub was named after a fireworks factory next to it?",
+  "fact": "In 1868 the firework maker Brocks built a factory in Nunhead. The pub that stood close by was named the Pyrotechnists Arms because of it.",
+  "source": "Wikipedia: Nunhead",
+  "year": 1868,
+  "topic": "work",
+  "area": "Southwark",
+  "rough": true
+ },
+ {
+  "id": "sw-c-dulwich-baths-belgian-refugees",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dulwich Public Baths, East Dulwich",
+  "points": [
+   [
+    51.46068,
+    -0.0721,
+    300
+   ]
+  ],
+  "line": "Did you know, Belgian refugees were housed in Dulwich Public Baths in World War I?",
+  "fact": "In 1914 Dulwich Public Baths, a swimming pool in East Dulwich, closed to swimmers. During World War I it was used to house Belgian refugees.",
+  "source": "Wikipedia: Dulwich Public Baths",
+  "year": 1914,
+  "topic": "war",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-bookplace-high-street-occupation",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Bookplace, Peckham",
+  "points": [
+   [
+    51.4738,
+    -0.0729,
+    300
+   ]
+  ],
+  "line": "Did you know, locals blocked Peckham High Street in 1987 to save a bookshop?",
+  "fact": "In 1987 the Bookplace, a radical Peckham bookshop, was up for auction. A campaign occupied Peckham High Street, and the council bought the building.",
+  "source": "Wikipedia: The Bookplace",
+  "year": 1987,
+  "topic": "shops",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-browning-hall-pensions",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Browning Hall, Camberwell",
+  "points": [
+   [
+    51.48241,
+    -0.09495,
+    300
+   ]
+  ],
+  "line": "Did you know, the fight for old-age pensions grew from a charity house on Camberwell Road?",
+  "fact": "Browning Hall, a Camberwell Road charity house for the poor, was a trade union hub. A committee formed there in 1899 won tax-funded old-age pensions.",
+  "source": "Wikipedia: Browning Hall",
+  "year": 1899,
+  "topic": "politics",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-bonaparte-baby",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Camberwell",
+  "points": [
+   [
+    51.4736,
+    -0.0912,
+    600
+   ]
+  ],
+  "line": "Did you know, a nephew of Napoleon was born in Camberwell?",
+  "fact": "In 1805 Jérôme Napoléon Bonaparte, a nephew of the Emperor Napoleon I, was born in Camberwell.",
+  "source": "Wikipedia: Camberwell",
+  "year": 1805,
+  "topic": "royals",
+  "area": "Southwark"
+ },
+ {
+  "id": "sw-c-ybas-cormont-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cormont Road, Camberwell",
+  "points": [
+   [
+    51.4736,
+    -0.0912,
+    600
+   ]
+  ],
+  "line": "Did you know, the Young British Artists started out in a Camberwell college building?",
+  "fact": "The Young British Artists, Damien Hirst among them, began in the Millard Building on Cormont Road, Camberwell, once a college for women teachers.",
+  "source": "Wikipedia: Camberwell",
+  "year": 1988,
+  "topic": "art",
+  "area": "Southwark",
+  "rough": true
+ },
+ {
+  "id": "sw-c-mr-sloane-cemetery",
+  "kind": "modern",
+  "score": 6,
+  "place": "Camberwell Old Cemetery, Honor Oak",
+  "points": [
+   [
+    51.4508,
+    -0.0585,
+    400
+   ]
+  ],
+  "line": "Did you know, the 1970 film Entertaining Mr. Sloane was shot at Camberwell Old Cemetery's gatehouse?",
+  "fact": "The 1970 film of Joe Orton's play Entertaining Mr. Sloane used the Stone House, the lodge at the gates of Camberwell Old Cemetery, as a location.",
+  "source": "Wikipedia: Peckham",
+  "year": 1970,
+  "topic": "film",
+  "area": "Southwark"
+ }
+]

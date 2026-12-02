@@ -52,3 +52,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 2 Dec 2026, midday: extra area run 3 (no answers to log)
 - Spot check batch 21 (Camden and Croydon) still unanswered: collection empty. Nothing pulled.
 - Newham (109) and Waltham Forest plus Redbridge (110) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 15 of 219 (7%): unexplained places and terms (Huế, the Temple Mills, the M11 protests), missing causes and two present-tense pubs. All fixed before shipping.
+
+## 2 Dec 2026, late evening: extra area run 5 (no answers to log)
+- Spot check batch 21 (Camden and Croydon) still unanswered: collection empty. Nothing pulled.
+- Southwark (113) and Tower Hamlets (111) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 33 of 226 (15%): unexplained people (Alice Diamond, John Wilkes, Kate Macintosh), kinds not named (Trajan's statue, the London Internet Exchange, Millwall), a few garbled sentences and stray details. 31 fixed, 2 dropped before shipping.

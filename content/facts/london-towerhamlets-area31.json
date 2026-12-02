@@ -1,0 +1,2124 @@
+[
+ {
+  "id": "th-w-roman-woman-from-rome",
+  "kind": "roman",
+  "score": 9,
+  "place": "Roman cemetery site, Spitalfields",
+  "points": [
+   [
+    51.5166,
+    -0.075,
+    500
+   ]
+  ],
+  "line": "Did you know, a woman buried in Roman Spitalfields had come all the way from Rome?",
+  "fact": "In 2013 tests on the tooth enamel of a woman of 25, buried in a lead-lined stone coffin in Roman Spitalfields, showed that she came from Rome.",
+  "source": "Wikipedia: Spitalfields",
+  "year": 350,
+  "topic": "ancient",
+  "area": "Tower Hamlets",
+  "rough": true
+ },
+ {
+  "id": "th-w-gompers-cigar-makers",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Spitalfields",
+  "points": [
+   [
+    51.5166,
+    -0.075,
+    600
+   ]
+  ],
+  "line": "Did you know, the founder of America's great trade union federation was born in Spitalfields?",
+  "fact": "Samuel Gompers, who founded the American Federation of Labor, a union body, was born in Spitalfields in 1850 to Jewish cigar makers from Amsterdam.",
+  "source": "Wikipedia: Spitalfields",
+  "year": 1850,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-little-germany",
+  "kind": "modern",
+  "score": 8,
+  "place": "Little Germany, Whitechapel",
+  "points": [
+   [
+    51.51639,
+    -0.06917,
+    600
+   ]
+  ],
+  "line": "Did you know, west Whitechapel was once known as Little Germany?",
+  "fact": "West Whitechapel was once Little Germany, home to German sugar workers. In World War I riots wrecked it and its men were sent to the Isle of Man.",
+  "source": "Wikipedia: Whitechapel",
+  "year": 1914,
+  "topic": "war",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-knock-fergus",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Cable Street, Shadwell",
+  "points": [
+   [
+    51.5112,
+    -0.056,
+    400
+   ]
+  ],
+  "line": "Did you know, part of Cable Street was once named after a town in County Antrim?",
+  "fact": "From at least 1597 part of Cable Street was called Knock Fergus, an old name for Carrickfergus in County Antrim, perhaps after its Irish residents.",
+  "source": "Wikipedia: Cable Street",
+  "year": 1597,
+  "topic": "names",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-williams-stake",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Cable Street and Cannon Street Road, Shadwell",
+  "points": [
+   [
+    51.51155,
+    -0.0611,
+    500
+   ]
+  ],
+  "line": "Did you know, a murder suspect was buried with a stake through his heart on Cable Street?",
+  "fact": "John Williams, held over the Ratcliff Highway murders, hanged himself in his cell in 1812. He was buried on Cable Street, a stake through his heart.",
+  "source": "Wikipedia: Cable Street",
+  "year": 1812,
+  "topic": "crime",
+  "area": "Tower Hamlets",
+  "rough": true
+ },
+ {
+  "id": "th-w-st-katharine-evictions",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Katharine Docks, St Katharine's",
+  "points": [
+   [
+    51.507,
+    -0.0713,
+    400
+   ]
+  ],
+  "line": "Did you know, about 11,300 people lost their homes to make St Katharine Docks?",
+  "fact": "To dig St Katharine Docks, 1,250 houses came down and about 11,300 people, mostly port workers, lost their homes. Only the property owners were paid.",
+  "source": "Wikipedia: St Katharine Docks",
+  "year": 1827,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-tower-beach",
+  "kind": "modern",
+  "score": 9,
+  "place": "Tower Beach, Tower of London",
+  "points": [
+   [
+    51.5072,
+    -0.0787,
+    300
+   ]
+  ],
+  "line": "Did you know, the Tower of London had its own sandy beach from 1934 to 1971?",
+  "fact": "Tower Beach, made in 1934 from 1,500 barge-loads of sand by the Tower of London, gave East End children a seaside. River pollution shut it in 1971.",
+  "source": "Wikipedia: Tower Beach, London",
+  "year": 1934,
+  "topic": "everyday",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-tower-subway-railway",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Tower Subway, Tower Hill",
+  "points": [
+   [
+    51.50833,
+    -0.07889,
+    300
+   ]
+  ],
+  "line": "Did you know, a tiny railway ran under the Thames from Tower Hill in 1870?",
+  "fact": "In 1870 the Tower Subway, a tunnel from Tower Hill under the Thames, ran a cable-hauled car for 12 people. The railway went bust in four months.",
+  "source": "Wikipedia: Tower Subway",
+  "year": 1870,
+  "topic": "transport",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-shovel-pub-1787",
+  "kind": "georgian",
+  "score": 8,
+  "place": "The Shovel pub site, East Smithfield",
+  "points": [
+   [
+    51.5083,
+    -0.07097,
+    500
+   ]
+  ],
+  "line": "Did you know, black drinkers threw constables out of an East Smithfield pub in 1787?",
+  "fact": "In 1787 constables trying to arrest someone at the Shovel, an East Smithfield pub, were thrown out by the landlord and over forty black drinkers.",
+  "source": "Wikipedia: East Smithfield",
+  "year": 1787,
+  "topic": "people",
+  "area": "Tower Hamlets",
+  "rough": true
+ },
+ {
+  "id": "th-w-penny-bathhouse",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Glasshouse Yard, East Smithfield",
+  "points": [
+   [
+    51.5083,
+    -0.07097,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a penny bath-house in East Smithfield inspired a law of Parliament?",
+  "fact": "In 1844 a charity opened a bath-house and laundry in Glasshouse Yard, East Smithfield, at a penny a go. Parliament then urged others to copy it.",
+  "source": "Wikipedia: East Smithfield",
+  "year": 1844,
+  "topic": "everyday",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-liberty-swans",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Tower Liberty, Tower Hill",
+  "points": [
+   [
+    51.508,
+    -0.0762,
+    400
+   ]
+  ],
+  "line": "Did you know, people living by the Tower could claim any animal that fell off London Bridge?",
+  "fact": "In the Tower Liberty, the land run by the Tower of London, locals could claim any animal that fell off London Bridge and any swans beneath it.",
+  "source": "Wikipedia: Liberties of the Tower of London",
+  "year": 1525,
+  "topic": "traditions",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-mint-refinery-gold",
+  "kind": "modern",
+  "score": 9,
+  "place": "Royal Mint Refinery, Royal Mint Street",
+  "points": [
+   [
+    51.50929,
+    -0.07292,
+    300
+   ]
+  ],
+  "line": "Did you know, most of the British Empire's gold was refined beside the Royal Mint?",
+  "fact": "In 1914 British Empire gold was 70 per cent of the world's output. Most went to London to be refined by the Rothschilds at the Royal Mint Refinery.",
+  "source": "Wikipedia: Royal Mint Court",
+  "year": 1914,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-hay-market",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Whitechapel High Street, Whitechapel",
+  "points": [
+   [
+    51.5153,
+    -0.07222,
+    300
+   ]
+  ],
+  "line": "Did you know, Whitechapel High Street held a hay market until 1928?",
+  "fact": "Until 1928 farmers sold animal feed off their carts in the Whitechapel hay market, on Whitechapel High Street. It went back to at least 1665.",
+  "source": "Wikipedia: Whitechapel High Street",
+  "year": 1665,
+  "topic": "shops",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-mount-rubbish-tip",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Mount Terrace, Whitechapel",
+  "points": [
+   [
+    51.51811,
+    -0.06187,
+    300
+   ]
+  ],
+  "line": "Did you know, a giant hill by Whitechapel Road was once an official City rubbish tip?",
+  "fact": "From 1671 Whitechapel Mount, a huge mound by Whitechapel Road, was a rubbish tip for the City of London. Its soil was later dug away to make bricks.",
+  "source": "Wikipedia: Whitechapel Mount",
+  "year": 1671,
+  "topic": "everyday",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-bell-foundry-long-order",
+  "kind": "modern",
+  "score": 7,
+  "place": "Whitechapel Bell Foundry, Whitechapel Road",
+  "points": [
+   [
+    51.51694,
+    -0.06722,
+    300
+   ]
+  ],
+  "line": "Did you know, one Whitechapel Bell Foundry order took about a century to make?",
+  "fact": "The Whitechapel Bell Foundry quoted for one order in the 1890s, the 1950s and the 1970s, three generations of the owning family. It was done in 1998.",
+  "source": "Wikipedia: Whitechapel Bell Foundry",
+  "year": 1998,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-coronation-silk",
+  "kind": "victorian",
+  "score": 8,
+  "place": "14 Fournier Street, Spitalfields",
+  "points": [
+   [
+    51.5194,
+    -0.0721,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Victoria's coronation silk was woven in a Spitalfields attic?",
+  "fact": "The silk for Queen Victoria's coronation gown was woven at 14 Fournier Street in Spitalfields, a weaver's house whose loom stood in the attic.",
+  "source": "Wikipedia: Fournier Street",
+  "year": 1838,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-brick-lane-mosque-faiths",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Brick Lane Mosque, Brick Lane",
+  "points": [
+   [
+    51.5193,
+    -0.07222,
+    300
+   ]
+  ],
+  "line": "Did you know, the Brick Lane mosque began as a Huguenot chapel in 1742?",
+  "fact": "The Brick Lane mosque at Fournier Street began in 1742 as a Huguenot chapel. It went Methodist, then was a synagogue from 1898 and a mosque from 1976.",
+  "source": "Wikipedia: Brick Lane",
+  "year": 1742,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-raleigh-tower-dock",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Tower Dock, Tower Hill",
+  "points": [
+   [
+    51.508,
+    -0.079,
+    300
+   ]
+  ],
+  "line": "Did you know, Walter Raleigh tried to escape by boat from Tower Dock?",
+  "fact": "After failing to find El Dorado, Walter Raleigh fled in disguise from Tower Dock in a boat his wife had arranged. He was betrayed, and caught.",
+  "source": "Wikipedia: Tower Dock",
+  "year": 1618,
+  "topic": "crime",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-postern-slid",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Tower Hill Postern, Tower Hill",
+  "points": [
+   [
+    51.50944,
+    -0.07594,
+    250
+   ]
+  ],
+  "line": "Did you know, a medieval gate tower on Tower Hill slid into the moat and stayed up?",
+  "fact": "In 1431 or 1440 the south tower of the Tower Hill Postern, a gate in London's wall, slid three metres down into the Tower moat and stayed upright.",
+  "source": "Wikipedia: Tower Hill Postern",
+  "year": 1440,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-trajan-scrapyard",
+  "kind": "modern",
+  "score": 9,
+  "place": "Statue of Trajan, Tower Hill",
+  "points": [
+   [
+    51.50988,
+    -0.07617,
+    250
+   ]
+  ],
+  "line": "Did you know, the Roman emperor on Tower Hill came from a scrapyard?",
+  "fact": "The bronze statue of the Roman emperor Trajan on Tower Hill is thought to have come from a Southampton scrapyard. Its head doesn't fit its body.",
+  "source": "Wikipedia: Statue of Trajan, Tower Hill",
+  "year": 1980,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-yeoman-toast",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Yeoman Warders Club, Tower of London",
+  "points": [
+   [
+    51.50722,
+    -0.07528,
+    250
+   ]
+  ],
+  "line": "Did you know, Yeoman Warders at the Tower of London once sold their posts when they retired?",
+  "fact": "Tower of London Yeoman Warders once sold their posts when they retired. If a warder died in post, the Tower sold it instead.",
+  "source": "Wikipedia: Yeoman Warders Club",
+  "year": 1800,
+  "topic": "traditions",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-tower-green-wrong-spot",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Tower Green, Tower of London",
+  "points": [
+   [
+    51.5078,
+    -0.07611,
+    250
+   ]
+  ],
+  "line": "Did you know, Queen Victoria's marker for the Tower Green executions may be in the wrong place?",
+  "fact": "Queen Victoria had granite laid on Tower Green to mark where Anne Boleyn and others were beheaded. Some say a Yeoman Warder showed her the wrong spot.",
+  "source": "Wikipedia: Tower Green",
+  "year": 1870,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-menagerie-cat-or-dog",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Lion Tower site, Tower of London",
+  "points": [
+   [
+    51.5082,
+    -0.0762,
+    300
+   ]
+  ],
+  "line": "Did you know, a cat or dog once bought entry to see the Tower of London's lions?",
+  "fact": "In the 18th century, entry to the royal menagerie at the Tower of London cost three half-pence, or a cat or dog for the lions to eat.",
+  "source": "Wikipedia: Tower of London",
+  "year": 1750,
+  "topic": "animals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-great-fire-firebreak",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Tower of London",
+  "points": [
+   [
+    51.5082,
+    -0.0762,
+    400
+   ]
+  ],
+  "line": "Did you know, Tower of London soldiers blew up houses to stop the Great Fire?",
+  "fact": "In 1666, as the Great Fire of London neared the Tower's gunpowder, its garrison gave up waiting for help and blew up houses nearby to stop the flames.",
+  "source": "Wikipedia: Tower of London",
+  "year": 1666,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-jewels-touch-fee",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Jewel House, Tower of London",
+  "points": [
+   [
+    51.5081,
+    -0.07611,
+    250
+   ]
+  ],
+  "line": "Did you know, visitors once paid to touch the Crown Jewels through the bars?",
+  "fact": "After Colonel Thomas Blood stole the Crown Jewels in 1671, the Tower of London put them behind bars. For a fee, visitors could reach in to touch some.",
+  "source": "Wikipedia: Jewel House",
+  "year": 1671,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-tobacco-dock-cats",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Tobacco Dock, Wapping",
+  "points": [
+   [
+    51.5083,
+    -0.05945,
+    300
+   ]
+  ],
+  "line": "Did you know, about 300 cats once worked at Tobacco Dock in Wapping?",
+  "fact": "In 1875 a local rector wrote that an army of about 300 cats was employed at Tobacco Dock, a Wapping warehouse, to keep down the rats.",
+  "source": "Wikipedia: Tobacco Dock",
+  "year": 1875,
+  "topic": "animals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-jamrach-tiger",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Jamrach's site, The Highway",
+  "points": [
+   [
+    51.5097,
+    -0.0579,
+    400
+   ]
+  ],
+  "line": "Did you know, a tiger once carried off a boy on the Ratcliffe Highway?",
+  "fact": "A tiger escaped from Jamrach's, a pet shop on the Ratcliffe Highway, and carried off a boy. Charles Jamrach prised its jaws open. The boy was unhurt.",
+  "source": "Wikipedia: The Highway, London",
+  "year": 1857,
+  "topic": "animals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-st-george-pipes-dogs",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St George in the East, Cannon Street Road",
+  "points": [
+   [
+    51.51,
+    -0.0597,
+    300
+   ]
+  ],
+  "line": "Did you know, a Wapping congregation once brought barking dogs into church in protest?",
+  "fact": "In the 1850s men at St George in the East, a Wapping church, smoked pipes, led in barking dogs and threw rubbish on the altar to protest a preacher.",
+  "source": "Wikipedia: St George in the East",
+  "year": 1859,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-fortress-wapping",
+  "kind": "modern",
+  "score": 7,
+  "place": "News International plant, Wapping",
+  "points": [
+   [
+    51.5073,
+    -0.061,
+    500
+   ]
+  ],
+  "line": "Did you know, 6,000 newspaper workers went on strike over a secret Wapping print works in 1986?",
+  "fact": "In January 1986 some 6,000 newspaper workers struck, and News International, the newspaper firm, moved to a secret Wapping plant: Fortress Wapping.",
+  "source": "Wikipedia: Wapping",
+  "year": 1986,
+  "topic": "work",
+  "area": "Tower Hamlets",
+  "rough": true
+ },
+ {
+  "id": "th-w-charles-stag",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Nightingale Lane (Thomas More Street), Wapping",
+  "points": [
+   [
+    51.5074,
+    -0.0683,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles I chased a stag all the way from Wanstead to Wapping?",
+  "fact": "In July 1629 Charles I, hunting at Wanstead, chased a stag six or seven miles to Wapping and killed it in a garden on Nightingale Lane.",
+  "source": "Wikipedia: Thomas More Street",
+  "year": 1629,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-lutheran-tents",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St George's German Lutheran Church, Alie Street",
+  "points": [
+   [
+    51.5142,
+    -0.07049,
+    300
+   ]
+  ],
+  "line": "Did you know, the Tower of London lent tents to 600 stranded German emigrants in 1763?",
+  "fact": "In 1763 about 600 German emigrants were left penniless in London. A Lutheran church on Alie Street appealed, and the Tower of London lent 200 tents.",
+  "source": "Wikipedia: St George's German Lutheran Church",
+  "year": 1763,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-bonhoeffer-goulston",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Paul's German Reformed Church site, Goulston Street",
+  "points": [
+   [
+    51.51653,
+    -0.07504,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the anti-Nazi pastor Dietrich Bonhoeffer led a church on Goulston Street?",
+  "fact": "In the 1930s the anti-Nazi theologian Dietrich Bonhoeffer was pastor of St Paul's, a German church on Goulston Street, Whitechapel.",
+  "source": "Wikipedia: St George's German Lutheran Church",
+  "year": 1933,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-ten-bells-renamed",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ten Bells, Commercial Street",
+  "points": [
+   [
+    51.51937,
+    -0.07429,
+    250
+   ]
+  ],
+  "line": "Did you know, a Spitalfields pub was named the Jack the Ripper from 1976 to 1988?",
+  "fact": "From 1976 to 1988 the Ten Bells, a Spitalfields pub, was called the Jack the Ripper. A Reclaim the Night campaign got the brewery to change it back.",
+  "source": "Wikipedia: Ten Bells",
+  "year": 1976,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-flower-and-dean",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Flower and Dean Walk, Spitalfields",
+  "points": [
+   [
+    51.5179,
+    -0.0727,
+    300
+   ]
+  ],
+  "line": "Did you know, Flower and Dean Street was named after two bricklayers?",
+  "fact": "Flower and Dean Street, a Spitalfields slum cleared in the 1890s, was named after John Flower and Gowan Dean, the bricklayers who built its houses.",
+  "source": "Wikipedia: Flower and Dean Street",
+  "year": 1660,
+  "topic": "names",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-sarm-queen-champions",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sarm Studios, Osborn Street",
+  "points": [
+   [
+    51.5163,
+    -0.07,
+    250
+   ]
+  ],
+  "line": "Did you know, Queen recorded part of We Are the Champions on Osborn Street?",
+  "fact": "In summer 1977 the rock band Queen recorded parts of their album News of the World, with We Are the Champions, at Sarm studio, Osborn Street, Aldgate.",
+  "source": "Wikipedia: Sarm Studios",
+  "year": 1977,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-garrick-debut",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Goodman's Fields Theatre site, Alie Street",
+  "points": [
+   [
+    51.5148,
+    -0.07185,
+    300
+   ]
+  ],
+  "line": "Did you know, the actor David Garrick first made his name in Whitechapel?",
+  "fact": "In 1741 the actor David Garrick made his acclaimed debut as Richard III at Goodman's Fields Theatre, a playhouse on Alie Street in Whitechapel.",
+  "source": "Wikipedia: Goodman's Fields Theatre",
+  "year": 1741,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-red-lion-playhouse",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Red Lion playhouse site, Stepney Way",
+  "points": [
+   [
+    51.51861,
+    -0.057,
+    400
+   ]
+  ],
+  "line": "Did you know, a grocer turned a Whitechapel inn into a playhouse in 1567?",
+  "fact": "In 1567 John Brayne, a grocer, built a playhouse with a trapdoor stage at the Red Lion, once a Whitechapel farm. Its one known play was about Samson.",
+  "source": "Wikipedia: Red Lion (theatre)",
+  "year": 1567,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-boars-head-sack",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Boar's Head Yard site, Whitechapel High Street",
+  "points": [
+   [
+    51.5149,
+    -0.074,
+    300
+   ]
+  ],
+  "line": "Did you know, officers raided a Whitechapel inn in 1557 to stop a lewd play?",
+  "fact": "In 1557 officers raided the Boar's Head, a Whitechapel inn, to stop \"a lewd play called a Sack full of News\". They held the actors for a day.",
+  "source": "Wikipedia: Boar's Head Theatre",
+  "year": 1557,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-judas-altarpiece",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Altab Ali Park, Whitechapel",
+  "points": [
+   [
+    51.5163,
+    -0.0686,
+    250
+   ]
+  ],
+  "line": "Did you know, a Whitechapel altarpiece painted a real churchman as Judas?",
+  "fact": "In 1713 Whitechapel's rector put up a Last Supper altarpiece with his rival, Dean White Kennett, painted as Judas. Mrs Kennett saw her husband in it.",
+  "source": "Wikipedia: St Mary Matfelon",
+  "year": 1713,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-parker-widow",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Altab Ali Park, Whitechapel",
+  "points": [
+   [
+    51.5163,
+    -0.0686,
+    250
+   ]
+  ],
+  "line": "Did you know, a sailor's widow dug up his body to give him a church burial in Whitechapel?",
+  "fact": "In 1797 the wife of Richard Parker, a sailor hanged for leading a mutiny, dug him up from unblessed ground to rebury him at St Mary's, Whitechapel.",
+  "source": "Wikipedia: St Mary Matfelon",
+  "year": 1797,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-wiltons-dock-strike",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wilton's Music Hall, Graces Alley",
+  "points": [
+   [
+    51.5107,
+    -0.06693,
+    250
+   ]
+  ],
+  "line": "Did you know, an old music hall off Cable Street fed striking dockers' families a thousand meals a day?",
+  "fact": "In the Great Dock Strike of 1889, Wilton's, an old music hall off Cable Street then run by Methodists, fed dockers' families a thousand meals a day.",
+  "source": "Wikipedia: Wilton's Music Hall",
+  "year": 1889,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-brunswick-collapse",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Ensign Street, Wellclose Square",
+  "points": [
+   [
+    51.5101,
+    -0.0665,
+    300
+   ]
+  ],
+  "line": "Did you know, a new theatre in Wellclose Square fell down almost as soon as it opened?",
+  "fact": "The Royal Brunswick, a theatre built in Wellclose Square in 1828, fell down almost as soon as it was finished.",
+  "source": "Wikipedia: Wellclose Square",
+  "year": 1828,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-guernica-whitechapel",
+  "kind": "modern",
+  "score": 8,
+  "place": "Whitechapel Gallery, Whitechapel High Street",
+  "points": [
+   [
+    51.516,
+    -0.07049,
+    250
+   ]
+  ],
+  "line": "Did you know, Picasso's Guernica was shown in Whitechapel in 1938?",
+  "fact": "In 1938 Picasso's painting Guernica hung in the Whitechapel Gallery, on a tour organised to protest against the Spanish Civil War.",
+  "source": "Wikipedia: Whitechapel Gallery",
+  "year": 1938,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-w-friends-st-johns",
+  "kind": "modern",
+  "score": 6,
+  "place": "St John's Church, Wapping",
+  "points": [
+   [
+    51.50404,
+    -0.06116,
+    250
+   ]
+  ],
+  "line": "Did you know, a bombed Wapping church appeared in the sitcom Friends?",
+  "fact": "The bomb-damaged St John's Church in Wapping appeared in the sitcom Friends, in the episode where Ross finds his wedding church being knocked down.",
+  "source": "Wikipedia: St John's Church, Wapping",
+  "year": 1998,
+  "topic": "film",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-bow-porcelain-bones",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Bow China Works, Bow",
+  "points": [
+   [
+    51.5298,
+    -0.0288,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bow porcelain was made with animal bones before Josiah Spode claimed to have invented bone china?",
+  "fact": "By 1753 the Bow China Works made porcelain from clay mixed with animal bones, before Josiah Spode claimed to have invented bone china.",
+  "source": "Wikipedia: Bow, London",
+  "year": 1753,
+  "topic": "invention",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-green-goose-fair",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Fairfield Road, Bow",
+  "points": [
+   [
+    51.53139,
+    -0.02087,
+    400
+   ]
+  ],
+  "line": "Did you know, Fairfield Road in Bow is named after a fair so rowdy it was suppressed?",
+  "fact": "Fairfield Road in Bow is named after the Green Goose fair, held after Pentecost. Its drunken, rowdy crowds got it suppressed in the mid-19th century.",
+  "source": "Wikipedia: Bow, London",
+  "year": 1630,
+  "topic": "traditions",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-pankhurst-bow-baths-escape",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bow Baths, Roman Road, Bow",
+  "points": [
+   [
+    51.53248,
+    -0.03169,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Sylvia Pankhurst escaped police at a Bow Baths meeting by jumping into the crowd?",
+  "fact": "In 1913 the suffragette Sylvia Pankhurst, banned from meetings, went in disguise to Bow Baths, then escaped police in someone else's hat and coat.",
+  "source": "Wikipedia: Roman Road, London",
+  "year": 1913,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-minnie-lansbury-clock",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bow Road, Bow",
+  "points": [
+   [
+    51.5278,
+    -0.0219,
+    400
+   ]
+  ],
+  "line": "Did you know, Bow Road got a memorial clock to Minnie Lansbury, a Poplar councillor jailed in 1921?",
+  "fact": "Minnie Lansbury, one of 30 Poplar councillors jailed in 1921, died just six weeks after her release. A memorial clock to her went up on Bow Road.",
+  "source": "Wikipedia: Bow, London",
+  "year": 1921,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-whiteread-house",
+  "kind": "modern",
+  "score": 8,
+  "place": "193 Grove Road, Mile End Park",
+  "points": [
+   [
+    51.52611,
+    -0.0375,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Grove Road house cast as a sculpture in 1993 won the Turner Prize, then was demolished?",
+  "fact": "In 1993 the artist Rachel Whiteread cast the inside of a Grove Road house. Her sculpture House won the Turner Prize and lasted 11 weeks.",
+  "source": "Wikipedia: Bow, London",
+  "year": 1993,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-big-breakfast-cottages",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Ford Lock, Fish Island",
+  "points": [
+   [
+    51.5381,
+    -0.021,
+    300
+   ]
+  ],
+  "line": "Did you know, The Big Breakfast was broadcast live from lock keepers' cottages on Fish Island?",
+  "fact": "For ten years the Channel 4 breakfast show The Big Breakfast went out live from three lock keepers' cottages at Old Ford Lock, made into one house.",
+  "source": "Wikipedia: Old Ford Lock",
+  "year": 1992,
+  "topic": "film",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-fish-island-names",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Dace Road, Fish Island",
+  "points": [
+   [
+    51.5395,
+    -0.0231,
+    500
+   ]
+  ],
+  "line": "Did you know, Fish Island's streets were named after freshwater fish?",
+  "fact": "Fish Island's streets were laid out by the Gas Light and Coke Company as a factory town, and named after freshwater fish: Dace, Bream and Roach.",
+  "source": "Wikipedia: Fish Island, London",
+  "year": 1865,
+  "topic": "names",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-gandhi-roof",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kingsley Hall, Powis Road, Bromley-by-Bow",
+  "points": [
+   [
+    51.5266,
+    -0.01427,
+    300
+   ]
+  ],
+  "line": "Did you know, Gandhi slept on the roof of Kingsley Hall in Bromley-by-Bow in 1931?",
+  "fact": "In 1931 Gandhi refused a hotel to stay among working people at Kingsley Hall, a Bromley-by-Bow community centre. He slept on its roof in good weather.",
+  "source": "Wikipedia: Kingsley Hall",
+  "year": 1931,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-laing-kingsley-hall",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kingsley Hall, Powis Road, Bromley-by-Bow",
+  "points": [
+   [
+    51.5266,
+    -0.01427,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bromley-by-Bow community centre hosted a radical drug-free experiment for people with psychosis?",
+  "fact": "From 1965 to 1970 the psychiatrist R. D. Laing ran Kingsley Hall, Bromley-by-Bow, as a home for people with psychosis, without drugs or restraint.",
+  "source": "Wikipedia: Kingsley Hall",
+  "year": 1965,
+  "topic": "science",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-james-i-hunting-palace",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Leonard's Street, Bromley-by-Bow",
+  "points": [
+   [
+    51.5246,
+    -0.017,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, James I had a hunting palace in Bromley-by-Bow whose Stateroom ended up in a museum?",
+  "fact": "James I's 1606 hunting palace in Bromley-by-Bow was demolished for a school. Its Stateroom went to the Victoria and Albert Museum.",
+  "source": "Wikipedia: Bromley-by-Bow",
+  "year": 1606,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-bromley-hall-tapestries",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Bromley Hall, Bromley-by-Bow",
+  "points": [
+   [
+    51.5192,
+    -0.00994,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry VIII had Bromley Hall in Bromley-by-Bow hung with rich tapestries for hunting trips?",
+  "fact": "Bromley Hall, a Tudor house in Bromley-by-Bow, was done up for Henry VIII. Its 1490s beams kept the leather washers used to hang its tapestries.",
+  "source": "Wikipedia: Bromley Hall",
+  "year": 1531,
+  "topic": "royals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-chaucer-prioress-french",
+  "kind": "medieval",
+  "score": 7,
+  "place": "St Leonard's Priory site, Bromley-by-Bow",
+  "points": [
+   [
+    51.5284,
+    -0.01305,
+    300
+   ]
+  ],
+  "line": "Did you know, Chaucer mocked a nun for speaking French learned from the nuns of Bromley-by-Bow?",
+  "fact": "Chaucer's nun, the Prioress, speaks French learned from the nuns of Bromley-by-Bow. It was a barb: that dialect was mocked as sub-standard French.",
+  "source": "Wikipedia: St Leonard's Priory, London",
+  "year": 1387,
+  "topic": "books",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-spratts-boer-biscuits",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Spratt's Complex, Morris Road, Poplar",
+  "points": [
+   [
+    51.5185,
+    -0.01603,
+    300
+   ]
+  ],
+  "line": "Did you know, a dog biscuit factory on the Limehouse Cut made biscuits for soldiers in the Boer War?",
+  "fact": "In the Boer War, Spratt's dog biscuit factory on the Limehouse Cut made four million ship's biscuits a week for the British Army.",
+  "source": "Wikipedia: Spratt's Complex",
+  "year": 1899,
+  "topic": "war",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-lifeboats-sunk-cut",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Broomfield Street, Limehouse Cut",
+  "points": [
+   [
+    51.5167,
+    -0.02141,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, lifeboats were once sunk on purpose in the Limehouse Cut to test them?",
+  "fact": "The RNLI's new lifeboats were sunk in the Limehouse Cut, a canal, by its Broomfield Street yard, to test that they would right themselves.",
+  "source": "Wikipedia: Limehouse Cut",
+  "year": 1900,
+  "topic": "transport",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-velho-rent",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Velho Cemetery, Mile End Road, Mile End",
+  "points": [
+   [
+    51.5231,
+    -0.04499,
+    300
+   ]
+  ],
+  "line": "Did you know, Mile End's Velho Cemetery began in 1657 on land rented at ten times its value?",
+  "fact": "In 1657 London's resettled Jewish community leased part of a Mile End orchard for the Velho Cemetery. The rent, £10 a year, was ten times its value.",
+  "source": "Wikipedia: Velho Cemetery",
+  "year": 1657,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-spiegelhalter-holdout",
+  "kind": "modern",
+  "score": 9,
+  "place": "Wickhams, Mile End Road",
+  "points": [
+   [
+    51.5211,
+    -0.05176,
+    300
+   ]
+  ],
+  "line": "Did you know, a Mile End Road department store was built around a jeweller's shop that would not sell?",
+  "fact": "When the Spiegelhalters, jewellers at 81 Mile End Road, refused to sell, the Wickhams department store was built either side of their shop.",
+  "source": "Wikipedia: Wickhams (department store)",
+  "year": 1927,
+  "topic": "shops",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-peoples-palace-pool",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Queens' Building, Mile End Road, Mile End",
+  "points": [
+   [
+    51.52362,
+    -0.04074,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Mary University in Mile End grew out of a People's Palace with a swimming pool?",
+  "fact": "Queen Mary University in Mile End grew from the People's Palace, an 1887 East End hall with concerts, classes, a library and a swimming pool.",
+  "source": "Wikipedia: Queens' Building",
+  "year": 1887,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-attlee-vote-count",
+  "kind": "modern",
+  "score": 7,
+  "place": "People's Palace, Mile End Road, Mile End",
+  "points": [
+   [
+    51.5231,
+    -0.0411,
+    300
+   ]
+  ],
+  "line": "Did you know, Attlee learnt of his 1945 landslide over Churchill at a vote count on Mile End Road?",
+  "fact": "Labour leader Clement Attlee learnt he had beaten Churchill in the 1945 election at the vote count in the People's Palace on Mile End Road.",
+  "source": "Wikipedia: Statue of Clement Attlee",
+  "year": 1945,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-blur-mile-end-stadium",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mile End Stadium, Mile End",
+  "points": [
+   [
+    51.51901,
+    -0.03342,
+    400
+   ]
+  ],
+  "line": "Did you know, Blur played to 27,000 fans at Mile End Stadium in 1995?",
+  "fact": "On 17 June 1995 the Britpop band Blur played to 27,000 fans at Mile End Stadium, an athletics ground, with Sparks and the Boo Radleys in support.",
+  "source": "Wikipedia: Mile End Stadium",
+  "year": 1995,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-de-la-tour-hamlet",
+  "kind": "modern",
+  "score": 7,
+  "place": "Half Moon Theatre, Mile End Road",
+  "points": [
+   [
+    51.5222,
+    -0.0454,
+    300
+   ]
+  ],
+  "line": "Did you know, Frances de la Tour played Hamlet in a Mile End Road chapel theatre in 1980?",
+  "fact": "In 1980 the actor Frances de la Tour took the title role in Hamlet at the Half Moon Theatre, set in an old Methodist chapel on Mile End Road.",
+  "source": "Wikipedia: Half Moon Theatre",
+  "year": 1980,
+  "topic": "art",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-v1-grove-road-bridge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grove Road railway bridge, Mile End",
+  "points": [
+   [
+    51.529,
+    -0.0321,
+    350
+   ]
+  ],
+  "line": "Did you know, a Grove Road rail bridge hit by an early V-1 flying bomb was replaced within 36 hours?",
+  "fact": "On 13 June 1944 one of the first V-1 flying bombs hit the railway bridge on Grove Road, Bow. It had a temporary replacement within 36 hours.",
+  "source": "Wikipedia: Coborn Road railway station",
+  "year": 1944,
+  "topic": "war",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-born-at-sea-stepney",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Dunstan's, Stepney",
+  "points": [
+   [
+    51.51694,
+    -0.04167,
+    300
+   ]
+  ],
+  "line": "Did you know, by old tradition every child born at sea counted as a parishioner of Stepney?",
+  "fact": "St Dunstan's church in Stepney recorded births at sea, so by tradition children born at sea counted as Stepney parishioners.",
+  "source": "Wikipedia: St Dunstan's, Stepney",
+  "year": 1650,
+  "topic": "traditions",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-morris-arbour-square",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Arbour Square Police Station, Stepney",
+  "points": [
+   [
+    51.51556,
+    -0.04778,
+    300
+   ]
+  ],
+  "line": "Did you know, William Morris was arrested at a Stepney court hearing in 1885?",
+  "fact": "In 1885 eight people from a rally were held at Arbour Square police station, Stepney. At their trial the designer William Morris was arrested too.",
+  "source": "Wikipedia: Arbour Square Police Station",
+  "year": 1885,
+  "topic": "law",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-trinity-green-listing",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Trinity Green Almshouses, Mile End Road",
+  "points": [
+   [
+    51.5208,
+    -0.0548,
+    300
+   ]
+  ],
+  "line": "Did you know, the fight to save sailors' homes on Mile End Road led to the listed building system?",
+  "fact": "The fight to save Trinity Green, sailors' almshouses on Mile End Road, from demolition in 1895 grew into the listed building system.",
+  "source": "Wikipedia: Trinity Green Almshouses",
+  "year": 1895,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-chaplin-oranges",
+  "kind": "modern",
+  "score": 8,
+  "place": "Foresters Music Hall, Cambridge Heath Road, Bethnal Green",
+  "points": [
+   [
+    51.52316,
+    -0.0549,
+    300
+   ]
+  ],
+  "line": "Did you know, Charlie Chaplin was booed off a Bethnal Green stage under a shower of oranges and coins?",
+  "fact": "At a talent night at the Foresters Music Hall in Bethnal Green, a young Charlie Chaplin was booed and pelted with oranges and coins.",
+  "source": "Wikipedia: Foresters Music Hall",
+  "year": 1906,
+  "topic": "comedy",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-brompton-boilers",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Young V&A, Bethnal Green",
+  "points": [
+   [
+    51.52906,
+    -0.05489,
+    300
+   ]
+  ],
+  "line": "Did you know, Bethnal Green's Young V&A opened in an iron building nicknamed the Brompton Boilers?",
+  "fact": "Young V&A, the Bethnal Green museum, opened in 1872 in an iron building from South Kensington, nicknamed the Brompton Boilers for its factory look.",
+  "source": "Wikipedia: Young V&A",
+  "year": 1872,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-king-cole-meath-gardens",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Meath Gardens, Bethnal Green",
+  "points": [
+   [
+    51.527,
+    -0.044,
+    400
+   ]
+  ],
+  "line": "Did you know, a cricketer from the 1868 Aboriginal tour of England was buried in a Bethnal Green cemetery?",
+  "fact": "Bripumyarrimin, or King Cole, died on the 1868 Aboriginal cricket tour of England. He was buried unmarked in what became Meath Gardens, Bethnal Green.",
+  "source": "Wikipedia: Meath Gardens",
+  "year": 1868,
+  "topic": "sport",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-mulberry-survived-bomb",
+  "kind": "modern",
+  "score": 6,
+  "place": "London Chest Hospital, Bethnal Green",
+  "points": [
+   [
+    51.53272,
+    -0.04956,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bethnal Green mulberry tree survived the 1945 bomb that destroyed the chapel beside it?",
+  "fact": "In 1945 a bomb destroyed the chapel of the London Chest Hospital in Bethnal Green. The black mulberry tree beside it survived, charred.",
+  "source": "Wikipedia: Bethnal Green mulberry tree",
+  "year": 1945,
+  "topic": "nature",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-london-bridge-alcoves",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Victoria Park, Bow",
+  "points": [
+   [
+    51.537,
+    -0.038,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, two stone shelters from old London Bridge stand in Victoria Park?",
+  "fact": "Two stone alcoves at the east end of Victoria Park came from old London Bridge, demolished in 1831. They sheltered people on its narrow roadway.",
+  "source": "Wikipedia: Victoria Park, Tower Hamlets",
+  "year": 1860,
+  "topic": "buildings",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-n-rock-against-racism-vicky-park",
+  "kind": "modern",
+  "score": 7,
+  "place": "Victoria Park, Bow",
+  "points": [
+   [
+    51.537,
+    -0.038,
+    600
+   ]
+  ],
+  "line": "Did you know, the Clash played a Rock Against Racism protest in Victoria Park in 1978?",
+  "fact": "In 1978 the band the Clash, with Steel Pulse and X-Ray Spex, played a Rock Against Racism protest in Victoria Park against the National Front.",
+  "source": "Wikipedia: Victoria Park, Tower Hamlets",
+  "year": 1978,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-tugboat-annie",
+  "kind": "modern",
+  "score": 7,
+  "place": "Narrow Street, Limehouse",
+  "points": [
+   [
+    51.50889,
+    -0.03361,
+    350
+   ]
+  ],
+  "line": "Did you know, a Limehouse barge firm was run by a woman known as Tugboat Annie?",
+  "fact": "Anne Fisher, nicknamed Tugboat Annie, ran Woodward Fisher, a barge firm on Narrow Street in Limehouse. She commanded a fleet of 200 Thames barges.",
+  "source": "Wikipedia: Narrow Street",
+  "year": 1950,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-charlie-browns-funeral",
+  "kind": "modern",
+  "score": 7,
+  "place": "Railway Tavern site, West India Dock Road, Limehouse",
+  "points": [
+   [
+    51.5088,
+    -0.0247,
+    300
+   ]
+  ],
+  "line": "Did you know, 16,000 people turned out for the funeral of a Limehouse landlord?",
+  "fact": "Charlie Brown, landlord of the Railway Tavern in Limehouse's Chinatown, lay in state in his own pub in 1932. 16,000 people came to his burial.",
+  "source": "Wikipedia: Charlie Brown's, Limehouse",
+  "year": 1932,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-strangers-home-bear",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Strangers' Home site, West India Dock Road, Limehouse",
+  "points": [
+   [
+    51.5111,
+    -0.0271,
+    300
+   ]
+  ],
+  "line": "Did you know, a Limehouse sailors' hostel once evicted a bear that couldn't pay?",
+  "fact": "In 1886 the Strangers' Home, a Limehouse hostel for Asian and black sailors, evicted five Punjabi performers and a bear who couldn't pay their bills.",
+  "source": "Wikipedia: Strangers' Home for Asiatics, Africans and South Sea Islanders",
+  "year": 1886,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-limehousing-speech",
+  "kind": "modern",
+  "score": 8,
+  "place": "Limehouse Town Hall, Commercial Road, Limehouse",
+  "points": [
+   [
+    51.5121,
+    -0.03145,
+    300
+   ]
+  ],
+  "line": "Did you know, to Limehouse once meant to make a fiery political speech?",
+  "fact": "In 1909 Lloyd George attacked the House of Lords in a speech at Limehouse Town Hall. \"To Limehouse\" came to mean making a fiery political speech.",
+  "source": "Wikipedia: Limehouse Town Hall",
+  "year": 1909,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-st-annes-white-ensign",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Anne's Limehouse, Three Colt Street, Limehouse",
+  "points": [
+   [
+    51.51169,
+    -0.03029,
+    300
+   ]
+  ],
+  "line": "Did you know, a Limehouse church was given the right to fly a Royal Navy flag?",
+  "fact": "Queen Anne let St Anne's Limehouse, a riverside church, fly the White Ensign, a Royal Navy flag, as sea captains registered events at sea there.",
+  "source": "Wikipedia: St Anne's Limehouse",
+  "year": 1730,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-limehouse-basin-tigers",
+  "kind": "modern",
+  "score": 8,
+  "place": "Limehouse Basin, Limehouse",
+  "points": [
+   [
+    51.51119,
+    -0.03633,
+    350
+   ]
+  ],
+  "line": "Did you know, 14 tigers once arrived by ship at Limehouse Basin?",
+  "fact": "In the years between the wars, circus lions, elephants, polar bears and sea lions were shipped into Limehouse Basin. One batch held 14 tigers.",
+  "source": "Wikipedia: Limehouse Basin",
+  "year": 1930,
+  "topic": "animals",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-limehouse-basin-pirates",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Limehouse Basin lock, Limehouse",
+  "points": [
+   [
+    51.51119,
+    -0.03633,
+    350
+   ]
+  ],
+  "line": "Did you know, retired Caribbean pirates once lived by Limehouse Basin?",
+  "fact": "By the lock of Limehouse Basin, archaeologists found 16th and 17th century homes of very wealthy men and women. They were retired Caribbean pirates.",
+  "source": "Wikipedia: Limehouse Basin",
+  "year": 1650,
+  "topic": "secrets",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-limehouse-coal-whippers",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Limehouse Basin, Limehouse",
+  "points": [
+   [
+    51.51119,
+    -0.03633,
+    350
+   ]
+  ],
+  "line": "Did you know, men once unloaded coal at Limehouse by jumping off ladders?",
+  "fact": "Until 1853 coal left ships at Limehouse Basin by whipping: four men jumped off a ladder together onto a rope, jerking a basket up from the hold.",
+  "source": "Wikipedia: Limehouse Basin",
+  "year": 1840,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-maidens-trip-barges",
+  "kind": "modern",
+  "score": 7,
+  "place": "Limehouse Basin, Limehouse",
+  "points": [
+   [
+    51.51119,
+    -0.03633,
+    350
+   ]
+  ],
+  "line": "Did you know, wartime women volunteers worked barges from Limehouse to Birmingham?",
+  "fact": "In wartime, young women volunteers worked barges from Limehouse Basin to Birmingham and back. Emma Smith told it in her 1948 book Maidens' Trip.",
+  "source": "Wikipedia: Limehouse Basin",
+  "year": 1944,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-ghost-town-tunnel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rotherhithe Tunnel, Limehouse",
+  "points": [
+   [
+    51.50639,
+    -0.04861,
+    400
+   ]
+  ],
+  "line": "Did you know, the Specials filmed part of their Ghost Town video in the Rotherhithe Tunnel?",
+  "fact": "The video for Ghost Town, a song by the band the Specials, was partly filmed in the Rotherhithe Tunnel, which runs from Limehouse under the river.",
+  "source": "Wikipedia: Rotherhithe Tunnel",
+  "year": 1981,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-troxy-perfume",
+  "kind": "modern",
+  "score": 7,
+  "place": "Troxy, Commercial Road, Stepney",
+  "points": [
+   [
+    51.51277,
+    -0.04403,
+    300
+   ]
+  ],
+  "line": "Did you know, staff at a Stepney cinema sprayed perfume during the films?",
+  "fact": "At the Troxy, a vast cinema opened on Commercial Road in Stepney in 1933, staff in evening dress sprayed perfume during the films.",
+  "source": "Wikipedia: Troxy",
+  "year": 1933,
+  "topic": "film",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-barnardo-never-refused",
+  "kind": "victorian",
+  "score": 8,
+  "place": "18 Stepney Causeway, Stepney",
+  "points": [
+   [
+    51.512,
+    -0.0451,
+    300
+   ]
+  ],
+  "line": "Did you know, one boy's death changed the rules at Dr Barnardo's first Stepney home?",
+  "fact": "A boy of 11 died in 1871 after Dr Barnardo's full Stepney Causeway home turned him away. Its sign then read \"No Destitute Boy Ever Refused Admission\".",
+  "source": "Wikipedia: Stepney Causeway",
+  "year": 1871,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-hagar-the-womb-toilets",
+  "kind": "modern",
+  "score": 8,
+  "place": "Metropolitan Wharf, Wapping",
+  "points": [
+   [
+    51.50658,
+    -0.0527,
+    300
+   ]
+  ],
+  "line": "Did you know, a punk band formed in the toilets of a Wapping anarchist club?",
+  "fact": "The punk band Hagar the Womb formed in the toilets of the Wapping Autonomy Centre, an anarchist club in a Wapping warehouse in 1981 and 1982.",
+  "source": "Wikipedia: Wapping Autonomy Centre",
+  "year": 1981,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-prospect-nothing-rhymed",
+  "kind": "modern",
+  "score": 6,
+  "place": "Prospect of Whitby, Wapping Wall, Wapping",
+  "points": [
+   [
+    51.5071,
+    -0.05115,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1970 hit's video was shot in a Wapping pub near the singer's bedsit?",
+  "fact": "The singer Gilbert O'Sullivan shot the video for his 1970 hit Nothing Rhymed at the Prospect of Whitby, a Wapping pub near his bedsit.",
+  "source": "Wikipedia: Prospect of Whitby",
+  "year": 1970,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-jefferson-mother-shadwell",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Shadwell Basin, Shadwell",
+  "points": [
+   [
+    51.508,
+    -0.053,
+    350
+   ]
+  ],
+  "line": "Did you know, Thomas Jefferson's mother was born on a Shadwell road later lost under a dock?",
+  "fact": "Jane Randolph, mother of President Thomas Jefferson, was born in 1720 on Shakespeare Walk, a Shadwell road where the dock Shadwell Basin was dug.",
+  "source": "Wikipedia: Shadwell Basin",
+  "year": 1720,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-ratcliffe-fire",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Ratcliff",
+  "points": [
+   [
+    51.511,
+    -0.045,
+    500
+   ]
+  ],
+  "line": "Did you know, a burning barge in 1794 left 1000 Ratcliff people homeless?",
+  "fact": "In July 1794 a fire in Ratcliff caught a barge loaded with saltpetre. Over 400 homes burned, and 1000 people slept in tents by St Dunstan's Church.",
+  "source": "Wikipedia: Ratcliff",
+  "year": 1794,
+  "topic": "everyday",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-poplar-rates-taxi",
+  "kind": "modern",
+  "score": 9,
+  "place": "Poplar Rates Rebellion Mural, Hale Street, Poplar",
+  "points": [
+   [
+    51.50959,
+    -0.0177,
+    300
+   ]
+  ],
+  "line": "Did you know, Poplar's jailed councillors kept meeting, the women arriving from prison by taxi?",
+  "fact": "Poplar's councillors were jailed in 1921 for refusing to pass on local rates. The women came by taxi from Holloway Prison to meet the men in Brixton.",
+  "source": "Wikipedia: Poplar Rates Rebellion Mural",
+  "year": 1921,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-all-saints-road-closure",
+  "kind": "georgian",
+  "score": 8,
+  "place": "All Saints Church, East India Dock Road, Poplar",
+  "points": [
+   [
+    51.51054,
+    -0.01166,
+    300
+   ]
+  ],
+  "line": "Did you know, Poplar's rector could close East India Dock Road to keep his church quiet?",
+  "fact": "When Poplar became a parish in 1817, the rector of All Saints Church kept the right to close East India Dock Road to stop noise during services.",
+  "source": "Wikipedia: All Saints Church, Poplar",
+  "year": 1817,
+  "topic": "religion",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-greete-diamonds-almshouse",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Meridian House, Poplar High Street, Poplar",
+  "points": [
+   [
+    51.50909,
+    -0.01598,
+    300
+   ]
+  ],
+  "line": "Did you know, a Poplar home for disabled seamen was paid for with a disgraced diamond trader's goods?",
+  "fact": "A Poplar High Street almshouse for disabled seamen opened in 1628, paid for with the seized goods of Hugh Greete, a diamond trader accused of fraud.",
+  "source": "Wikipedia: Meridian House, Poplar",
+  "year": 1628,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-goldfinger-champagne",
+  "kind": "modern",
+  "score": 8,
+  "place": "Balfron Tower, Poplar",
+  "points": [
+   [
+    51.5136,
+    -0.00881,
+    300
+   ]
+  ],
+  "line": "Did you know, Balfron Tower's architect moved in and threw champagne parties for residents?",
+  "fact": "In 1968 the architect Ernő Goldfinger spent two months in his new Balfron Tower, Poplar, giving champagne parties to learn what residents thought.",
+  "source": "Wikipedia: Balfron Tower",
+  "year": 1968,
+  "topic": "design",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-balfron-music-videos",
+  "kind": "modern",
+  "score": 6,
+  "place": "Balfron Tower, Poplar",
+  "points": [
+   [
+    51.5136,
+    -0.00881,
+    300
+   ]
+  ],
+  "line": "Did you know, a Poplar tower block appeared in an Oasis music video?",
+  "fact": "Balfron Tower, a Poplar tower block, appeared in the music videos for Morning Glory by the band Oasis and This Is Music by the Verve.",
+  "source": "Wikipedia: Balfron Tower",
+  "year": 1995,
+  "topic": "music",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-linx-video-recorder",
+  "kind": "modern",
+  "score": 7,
+  "place": "Telehouse, Coriander Avenue, Blackwall",
+  "points": [
+   [
+    51.51145,
+    -0.00342,
+    300
+   ]
+  ],
+  "line": "Did you know, a London internet hub began in 1994 with a box the size of a video recorder?",
+  "fact": "The London Internet Exchange, an internet hub, began in 1994 in a near-empty Blackwall data centre with a donated box no bigger than a video recorder.",
+  "source": "Wikipedia: London Internet Exchange",
+  "year": 1994,
+  "topic": "invention",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-leamouth-glassworkers-indiana",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Thames Plate Glass Works site, Leamouth",
+  "points": [
+   [
+    51.5107,
+    0.00632,
+    500
+   ]
+  ],
+  "line": "Did you know, Leamouth's glassworkers followed their factory to Indiana?",
+  "fact": "When the Thames Plate Glass Works at Leamouth closed in 1874, many of its workers, from Tyneside and St Helens, followed it to New Albany, Indiana.",
+  "source": "Wikipedia: Leamouth",
+  "year": 1874,
+  "topic": "work",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-trinity-buoy-test-lighthouse",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Trinity Buoy Wharf, Leamouth",
+  "points": [
+   [
+    51.50772,
+    0.00831,
+    300
+   ]
+  ],
+  "line": "Did you know, a Leamouth lighthouse was used to test lamps and train keepers?",
+  "fact": "The lighthouse at Trinity Buoy Wharf in Leamouth was a test bed: lamps for lighthouses around England and Wales were tried there, and keepers trained.",
+  "source": "Wikipedia: Trinity Buoy Wharf",
+  "year": 1866,
+  "topic": "science",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-chimney-plume-fog",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brunswick Wharf Power Station site, Blackwall",
+  "points": [
+   [
+    51.5081,
+    0.001,
+    350
+   ]
+  ],
+  "line": "Did you know, a Blackwall power station once coloured its smoke for a fog experiment?",
+  "fact": "In 1958 Brunswick Wharf Power Station in Blackwall coloured its smoke so a plane above the fog could see whether the plumes broke through.",
+  "source": "Wikipedia: Brunswick Wharf Power Station",
+  "year": 1958,
+  "topic": "science",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-brunswick-hotel-emigrants",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Brunswick Hotel site, Jamestown Way, Blackwall",
+  "points": [
+   [
+    51.5063,
+    -0.0034,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, emigrants to Australia waited weeks for the wind in a Blackwall hotel?",
+  "fact": "The Brunswick Hotel by Blackwall station mostly housed emigrants to Australia. In the days of sail they could wait there weeks for the right winds.",
+  "source": "Wikipedia: Blackwall, London",
+  "year": 1850,
+  "topic": "people",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-coldharbour-smallpox-canopy",
+  "kind": "victorian",
+  "score": 7,
+  "place": "North Wharf, Coldharbour, Blackwall",
+  "points": [
+   [
+    51.5028,
+    -0.0075,
+    350
+   ]
+  ],
+  "line": "Did you know, smallpox patients once waited in the rain at Blackwall for a river ambulance?",
+  "fact": "In 1887 a canopy went up at the smallpox station in Coldharbour, Blackwall, because patients waiting for ambulances were getting soaked in the rain.",
+  "source": "Wikipedia: Coldharbour, Tower Hamlets",
+  "year": 1887,
+  "topic": "everyday",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-billingsgate-one-fish",
+  "kind": "modern",
+  "score": 8,
+  "place": "Billingsgate Fish Market, Trafalgar Way, Poplar",
+  "points": [
+   [
+    51.50639,
+    -0.01389,
+    350
+   ]
+  ],
+  "line": "Did you know, Billingsgate market's ground rent in Poplar was set at one fish?",
+  "fact": "When Billingsgate fish market moved to Poplar in 1982, its yearly ground rent to Tower Hamlets was set as the gift of one fish.",
+  "source": "Wikipedia: Billingsgate Fish Market",
+  "year": 1982,
+  "topic": "shops",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-spitting-image-warehouse",
+  "kind": "modern",
+  "score": 7,
+  "place": "One Canada Square, Canary Wharf",
+  "points": [
+   [
+    51.50361,
+    -0.01833,
+    300
+   ]
+  ],
+  "line": "Did you know, Spitting Image was made in a dock warehouse where One Canada Square stands?",
+  "fact": "The TV show Spitting Image's first nine series were made in Limehouse Studios, a converted dock warehouse, cleared for the tower One Canada Square.",
+  "source": "Wikipedia: Limehouse Studios",
+  "year": 1984,
+  "topic": "comedy",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-canary-wharf-fruit-shed",
+  "kind": "modern",
+  "score": 7,
+  "place": "West India Docks, Canary Wharf",
+  "points": [
+   [
+    51.505,
+    -0.01944,
+    500
+   ]
+  ],
+  "line": "Did you know, Canary Wharf is named after a shed for Canary Islands fruit?",
+  "fact": "Canary Wharf took its name from a two-storey shed built in the West India Docks in 1936 for Fruit Lines, which shipped fruit from the Canary Islands.",
+  "source": "Wikipedia: Canary Wharf",
+  "year": 1936,
+  "topic": "names",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-heron-quay-plane",
+  "kind": "modern",
+  "score": 8,
+  "place": "Heron Quays, Canary Wharf",
+  "points": [
+   [
+    51.5035,
+    -0.023,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1982 a plane landed on Heron Quay in the old docks?",
+  "fact": "In June 1982 Captain Harry Gee landed a Dash 7 plane on Heron Quay at Canary Wharf, to show that the idea that became London City Airport could work.",
+  "source": "Wikipedia: Heron Quays",
+  "year": 1982,
+  "topic": "transport",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-tower-tv-signals",
+  "kind": "modern",
+  "score": 7,
+  "place": "One Canada Square, Canary Wharf",
+  "points": [
+   [
+    51.505,
+    -0.01944,
+    400
+   ]
+  ],
+  "line": "Did you know, Isle of Dogs residents once sued because a tower blocked their TV?",
+  "fact": "In 1997 Isle of Dogs residents sued Canary Wharf's owners because One Canada Square, the tower, interfered with their TV signals. They lost the case.",
+  "source": "Wikipedia: Canary Wharf",
+  "year": 1997,
+  "topic": "law",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-massey-shaw-dunkirk",
+  "kind": "modern",
+  "score": 7,
+  "place": "South Dock, West India Docks, Isle of Dogs",
+  "points": [
+   [
+    51.50109,
+    -0.01156,
+    300
+   ]
+  ],
+  "line": "Did you know, a London fireboat rescued over 500 troops from Dunkirk?",
+  "fact": "Massey Shaw, a fireboat moored in the West India Docks, went to Dunkirk in the Second World War with volunteer firemen and saved over 500 troops.",
+  "source": "Wikipedia: Massey Shaw",
+  "year": 1940,
+  "topic": "war",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-isle-of-dogs-independence",
+  "kind": "modern",
+  "score": 9,
+  "place": "Isle of Dogs",
+  "points": [
+   [
+    51.48866,
+    -0.01859,
+    600
+   ]
+  ],
+  "line": "Did you know, the Isle of Dogs declared independence in 1970?",
+  "fact": "In March 1970 Isle of Dogs activists declared independence from London and blocked its only two road bridges. It made the New York Times front page.",
+  "source": "Wikipedia: Isle of Dogs",
+  "year": 1970,
+  "topic": "politics",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-isle-of-dogs-1448-flood",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Isle of Dogs",
+  "points": [
+   [
+    51.48866,
+    -0.01859,
+    600
+   ]
+  ],
+  "line": "Did you know, the Isle of Dogs lay underwater for 40 years after 1448?",
+  "fact": "The Isle of Dogs was marsh, reclaimed in the Middle Ages behind earth banks. In 1448 the banks broke and the land was drowned for 40 years.",
+  "source": "Wikipedia: Isle of Dogs",
+  "year": 1448,
+  "topic": "nature",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-millwall-cannery-workers",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Glengall Road ground site, Tiller Road, Millwall",
+  "points": [
+   [
+    51.4949,
+    -0.0232,
+    400
+   ]
+  ],
+  "line": "Did you know, Millwall football club was started by Isle of Dogs cannery workers?",
+  "fact": "Millwall, the football club, began in 1885 as a team of workers at J.T. Morton's cannery on the Isle of Dogs. Some players came from Aberdeen.",
+  "source": "Wikipedia: Glengall Road",
+  "year": 1885,
+  "topic": "sport",
+  "area": "Tower Hamlets"
+ },
+ {
+  "id": "th-s-mudchute-smell",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Mudchute, Cubitt Town",
+  "points": [
+   [
+    51.4922,
+    -0.01222,
+    500
+   ]
+  ],
+  "line": "Did you know, Millwall's old football ground stank of dumped dock mud?",
+  "fact": "Millwall, the football club, played in 1890 by the Mudchute, a dump for stinking dock mud. An England player said a fall there left a smell for weeks.",
+  "source": "Wikipedia: Mudchute Park and Farm",
+  "year": 1890,
+  "topic": "sport",
+  "area": "Tower Hamlets"
+ }
+]

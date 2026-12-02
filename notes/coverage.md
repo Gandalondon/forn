@@ -1,14 +1,16 @@
 # Coverage (built by tools/coverage/coverage.py)
 
-1761 shipped, 0 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
+1985 shipped, 0 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
 
 ## By borough (first point of each fact)
 
 | Borough | Shipped | With waiting | Per 10 km² with waiting |
 |---|---|---|---|
 | Camden | 131 | 131 | 60.1 |
+| Southwark | 123 | 123 | 41.2 |
 | City of London | 120 | 120 | 380.9 |
 | Islington | 117 | 117 | 78.7 |
+| Tower Hamlets | 117 | 117 | 54.3 |
 | Croydon | 115 | 115 | 13.3 |
 | Hackney | 112 | 112 | 58.7 |
 | Newham | 111 | 111 | 28.7 |
@@ -28,9 +30,7 @@
 | Merton | 35 | 35 | 9.3 |
 | Wandsworth | 27 | 27 | 7.7 |
 | Kensington and Chelsea | 12 | 12 | 9.7 |
-| Southwark | 10 | 10 | 3.3 |
 | Lewisham | 7 | 7 | 2.0 |
-| Tower Hamlets | 6 | 6 | 2.8 |
 | Ealing | 5 | 5 | 0.9 |
 | Hillingdon | 5 | 5 | 0.4 |
 | Richmond upon Thames | 5 | 5 | 0.9 |
@@ -45,9 +45,9 @@
 
 | Ring | Shipped | With waiting | Per km² with waiting |
 |---|---|---|---|
-| 0 to 2km | 143 | 143 | 11.38 |
-| 2 to 5km | 331 | 331 | 5.02 |
-| 5 to 10km | 394 | 394 | 1.67 |
+| 0 to 2km | 155 | 155 | 12.33 |
+| 2 to 5km | 434 | 434 | 6.58 |
+| 5 to 10km | 503 | 503 | 2.13 |
 | 10 to 15km | 408 | 408 | 1.04 |
 | 15 to 20km | 338 | 338 | 0.61 |
 | 20 to 30km | 136 | 136 | 0.09 |
