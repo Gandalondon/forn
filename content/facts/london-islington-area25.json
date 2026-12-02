@@ -1,0 +1,2196 @@
+[
+ {
+  "id": "is-s-hicks-hall-milestones",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Hicks Hall site, St John Street, Clerkenwell",
+  "points": [
+   [
+    51.5208,
+    -0.10167,
+    300
+   ]
+  ],
+  "line": "Did you know, Great North Road milestones once counted the miles from a Clerkenwell courthouse?",
+  "fact": "Great North Road milestones once counted miles from Hicks Hall, a courthouse that stood in the middle of St John Street until 1782.",
+  "source": "Wikipedia: Hicks Hall",
+  "year": 1612,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-castle-pawnbroker",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Castle, Cowcross Street, Farringdon",
+  "points": [
+   [
+    51.52027,
+    -0.10422,
+    250
+   ]
+  ],
+  "line": "Did you know, legend says George IV gave a Farringdon pub its pawnbroker's licence?",
+  "fact": "The Castle, a Farringdon pub, hung out a pawnbroker's three brass balls, from a legend that George IV pawned his gold watch there over a cockfight.",
+  "source": "Wikipedia: The Castle, Farringdon",
+  "year": 1820,
+  "topic": "shops",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-turnbull-street-falstaff",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Turnmill Street, Farringdon",
+  "points": [
+   [
+    51.521,
+    -0.105,
+    300
+   ]
+  ],
+  "line": "Did you know, Shakespeare's Falstaff mocked a judge's wild youth on a Farringdon street known for brothels?",
+  "fact": "Turnmill Street in Farringdon, then Turnbull Street, was a byword for brothels. Shakespeare's Falstaff mocks a judge for boasting of his youth there.",
+  "source": "Wikipedia: Turnmill Street",
+  "year": 1597,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-turnmills-all-night",
+  "kind": "modern",
+  "score": 7,
+  "place": "Turnmills, Turnmill Street, Farringdon",
+  "points": [
+   [
+    51.521,
+    -0.105,
+    300
+   ]
+  ],
+  "line": "Did you know, a Farringdon nightclub won one of the UK's first 24-hour dance licences?",
+  "fact": "Turnmills, a nightclub opened in 1985 on Turnmill Street, won one of the UK's first 24-hour dance licences, helping lead 1990s all-night clubbing.",
+  "source": "Wikipedia: Turnmill Street",
+  "year": 1985,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-oliver-twist-green",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Clerkenwell Green, Clerkenwell",
+  "points": [
+   [
+    51.5225,
+    -0.10598,
+    300
+   ]
+  ],
+  "line": "Did you know, Dickens sent Oliver Twist on his first pickpocketing trip to Clerkenwell Green?",
+  "fact": "In the novel Oliver Twist, Dickens has the Artful Dodger lead Oliver into pickpocketing among shoppers at the busy market on Clerkenwell Green.",
+  "source": "Wikipedia: Clerkenwell",
+  "year": 1838,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-iskra-clerkenwell-green",
+  "kind": "modern",
+  "score": 8,
+  "place": "37a Clerkenwell Green, Clerkenwell",
+  "points": [
+   [
+    51.5225,
+    -0.10598,
+    300
+   ]
+  ],
+  "line": "Did you know, Lenin's revolutionary newspaper Iskra was edited on Clerkenwell Green?",
+  "fact": "In 1902 Vladimir Lenin moved Iskra, his revolutionary paper, to 37a Clerkenwell Green, where issues 22 to 38 were edited before it left for Geneva.",
+  "source": "Wikipedia: Clerkenwell",
+  "year": 1902,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-lenin-stalin-crown",
+  "kind": "modern",
+  "score": 9,
+  "place": "Crown Tavern, Clerkenwell Green, Clerkenwell",
+  "points": [
+   [
+    51.5225,
+    -0.10598,
+    300
+   ]
+  ],
+  "line": "Did you know, Lenin and a young Stalin are said to have first met in a Clerkenwell pub?",
+  "fact": "Vladimir Lenin and a young Joseph Stalin are said to have first met in 1903 at the Crown and Anchor, a pub on Clerkenwell Green.",
+  "source": "Wikipedia: Clerkenwell",
+  "year": 1903,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-detention-vaults-blitz",
+  "kind": "modern",
+  "score": 7,
+  "place": "House of Detention, Bowling Green Lane, Clerkenwell",
+  "points": [
+   [
+    51.5244,
+    -0.10722,
+    300
+   ]
+  ],
+  "line": "Did you know, the vaults of a demolished Clerkenwell prison became air-raid shelters in the Blitz?",
+  "fact": "Clerkenwell's House of Detention, a prison, was demolished in 1890, but its vaults survived and became air-raid shelters in the Blitz.",
+  "source": "Wikipedia: Clerkenwell Prison",
+  "year": 1940,
+  "topic": "war",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-mount-pleasant-name",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Mount Pleasant sorting office, Clerkenwell",
+  "points": [
+   [
+    51.5247,
+    -0.11194,
+    350
+   ]
+  ],
+  "line": "Did you know, Mount Pleasant sorting office took its name from a street named in jest after a rubbish dump?",
+  "fact": "Mount Pleasant sorting office avoided the prison name Coldbath Fields and borrowed a street's name, given in jest in the 1730s to a cinder dump.",
+  "source": "Wikipedia: Mount Pleasant Mail Centre",
+  "year": 1889,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-mail-rail",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mail Rail depot, Mount Pleasant, Clerkenwell",
+  "points": [
+   [
+    51.524,
+    -0.1126,
+    350
+   ]
+  ],
+  "line": "Did you know, a driverless railway under London carried the post for 76 years from Mount Pleasant?",
+  "fact": "From 1927 to 2003 Mail Rail, a driverless Post Office railway under London, carried post between sorting offices from its depot at Mount Pleasant.",
+  "source": "Wikipedia: London Post Office Railway",
+  "year": 1927,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-peerless-pool",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Perilous Pond site, Old Street, St Luke's",
+  "points": [
+   [
+    51.52639,
+    -0.08944,
+    300
+   ]
+  ],
+  "line": "Did you know, a deadly pond off Old Street was turned into a swimming pool called Peerless Pool?",
+  "fact": "Perilous Pond, off Old Street, was named for its drownings. In 1743 a jeweller lined it with stone and marble steps and renamed it Peerless Pool.",
+  "source": "Wikipedia: Perilous Pond",
+  "year": 1743,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-hogarth-coffee-latin",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St John's Gate, Clerkenwell",
+  "points": [
+   [
+    51.52202,
+    -0.10281,
+    250
+   ]
+  ],
+  "line": "Did you know, the painter William Hogarth's father ran a coffee house that taught Latin in St John's Gate?",
+  "fact": "In 1703 the painter William Hogarth's father opened a coffee house in St John's Gate, Clerkenwell, that offered Latin lessons along with the coffee.",
+  "source": "Wikipedia: St John's Gate, Clerkenwell",
+  "year": 1703,
+  "topic": "everyday",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-priory-court-plays",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Clerkenwell Priory, St John's Square, Clerkenwell",
+  "points": [
+   [
+    51.5228,
+    -0.10333,
+    300
+   ]
+  ],
+  "line": "Did you know, Elizabeth I's court plays were made and rehearsed in Clerkenwell's old priory?",
+  "fact": "Under Elizabeth I, Clerkenwell Priory housed the tailors, painters and stage crews who made the royal court's plays. They rehearsed in its great hall.",
+  "source": "Wikipedia: Clerkenwell Priory",
+  "year": 1580,
+  "topic": "art",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-charterhouse-doormat",
+  "kind": "tudor",
+  "score": 9,
+  "place": "London Charterhouse, Charterhouse Square, Clerkenwell",
+  "points": [
+   [
+    51.52139,
+    -0.09972,
+    300
+   ]
+  ],
+  "line": "Did you know, a coded letter from Mary, Queen of Scots was found under a doormat at the Charterhouse?",
+  "fact": "In 1571 a coded letter from Mary, Queen of Scots, found under a doormat at the Charterhouse in Clerkenwell, exposed the Duke of Norfolk's plot.",
+  "source": "Wikipedia: London Charterhouse",
+  "year": 1571,
+  "topic": "secrets",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-charterhouse-plague-pit",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Charterhouse Square, Farringdon",
+  "points": [
+   [
+    51.5209,
+    -0.09871,
+    300
+   ]
+  ],
+  "line": "Did you know, Crossrail builders found a Black Death burial pit under Charterhouse Square?",
+  "fact": "Crossrail builders found a Black Death pit under Charterhouse Square in 2014, with victims of plague waves in 1348, 1361 and the early 15th century.",
+  "source": "Wikipedia: Charterhouse Square",
+  "year": 1348,
+  "topic": "science",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-red-bull-adverts",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Red Bull Theatre site, Hayward's Place, Clerkenwell",
+  "points": [
+   [
+    51.52417,
+    -0.10444,
+    250
+   ]
+  ],
+  "line": "Did you know, a Clerkenwell playhouse kept staging banned plays, tossing adverts into gentlemen's carriages?",
+  "fact": "After Parliament closed the theatres in 1642, the Red Bull, a St John Street playhouse, kept staging plays, throwing adverts into gentlemen's coaches.",
+  "source": "Wikipedia: Red Bull Theatre",
+  "year": 1648,
+  "topic": "art",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-golden-lane-fish-skins",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Genuine Beer Brewery site, Golden Lane",
+  "points": [
+   [
+    51.5236,
+    -0.09597,
+    400
+   ]
+  ],
+  "line": "Did you know, a Golden Lane brewery that sold pure beer secretly cleared it with fish skins?",
+  "fact": "The Genuine Beer Brewery on Golden Lane sold itself on pure malt and hops, but secretly cleared its beer with fish skins dissolved in stale beer.",
+  "source": "Wikipedia: Golden Lane, London",
+  "year": 1806,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-bunhill-bone-hill",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Bunhill Fields, Finsbury",
+  "points": [
+   [
+    51.52361,
+    -0.08889,
+    350
+   ]
+  ],
+  "line": "Did you know, Bunhill Fields probably means Bone Hill, after 1,000 cartloads of bones were dumped there?",
+  "fact": "Bunhill Fields probably means Bone Hill: in 1549 over 1,000 cartloads of human bones from St Paul's Cathedral were dumped there.",
+  "source": "Wikipedia: Quaker Gardens, Islington",
+  "year": 1549,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-quaker-fox-tablet",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Quaker Gardens, Bunhill Row, Finsbury",
+  "points": [
+   [
+    51.52367,
+    -0.09105,
+    250
+   ]
+  ],
+  "line": "Did you know, a Bunhill Row tablet to George Fox, a Quaker founder, was destroyed for drawing too many visitors?",
+  "fact": "Quaker graves off Bunhill Row went unmarked. A small tablet for George Fox, a founder of the Quakers, was destroyed because so many came to see it.",
+  "source": "Wikipedia: Quaker Gardens, Islington",
+  "year": 1691,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-wesley-chapel-masts",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Wesley's Chapel, City Road",
+  "points": [
+   [
+    51.5236,
+    -0.08694,
+    250
+   ]
+  ],
+  "line": "Did you know, the gallery of Wesley's Chapel on City Road first stood on ships' masts from George III?",
+  "fact": "The gallery of Wesley's Chapel, the Methodist church John Wesley built on City Road in 1778, first stood on ships' masts given by King George III.",
+  "source": "Wikipedia: Wesley's Chapel",
+  "year": 1778,
+  "topic": "buildings",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-foundery-cannon-chapel",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Foundery site, Tabernacle Street, Moorfields",
+  "points": [
+   [
+    51.5223,
+    -0.0864,
+    300
+   ]
+  ],
+  "line": "Did you know, John Wesley's first London chapel was a disused cannon foundry in Moorfields?",
+  "fact": "John Wesley's first London chapel, from 1739, was the Foundery in Moorfields: an old foundry that had cast brass cannon for the British army.",
+  "source": "Wikipedia: The Foundery",
+  "year": 1739,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-artillery-ground-cricket",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Artillery Ground, Bunhill Row, Finsbury",
+  "points": [
+   [
+    51.5219,
+    -0.0887,
+    350
+   ]
+  ],
+  "line": "Did you know, before Lord's, London's big cricket ground was the Artillery Ground in Finsbury?",
+  "fact": "From 1730 to 1778 the Artillery Ground in Finsbury was London's leading cricket venue, until gambling crowds betting huge sums gave it a bad name.",
+  "source": "Wikipedia: Artillery Ground",
+  "year": 1730,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-lousy-st-lukes",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Luke Old Street, Old Street",
+  "points": [
+   [
+    51.5252,
+    -0.09406,
+    250
+   ]
+  ],
+  "line": "Did you know, an Old Street church got the nickname lousy St Luke's from its weather vane?",
+  "fact": "The weather vane of St Luke's church on Old Street, a dragon with a fiery tail, was mistaken for a louse, so locals called it 'lousy St Luke's'.",
+  "source": "Wikipedia: St Luke Old Street",
+  "year": 1733,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-st-lukes-banknotes",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Luke's Hospital site, Old Street, St Luke's",
+  "points": [
+   [
+    51.52583,
+    -0.08972,
+    300
+   ]
+  ],
+  "line": "Did you know, an Old Street asylum became a Bank of England works printing banknotes?",
+  "fact": "St Luke's Hospital for Lunatics, an asylum on Old Street, was sold to the Bank of England in 1917 and became a works printing banknotes.",
+  "source": "Wikipedia: St Luke's, London",
+  "year": 1917,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-clerkenwell-library-women",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Clerkenwell Free Library, Skinner Street, Clerkenwell",
+  "points": [
+   [
+    51.52649,
+    -0.10455,
+    400
+   ]
+  ],
+  "line": "Did you know, a Clerkenwell library of 1890 was one of the first in London to hire women assistants?",
+  "fact": "Clerkenwell's free library, opened on Skinner Street in 1890, was one of the first in London to employ women as library assistants.",
+  "source": "Wikipedia: Finsbury Library",
+  "year": 1890,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-wilmington-artificial-flowers",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wilmington Square, Clerkenwell",
+  "points": [
+   [
+    51.52677,
+    -0.11044,
+    250
+   ]
+  ],
+  "line": "Did you know, French and German immigrants made artificial flowers in a Clerkenwell square?",
+  "fact": "By the 1850s Wilmington Square in Clerkenwell was a centre for making artificial flowers, a trade run by French and German immigrants.",
+  "source": "Wikipedia: Wilmington Square",
+  "year": 1850,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-spa-green-wind-roofs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Spa Green Estate, Rosebery Avenue, Clerkenwell",
+  "points": [
+   [
+    51.5288,
+    -0.1055,
+    300
+   ]
+  ],
+  "line": "Did you know, a Clerkenwell council estate's roofs were shaped by an aerodynamics expert to dry washing?",
+  "fact": "The curved roofs of Spa Green, a 1949 council estate in Clerkenwell, were shaped with an aerodynamics expert to make a steady breeze to dry laundry.",
+  "source": "Wikipedia: Spa Green Estate",
+  "year": 1949,
+  "topic": "design",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-rolfe-wedding",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St James's Church, Clerkenwell Close, Clerkenwell",
+  "points": [
+   [
+    51.5236,
+    -0.10566,
+    250
+   ]
+  ],
+  "line": "Did you know, the son of Pocahontas married at a Clerkenwell church in 1632?",
+  "fact": "Thomas Rolfe, son of Pocahontas and John Rolfe, married Elizabeth Washington at St James's Church, Clerkenwell, in September 1632.",
+  "source": "Wikipedia: St James's Church, Clerkenwell",
+  "year": 1632,
+  "topic": "people",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-passing-alley",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Passing Alley, Farringdon",
+  "points": [
+   [
+    51.52091,
+    -0.10368,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Farringdon's Passing Alley was once called Pissing Alley?",
+  "fact": "Passing Alley in Farringdon was once Pissing Alley, a name that simply described the place. It was renamed some time before the 1790s.",
+  "source": "Wikipedia: Farringdon, London",
+  "year": 1780,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-bakers-row-secret",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bakers Row, Clerkenwell",
+  "points": [
+   [
+    51.5236,
+    -0.11,
+    300
+   ]
+  ],
+  "line": "Did you know, a plan to clear a bombed Clerkenwell street was kept top secret until 1945?",
+  "fact": "After bombs wrecked Bakers Row in 1940, plans to clear it stayed top secret until April 1945, so German intelligence couldn't judge the raids.",
+  "source": "Wikipedia: Bakers Row",
+  "year": 1940,
+  "topic": "war",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-goswell-christmas-cracker",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Goswell Road, Clerkenwell",
+  "points": [
+   [
+    51.52697,
+    -0.1003,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Christmas cracker may have been invented in a baker's shop on Goswell Road?",
+  "fact": "In the 1840s Tom Smith, a baker and confectioner, popularised and may have invented the Christmas cracker at his first shop on Goswell Road.",
+  "source": "Wikipedia: Goswell Road",
+  "year": 1847,
+  "topic": "invention",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-olympic-boxing-1908",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northampton Institute, Northampton Square, Clerkenwell",
+  "points": [
+   [
+    51.52736,
+    -0.10425,
+    300
+   ]
+  ],
+  "line": "Did you know, all the boxing of the 1908 London Olympics was fought in one day in Clerkenwell?",
+  "fact": "All five boxing events of the 1908 London Olympics were held on a single day, 27 October, at the Northampton Institute, a college in Clerkenwell.",
+  "source": "Wikipedia: Boxing at the 1908 Summer Olympics",
+  "year": 1908,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-marie-lloyd-eagle",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Eagle Tavern, Shepherdess Walk, City Road",
+  "points": [
+   [
+    51.5283,
+    -0.09183,
+    300
+   ]
+  ],
+  "line": "Did you know, the music hall star Marie Lloyd started out as a 15-year-old waitress at a City Road tavern?",
+  "fact": "At 15 the music hall star Marie Lloyd was a waitress at the Eagle Tavern off City Road, where her father got her unpaid work as a table singer.",
+  "source": "Wikipedia: Royal Grecian Theatre",
+  "year": 1885,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-king-square-pink-floyd",
+  "kind": "modern",
+  "score": 7,
+  "place": "King Square Gardens, St Luke's",
+  "points": [
+   [
+    51.5275,
+    -0.09889,
+    300
+   ]
+  ],
+  "line": "Did you know, a St Luke's park appears in the opening scene of Pink Floyd's Another Brick in the Wall?",
+  "fact": "King Square Gardens, a small park in St Luke's, was used for the opening scene of Another Brick in the Wall Part 2, the band Pink Floyd's 1979 song.",
+  "source": "Wikipedia: King Square Gardens",
+  "year": 1979,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-florin-court-poirot",
+  "kind": "modern",
+  "score": 7,
+  "place": "Florin Court, Charterhouse Square, Farringdon",
+  "points": [
+   [
+    51.5209,
+    -0.09871,
+    250
+   ]
+  ],
+  "line": "Did you know, Poirot's London home on television was a 1936 block of flats on Charterhouse Square?",
+  "fact": "Florin Court, a 1936 Art Deco block on Charterhouse Square, was Hercule Poirot's home in the television series Agatha Christie's Poirot from 1989.",
+  "source": "Wikipedia: Florin Court",
+  "year": 1989,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-de-beers-diamonds",
+  "kind": "modern",
+  "score": 8,
+  "place": "De Beers building, 17 Charterhouse Street, Smithfield",
+  "points": [
+   [
+    51.5191,
+    -0.10362,
+    300
+   ]
+  ],
+  "line": "Did you know, most of the world's rough diamonds were once held in one Smithfield building?",
+  "fact": "At its height, the diamond firm De Beers kept over 90% of the planet's rough diamonds at its building on Charterhouse Street.",
+  "source": "Wikipedia: Charterhouse Street",
+  "year": 1979,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-finsbury-town-hall-shelter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Finsbury Town Hall, Rosebery Avenue, Clerkenwell",
+  "points": [
+   [
+    51.527,
+    -0.10798,
+    250
+   ]
+  ],
+  "line": "Did you know, a wartime shelter by Finsbury Town Hall was kept on as a Cold War fallout shelter?",
+  "fact": "A Second World War shelter and control centre reached from Finsbury Town Hall, on Rosebery Avenue, became a nuclear fallout shelter in the Cold War.",
+  "source": "Wikipedia: Finsbury Town Hall",
+  "year": 1950,
+  "topic": "war",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-spa-fields-cooperative",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Spa Fields, Clerkenwell",
+  "points": [
+   [
+    51.5257,
+    -0.1082,
+    400
+   ]
+  ],
+  "line": "Did you know, London printers set up a cooperative community at Spa Fields in 1821?",
+  "fact": "In 1821 a group of London printers set up a cooperative community at Spa Fields in Clerkenwell, where their families lived together until 1824.",
+  "source": "Wikipedia: Spa Fields",
+  "year": 1821,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-s-caslon-elizabeth",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Caslon Type Foundry site, Chiswell Street, Finsbury",
+  "points": [
+   [
+    51.52556,
+    -0.08667,
+    300
+   ]
+  ],
+  "line": "Did you know, a widow rescued London's famous Caslon type foundry in 1799?",
+  "fact": "In 1799 the widow Elizabeth Caslon bought the family's fading printing-type foundry on Chiswell Street for £520, then revived it with new typefaces.",
+  "source": "Wikipedia: Caslon Type Foundry",
+  "year": 1799,
+  "topic": "design",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-housmans-peace-symbol",
+  "kind": "modern",
+  "score": 8,
+  "place": "Housmans, Caledonian Road, King's Cross",
+  "points": [
+   [
+    51.53116,
+    -0.12115,
+    300
+   ]
+  ],
+  "line": "Did you know, early designs of the peace symbol were shown above a bookshop on Caledonian Road?",
+  "fact": "In 1958 Gerald Holtom, a designer, showed his early peace symbol above Housmans, a Caledonian Road bookshop. Its manager said it would never catch on.",
+  "source": "Wikipedia: Housmans",
+  "year": 1958,
+  "topic": "design",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-housmans-arrowsmith",
+  "kind": "modern",
+  "score": 7,
+  "place": "Housmans, Caledonian Road, King's Cross",
+  "points": [
+   [
+    51.53116,
+    -0.12115,
+    300
+   ]
+  ],
+  "line": "Did you know, an escaped peace campaigner had to be carried out of a Caledonian Road office in 1974?",
+  "fact": "In 1974 the escaped peace campaigner Pat Arrowsmith was arrested at the Peace News office on Caledonian Road. She refused to walk and was carried out.",
+  "source": "Wikipedia: Housmans",
+  "year": 1974,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-keskidee-dub-poetry",
+  "kind": "modern",
+  "score": 8,
+  "place": "Keskidee Centre, Gifford Street, Barnsbury",
+  "points": [
+   [
+    51.5413,
+    -0.1205,
+    300
+   ]
+  ],
+  "line": "Did you know, dub poetry took shape in a Victorian mission hall on Gifford Street?",
+  "fact": "The poet Linton Kwesi Johnson developed dub poetry, his poems staged with reggae music, at the Keskidee Centre, a Black arts centre on Gifford Street.",
+  "source": "Wikipedia: Keskidee Centre",
+  "year": 1973,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-keskidee-marley-video",
+  "kind": "modern",
+  "score": 9,
+  "place": "Keskidee Centre, Gifford Street, Barnsbury",
+  "points": [
+   [
+    51.5413,
+    -0.1205,
+    300
+   ]
+  ],
+  "line": "Did you know, a seven-year-old Naomi Campbell appeared in a Bob Marley video shot on Gifford Street?",
+  "fact": "In 1978 Bob Marley made the video for his song Is This Love at the Keskidee Centre on Gifford Street. A seven-year-old Naomi Campbell was in it.",
+  "source": "Wikipedia: Keskidee Centre",
+  "year": 1978,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-screen-green-sid-vicious",
+  "kind": "modern",
+  "score": 8,
+  "place": "Screen on the Green, Islington Green",
+  "points": [
+   [
+    51.5368,
+    -0.10364,
+    300
+   ]
+  ],
+  "line": "Did you know, Sid Vicious played his first Sex Pistols gig in an Islington cinema?",
+  "fact": "Sid Vicious played his first gig with the Sex Pistols on 3 April 1977 at the Screen on the Green, a cinema on Upper Street facing Islington Green.",
+  "source": "Wikipedia: The Screen on the Green",
+  "year": 1977,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-rex-turkish-films",
+  "kind": "modern",
+  "score": 7,
+  "place": "Screen on the Green, Islington Green",
+  "points": [
+   [
+    51.5368,
+    -0.10364,
+    300
+   ]
+  ],
+  "line": "Did you know, an Islington cinema flew in films from Turkey for its Turkish neighbours?",
+  "fact": "In the early 1960s the Rex, a cinema facing Islington Green, ran shows for local Turkish people, with films flown in from Turkey and no subtitles.",
+  "source": "Wikipedia: The Screen on the Green",
+  "year": 1961,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-hope-anchor-damned",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hope and Anchor, Upper Street, Islington",
+  "points": [
+   [
+    51.54325,
+    -0.10357,
+    300
+   ]
+  ],
+  "line": "Did you know, the punk band the Damned filmed a video in a pub on Upper Street?",
+  "fact": "The punk band the Damned shot the video for their song New Rose at the Hope and Anchor, a pub on Upper Street, Islington.",
+  "source": "Wikipedia: Hope and Anchor, Islington",
+  "year": 1976,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-collins-chapel-on-green",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Collins's Music Hall, Islington Green",
+  "points": [
+   [
+    51.53652,
+    -0.10246,
+    300
+   ]
+  ],
+  "line": "Did you know, an Islington music hall so strict about rude jokes got nicknamed the Chapel on the Green?",
+  "fact": "A manager of Collins's, a music hall on Islington Green, was so quick to stop any double meaning that it got the nickname the Chapel on the Green.",
+  "source": "Wikipedia: Collins's Music Hall",
+  "year": 1880,
+  "topic": "comedy",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-agricultural-hall-bullfight",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Business Design Centre, Islington",
+  "points": [
+   [
+    51.53564,
+    -0.10615,
+    300
+   ]
+  ],
+  "line": "Did you know, a bullfight was staged in Islington in 1870?",
+  "fact": "In 1870 the Agricultural Hall, the huge Islington show hall that later became the Business Design Centre, staged a bullfight.",
+  "source": "Wikipedia: Liverpool Road",
+  "year": 1870,
+  "topic": "animals",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-liverpool-road-high-pavement",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Liverpool Road, Islington",
+  "points": [
+   [
+    51.544,
+    -0.10723,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, parts of Liverpool Road got a raised pavement so animals wouldn't splash walkers?",
+  "fact": "In the 1860s parts of Liverpool Road got a high pavement, so herds walking to the Agricultural Hall didn't splash the people beside them.",
+  "source": "Wikipedia: Liverpool Road",
+  "year": 1865,
+  "topic": "animals",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-canonbury-tower-basket",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Canonbury Tower, Canonbury",
+  "points": [
+   [
+    51.5443,
+    -0.09872,
+    300
+   ]
+  ],
+  "line": "Did you know, a Lord Mayor's daughter supposedly escaped Canonbury Tower in a baker's basket?",
+  "fact": "Elizabeth Spencer, held in Canonbury Tower by her father, was supposedly lowered from a window in a baker's basket in 1599 to elope with Lord Compton.",
+  "source": "Wikipedia: Canonbury House and Canonbury Tower",
+  "year": 1599,
+  "topic": "people",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-canonbury-tower-bacon-hunt",
+  "kind": "modern",
+  "score": 8,
+  "place": "Canonbury Tower, Canonbury",
+  "points": [
+   [
+    51.5443,
+    -0.09872,
+    300
+   ]
+  ],
+  "line": "Did you know, an American came hunting for Francis Bacon's secret manuscripts in Canonbury Tower?",
+  "fact": "In 1907 an American who thought Francis Bacon wrote Shakespeare searched Canonbury Tower's panels for his secret manuscripts. None were found.",
+  "source": "Wikipedia: Canonbury House and Canonbury Tower",
+  "year": 1907,
+  "topic": "secrets",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-claremont-square-reservoir",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Claremont Square, Pentonville",
+  "points": [
+   [
+    51.53111,
+    -0.11028,
+    300
+   ]
+  ],
+  "line": "Did you know, the green mound in Claremont Square covers a reservoir?",
+  "fact": "The grassy mound in the middle of Claremont Square hides a reservoir. It began as an open pond in 1709 and was roofed over in 1856.",
+  "source": "Wikipedia: Claremont Square",
+  "year": 1709,
+  "topic": "secrets",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-myddelton-square-cow",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Myddelton Square, Clerkenwell",
+  "points": [
+   [
+    51.5301,
+    -0.1084,
+    300
+   ]
+  ],
+  "line": "Did you know, an early Myddelton Square resident once fell over a cow where his parlour later stood?",
+  "fact": "Thomas John Dibdin, a playwright who was one of Myddelton Square's first residents, wrote that his parlour stood where he once fell over a cow.",
+  "source": "Wikipedia: Myddelton Square",
+  "year": 1826,
+  "topic": "everyday",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-bevin-court-lenin",
+  "kind": "modern",
+  "score": 9,
+  "place": "Bevin Court, Cruikshank Street, Finsbury",
+  "points": [
+   [
+    51.5304,
+    -0.1131,
+    300
+   ]
+  ],
+  "line": "Did you know, a memorial to Lenin lies buried under the stairs of a Finsbury council block?",
+  "fact": "Bevin Court, a Finsbury council block, stands where Lenin lived in 1902. Its architect buried a vandalised Lenin memorial under its staircase.",
+  "source": "Wikipedia: Bevin Court",
+  "year": 1954,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-grimaldi-park-tiles",
+  "kind": "modern",
+  "score": 8,
+  "place": "Joseph Grimaldi Park, Pentonville",
+  "points": [
+   [
+    51.53194,
+    -0.115,
+    300
+   ]
+  ],
+  "line": "Did you know, tiles laid by a clown's grave off Pentonville Road could play his old song when walked on?",
+  "fact": "In 2010 a park off Pentonville Road got bronze tiles by the grave of the clown Joseph Grimaldi, tuned so walkers could play his song Hot Codlins.",
+  "source": "Wikipedia: Joseph Grimaldi Park",
+  "year": 2010,
+  "topic": "art",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-old-red-lion-in-and-out",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Old Red Lion, St John Street, Angel",
+  "points": [
+   [
+    51.53148,
+    -0.10587,
+    300
+   ]
+  ],
+  "line": "Did you know, an Angel pub was nicknamed the In and Out because cab riders used it to dodge fares?",
+  "fact": "The Old Red Lion pub on St John Street was rebuilt in 1899 with doors onto two streets, so taxi passengers dodged fares by walking straight through.",
+  "source": "Wikipedia: Old Red Lion, Islington",
+  "year": 1899,
+  "topic": "everyday",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-angel-monopoly-tea",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Angel, Islington High Street, Angel",
+  "points": [
+   [
+    51.532,
+    -0.106,
+    300
+   ]
+  ],
+  "line": "Did you know, the Angel got onto the Monopoly board over a cup of tea in its own cafe?",
+  "fact": "In 1935 the Angel, Islington, became a Monopoly square because a boss at the games firm John Waddington picked it while taking tea in the cafe there.",
+  "source": "Wikipedia: The Angel, Islington",
+  "year": 1935,
+  "topic": "shops",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-canal-museum-ice-wells",
+  "kind": "victorian",
+  "score": 8,
+  "place": "London Canal Museum, King's Cross",
+  "points": [
+   [
+    51.5339,
+    -0.1204,
+    300
+   ]
+  ],
+  "line": "Did you know, wells for ice from Norway lay forgotten under a King's Cross warehouse until the 1980s?",
+  "fact": "Under the London Canal Museum, a King's Cross ice warehouse, wells that held ice shipped from Norway were sealed and forgotten until the 1980s.",
+  "source": "Wikipedia: London Canal Museum",
+  "year": 1863,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-barnsbury-square-boudica",
+  "kind": "roman",
+  "score": 7,
+  "place": "Barnsbury Square, Barnsbury",
+  "points": [
+   [
+    51.54185,
+    -0.11061,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnsbury Square was long thought to be where a Roman army camped before beating Boudica?",
+  "fact": "The earthworks by Barnsbury Square were long called the camp of the Roman army that beat Boudica. They were probably a medieval manor house's ditch.",
+  "source": "Wikipedia: Barnsbury Square",
+  "year": 61,
+  "topic": "ancient",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-scala-stooges-raw-power",
+  "kind": "modern",
+  "score": 9,
+  "place": "Scala, Pentonville Road, King's Cross",
+  "points": [
+   [
+    51.53111,
+    -0.11722,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the cover of the Stooges album Raw Power was shot at a Pentonville Road cinema?",
+  "fact": "In June 1972 the band the Stooges played the King's Cross Cinema, Pentonville Road. A shot of Iggy Pop on stage there became their Raw Power cover.",
+  "source": "Wikipedia: Pentonville Road",
+  "year": 1972,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-new-road-drovers",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Pentonville Road, Pentonville",
+  "points": [
+   [
+    51.5311,
+    -0.1175,
+    400
+   ]
+  ],
+  "line": "Did you know, Pentonville Road was built to keep herds of cattle off Oxford Street?",
+  "fact": "Pentonville Road began in 1756 as part of the New Road, a route for driving cattle and sheep to Smithfield market that kept them off Oxford Street.",
+  "source": "Wikipedia: New Road, London",
+  "year": 1756,
+  "topic": "animals",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-white-conduit-thomas-lord",
+  "kind": "georgian",
+  "score": 9,
+  "place": "White Conduit Fields, Barnsbury",
+  "points": [
+   [
+    51.5344,
+    -0.11,
+    500
+   ]
+  ],
+  "line": "Did you know, Lord's cricket ground began with a club leaving a field in Islington?",
+  "fact": "A cricket club at White Conduit Fields in Islington found its ground too open, so it sent Thomas Lord, a bowler, to find another. That became Lord's.",
+  "source": "Wikipedia: White Conduit Fields",
+  "year": 1787,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-gibson-square-temple-vent",
+  "kind": "modern",
+  "score": 9,
+  "place": "Gibson Square, Barnsbury",
+  "points": [
+   [
+    51.53831,
+    -0.10567,
+    300
+   ]
+  ],
+  "line": "Did you know, the little temple in Gibson Square's garden is a vent for the Victoria line?",
+  "fact": "The little classical temple in the gardens of Gibson Square is a Victoria line air vent. In 1963 residents fought off a plan for a concrete tower.",
+  "source": "Wikipedia: Gibson Square",
+  "year": 1963,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-milner-square-hole-in-wall",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Milner Square, Barnsbury",
+  "points": [
+   [
+    51.53999,
+    -0.10533,
+    300
+   ]
+  ],
+  "line": "Did you know, one house on Milner Square has a public passage where its front door should be?",
+  "fact": "Milner Square had no road to Upper Street, so number 20 has a passage where its front door should be, known locally as the Hole In The Wall.",
+  "source": "Wikipedia: Milner Square",
+  "year": 1844,
+  "topic": "buildings",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-tibberton-square-wontner",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Tibberton Square, Islington",
+  "points": [
+   [
+    51.53944,
+    -0.09546,
+    300
+   ]
+  ],
+  "line": "Did you know, a hat maker named a square after the village where he met his wife?",
+  "fact": "Tibberton Square was built on a hat maker's garden. After his wife died in 1823, Thomas Wontner named it after her home village, where they first met.",
+  "source": "Wikipedia: Tibberton Square",
+  "year": 1823,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-thornhill-square-garrud",
+  "kind": "modern",
+  "score": 8,
+  "place": "Thornhill Square, Barnsbury",
+  "points": [
+   [
+    51.54055,
+    -0.1152,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman from Thornhill Square trained suffragettes in jujutsu?",
+  "fact": "Edith Garrud of Thornhill Square taught jujutsu to the Bodyguard, a team of suffragettes who protected their leader Emmeline Pankhurst.",
+  "source": "Wikipedia: Thornhill Square",
+  "year": 1913,
+  "topic": "people",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-st-marys-wesley-banned",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Upper Street, Islington",
+  "points": [
+   [
+    51.53841,
+    -0.10179,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles Wesley was barred from preaching at Islington's parish church?",
+  "fact": "In 1739 the churchwardens of St Mary's, Islington, barred the preacher Charles Wesley from its pulpit, so he took to preaching in the open fields.",
+  "source": "Wikipedia: St Mary's Church, Islington",
+  "year": 1739,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-st-marys-philip-quaque",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Upper Street, Islington",
+  "points": [
+   [
+    51.53841,
+    -0.10179,
+    300
+   ]
+  ],
+  "line": "Did you know, a Fante king's son was baptised in Islington's parish church in 1759?",
+  "fact": "Philip Quaque, son of a Fante king, was baptised at St Mary's, Islington, in 1759. He was later ordained and went home to Ghana as a missionary.",
+  "source": "Wikipedia: St Mary's Church, Islington",
+  "year": 1759,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-cloudesley-straw",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Cloudesley Square, Barnsbury",
+  "points": [
+   [
+    51.53742,
+    -0.1086,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barnsbury landowner's will left straw for London's prisoners?",
+  "fact": "Richard Cloudesley, who left the land under Cloudesley Square to the parish in 1517, also left straw for Newgate's prisoners and Bedlam's inmates.",
+  "source": "Wikipedia: Cloudesley Square",
+  "year": 1517,
+  "topic": "law",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-camden-passage-newgate-shed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Camden Passage, Islington",
+  "points": [
+   [
+    51.5353,
+    -0.10333,
+    300
+   ]
+  ],
+  "line": "Did you know, a tram shed by Camden Passage was built as a tribute to Newgate Prison?",
+  "fact": "The windowless brick tram shed by Camden Passage was designed to echo Newgate Prison, which was pulled down in 1902, 3 years before the shed went up.",
+  "source": "Wikipedia: Camden Passage",
+  "year": 1905,
+  "topic": "buildings",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-commerce-frieze-storage",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Battishill Gardens, Upper Street, Islington",
+  "points": [
+   [
+    51.5399,
+    -0.1041,
+    300
+   ]
+  ],
+  "line": "Did you know, a stone frieze from a City trading hall spent fifty years in storage before landing in Islington?",
+  "fact": "The stone frieze in Battishill Gardens, Islington, came from the Hall of Commerce, a City merchants' hall. After 1922 it sat in storage for 50 years.",
+  "source": "Wikipedia: Commerce Welcoming All Nations",
+  "year": 1975,
+  "topic": "art",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-kings-head-old-money",
+  "kind": "modern",
+  "score": 8,
+  "place": "King's Head, Upper Street, Islington",
+  "points": [
+   [
+    51.5381,
+    -0.10278,
+    300
+   ]
+  ],
+  "line": "Did you know, an Upper Street pub kept charging in old money for twenty years after decimalisation?",
+  "fact": "For over twenty years after decimalisation in 1971, the bar of the King's Head on Upper Street kept charging for drinks in pre-decimal currency.",
+  "source": "Wikipedia: King's Head Theatre",
+  "year": 1971,
+  "topic": "everyday",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-south-library-seized",
+  "kind": "modern",
+  "score": 8,
+  "place": "South Library, Essex Road, Islington",
+  "points": [
+   [
+    51.53907,
+    -0.09887,
+    300
+   ]
+  ],
+  "line": "Did you know, out-of-work veterans moved into an unopened Islington library in 1920?",
+  "fact": "In November 1920 jobless men, mostly veterans, took over the unopened South Library off Essex Road. They stayed 8 weeks until police evicted them.",
+  "source": "Wikipedia: South Library (Islington)",
+  "year": 1920,
+  "topic": "work",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-sisterwrite-squats",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sisterwrite, Upper Street, Islington",
+  "points": [
+   [
+    51.5425,
+    -0.1032,
+    300
+   ]
+  ],
+  "line": "Did you know, a feminist bookshop on Upper Street was started by three women living in squats?",
+  "fact": "Sisterwrite, a feminist bookshop at 190 Upper Street, opened in 1978. Its three founders lived in squats and on benefits while paying off its debts.",
+  "source": "Wikipedia: Sisterwrite",
+  "year": 1978,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-upper-street-devils-mile",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Upper Street, Islington",
+  "points": [
+   [
+    51.5401,
+    -0.10259,
+    500
+   ]
+  ],
+  "line": "Did you know, Upper Street was nicknamed the Devil's Mile in the 1880s?",
+  "fact": "In 1885 Upper Street was widely known as the Devil's Mile, for its prostitution, crime and drunkenness.",
+  "source": "Wikipedia: Upper Street",
+  "year": 1885,
+  "topic": "crime",
+  "area": "Islington"
+ },
+ {
+  "id": "is-m-chapel-market-only-fools",
+  "kind": "modern",
+  "score": 6,
+  "place": "Chapel Market, Angel",
+  "points": [
+   [
+    51.5334,
+    -0.10926,
+    300
+   ]
+  ],
+  "line": "Did you know, Only Fools and Horses filmed its market scenes on Chapel Market?",
+  "fact": "The TV sitcom Only Fools and Horses filmed its street trader scenes on Chapel Market, a daily street market near Angel.",
+  "source": "Wikipedia: Chapel Market",
+  "year": 1985,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-pentonville-silent-masks",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Pentonville Prison, Caledonian Road",
+  "points": [
+   [
+    51.545,
+    -0.11583,
+    300
+   ]
+  ],
+  "line": "Did you know, prisoners at Pentonville once exercised in silent rows wearing brown cloth masks?",
+  "fact": "Prisoners at Pentonville Prison on Caledonian Road, built in 1842, weren't allowed to talk. At exercise they walked in silent rows, in cloth masks.",
+  "source": "Wikipedia: HM Prison Pentonville",
+  "year": 1842,
+  "topic": "law",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-holloway-lytton-disguise",
+  "kind": "modern",
+  "score": 8,
+  "place": "HM Prison Holloway, Holloway",
+  "points": [
+   [
+    51.55417,
+    -0.125,
+    350
+   ]
+  ],
+  "line": "Did you know, a suffragette was jailed in Holloway under a false name, posing as a working-class woman?",
+  "fact": "The suffragette Constance Lytton was jailed twice in Holloway Prison: first under her real name as a lady, then as Jane Warton, a working-class woman.",
+  "source": "Wikipedia: HM Prison Holloway",
+  "year": 1910,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-holloway-mosley-cottage",
+  "kind": "modern",
+  "score": 7,
+  "place": "HM Prison Holloway, Holloway",
+  "points": [
+   [
+    51.55417,
+    -0.125,
+    350
+   ]
+  ],
+  "line": "Did you know, Oswald Mosley and his wife lived together in a cottage inside Holloway Prison?",
+  "fact": "In World War II the British fascist Sir Oswald Mosley and his wife Diana Mitford were held at Holloway Prison, sharing a cottage in its grounds.",
+  "source": "Wikipedia: HM Prison Holloway",
+  "year": 1943,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-archway-tube-two-carriages",
+  "kind": "modern",
+  "score": 8,
+  "place": "Archway tube station, Archway",
+  "points": [
+   [
+    51.56556,
+    -0.135,
+    300
+   ]
+  ],
+  "line": "Did you know, the back two carriages of early Archway trains only stopped at Archway and Tottenham Court Road?",
+  "fact": "After Archway tube station opened in 1907, each train's last 2 carriages ran nonstop to Tottenham Court Road, waiting in the tunnel at stops between.",
+  "source": "Wikipedia: Archway tube station",
+  "year": 1907,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-archway-tavern-kinks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Archway Tavern, Archway",
+  "points": [
+   [
+    51.566,
+    -0.135,
+    250
+   ]
+  ],
+  "line": "Did you know, the cover of the Kinks' album Muswell Hillbillies was shot in an Archway pub?",
+  "fact": "The cover photo for the band the Kinks' 1971 album Muswell Hillbillies was taken inside the Archway Tavern, a pub in Archway.",
+  "source": "Wikipedia: Archway, London",
+  "year": 1971,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-archway-irish-nurses",
+  "kind": "modern",
+  "score": 6,
+  "place": "Whittington Hospital, Archway",
+  "points": [
+   [
+    51.5665,
+    -0.1395,
+    400
+   ]
+  ],
+  "line": "Did you know, Archway's Irish community grew after the war when the Whittington Hospital hired nurses from Ireland?",
+  "fact": "Archway has had a big Irish community since the 1830s. It grew after the Second World War, when the new Whittington Hospital took on Irish nurses.",
+  "source": "Wikipedia: Archway, London",
+  "year": 1948,
+  "topic": "people",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-cattle-market-clock-big-ben",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Clock tower, Caledonian Park",
+  "points": [
+   [
+    51.5471,
+    -0.12366,
+    300
+   ]
+  ],
+  "line": "Did you know, the clock in Caledonian Park's old market tower was a prototype for Big Ben?",
+  "fact": "Caledonian Park's clock tower, left from the old Metropolitan Cattle Market, holds a working clock that was a prototype for the mechanism of Big Ben.",
+  "source": "Wikipedia: Market Estate",
+  "year": 1855,
+  "topic": "invention",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-caledonian-market-bermondsey",
+  "kind": "modern",
+  "score": 7,
+  "place": "Metropolitan Cattle Market, Caledonian Park",
+  "points": [
+   [
+    51.5462,
+    -0.12374,
+    400
+   ]
+  ],
+  "line": "Did you know, Bermondsey Market began as bric-a-brac stalls at Islington's old cattle market?",
+  "fact": "A bric-a-brac market grew up at the old cattle market off Caledonian Road. After the Second World War it moved over the Thames as Bermondsey Market.",
+  "source": "Wikipedia: Metropolitan Cattle Market",
+  "year": 1946,
+  "topic": "shops",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-cattle-market-underground-meat",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Market Estate, Caledonian Park",
+  "points": [
+   [
+    51.548,
+    -0.124,
+    350
+   ]
+  ],
+  "line": "Did you know, meat from Islington's cattle market went to Smithfield by underground train?",
+  "fact": "Cattle and sheep slaughtered at the Metropolitan Cattle Market, beside Caledonian Park, went by underground train to Smithfield Market to be sold.",
+  "source": "Wikipedia: Market Estate",
+  "year": 1880,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-cattle-market-ground-aboriginals",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cattle Market Ground, Caledonian Park",
+  "points": [
+   [
+    51.5446,
+    -0.12121,
+    400
+   ]
+  ],
+  "line": "Did you know, the Australian Aboriginals cricket team played in Islington on their 1868 tour?",
+  "fact": "In 1868 the Australian Aboriginals, a cricket team touring England, played the Gentlemen of Middlesex at a ground next to Islington's cattle market.",
+  "source": "Wikipedia: Cattle Market Ground",
+  "year": 1868,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-copenhagen-fields-mile-record",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Copenhagen Fields, Caledonian Park",
+  "points": [
+   [
+    51.5465,
+    -0.1235,
+    350
+   ]
+  ],
+  "line": "Did you know, one of the earliest world records for the mile was set on Copenhagen Fields in Islington?",
+  "fact": "In 1852 the runner Charles Westhall ran a mile in 4:28 at the Copenhagen House Grounds in Islington, setting one of the earliest mile world records.",
+  "source": "Wikipedia: Copenhagen House Grounds",
+  "year": 1852,
+  "topic": "sport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-ladykillers-copenhagen-tunnel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Copenhagen Tunnel, Barnsbury",
+  "points": [
+   [
+    51.5456,
+    -0.12063,
+    350
+   ]
+  ],
+  "line": "Did you know, the film The Ladykillers dropped its bodies onto the railway at Copenhagen Tunnel?",
+  "fact": "In the 1955 comedy film The Ladykillers, the gang tip bodies onto the tracks at the south end of Copenhagen Tunnel, by a set off Frederica Street.",
+  "source": "Wikipedia: Copenhagen Tunnel",
+  "year": 1955,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-caledonian-road-scots-asylum",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Caledonian Estate, Caledonian Road",
+  "points": [
+   [
+    51.54597,
+    -0.11767,
+    300
+   ]
+  ],
+  "line": "Did you know, Caledonian Road was named after a home for the children of poor Scots?",
+  "fact": "Caledonian Road was first called Chalk Road. It was renamed after the Royal Caledonian Asylum, built in 1828 for the children of poor exiled Scots.",
+  "source": "Wikipedia: Caledonian Road, London",
+  "year": 1828,
+  "topic": "names",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-highbury-jack-straws-castle",
+  "kind": "medieval",
+  "score": 9,
+  "place": "Highbury Manor site, Highbury",
+  "points": [
+   [
+    51.552,
+    -0.097,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Highbury's ruined manor was called Jack Straw's Castle for 500 years?",
+  "fact": "In 1381 Jack Straw led 20,000 rebels of the Peasants' Revolt to wreck Highbury's manor house. For 500 years its ruins were called Jack Straw's Castle.",
+  "source": "Wikipedia: Highbury",
+  "year": 1381,
+  "topic": "politics",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-highbury-barn-riot",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Highbury Barn, Highbury",
+  "points": [
+   [
+    51.55567,
+    -0.09811,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a riot by hospital students cost Highbury Barn, a pleasure garden, its dancing licence?",
+  "fact": "Highbury Barn, a pleasure garden with music hall and high-wire acts, lost its dancing licence in 1871 after a riot by Bart's Hospital students.",
+  "source": "Wikipedia: Highbury",
+  "year": 1869,
+  "topic": "everyday",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-rank-charm-school",
+  "kind": "modern",
+  "score": 7,
+  "place": "106a Highbury New Park, Highbury",
+  "points": [
+   [
+    51.5547,
+    -0.09139,
+    300
+   ]
+  ],
+  "line": "Did you know, young film stars like Diana Dors were trained in a Highbury church hall?",
+  "fact": "From 1946 to 1949 a church hall on Highbury New Park housed the Rank Charm School, which trained young actors such as Diana Dors and Christopher Lee.",
+  "source": "Wikipedia: Wessex Sound Studios",
+  "year": 1946,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-wessex-pistols-queen",
+  "kind": "modern",
+  "score": 8,
+  "place": "106a Highbury New Park, Highbury",
+  "points": [
+   [
+    51.5547,
+    -0.09139,
+    300
+   ]
+  ],
+  "line": "Did you know, the Sex Pistols made their only studio album in an old Highbury church hall?",
+  "fact": "The band the Sex Pistols made their only studio album at Wessex Studios, a former church hall of 1881 on Highbury New Park.",
+  "source": "Wikipedia: Wessex Sound Studios",
+  "year": 1977,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-pathway-police-fall-out",
+  "kind": "modern",
+  "score": 7,
+  "place": "2a Grosvenor Avenue, Canonbury",
+  "points": [
+   [
+    51.549,
+    -0.091,
+    300
+   ]
+  ],
+  "line": "Did you know, the Police recorded their first single in a small Islington studio for £150?",
+  "fact": "In February 1977 the band the Police recorded their first single, Fall Out, at Pathway, a small studio on Grosvenor Avenue, Islington, for £150.",
+  "source": "Wikipedia: Pathway Studios",
+  "year": 1977,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-rainbow-hendrix-guitar-fire",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rainbow Theatre, Finsbury Park",
+  "points": [
+   [
+    51.5623,
+    -0.10835,
+    300
+   ]
+  ],
+  "line": "Did you know, Jimi Hendrix first set fire to his guitar at a Finsbury Park cinema?",
+  "fact": "Jimi Hendrix first set fire to a guitar on 31 March 1967 at the Finsbury Park Astoria, later the Rainbow Theatre. His manager was in on the stunt.",
+  "source": "Wikipedia: Rainbow Theatre",
+  "year": 1967,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-finsbury-park-pistol-mosaics",
+  "kind": "modern",
+  "score": 8,
+  "place": "Finsbury Park station, Finsbury Park",
+  "points": [
+   [
+    51.56444,
+    -0.10611,
+    300
+   ]
+  ],
+  "line": "Did you know, the duelling pistols on Finsbury Park's tube walls come from a mix-up?",
+  "fact": "The duelling pistols in the 1960s mosaics at Finsbury Park tube station are a mix-up. The duels were at Finsbury Fields, near Finsbury Square.",
+  "source": "Wikipedia: Finsbury Park station",
+  "year": 1968,
+  "topic": "design",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-drayton-park-ffestiniog",
+  "kind": "modern",
+  "score": 7,
+  "place": "Drayton Park station, Highbury",
+  "points": [
+   [
+    51.5528,
+    -0.1055,
+    300
+   ]
+  ],
+  "line": "Did you know, old tube track from Drayton Park ended up on a railway in North Wales?",
+  "fact": "When the tube train sheds at Drayton Park closed, their barely used track was in such good shape that the Ffestiniog Railway in North Wales bought it.",
+  "source": "Wikipedia: Drayton Park railway station",
+  "year": 1977,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-holloway-road-spiral-escalator",
+  "kind": "modern",
+  "score": 9,
+  "place": "Holloway Road station, Holloway",
+  "points": [
+   [
+    51.55306,
+    -0.11194,
+    300
+   ]
+  ],
+  "line": "Did you know, Holloway Road tube station once hid an experimental spiral escalator?",
+  "fact": "Holloway Road tube station's spare lift shaft held a spiral escalator by Jesse Reno, the American inventor of escalators. The public never used it.",
+  "source": "Wikipedia: Holloway Road tube station",
+  "year": 1906,
+  "topic": "invention",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-holloway-car-dock-bond",
+  "kind": "modern",
+  "score": 7,
+  "place": "Holloway car dock, Caledonian Road",
+  "points": [
+   [
+    51.54989,
+    -0.11695,
+    350
+   ]
+  ],
+  "line": "Did you know, James Bond's Aston Martin advertised a car-carrying train from Holloway?",
+  "fact": "In 1965 British Rail sold its car-carrying train from Holloway to Edinburgh with pictures of James Bond's Aston Martin DB5 being loaded on.",
+  "source": "Wikipedia: Holloway car dock",
+  "year": 1965,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-joe-meek-telstar",
+  "kind": "modern",
+  "score": 7,
+  "place": "304 Holloway Road, Holloway",
+  "points": [
+   [
+    51.55385,
+    -0.11388,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the 1962 hit Telstar was made by a record producer living on Holloway Road?",
+  "fact": "Joe Meek, the record producer behind Telstar by the Tornados, a 1962 UK and US number one, lived and worked at 304 Holloway Road.",
+  "source": "Wikipedia: Holloway Road",
+  "year": 1962,
+  "topic": "music",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-diary-of-a-nobody-brickfield",
+  "kind": "victorian",
+  "score": 7,
+  "place": "726 Holloway Road, Upper Holloway",
+  "points": [
+   [
+    51.5638,
+    -0.1298,
+    300
+   ]
+  ],
+  "line": "Did you know, the comic novel Diary of a Nobody set its Brickfield Terrace on Holloway Road?",
+  "fact": "The comic novel Diary of a Nobody put its fictional Brickfield Terrace opposite Upper Holloway station, on the spot of 726 to 732 Holloway Road.",
+  "source": "Wikipedia: Holloway Road",
+  "year": 1892,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-marie-stopes-mothers-clinic",
+  "kind": "modern",
+  "score": 8,
+  "place": "61 Marlborough Road, Holloway",
+  "points": [
+   [
+    51.557,
+    -0.1173,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Marie Stopes opened a birth control clinic for mothers in Holloway in 1921?",
+  "fact": "In March 1921 Marie Stopes opened the Mothers' Clinic at 61 Marlborough Road, Holloway. Its midwives gave married women free birth control advice.",
+  "source": "Wikipedia: Holloway, London",
+  "year": 1921,
+  "topic": "people",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-highgate-hill-cable-tram",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Highgate Hill, Archway",
+  "points": [
+   [
+    51.5691,
+    -0.1421,
+    400
+   ]
+  ],
+  "line": "Did you know, Highgate Hill had San Francisco-style cable trams from 1884?",
+  "fact": "From 1884 trams hauled by cable ran up Highgate Hill. They were designed by William Eppelsheimer, who created the grip on San Francisco's cable cars.",
+  "source": "Wikipedia: Highgate Hill Cable Tramway",
+  "year": 1884,
+  "topic": "transport",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-whittington-leper-house",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Whittington Hospital, Archway",
+  "points": [
+   [
+    51.5665,
+    -0.1395,
+    350
+   ]
+  ],
+  "line": "Did you know, the Whittington Hospital's site in Archway began as a home for lepers in 1473?",
+  "fact": "In 1473 a home for lepers, St Anthony's Chapel and Lazar House, was built in Archway, on the site later taken by Whittington Hospital.",
+  "source": "Wikipedia: Whittington Hospital",
+  "year": 1473,
+  "topic": "buildings",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-st-josephs-black-dog-inn",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Joseph's Church, Highgate Hill",
+  "points": [
+   [
+    51.5688,
+    -0.14196,
+    300
+   ]
+  ],
+  "line": "Did you know, St Joseph's Church on Highgate Hill started out inside an inn?",
+  "fact": "St Joseph's, a Catholic church on Highgate Hill, began in 1858 in the Old Black Dog Inn, with a chapel downstairs and its community living upstairs.",
+  "source": "Wikipedia: St Joseph's Church, Highgate",
+  "year": 1858,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-north-library-war-hospital",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Library, Upper Holloway",
+  "points": [
+   [
+    51.56042,
+    -0.12164,
+    250
+   ]
+  ],
+  "line": "Did you know, North Library in Upper Holloway was a military hospital from 1916 to 1919?",
+  "fact": "From 1916 to 1919, North Library in Upper Holloway was a military hospital. Its 80 beds saw 2,045 men pass through for treatment.",
+  "source": "Wikipedia: North Library (Islington)",
+  "year": 1916,
+  "topic": "war",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-tufnell-park-julian-sandy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Tufnell Park",
+  "points": [
+   [
+    51.557,
+    -0.134,
+    600
+   ]
+  ],
+  "line": "Did you know, Tufnell Park was a running joke for the BBC radio comedians Julian and Sandy?",
+  "fact": "Tufnell Park's shabby-genteel image made it a stock joke in comedy. Julian and Sandy, the camp BBC radio double act, mentioned it again and again.",
+  "source": "Wikipedia: Tufnell Park",
+  "year": 1965,
+  "topic": "comedy",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-new-beacon-books",
+  "kind": "modern",
+  "score": 7,
+  "place": "76 Stroud Green Road, Finsbury Park",
+  "points": [
+   [
+    51.568,
+    -0.1096,
+    250
+   ]
+  ],
+  "line": "Did you know, a Finsbury Park bookshop began as a Caribbean publisher run from a Hornsey flat?",
+  "fact": "New Beacon Books, a Caribbean bookshop on Stroud Green Road, began in 1966 as a publisher run from the flat of John La Rose and Sarah White.",
+  "source": "Wikipedia: New Beacon Books",
+  "year": 1966,
+  "topic": "books",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-newington-green-henry-viii-hunting",
+  "kind": "tudor",
+  "score": 7,
+  "place": "South side, Newington Green",
+  "points": [
+   [
+    51.5514,
+    -0.0851,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry VIII hunted wild bulls and boars from a house on Newington Green?",
+  "fact": "Henry VIII used a house on the south side of Newington Green for hunting. The forest around it had wild bulls, stags and boars.",
+  "source": "Wikipedia: Newington Green",
+  "year": 1530,
+  "topic": "royals",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-newington-green-percy-boleyn",
+  "kind": "tudor",
+  "score": 9,
+  "place": "North side, Newington Green",
+  "points": [
+   [
+    51.5514,
+    -0.0851,
+    300
+   ]
+  ],
+  "line": "Did you know, Anne Boleyn's fiancé lived on Newington Green, and later sat on the jury that convicted her?",
+  "fact": "In 1523 Henry Percy of Newington Green became engaged to Anne Boleyn, but the match was forbidden. In 1536 he sat on the jury that convicted her.",
+  "source": "Wikipedia: Newington Green",
+  "year": 1523,
+  "topic": "royals",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-mildmay-line-hospital",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mildmay Park, Mildmay",
+  "points": [
+   [
+    51.549,
+    -0.084,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Overground's Mildmay line is named after a hospital that pioneered AIDS care?",
+  "fact": "The London Overground's Mildmay line is named after Mildmay Mission Hospital, which began pioneering care for patients with HIV and AIDS in the 1980s.",
+  "source": "Wikipedia: Newington Green",
+  "year": 1985,
+  "topic": "science",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-mildmay-club-krays",
+  "kind": "modern",
+  "score": 6,
+  "place": "Mildmay Club, Newington Green",
+  "points": [
+   [
+    51.5514,
+    -0.0851,
+    250
+   ]
+  ],
+  "line": "Did you know, a Newington Green working men's club appeared in the 1990 film The Krays?",
+  "fact": "The Mildmay Club, a working men's club on Newington Green, was used for the 1990 film The Krays, about the East End gangsters Ronnie and Reggie Kray.",
+  "source": "Wikipedia: Newington Green",
+  "year": 1990,
+  "topic": "film",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-poets-road-synagogue",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Poets Road, Canonbury",
+  "points": [
+   [
+    51.5517,
+    -0.0867,
+    300
+   ]
+  ],
+  "line": "Did you know, a synagogue built by Jews fleeing Russian pogroms stood on Poets Road until 1970?",
+  "fact": "Jews fleeing pogroms in the Russian Empire built a synagogue on Poets Road, Canonbury, in 1885. It was knocked down in 1970 for council flats.",
+  "source": "Wikipedia: Dalston Synagogue",
+  "year": 1885,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-finsbury-park-mosque-origin",
+  "kind": "modern",
+  "score": 6,
+  "place": "Finsbury Park Mosque, Finsbury Park",
+  "points": [
+   [
+    51.5636,
+    -0.1057,
+    300
+   ]
+  ],
+  "line": "Did you know, Finsbury Park Mosque began as a prayer room in a guest house?",
+  "fact": "Finsbury Park Mosque began in the 1960s as a prayer room in a guest house on Woodfall Road, used by a handful of Bangladeshi Muslims working locally.",
+  "source": "Wikipedia: Finsbury Park Mosque",
+  "year": 1965,
+  "topic": "religion",
+  "area": "Islington"
+ },
+ {
+  "id": "is-n-blackstock-road-boarded-river",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Blackstock Road, Highbury",
+  "points": [
+   [
+    51.5625,
+    -0.10105,
+    400
+   ]
+  ],
+  "line": "Did you know, Blackstock Road was once Boarded River Lane, after a wooden aqueduct carrying London's water?",
+  "fact": "Blackstock Road began as Boarded River Lane, a dirt track named after a 462-foot wooden aqueduct carrying the New River, London's drinking water.",
+  "source": "Wikipedia: Blackstock Road",
+  "year": 1700,
+  "topic": "names",
+  "area": "Islington"
+ }
+]

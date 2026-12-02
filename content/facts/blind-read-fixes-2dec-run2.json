@@ -1,0 +1,174 @@
+[
+ {
+  "id": "hk-s-haggerston-park-v2",
+  "old_fact": "Haggerston Park was laid out over derelict houses, a tile maker and Shoreditch Gasworks, which a V-2 rocket badly damaged in 1944.",
+  "fact": "Haggerston Park was laid out partly on the site of Shoreditch Gasworks, which a V-2 rocket badly damaged in 1944.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-s-vegetable-sermon",
+  "old_fact": "The gardener Thomas Fairchild paid for a yearly sermon at St Leonard's, Shoreditch. It was locally called the Vegetable Sermon and ran into the 1990s.",
+  "fact": "The gardener Thomas Fairchild paid for a yearly sermon on plants and creation at St Leonard's, Shoreditch. Locals called it the Vegetable Sermon.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-s-margaret-brayne",
+  "old_fact": "When Margaret Brayne came to claim half of The Theatre, a Shoreditch playhouse her husband had backed, the actor Richard Burbage beat her ally.",
+  "fact": "The widow Margaret Brayne went to The Theatre, a Shoreditch playhouse her husband had funded, to claim half of it. After a fight she left with nothing.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-s-little-sisters",
+  "dropped": true,
+  "fact": "In 1989 the Little Sisters of Jesus, a Catholic order of nuns, set up a community in a council flat on the 13th floor of a Haggerston tower block."
+ },
+ {
+  "id": "hk-m-alternative-miss-world",
+  "dropped": true,
+  "fact": "In 1972 the first Alternative Miss World was held in a converted jigsaw factory on Downham Road, De Beauvoir Town. David Hockney came."
+ },
+ {
+  "id": "hk-m-sutton-place-soot",
+  "old_fact": "The Georgian houses of Sutton Place, Homerton, were coated in soot, then had fine white lines painted on the mortar to look like finer brickwork.",
+  "fact": "To make the brickwork look finer, the Georgian houses of Sutton Place, Homerton, were coated in soot, then had thin white lines painted on the mortar.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-m-two-black-boys-sweeps",
+  "old_fact": "The Two Black Boys, a pub on Well Street, South Hackney, was named for chimney sweeps living in a moated medieval house once owned by knights.",
+  "fact": "The Two Black Boys, a pub on Well Street, South Hackney, was named after chimney sweeps who lived in an old moated house on the street in the 1700s.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-n-flint-axes-common",
+  "old_fact": "On Stoke Newington Common, people made flint axes about 400,000 years ago. W.G. Smith found their axe factory there in 1878.",
+  "fact": "People made flint axes on Stoke Newington Common about 400,000 years ago. Their axe factory was found on the common in 1878.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "hk-n-giraffes-yoakley-road",
+  "dropped": true,
+  "fact": "For part of each year, giraffes lived on a small farm in Yoakley Road, Stoke Newington, close to Abney Park Cemetery."
+ },
+ {
+  "id": "hk-n-rupert-gun-mill",
+  "dropped": true,
+  "fact": "Prince Rupert built a watermill on Hackney Marshes to bore guns by a better, secret method. The secret died with him in 1682 and the business failed."
+ },
+ {
+  "id": "is-s-mount-pleasant-name",
+  "old_fact": "Post Office clerks disliked the prison name Coldbath Fields, so the sorting office took Mount Pleasant, a street ironically named after a cinder dump.",
+  "fact": "Mount Pleasant sorting office avoided the prison name Coldbath Fields and borrowed a street's name, given in jest in the 1730s to a cinder dump.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-s-hogarth-coffee-latin",
+  "old_fact": "In 1703 Richard Hogarth, the painter William Hogarth's father, opened a coffee house in St John's Gate, Clerkenwell, with Latin lessons.",
+  "fact": "In 1703 the painter William Hogarth's father opened a coffee house in St John's Gate, Clerkenwell, that offered Latin lessons along with the coffee.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-s-priory-court-plays",
+  "old_fact": "Under Elizabeth I, Clerkenwell's old priory housed the team behind court plays: tailors, painters and stage crews, who rehearsed in its great hall.",
+  "fact": "Under Elizabeth I, Clerkenwell Priory housed the tailors, painters and stage crews who made the royal court's plays. They rehearsed in its great hall.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-s-foundery-cannon-chapel",
+  "old_fact": "John Wesley's first London chapel, from 1739, was the Foundery in Moorfields, a cannon works closed after a steam explosion killed its owner in 1716.",
+  "fact": "John Wesley's first London chapel, from 1739, was the Foundery in Moorfields: an old foundry that had cast brass cannon for the British army.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-s-spa-fields-cooperative",
+  "old_fact": "In 1821 London printers founded a cooperative community at Spa Fields in Clerkenwell, on Robert Owen's ideas. Its families lived together until 1824.",
+  "fact": "In 1821 a group of London printers set up a cooperative community at Spa Fields in Clerkenwell, where their families lived together until 1824.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-housmans-arrowsmith",
+  "old_fact": "In 1974 Pat Arrowsmith, a peace campaigner on the run from prison, went to Housmans on Caledonian Road and the press were called. She was carried out.",
+  "fact": "In 1974 the escaped peace campaigner Pat Arrowsmith was arrested at the Peace News office on Caledonian Road. She refused to walk and was carried out.",
+  "old_line": "Did you know, an escaped peace campaigner was arrested at a Caledonian Road bookshop after the press were called?",
+  "line": "Did you know, an escaped peace campaigner had to be carried out of a Caledonian Road office in 1974?"
+ },
+ {
+  "id": "is-m-keskidee-dub-poetry",
+  "old_fact": "The poet Linton Kwesi Johnson developed dub poetry at the Keskidee Centre on Gifford Street, an arts centre for the Black community.",
+  "fact": "The poet Linton Kwesi Johnson developed dub poetry, his poems staged with reggae music, at the Keskidee Centre, a Black arts centre on Gifford Street.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-angel-monopoly-tea",
+  "old_fact": "In 1935 Victor Watson of the games firm John Waddington and his secretary Marjory Philips chose the Angel for Monopoly while taking tea in its cafe.",
+  "fact": "In 1935 the Angel, Islington, became a Monopoly square because a boss at the games firm John Waddington picked it while taking tea in the cafe there.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-canal-museum-ice-wells",
+  "old_fact": "The London Canal Museum fills Carlo Gatti's old ice warehouse. Its wells held ice from Norway, then were sealed and forgotten until the 1980s.",
+  "fact": "Under the London Canal Museum, a King's Cross ice warehouse, wells that held ice shipped from Norway were sealed and forgotten until the 1980s.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-camden-passage-newgate-shed",
+  "old_fact": "The windowless brick tram shed by Camden Passage was a tribute to Newgate Prison, demolished in 1902, three years before the shed was built.",
+  "fact": "The windowless brick tram shed by Camden Passage was designed to echo Newgate Prison, which was pulled down in 1902, 3 years before the shed went up.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-commerce-frieze-storage",
+  "old_fact": "The stone frieze in Battishill Gardens came from a City trading hall pulled down in 1922. It sat in storage for fifty years until it went up in 1975.",
+  "fact": "The stone frieze in Battishill Gardens, Islington, came from the Hall of Commerce, a City merchants' hall. After 1922 it sat in storage for 50 years.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-n-archway-tube-two-carriages",
+  "old_fact": "For years after Archway tube station opened in 1907, the last two carriages of each train were kept for trips from Archway to Tottenham Court Road.",
+  "fact": "After Archway tube station opened in 1907, each train's last 2 carriages ran nonstop to Tottenham Court Road, waiting in the tunnel at stops between.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-n-wessex-pistols-queen",
+  "old_fact": "The band the Sex Pistols made their only studio album at Wessex Studios, an old church hall on Highbury New Park, while Queen recorded there too.",
+  "fact": "The band the Sex Pistols made their only studio album at Wessex Studios, a former church hall of 1881 on Highbury New Park.",
+  "old_line": "Did you know, the Sex Pistols and Queen once recorded at the same time in a Highbury church hall?",
+  "line": "Did you know, the Sex Pistols made their only studio album in an old Highbury church hall?"
+ },
+ {
+  "id": "is-n-drayton-park-ffestiniog",
+  "old_fact": "When Drayton Park's tube train sheds closed, the Ffestiniog Railway in North Wales bought their little-worn track. It was lifted in June 1977.",
+  "fact": "When the tube train sheds at Drayton Park closed, their barely used track was in such good shape that the Ffestiniog Railway in North Wales bought it.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-n-st-josephs-black-dog-inn",
+  "old_fact": "St Joseph's, a Catholic church on Highgate Hill, began in 1858 in the Old Black Dog Inn, with a chapel downstairs and its Passionist order upstairs.",
+  "fact": "St Joseph's, a Catholic church on Highgate Hill, began in 1858 in the Old Black Dog Inn, with a chapel downstairs and its community living upstairs.",
+  "old_line": null,
+  "line": null
+ },
+ {
+  "id": "is-m-city-road-station-heat",
+  "dropped": true,
+  "why": "hidden part is 2020 (rule 14 spirit), present tense"
+ }
+]

@@ -1,0 +1,2116 @@
+[
+ {
+  "id": "hk-s-pimlico-publican",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Hoxton Street, Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Pimlico district may take its name from a Hoxton publican?",
+  "fact": "The Pimlico district is said to be named after Ben Pimlico, a Hoxton publican whose public gardens near Hoxton Street were known for his beer.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1598,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-monteagle-letter",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Hoxton Street, Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the warning letter that foiled the Gunpowder Plot was delivered to a house in Hoxton?",
+  "fact": "In October 1605 Lord Monteagle's house on Hoxton Street got a stranger's letter warning him off Parliament. It led to the Gunpowder Plot's discovery.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1605,
+  "topic": "politics",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-jonson-duel",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Hoxton Fields, Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Ben Jonson killed an actor in a duel in Hoxton and escaped the gallows?",
+  "fact": "In 1598 the playwright Ben Jonson killed the actor Gabriel Spencer in a duel in Hoxton Fields. He dodged hanging by proving he could read.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1598,
+  "topic": "crime",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-rubbish-power-station",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Coronet Street, Hoxton",
+  "points": [
+   [
+    51.5277,
+    -0.08125,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Shoreditch once made its electricity by burning its rubbish?",
+  "fact": "In 1896 Shoreditch built a power station on Coronet Street that burned local rubbish to make electricity. Its motto: Out of the dust, light and power.",
+  "source": "Wikipedia: Metropolitan Borough of Shoreditch",
+  "year": 1896,
+  "topic": "invention",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-hitchcock-start",
+  "kind": "modern",
+  "score": 8,
+  "place": "Islington Studios, Poole Street, Hoxton",
+  "points": [
+   [
+    51.53506,
+    -0.08772,
+    300
+   ]
+  ],
+  "line": "Did you know, Alfred Hitchcock got his start in films in Hoxton?",
+  "fact": "Alfred Hitchcock started in films writing captions at Islington Studios on Poole Street, Hoxton, a film studio built in a railway power station.",
+  "source": "Wikipedia: Islington Studios",
+  "year": 1920,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-hoxton-hall-quakers",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hoxton Hall, Hoxton Street, Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hoxton music hall survived almost unchanged because Quakers worshipped in it?",
+  "fact": "Hoxton Hall, a music hall opened in 1863 on Hoxton Street, kept its original form largely because Quakers used it as a meeting house for many years.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1863,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-marie-lloyd-family",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "line": "Did you know, the music hall star Marie Lloyd was born in Hoxton, eldest of nine?",
+  "fact": "The music hall star Marie Lloyd was born in Hoxton in 1870, the eldest of nine children. Seven of her brothers and sisters also went on the stage.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1870,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-walbrook-curtain-road",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Curtain Road, Shoreditch",
+  "points": [
+   [
+    51.52458,
+    -0.08,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the river Walbrook rose in Hoxton and ran down Curtain Road?",
+  "fact": "The river Walbrook rose in Hoxton and flowed along what became Curtain Road. There it was known as the Deepditch, Flood Ditch or just The Ditch.",
+  "source": "Wikipedia: Shoreditch",
+  "year": 1200,
+  "topic": "nature",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-standard-real-rain",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Shoreditch High Street, Shoreditch",
+  "points": [
+   [
+    51.5242,
+    -0.0775,
+    400
+   ]
+  ],
+  "line": "Did you know, a Shoreditch theatre once put real rain and a real flood on stage?",
+  "fact": "The Standard, a theatre on Shoreditch High Street, once boasted of a drama with a live horse, real rain, a real flood and a real balloon.",
+  "source": "Wikipedia: Shoreditch",
+  "year": 1860,
+  "topic": "art",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-boxers-battalion",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shoreditch Town Hall, Old Street, Shoreditch",
+  "points": [
+   [
+    51.52696,
+    -0.07918,
+    300
+   ]
+  ],
+  "line": "Did you know, Shoreditch raised its own army battalion in the First World War?",
+  "fact": "In the First World War Shoreditch raised its own battalion of volunteers, nicknamed the Boxers' Battalion, who signed up at Shoreditch Town Hall.",
+  "source": "Wikipedia: Shoreditch",
+  "year": 1915,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-haggerston-park-v2",
+  "kind": "modern",
+  "score": 7,
+  "place": "Haggerston Park, Haggerston",
+  "points": [
+   [
+    51.5331,
+    -0.0675,
+    500
+   ]
+  ],
+  "line": "Did you know, Haggerston Park was once a gasworks hit by a V-2 rocket?",
+  "fact": "Haggerston Park was laid out partly on the site of Shoreditch Gasworks, which a V-2 rocket badly damaged in 1944.",
+  "source": "Wikipedia: Haggerston Park",
+  "year": 1944,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-tarleton-yorick",
+  "kind": "tudor",
+  "score": 8,
+  "place": "St Leonard's Church, Shoreditch",
+  "points": [
+   [
+    51.5267,
+    -0.0772,
+    300
+   ]
+  ],
+  "line": "Did you know, the comedian who may have inspired Shakespeare's Yorick is buried in Shoreditch?",
+  "fact": "Richard Tarleton, an Elizabethan comedian buried in St Leonard's church, Shoreditch, is believed to be the model for Shakespeare's Yorick.",
+  "source": "Wikipedia: Shoreditch",
+  "year": 1588,
+  "topic": "comedy",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-vegetable-sermon",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Leonard's Church, Shoreditch",
+  "points": [
+   [
+    51.5267,
+    -0.0772,
+    300
+   ]
+  ],
+  "line": "Did you know, a Shoreditch church held a yearly Vegetable Sermon until the 1990s?",
+  "fact": "The gardener Thomas Fairchild paid for a yearly sermon on plants and creation at St Leonard's, Shoreditch. Locals called it the Vegetable Sermon.",
+  "source": "Wikipedia: St Leonard's, Shoreditch",
+  "year": 1724,
+  "topic": "traditions",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-theatre-night-move",
+  "kind": "tudor",
+  "score": 9,
+  "place": "The Theatre, Curtain Road, Shoreditch",
+  "points": [
+   [
+    51.52458,
+    -0.08,
+    300
+   ]
+  ],
+  "line": "Did you know, the Globe was built from a Shoreditch playhouse taken apart overnight?",
+  "fact": "On the night of 28 December 1598, defying their landlord, carpenters took apart The Theatre, a Shoreditch playhouse. Its timbers became the Globe.",
+  "source": "Wikipedia: The Theatre",
+  "year": 1598,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-margaret-brayne",
+  "kind": "tudor",
+  "score": 7,
+  "place": "The Theatre, Curtain Road, Shoreditch",
+  "points": [
+   [
+    51.52458,
+    -0.08,
+    300
+   ]
+  ],
+  "line": "Did you know, a widow who claimed half of a Shoreditch playhouse was sent away empty-handed?",
+  "fact": "The widow Margaret Brayne went to The Theatre, a Shoreditch playhouse her husband had funded, to claim half. After a fight she left with nothing.",
+  "source": "Wikipedia: The Theatre",
+  "year": 1590,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-box-office",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Curtain Theatre, Hewett Street, Shoreditch",
+  "points": [
+   [
+    51.52306,
+    -0.07972,
+    300
+   ]
+  ],
+  "line": "Did you know, a dig at a Shoreditch playhouse showed where the term box office comes from?",
+  "fact": "The Curtain, a Shoreditch playhouse, kept entry money in clay boxes that were smashed open in an office. That gave us the term box office.",
+  "source": "Wikipedia: Curtain Theatre",
+  "year": 1577,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-curtain-name",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Curtain Theatre, Hewett Street, Shoreditch",
+  "points": [
+   [
+    51.52306,
+    -0.07972,
+    300
+   ]
+  ],
+  "line": "Did you know, the Curtain playhouse in Shoreditch wasn't named after a stage curtain?",
+  "fact": "The Curtain, a Shoreditch playhouse of 1577, was named after Curtain Close, a plot by the walls of Holywell Priory, not after a stage curtain.",
+  "source": "Wikipedia: Curtain Theatre",
+  "year": 1577,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-alice-hampton-pepper",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Holywell Priory, Holywell Lane, Shoreditch",
+  "points": [
+   [
+    51.52507,
+    -0.07995,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman paid her rent to a Shoreditch nunnery in pepper?",
+  "fact": "In 1492 Alice Hampton, a rich single woman, paid Holywell Priory, a Shoreditch nunnery, 8 pounds of pepper a year to live in 2 small rooms there.",
+  "source": "Wikipedia: Holywell Priory",
+  "year": 1492,
+  "topic": "everyday",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-holywell-abduction",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Holywell Priory, Holywell Lane, Shoreditch",
+  "points": [
+   [
+    51.52507,
+    -0.07995,
+    300
+   ]
+  ],
+  "line": "Did you know, men once broke into a Shoreditch nunnery to carry off a woman?",
+  "fact": "In 1357 men broke into Holywell Priory, a Shoreditch nunnery, and seized Joan, a woman in the prioress's care, to force her into a marriage.",
+  "source": "Wikipedia: Holywell Priory",
+  "year": 1357,
+  "topic": "crime",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-sweeney-todd-britannia",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Britannia Theatre, Hoxton Street, Hoxton",
+  "points": [
+   [
+    51.5346,
+    -0.07428,
+    300
+   ]
+  ],
+  "line": "Did you know, a Sweeney Todd play was written for a Hoxton theatre in 1847?",
+  "fact": "The String of Pearls, a Sweeney Todd melodrama, was written in 1847 especially for the Britannia, a theatre on Hoxton Street.",
+  "source": "Wikipedia: Britannia Theatre",
+  "year": 1847,
+  "topic": "books",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-sarah-lane",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Britannia Theatre, Hoxton Street, Hoxton",
+  "points": [
+   [
+    51.5346,
+    -0.07428,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hoxton theatre was run for decades by a woman who acted until 76?",
+  "fact": "Sarah Lane ran the Britannia, a theatre on Hoxton Street, from 1871 to 1899, starring in its pantomimes. She last went on stage aged 76.",
+  "source": "Wikipedia: Britannia Theatre",
+  "year": 1871,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-halley-haggerston",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Haggerston",
+  "points": [
+   [
+    51.53463,
+    -0.07663,
+    600
+   ]
+  ],
+  "line": "Did you know, the astronomer Edmond Halley was born in Haggerston?",
+  "fact": "Edmond Halley, the astronomer whose name was given to Halley's Comet, was born in 1656 in Haggerston, then a hamlet of Shoreditch.",
+  "source": "Wikipedia: Haggerston",
+  "year": 1656,
+  "topic": "science",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-michael-jackson",
+  "kind": "modern",
+  "score": 8,
+  "place": "Haggerston Park, Haggerston",
+  "points": [
+   [
+    51.5331,
+    -0.0675,
+    500
+   ]
+  ],
+  "line": "Did you know, Michael Jackson once landed by helicopter in Haggerston Park?",
+  "fact": "On 29 July 1992 Michael Jackson landed in Haggerston Park by helicopter with Mickey and Minnie Mouse, to visit a children's hospital nearby.",
+  "source": "Wikipedia: Haggerston Park",
+  "year": 1992,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-holy-trinity-altar",
+  "kind": "modern",
+  "score": 8,
+  "place": "Holy Trinity Church, Hoxton",
+  "points": [
+   [
+    51.53109,
+    -0.0917,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hoxton church altar was rebuilt from the stones of six bombed churches?",
+  "fact": "After bombing in 1941, Holy Trinity, a Hoxton church, remade its high altar from stones of 6 local churches bombed out in 1940 and 1941.",
+  "source": "Wikipedia: Holy Trinity, Hoxton",
+  "year": 1942,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-durand-tins",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Hoxton Square, Hoxton",
+  "points": [
+   [
+    51.5277,
+    -0.08125,
+    300
+   ]
+  ],
+  "line": "Did you know, the man who patented tinning food lived on Hoxton Square?",
+  "fact": "In 1810 Hoxton Square was home to Peter Durand, who took out a patent for tinning food.",
+  "source": "Wikipedia: Hoxton Square",
+  "year": 1810,
+  "topic": "invention",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-blue-note",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hoxton Square, Hoxton",
+  "points": [
+   [
+    51.5277,
+    -0.08125,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hoxton Square club helped shape acid jazz and drum and bass?",
+  "fact": "The Blue Note, a club on Hoxton Square first called the Bass Clef, was central to the acid jazz and drum and bass scenes.",
+  "source": "Wikipedia: Hoxton Square",
+  "year": 1995,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-bishopsgate-guards",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bishopsgate station, Shoreditch High Street, Shoreditch",
+  "points": [
+   [
+    51.5234,
+    -0.07675,
+    300
+   ]
+  ],
+  "line": "Did you know, a Shoreditch railway terminus was built under armed guard?",
+  "fact": "Bishopsgate, a railway terminus on Shoreditch High Street opened in 1840, was built under armed guard because the area was so poor and lawless.",
+  "source": "Wikipedia: Bishopsgate railway station",
+  "year": 1840,
+  "topic": "transport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-clerks-house",
+  "kind": "georgian",
+  "score": 8,
+  "place": "The Clerk's House, Shoreditch High Street, Shoreditch",
+  "points": [
+   [
+    51.52677,
+    -0.07778,
+    250
+   ]
+  ],
+  "line": "Did you know, a tiny Shoreditch house may have been a lookout against body snatchers?",
+  "fact": "The Clerk's House, built in 1735 by St Leonard's churchyard, Shoreditch, is believed to have been a watch house for spotting body snatchers.",
+  "source": "Wikipedia: The Clerk's House",
+  "year": 1735,
+  "topic": "crime",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-kelly-inquest",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Shoreditch Town Hall, Old Street, Shoreditch",
+  "points": [
+   [
+    51.52696,
+    -0.07918,
+    300
+   ]
+  ],
+  "line": "Did you know, the inquest into the last Whitechapel murders victim was held in Shoreditch?",
+  "fact": "In November 1888 Shoreditch Town Hall held the inquest into the death of Mary Jane Kelly, last victim of the Whitechapel murders.",
+  "source": "Wikipedia: Shoreditch Town Hall",
+  "year": 1888,
+  "topic": "crime",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-parrott-mile",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Old Street, Shoreditch",
+  "points": [
+   [
+    51.52653,
+    -0.08246,
+    400
+   ]
+  ],
+  "line": "Did you know, a man may have run a four-minute mile down Old Street in 1770?",
+  "fact": "Some say James Parrott ran a four-minute mile in 1770, racing the length of Old Street to St Leonard's church. It was accepted at the time.",
+  "source": "Wikipedia: Old Street",
+  "year": 1770,
+  "topic": "sport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-roman-coins",
+  "kind": "roman",
+  "score": 8,
+  "place": "Principal Place, Worship Street, Shoreditch",
+  "points": [
+   [
+    51.5216,
+    -0.0786,
+    300
+   ]
+  ],
+  "line": "Did you know, 133 Roman gold and silver coins were dug up in Shoreditch?",
+  "fact": "In 2012 archaeologists at Principal Place, Shoreditch, found 133 Roman gold and silver coins, worth about 12 years of a soldier's pay.",
+  "source": "Wikipedia: Principal Place",
+  "year": 405,
+  "topic": "ancient",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-wenlock-basin",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Wenlock Basin, Hoxton",
+  "points": [
+   [
+    51.5323,
+    -0.09571,
+    300
+   ]
+  ],
+  "line": "Did you know, opening a Hoxton canal basin lowered the Regent's Canal by 13 inches?",
+  "fact": "When Wenlock Basin opened in 1826, its dam collapsed and the Regent's Canal dropped 13 inches. Canal traffic stopped until rain refilled it.",
+  "source": "Wikipedia: Wenlock Basin",
+  "year": 1826,
+  "topic": "transport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-st-mary-wanstead",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Haggerston",
+  "points": [
+   [
+    51.5344,
+    -0.07083,
+    300
+   ]
+  ],
+  "line": "Did you know, a Haggerston church tower was built with stone from a demolished mansion?",
+  "fact": "St Mary's, a Haggerston church by John Nash, got its very tall tower thanks to cheap Bath stone bought from the demolished mansion Wanstead House.",
+  "source": "Wikipedia: St Mary, Haggerston",
+  "year": 1827,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-plague-pits",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Fairchild House, Pitfield Street, Hoxton",
+  "points": [
+   [
+    51.5295,
+    -0.0824,
+    300
+   ]
+  ],
+  "line": "Did you know, the lawns of a Hoxton council estate cover plague pits?",
+  "fact": "The grass around Fairchild House, a 1950 council block in Hoxton, covers several plague pits from 1665, as signs on the estate warned.",
+  "source": "Wikipedia: Fairchild House, Hoxton",
+  "year": 1665,
+  "topic": "secrets",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-quennell-rooms",
+  "kind": "modern",
+  "score": 6,
+  "place": "Museum of the Home, Kingsland Road, Hoxton",
+  "points": [
+   [
+    51.53174,
+    -0.07622,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman curator began the period rooms at Hoxton's Geffrye Museum?",
+  "fact": "Marjorie Quennell, curator of the Geffrye Museum in Hoxton from 1935 to 1940, introduced its rooms furnished in the style of different periods.",
+  "source": "Wikipedia: Museum of the Home",
+  "year": 1935,
+  "topic": "design",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-s-hoxton-fin",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hoxton",
+  "points": [
+   [
+    51.534,
+    -0.085,
+    600
+   ]
+  ],
+  "line": "Did you know, Hoxton gave its name to a haircut, the Hoxton Fin?",
+  "fact": "By the end of the 20th century Hoxton's fashionable new residents had their own haircut, the Hoxton Fin, worn by Fran Healy of the band Travis.",
+  "source": "Wikipedia: Hoxton",
+  "year": 1999,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-lenin-stalin-southgate-road",
+  "kind": "modern",
+  "score": 9,
+  "place": "Brotherhood Church, Southgate Road, De Beauvoir Town",
+  "points": [
+   [
+    51.5438,
+    -0.08058,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Lenin and Stalin met in a church on Southgate Road in 1907?",
+  "fact": "In 1907 Lenin, Stalin and Trotsky met at the Brotherhood Church on Southgate Road, De Beauvoir Town, to debate how to bring revolution to Russia.",
+  "source": "Wikipedia: De Beauvoir Town",
+  "year": 1907,
+  "topic": "politics",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-mole-man-tunnels",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mortimer Road, De Beauvoir Town",
+  "points": [
+   [
+    51.5432,
+    -0.0791,
+    300
+   ]
+  ],
+  "line": "Did you know, a De Beauvoir Town man dug tunnels 8 metres deep under his own house?",
+  "fact": "William Lyttle, a retired engineer, dug tunnels 8 m deep under his house in De Beauvoir Town, until a court order banned him from it in 2006.",
+  "source": "Wikipedia: De Beauvoir Town",
+  "year": 2006,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-clown-egg-register",
+  "kind": "modern",
+  "score": 9,
+  "place": "Holy Trinity Church, Dalston",
+  "points": [
+   [
+    51.54433,
+    -0.07314,
+    300
+   ]
+  ],
+  "line": "Did you know, a Dalston church kept a register of clowns' faces painted on eggs?",
+  "fact": "From 1946 a chemist, Stan Bult, painted each clown's make-up on an egg so no two clowns shared a face. The eggs went to Holy Trinity Church, Dalston.",
+  "source": "Wikipedia: Clowns Gallery-Museum",
+  "year": 1946,
+  "topic": "traditions",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-clowns-church-service",
+  "kind": "modern",
+  "score": 8,
+  "place": "Holy Trinity Church, Dalston",
+  "points": [
+   [
+    51.54441,
+    -0.073,
+    300
+   ]
+  ],
+  "line": "Did you know, clowns in full costume came to a Dalston church every February?",
+  "fact": "From 1959 clowns in full costume came to Holy Trinity, a Dalston church, each February for a service honouring the clown Joseph Grimaldi.",
+  "source": "Wikipedia: Holy Trinity Church, Dalston",
+  "year": 1959,
+  "topic": "traditions",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-four-aces-circus-elephants",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Four Aces Club, Dalston Lane, Dalston",
+  "points": [
+   [
+    51.546,
+    -0.0741,
+    300
+   ]
+  ],
+  "line": "Did you know, elephants performed in the Dalston Lane building that became the Four Aces reggae club?",
+  "fact": "The Four Aces, a reggae club on Dalston Lane, was in a theatre built in 1886 for Robert Fossett's Circus, where elephants performed with acrobats.",
+  "source": "Wikipedia: The Four Aces Club",
+  "year": 1886,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-four-aces-west-indian-club",
+  "kind": "modern",
+  "score": 8,
+  "place": "Four Aces Club, Dalston Lane, Dalston",
+  "points": [
+   [
+    51.546,
+    -0.0741,
+    300
+   ]
+  ],
+  "line": "Did you know, Bob Marley and Stevie Wonder came to a Dalston club set up for West Indians?",
+  "fact": "In 1966 the Jamaican producer Sir Collins co-founded the Four Aces, a club for West Indians, later on Dalston Lane. Bob Marley and Stevie Wonder came.",
+  "source": "Wikipedia: The Four Aces Club",
+  "year": 1966,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-prodigy-first-show-labrynth",
+  "kind": "modern",
+  "score": 8,
+  "place": "Four Aces Club, Dalston Lane, Dalston",
+  "points": [
+   [
+    51.546,
+    -0.0741,
+    300
+   ]
+  ],
+  "line": "Did you know, the Prodigy played their first live show at a Dalston rave club?",
+  "fact": "The band the Prodigy played their first live show at Club Labrynth, a 1990s rave club in the old Four Aces building on Dalston Lane, Dalston.",
+  "source": "Wikipedia: The Four Aces Club",
+  "year": 1990,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-look-back-in-anger-buffet",
+  "kind": "modern",
+  "score": 8,
+  "place": "Dalston Junction station, Dalston",
+  "points": [
+   [
+    51.54539,
+    -0.07474,
+    300
+   ]
+  ],
+  "line": "Did you know, the film Look Back in Anger held its launch party in Dalston Junction's station buffet?",
+  "fact": "In 1959 scenes for the film Look Back in Anger were shot at Dalston Junction station, and its launch party took place in the station's buffet.",
+  "source": "Wikipedia: Dalston Junction railway station",
+  "year": 1959,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-fassett-square-albert-square",
+  "kind": "modern",
+  "score": 9,
+  "place": "Fassett Square, Dalston",
+  "points": [
+   [
+    51.5469,
+    -0.06583,
+    250
+   ]
+  ],
+  "line": "Did you know, EastEnders' Albert Square was modelled on Fassett Square in Dalston?",
+  "fact": "Fassett Square in Dalston inspired Albert Square in the BBC soap EastEnders. The BBC first planned to film there, but rebuilt it as a set at Elstree.",
+  "source": "Wikipedia: Dalston",
+  "year": 1984,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-eastenders-east-8",
+  "kind": "modern",
+  "score": 7,
+  "place": "Fassett Square, Dalston",
+  "points": [
+   [
+    51.5469,
+    -0.06583,
+    250
+   ]
+  ],
+  "line": "Did you know, EastEnders was first called East 8, after Hackney's E8 postcode?",
+  "fact": "The BBC soap EastEnders had the working title East 8, after Hackney's E8 postcode, until casting agents kept mistaking it for Estate.",
+  "source": "Wikipedia: Fassett Square",
+  "year": 1984,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-fry-laurie-st-marks-rise",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Mark's Rise, Dalston",
+  "points": [
+   [
+    51.545,
+    -0.07,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Stephen Fry and Hugh Laurie once shared a house in Dalston?",
+  "fact": "In the early 1980s the comedy performers Stephen Fry and Hugh Laurie shared a house on St Mark's Rise in Dalston.",
+  "source": "Wikipedia: Dalston",
+  "year": 1982,
+  "topic": "comedy",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-mosley-ridley-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ridley Road, Dalston",
+  "points": [
+   [
+    51.5481,
+    -0.0729,
+    300
+   ]
+  ],
+  "line": "Did you know, Dalston's Ridley Road saw violent clashes with Oswald Mosley's far-right rallies?",
+  "fact": "Oswald Mosley's far-right rallies targeted Dalston's large Jewish community in the 1930s, 40s and 60s, and locals fought them on Ridley Road.",
+  "source": "Wikipedia: Hackney, London",
+  "year": 1936,
+  "topic": "politics",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-kingsland-royal-hunting",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Kingsland, Dalston",
+  "points": [
+   [
+    51.545,
+    -0.076,
+    600
+   ]
+  ],
+  "line": "Did you know, Kingsland in Dalston was named after a royal hunting ground?",
+  "fact": "Kingsland, the old village at the heart of Dalston, was named after a royal hunting ground, a forest roamed by wild bulls, stags and boars.",
+  "source": "Wikipedia: Kingsland, London",
+  "year": 1520,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-kingsland-leper-hospital",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Kingsland, Dalston",
+  "points": [
+   [
+    51.545,
+    -0.076,
+    600
+   ]
+  ],
+  "line": "Did you know, Kingsland in Dalston had a leper hospital from 1280?",
+  "fact": "In 1280 the City of London founded a leper hospital at Kingsland, Dalston, one of ten on the main roads out of the city.",
+  "source": "Wikipedia: Kingsland, London",
+  "year": 1280,
+  "topic": "science",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-pepys-kingsland-archery",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Kingsland, Dalston",
+  "points": [
+   [
+    51.545,
+    -0.076,
+    600
+   ]
+  ],
+  "line": "Did you know, the young Samuel Pepys practised archery in Kingsland, Dalston?",
+  "fact": "In his youth the diarist Samuel Pepys lodged in Kingsland, then a village by Dalston, and shot there with bow and arrows.",
+  "source": "Wikipedia: Kingsland, London",
+  "year": 1645,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-tesco-well-street",
+  "kind": "modern",
+  "score": 9,
+  "place": "Well Street, Hackney",
+  "points": [
+   [
+    51.54167,
+    -0.04889,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Tesco began as a market stall on Well Street in Hackney?",
+  "fact": "The supermarket chain Tesco began in 1919 as a market stall on Well Street in Hackney.",
+  "source": "Wikipedia: Hackney Central",
+  "year": 1919,
+  "topic": "shops",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-anthony-1630",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Augustine's Tower, Hackney",
+  "points": [
+   [
+    51.5478,
+    -0.05474,
+    300
+   ]
+  ],
+  "line": "Did you know, Hackney's 1630 burial register records a black man called Anthony, aged 105?",
+  "fact": "In 1630 the burial register of Hackney's parish church recorded Anthony, a poor old black man aged 105, and that is all that is known of him.",
+  "source": "Wikipedia: Hackney Central",
+  "year": 1630,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-hackney-gurkhas",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hillman Street, Hackney",
+  "points": [
+   [
+    51.545,
+    -0.0564,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hackney's own soldiers were nicknamed the Hackney Gurkhas?",
+  "fact": "Hackney's own army battalions were nicknamed the Hackney Gurkhas, partly, some sources say, for the men's short stature after malnourished childhoods.",
+  "source": "Wikipedia: Hackney, London",
+  "year": 1914,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-hackney-battalion-juno",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hillman Street, Hackney",
+  "points": [
+   [
+    51.545,
+    -0.0564,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hackney's own battalion landed on Juno Beach on D-Day?",
+  "fact": "On D-Day in 1944, Hackney's own army battalion came ashore under fire at Juno Beach in Normandy, alongside Canadian troops.",
+  "source": "Wikipedia: Hackney, London",
+  "year": 1944,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-loddiges-nursery",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Well Street, Hackney",
+  "points": [
+   [
+    51.5433,
+    -0.05949,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hackney plant nursery showed off new plants from around the globe in the 1770s?",
+  "fact": "In the 1770s the German-born Joachim Conrad Loddiges founded a Hackney nursery whose heated glasshouses showed off new plants from around the globe.",
+  "source": "Wikipedia: Hackney, London",
+  "year": 1770,
+  "topic": "nature",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-empire-tv-studios",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hackney Empire, Mare Street",
+  "points": [
+   [
+    51.5455,
+    -0.0555,
+    250
+   ]
+  ],
+  "line": "Did you know, the Hackney Empire music hall was used as studios from the mid-1950s?",
+  "fact": "From the mid-1950s ATV used the Hackney Empire, a Mare Street music hall, as studios, filming shows such as the talent show Opportunity Knocks.",
+  "source": "Wikipedia: Hackney Empire",
+  "year": 1955,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-wick-ray-timing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hackney Wick Stadium, Hackney Wick",
+  "points": [
+   [
+    51.5469,
+    -0.02139,
+    400
+   ]
+  ],
+  "line": "Did you know, an electrician at a Hackney Wick greyhound track invented electronic race timing?",
+  "fact": "In the 1970s the chief electrician at Hackney Wick Stadium, a greyhound track, invented photoelectric race timing, ending hand timing.",
+  "source": "Wikipedia: Hackney Wick Stadium",
+  "year": 1975,
+  "topic": "invention",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-wick-receivership-night",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hackney Wick Stadium, Hackney Wick",
+  "points": [
+   [
+    51.5469,
+    -0.02139,
+    400
+   ]
+  ],
+  "line": "Did you know, Hackney Wick's rebuilt greyhound stadium went bust on its reopening night?",
+  "fact": "Hackney Wick Stadium, a greyhound track, reopened after a costly rebuild in October 1995 and went into receivership that same evening.",
+  "source": "Wikipedia: Hackney Wick Stadium",
+  "year": 1995,
+  "topic": "sport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-sutton-house-girls-school",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Sutton House, Homerton",
+  "points": [
+   [
+    51.5485,
+    -0.05043,
+    250
+   ]
+  ],
+  "line": "Did you know, a widow opened a girls' school in Sutton House, Homerton, in 1657?",
+  "fact": "In 1657 a widow, Sarah Freeman, opened a girls' boarding school in Sutton House, a Tudor manor house in Homerton. She ran it until her death in 1700.",
+  "source": "Wikipedia: Sutton House, London",
+  "year": 1657,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-sutton-house-blue-house",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sutton House, Homerton",
+  "points": [
+   [
+    51.5485,
+    -0.05043,
+    250
+   ]
+  ],
+  "line": "Did you know, squatters ran Homerton's Tudor Sutton House as a music venue in the 1980s?",
+  "fact": "In the mid-1980s squatters turned Sutton House, a Tudor manor house in Homerton, into the Blue House, a music venue and social centre.",
+  "source": "Wikipedia: Sutton House, London",
+  "year": 1985,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-sutton-place-soot",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Sutton Place, Homerton",
+  "points": [
+   [
+    51.5483,
+    -0.05028,
+    250
+   ]
+  ],
+  "line": "Did you know, a Georgian terrace in Homerton was coated in soot to look grander?",
+  "fact": "To make the brickwork look finer, the Georgian houses of Sutton Place, Homerton, were coated in soot, then had thin white lines painted on the mortar.",
+  "source": "Wikipedia: Sutton Place, Hackney",
+  "year": 1806,
+  "topic": "design",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-sutton-place-shopkeepers",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Sutton Place, Homerton",
+  "points": [
+   [
+    51.5483,
+    -0.05028,
+    250
+   ]
+  ],
+  "line": "Did you know, a Hackney grammar school was notorious for banning the sons of shopkeepers?",
+  "fact": "Hackney Proprietary Grammar school, which opened on Sutton Place in 1830, became notorious for banning the sons of shopkeepers.",
+  "source": "Wikipedia: Sutton Place, Hackney",
+  "year": 1830,
+  "topic": "everyday",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-german-hospital-interned",
+  "kind": "modern",
+  "score": 8,
+  "place": "German Hospital, Dalston",
+  "points": [
+   [
+    51.5471,
+    -0.0671,
+    300
+   ]
+  ],
+  "line": "Did you know, Dalston's German Hospital had its German staff interned in the Second World War?",
+  "fact": "The German Hospital in Dalston opened in 1845 for London's German speakers. Its German staff were interned in the Second World War, but not the First.",
+  "source": "Wikipedia: German Hospital, Dalston",
+  "year": 1939,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-st-augustine-mortuary",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Augustine's Tower, Hackney",
+  "points": [
+   [
+    51.5478,
+    -0.05474,
+    250
+   ]
+  ],
+  "line": "Did you know, St Augustine's Tower in Hackney was once used as a mortuary?",
+  "fact": "St Augustine's Tower, all that's left of Hackney's old parish church, was later used as a public mortuary and as a tool shed for the gardens.",
+  "source": "Wikipedia: St Augustine's Tower, Hackney",
+  "year": 1860,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-old-town-hall-nave",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Old Town Hall, Mare Street",
+  "points": [
+   [
+    51.54778,
+    -0.05473,
+    250
+   ]
+  ],
+  "line": "Did you know, Hackney's Old Town Hall was built where a medieval church once stood?",
+  "fact": "Hackney's Old Town Hall on Mare Street was built as a house in 1802, on ground that had been the nave of the medieval St Augustine's church.",
+  "source": "Wikipedia: Old Town Hall, Hackney",
+  "year": 1802,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-fanny-wilkinson-gardens",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St John's Church Gardens, Hackney",
+  "points": [
+   [
+    51.54922,
+    -0.05336,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman gardener laid out St John's Church Gardens in Hackney in the 1890s?",
+  "fact": "St John's Church Gardens in Hackney, once a derelict churchyard, were laid out by the landscape gardener Fanny Wilkinson and opened in 1894.",
+  "source": "Wikipedia: SAINT Hackney",
+  "year": 1894,
+  "topic": "nature",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-mabley-munitionettes",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mabley Green, Hackney Wick",
+  "points": [
+   [
+    51.5492,
+    -0.0324,
+    500
+   ]
+  ],
+  "line": "Did you know, factory workers on Hackney Marshes formed a women's football team in wartime?",
+  "fact": "In 1915 the National Projectile Factory was built on what became Mabley Green, Hackney. Its workers formed a women's football team, the Munitionettes.",
+  "source": "Wikipedia: Mabley Green",
+  "year": 1915,
+  "topic": "sport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-london-fields-drovers",
+  "kind": "tudor",
+  "score": 7,
+  "place": "London Fields, Hackney",
+  "points": [
+   [
+    51.54,
+    -0.0608,
+    500
+   ]
+  ],
+  "line": "Did you know, drovers grazed their animals on London Fields on the way to market?",
+  "fact": "London Fields, a Hackney park, began as common land where drovers let their livestock graze on the way to market in London.",
+  "source": "Wikipedia: London Fields",
+  "year": 1540,
+  "topic": "animals",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-london-fields-plane-trees",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Fields, Hackney",
+  "points": [
+   [
+    51.54,
+    -0.0608,
+    500
+   ]
+  ],
+  "line": "Did you know, an arc of plane trees in London Fields marked the edge of houses lost in the Blitz?",
+  "fact": "An arc of plane trees traced the old edge of London Fields. The houses beyond it were bombed in the Blitz and their land went back to the park.",
+  "source": "Wikipedia: London Fields",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-two-black-boys-sweeps",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Well Street, South Hackney",
+  "points": [
+   [
+    51.54167,
+    -0.04889,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a South Hackney pub was named after chimney sweeps who lived in a moated medieval house?",
+  "fact": "The Two Black Boys, a pub on Well Street, South Hackney, was named after chimney sweeps who lived in an old moated house on the street in the 1700s.",
+  "source": "Wikipedia: South Hackney",
+  "year": 1750,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-eton-mission",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary of Eton, Hackney Wick",
+  "points": [
+   [
+    51.5454,
+    -0.03066,
+    300
+   ]
+  ],
+  "line": "Did you know, Eton College built a church in Hackney Wick partly to show its schoolboys how the poor lived?",
+  "fact": "St Mary of Eton, a Hackney Wick church, was built for a mission run by Eton College, partly to show its privileged schoolboys how the poor lived.",
+  "source": "Wikipedia: St Mary of Eton",
+  "year": 1880,
+  "topic": "religion",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-lauriston-road-last-funeral",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lauriston Road Cemetery, South Hackney",
+  "points": [
+   [
+    51.53735,
+    -0.04357,
+    250
+   ]
+  ],
+  "line": "Did you know, a South Hackney Jewish cemetery closed in 1886 held one last funeral in 2003?",
+  "fact": "Lauriston Road Cemetery in South Hackney, a Jewish burial ground, shut in 1886. Its last funeral, in 2003, was for its caretaker, Janet Samson.",
+  "source": "Wikipedia: Lauriston Road Cemetery",
+  "year": 2003,
+  "topic": "religion",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-metropolitan-free-hospital",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kingsland Road, Hackney",
+  "points": [
+   [
+    51.54056,
+    -0.07671,
+    300
+   ]
+  ],
+  "line": "Did you know, a Kingsland Road hospital treated the poor without the usual letter of recommendation?",
+  "fact": "The Metropolitan Free Hospital, on Kingsland Road from 1885, treated the sick poor without a letter of recommendation, often hard to get in time.",
+  "source": "Wikipedia: Metropolitan Free Hospital",
+  "year": 1885,
+  "topic": "science",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-m-towers-of-hackney",
+  "kind": "modern",
+  "score": 7,
+  "place": "Towers of Hackney, Dalston",
+  "points": [
+   [
+    51.5417,
+    -0.075,
+    300
+   ]
+  ],
+  "line": "Did you know, Dalston locals spent almost 30 years building a sculpture park of wooden towers?",
+  "fact": "For almost 30 years Dalston locals built a folk art sculpture park of large wooden structures, the Towers of Hackney. It was torn down in 2009.",
+  "source": "Wikipedia: The Towers of Hackney",
+  "year": 1980,
+  "topic": "art",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-flint-axes-common",
+  "kind": "prehistory",
+  "score": 9,
+  "place": "Stoke Newington Common, Stoke Newington",
+  "points": [
+   [
+    51.5622,
+    -0.07,
+    500
+   ]
+  ],
+  "line": "Did you know, people were making flint axes on Stoke Newington Common 400,000 years ago?",
+  "fact": "People made flint axes on Stoke Newington Common about 400,000 years ago. Their axe factory was found on the common in 1878.",
+  "source": "Wikipedia: Stoke Newington Common",
+  "year": -400000,
+  "topic": "ancient",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-marx-son-common",
+  "kind": "modern",
+  "score": 9,
+  "place": "13 Stoke Newington Common, Stoke Newington",
+  "points": [
+   [
+    51.5622,
+    -0.07,
+    400
+   ]
+  ],
+  "line": "Did you know, Karl Marx's illegitimate son died in a house on Stoke Newington Common?",
+  "fact": "Frederick Demuth, Karl Marx's illegitimate son by his servant Helena Demuth, died at 13 Stoke Newington Common in 1929.",
+  "source": "Wikipedia: Stoke Newington Common",
+  "year": 1929,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-bolan-common",
+  "kind": "modern",
+  "score": 7,
+  "place": "25 Stoke Newington Common, Stoke Newington",
+  "points": [
+   [
+    51.5622,
+    -0.07,
+    400
+   ]
+  ],
+  "line": "Did you know, Marc Bolan of the band T. Rex grew up on Stoke Newington Common?",
+  "fact": "Marc Bolan of the band T. Rex spent his childhood at 25 Stoke Newington Common, on its south side, living there from birth to the age of 15.",
+  "source": "Wikipedia: Stoke Newington Common",
+  "year": 1955,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-abney-a-to-z-trees",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Abney Park Cemetery, Stoke Newington",
+  "points": [
+   [
+    51.5649,
+    -0.0781,
+    400
+   ]
+  ],
+  "line": "Did you know, Abney Park Cemetery's trees were planted in alphabetical order?",
+  "fact": "Abney Park Cemetery opened in 1840 with 2,500 labelled trees and shrubs set out alphabetically round its edge, from Acer, the maples, to Zanthoxylum.",
+  "source": "Wikipedia: Abney Park Cemetery",
+  "year": 1840,
+  "topic": "nature",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-wilberforce-st-marys",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Mary's Old Church, Stoke Newington",
+  "points": [
+   [
+    51.5614,
+    -0.08474,
+    300
+   ]
+  ],
+  "line": "Did you know, William Wilberforce wanted to be buried in Stoke Newington, not Westminster Abbey?",
+  "fact": "The anti-slavery campaigner William Wilberforce planned to be buried by his sister at St Mary's Church, Stoke Newington, but got Westminster Abbey.",
+  "source": "Wikipedia: Abney Park Cemetery",
+  "year": 1833,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-coronation-avenue-shelter",
+  "kind": "modern",
+  "score": 8,
+  "place": "Coronation Avenue, Stoke Newington",
+  "points": [
+   [
+    51.5649,
+    -0.0781,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, refugees from the Nazis died when a bomb hit a Stoke Newington shelter in 1940?",
+  "fact": "On 13 October 1940 a German bomb hit a crowded shelter at Coronation Avenue, Stoke Newington. Many killed were Jewish, some refugees from the Nazis.",
+  "source": "Wikipedia: Abney Park Cemetery",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-clissold-park-saved",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Clissold Park, Stoke Newington",
+  "points": [
+   [
+    51.56111,
+    -0.08806,
+    500
+   ]
+  ],
+  "line": "Did you know, Clissold Park's two lakes are named after the men who saved it from builders?",
+  "fact": "John Runtz and Joseph Beck saved Clissold Park from builders in 1887 by getting it bought as a park. Its lakes, Beckmere and Runtzmere, honour them.",
+  "source": "Wikipedia: Clissold Park",
+  "year": 1887,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-castle-fake-buttresses",
+  "kind": "victorian",
+  "score": 8,
+  "place": "The Castle, Stoke Newington",
+  "points": [
+   [
+    51.5653,
+    -0.09245,
+    300
+   ]
+  ],
+  "line": "Did you know, Stoke Newington's castle-like climbing centre was built as a water pumping station?",
+  "fact": "The Castle, a Stoke Newington climbing centre, was built by 1856 as a pumping station dressed as a castle. Its fake buttresses hide flywheels.",
+  "source": "Wikipedia: Stoke Newington Pumping Station",
+  "year": 1856,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-london-bridge-stones",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Woodberry Wetlands, Manor House",
+  "points": [
+   [
+    51.57,
+    -0.08806,
+    400
+   ]
+  ],
+  "line": "Did you know, the reservoir at Woodberry Wetlands was lined with stones from old London Bridge?",
+  "fact": "When the reservoir at Woodberry Wetlands was made in 1833, its upper banks were lined with stones from London Bridge, which was then being demolished.",
+  "source": "Wikipedia: Woodberry Wetlands",
+  "year": 1833,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-alkham-road-airship",
+  "kind": "modern",
+  "score": 9,
+  "place": "16 Alkham Road, Stoke Newington",
+  "points": [
+   [
+    51.56019,
+    -0.0702,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a German airship's firebomb bounced off a chimney on Alkham Road in 1915?",
+  "fact": "In May 1915 a German airship's firebomb bounced off the chimney of 16 Alkham Road, Hackney, just after the householder got back from posting a letter.",
+  "source": "Wikipedia: West Hackney",
+  "year": 1915,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-island-penny-toll",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stellman Close, West Hackney",
+  "points": [
+   [
+    51.56019,
+    -0.0702,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, people in a cut-off corner of Hackney paid a penny to climb through neighbours' gardens?",
+  "fact": "In 'the Island', a poor, cut-off Hackney corner where Stellman Close is, people paid a penny to climb over back walls on Evering Road as a short cut.",
+  "source": "Wikipedia: West Hackney",
+  "year": 1950,
+  "topic": "everyday",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-island-elephants",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stellman Close, West Hackney",
+  "points": [
+   [
+    51.56019,
+    -0.0702,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a stable in a Hackney back street once kept elephants?",
+  "fact": "The Island, a poor corner of Hackney cleared in 1970 to make way for Stellman Close, had a stable that kept elephants for a nearby music hall.",
+  "source": "Wikipedia: West Hackney",
+  "year": 1950,
+  "topic": "animals",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-krays-evering-road",
+  "kind": "modern",
+  "score": 8,
+  "place": "Evering Road, Stoke Newington",
+  "points": [
+   [
+    51.56019,
+    -0.0702,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Kray twins' downfall began in a basement flat on Evering Road?",
+  "fact": "In October 1967 the gangster Reg Kray killed Jack 'the Hat' McVitie in a basement flat on Evering Road, Hackney. It helped bring the Kray twins down.",
+  "source": "Wikipedia: West Hackney",
+  "year": 1967,
+  "topic": "crime",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-priestley-hackney",
+  "kind": "georgian",
+  "score": 7,
+  "place": "113 Lower Clapton Road, Clapton",
+  "points": [
+   [
+    51.55212,
+    -0.04704,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Joseph Priestley, discoverer of oxygen, found refuge as a Hackney minister after riots?",
+  "fact": "Joseph Priestley, discoverer of oxygen, fled riots in Birmingham to be a Hackney minister in 1793. He said he lived more happily at Hackney than ever.",
+  "source": "Wikipedia: Homerton",
+  "year": 1793,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-messiah-clapton-pond",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Clapton Pond, Clapton",
+  "points": [
+   [
+    51.5561,
+    -0.055,
+    300
+   ]
+  ],
+  "line": "Did you know, a man who claimed to be the Messiah was dared to walk across Clapton Pond?",
+  "fact": "John Hugh Smyth-Pigott, leader of a sect in Clapton, declared himself the Messiah. A jeering crowd dared him to walk across Clapton Pond; he declined.",
+  "source": "Wikipedia: Clapton, London",
+  "year": 1902,
+  "topic": "religion",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-beloved-chair-church",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Cathedral of the Nativity of Our Lord, Upper Clapton",
+  "points": [
+   [
+    51.5734,
+    -0.06674,
+    300
+   ]
+  ],
+  "line": "Did you know, an Upper Clapton church was built with a chair for a sect's leader instead of an altar?",
+  "fact": "The Upper Clapton church that is a Georgian Orthodox cathedral was built for a sect, the Agapemonites, with their leader's chair in place of an altar.",
+  "source": "Wikipedia: Cathedral of the Nativity of Our Lord, Upper Clapton",
+  "year": 1895,
+  "topic": "religion",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-brooke-house-asylum",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Brooke House, Clapton",
+  "points": [
+   [
+    51.559,
+    -0.057,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Clapton mansion once owned by Henry VIII was a lunatic asylum until 1940?",
+  "fact": "Brooke House, a Clapton mansion once owned by Henry VIII, became a lunatic asylum in 1758 and stayed one until 1940, the year enemy bombs wrecked it.",
+  "source": "Wikipedia: Clapton, London",
+  "year": 1758,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-homerton-college-cambridge",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Homerton High Street, Homerton",
+  "points": [
+   [
+    51.55212,
+    -0.04704,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Homerton College, part of the University of Cambridge, began in Homerton?",
+  "fact": "Homerton College in Cambridge began in Homerton in 1768, training ministers and later teachers, and only moved to Cambridge in 1896.",
+  "source": "Wikipedia: Homerton",
+  "year": 1768,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-homerton-hunburh",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Homerton High Street, Homerton",
+  "points": [
+   [
+    51.55212,
+    -0.04704,
+    600
+   ]
+  ],
+  "line": "Did you know, Homerton is named after a farm that belonged to a woman called Hunburh?",
+  "fact": "Homerton takes its name from the farm of a woman named Hunburh. When first recorded, in 1343, it was spelt Humberton or Hummerton.",
+  "source": "Wikipedia: Homerton",
+  "year": 1343,
+  "topic": "names",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-matchbox-lesney",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lesney factory, Homerton",
+  "points": [
+   [
+    51.557,
+    -0.03,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Matchbox models were made in a factory beside the Lee Navigation at Homerton?",
+  "fact": "Matchbox die-cast models came from the Lesney factory, built in the 1940s on the Homerton side of the Lee Navigation. It closed in 1990.",
+  "source": "Wikipedia: Hackney Marshes",
+  "year": 1947,
+  "topic": "work",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-marshes-war-rubble",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hackney Marshes",
+  "points": [
+   [
+    51.557,
+    -0.03,
+    600
+   ]
+  ],
+  "line": "Did you know, Hackney Marshes was raised with rubble from buildings bombed in World War II?",
+  "fact": "Hackney Marshes, home to 88 football pitches, was built up with rubble from buildings damaged in World War II air raids, which raised the ground.",
+  "source": "Wikipedia: Hackney Marshes",
+  "year": 1945,
+  "topic": "war",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-millfields-fireworks",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Millfields Road, Clapton",
+  "points": [
+   [
+    51.5582,
+    -0.0435,
+    400
+   ]
+  ],
+  "line": "Did you know, Clapton Orient's old football ground was built on top of a fireworks factory?",
+  "fact": "Clapton Orient football club's ground on Millfields Road, from 1896, began as a whippet racing track built on top of an old fireworks factory.",
+  "source": "Wikipedia: Clapton Stadium",
+  "year": 1896,
+  "topic": "sport",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-lea-bridge-bargee-school",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Lea Bridge, Clapton",
+  "points": [
+   [
+    51.5621,
+    -0.0456,
+    400
+   ]
+  ],
+  "line": "Did you know, a Victorian school at Lea Bridge taught the children of passing boatmen for free?",
+  "fact": "The Old Schoolhouse by Lea Bridge, built in 1841, gave free lessons to the children of 'transient boatmen and bargees' on the River Lea.",
+  "source": "Wikipedia: Lea Bridge",
+  "year": 1841,
+  "topic": "everyday",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-vivienne-eliot-asylum",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northumberland House, Green Lanes, Manor House",
+  "points": [
+   [
+    51.5718,
+    -0.09671,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, T.S. Eliot's first wife spent her last years in a mental hospital at Manor House?",
+  "fact": "Vivienne Haigh-Wood Eliot, first wife of the poet T.S. Eliot, lived in a mental hospital on Green Lanes from 1938 until her death in 1947.",
+  "source": "Wikipedia: Manor House, London",
+  "year": 1938,
+  "topic": "people",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-bluesville-manor-house",
+  "kind": "modern",
+  "score": 8,
+  "place": "Manor House Tavern, Manor House",
+  "points": [
+   [
+    51.5718,
+    -0.09671,
+    300
+   ]
+  ],
+  "line": "Did you know, the Jimi Hendrix Experience played a blues club in the pub at Manor House?",
+  "fact": "The Manor House Tavern, the pub that gave the tube station its name, once ran the Bluesville club. Cream and the Jimi Hendrix Experience played there.",
+  "source": "Wikipedia: Manor House, London",
+  "year": 1966,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-reggae-famine-appeal",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sandringham Road, Dalston",
+  "points": [
+   [
+    51.5499,
+    -0.06897,
+    400
+   ]
+  ],
+  "line": "Did you know, reggae artists in Dalston made their own famine charity record after Band Aid?",
+  "fact": "In 1985 reggae artists at Roots Pool, a Dalston community centre, made their own famine charity single, as Band Aid had lacked African-Caribbean acts.",
+  "source": "Wikipedia: Sandringham Road",
+  "year": 1985,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-rio-clara-ludski",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rio Cinema, Dalston",
+  "points": [
+   [
+    51.5496,
+    -0.0756,
+    300
+   ]
+  ],
+  "line": "Did you know, Dalston's Rio cinema was started in 1909 by a woman, Clara Ludski?",
+  "fact": "The Rio, a Dalston cinema, began in 1909 when Clara Ludski, a second-generation Jewish immigrant, made an auctioneer's shop into the Kingsland Palace.",
+  "source": "Wikipedia: Rio Cinema, Dalston",
+  "year": 1909,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-rio-hidden-auditorium",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rio Cinema, Dalston",
+  "points": [
+   [
+    51.5496,
+    -0.0756,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rio cinema in Dalston hides an older cinema inside it?",
+  "fact": "The Rio, a Dalston cinema, was rebuilt in Art Deco style in 1937 inside its 1915 shell. The old ceiling survives above, reachable only from the roof.",
+  "source": "Wikipedia: Rio Cinema, Dalston",
+  "year": 1937,
+  "topic": "buildings",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-aziziye-cinema",
+  "kind": "modern",
+  "score": 8,
+  "place": "Aziziye Mosque, Stoke Newington",
+  "points": [
+   [
+    51.5553,
+    -0.075,
+    300
+   ]
+  ],
+  "line": "Did you know, a Stoke Newington mosque began as a cinema that later showed martial arts films?",
+  "fact": "Stoke Newington's Aziziye Mosque, a Turkish mosque, opened in 1913 as a cinema. As the Astra, from 1974, it showed martial arts and softcore films.",
+  "source": "Wikipedia: Aziziye Mosque (London)",
+  "year": 1974,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-clapton-cinema-titanic",
+  "kind": "modern",
+  "score": 7,
+  "place": "229 Lower Clapton Road, Clapton",
+  "points": [
+   [
+    51.55741,
+    -0.05593,
+    300
+   ]
+  ],
+  "line": "Did you know, a Clapton cinema raised money for families of men lost on the Titanic?",
+  "fact": "In 1912 the Clapton Cinematograph Theatre on Lower Clapton Road raised money for widows and orphans of the Titanic's lost, among them a local crewman.",
+  "source": "Wikipedia: Clapton Cinematograph Theatre",
+  "year": 1912,
+  "topic": "film",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-st-matthias-mob",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Matthias' Church, Stoke Newington",
+  "points": [
+   [
+    51.5526,
+    -0.07945,
+    300
+   ]
+  ],
+  "line": "Did you know, a mob hundreds strong surrounded a Stoke Newington church in 1867 over its services?",
+  "fact": "In October 1867 a mob hundreds strong surrounded St Matthias' Church, Stoke Newington, protesting at its ritual-heavy services, and heckled the vicar.",
+  "source": "Wikipedia: St Matthias' Church, Stoke Newington",
+  "year": 1867,
+  "topic": "religion",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-st-marys-reactor-window",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Mary's Church, Stoke Newington",
+  "points": [
+   [
+    51.5608,
+    -0.08448,
+    300
+   ]
+  ],
+  "line": "Did you know, a Stoke Newington church window shows a nuclear reactor and the Jodrell Bank telescope?",
+  "fact": "A 1960 stained glass window in St Mary's, Stoke Newington's parish church, shows a nuclear reactor, a steam engine and the Jodrell Bank telescope.",
+  "source": "Wikipedia: St Mary, Stoke Newington",
+  "year": 1960,
+  "topic": "art",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-shacklewell-baths",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shacklewell Lane, Dalston",
+  "points": [
+   [
+    51.553,
+    -0.07,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Shacklewell's public baths mattered because many homes had no bathroom even in the 1960s?",
+  "fact": "Shacklewell Washing Baths opened in 1931 with 24 baths for men and 16 for women. Even into the 1960s, many working-class London homes had no bathroom.",
+  "source": "Wikipedia: Shacklewell",
+  "year": 1931,
+  "topic": "everyday",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-kool-fm-embley-point",
+  "kind": "modern",
+  "score": 7,
+  "place": "Nightingale Estate, Hackney Downs",
+  "points": [
+   [
+    51.557,
+    -0.06,
+    400
+   ]
+  ],
+  "line": "Did you know, pirate radio stations broadcast from a Hackney tower block in the early 1990s?",
+  "fact": "In the early 1990s Embley Point, a 22-storey tower on Hackney's Nightingale Estate, was home to pirate radio stations, among them Kool FM.",
+  "source": "Wikipedia: Nightingale Estate",
+  "year": 1992,
+  "topic": "music",
+  "area": "Hackney"
+ },
+ {
+  "id": "hk-n-wollstonecraft-school",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Newington Green Unitarian Church, Newington Green",
+  "points": [
+   [
+    51.5522,
+    -0.08489,
+    300
+   ]
+  ],
+  "line": "Did you know, Mary Wollstonecraft ran a girls' school on Newington Green?",
+  "fact": "In 1784 the early feminist Mary Wollstonecraft moved her girls' school to Newington Green, where a widow, Mrs Burgh, found her a house and pupils.",
+  "source": "Wikipedia: Newington Green Unitarian Church",
+  "year": 1784,
+  "topic": "people",
+  "area": "Hackney"
+ }
+]
