@@ -13,6 +13,13 @@ def inpatch(x):
     if PATCH == "camden-n": return la >= 51.552
     if PATCH == "croydon-n": return la >= 51.368
     if PATCH == "croydon-s": return la < 51.368
+    ln = x["lng"]
+    if PATCH == "haringey-w": return ln < -0.12
+    if PATCH == "haringey-m": return -0.12 <= ln < -0.09
+    if PATCH == "haringey-e": return ln >= -0.09
+    if PATCH == "eastlon-bd": return x.get("bd")  # keep file merges two boroughs; bd marks Barking and Dagenham
+    if PATCH == "eastlon-hn": return not x.get("bd") and la >= 51.56
+    if PATCH == "eastlon-hs": return not x.get("bd") and la < 51.56
 arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
 def clean(t):
     t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)

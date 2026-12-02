@@ -1,0 +1,2034 @@
+[
+ {
+  "id": "hw-crouch-end-cross",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Clock Tower, Crouch End",
+  "points": [
+   [
+    51.57971,
+    -0.12373,
+    450
+   ]
+  ],
+  "line": "Did you know, Crouch End is named after a wooden cross that stood at a crossroads?",
+  "fact": "Crouch End is named after a wooden cross put up where four roads met, roughly where the Clock Tower stands. In Middle English a crouch was a cross.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1465,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-crouch-end-clock-tower",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Clock Tower, Crouch End",
+  "points": [
+   [
+    51.57971,
+    -0.12373,
+    400
+   ]
+  ],
+  "line": "Did you know, Crouch End's Clock Tower thanked a man who saved Highgate Wood from developers?",
+  "fact": "Crouch End's Clock Tower was built in 1895 for Henry Reader Williams, a Hornsey council chairman who fought developers to save Highgate Wood.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1895,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-hornsey-art-sit-in",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hornsey College of Art, Crouch End",
+  "points": [
+   [
+    51.5763,
+    -0.12598,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, students took over a Crouch End art college in 1968?",
+  "fact": "In May 1968 students occupied Hornsey College of Art in Crouch End over how art was taught, and lecturers who backed them were sacked.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1968,
+  "topic": "politics",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-church-studios-trumpton",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Church Studios, Crouch End",
+  "points": [
+   [
+    51.5775,
+    -0.1237,
+    300
+   ]
+  ],
+  "line": "Did you know, the animators of Trumpton set up the Crouch End studio where Eurythmics made Sweet Dreams?",
+  "fact": "Crouch End's Church Studios, an old chapel, was set up by the cartoon Trumpton's animators. The band Eurythmics recorded the song Sweet Dreams there.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1983,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-dylan-wrong-dave",
+  "kind": "modern",
+  "score": 8,
+  "place": "Crouch End Hill, Crouch End",
+  "points": [
+   [
+    51.5763,
+    -0.12598,
+    400
+   ]
+  ],
+  "line": "Did you know, Bob Dylan is said to have knocked at a Crouch End plumber's door by mistake?",
+  "fact": "Bob Dylan is said to have knocked at the wrong house on Crouch End Hill in the 1990s, asking for Dave. By chance, a plumber called Dave lived there.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1995,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-stephen-king-lost",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crouch End",
+  "points": [
+   [
+    51.57971,
+    -0.12373,
+    600
+   ]
+  ],
+  "line": "Did you know, Stephen King wrote a supernatural story after getting lost in Crouch End?",
+  "fact": "The writer Stephen King got lost in Crouch End on his way to dinner at a friend's house. It inspired his supernatural short story called Crouch End.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1980,
+  "topic": "books",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-arthouse-citadel",
+  "kind": "modern",
+  "score": 6,
+  "place": "ArtHouse, Tottenham Lane, Crouch End",
+  "points": [
+   [
+    51.58194,
+    -0.12008,
+    300
+   ]
+  ],
+  "line": "Did you know, a Crouch End cinema was built as a Salvation Army fortress?",
+  "fact": "The Arthouse cinema on Tottenham Lane, Crouch End, began in 1912 as a Salvation Army hall, its red brick and battlements made to look like a fortress.",
+  "source": "Wikipedia: ArtHouse Crouch End",
+  "year": 1912,
+  "topic": "religion",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-hornsey-town-hall-gigs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hornsey Town Hall, Crouch End",
+  "points": [
+   [
+    51.5787,
+    -0.12234,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen and the Kinks both played gigs in Crouch End's town hall?",
+  "fact": "Hornsey Town Hall in Crouch End, built for the local council, was also a major London venue for bands. Queen and the Kinks both played there.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1971,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-crouch-end-bedsit-land",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crouch End",
+  "points": [
+   [
+    51.57971,
+    -0.12373,
+    600
+   ]
+  ],
+  "line": "Did you know, Crouch End was known as bedsit land until the early 1980s?",
+  "fact": "After the war landlords bought Crouch End's empty old houses cheaply and let them to students. Until the early 1980s it was known as bedsit land.",
+  "source": "Wikipedia: Crouch End",
+  "year": 1960,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-priory-park-fountain",
+  "kind": "modern",
+  "score": 7,
+  "place": "Priory Park, Hornsey",
+  "points": [
+   [
+    51.585,
+    -0.125,
+    400
+   ]
+  ],
+  "line": "Did you know, a fountain in a Hornsey park came from St Paul's Cathedral?",
+  "fact": "The stone fountain in Priory Park, Hornsey, first stood in the churchyard of St Paul's Cathedral. It was put up in the park in 1909.",
+  "source": "Wikipedia: Priory Park, Haringey",
+  "year": 1909,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-muswell-mossy-well",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Muswell Hill",
+  "points": [
+   [
+    51.592,
+    -0.143,
+    600
+   ]
+  ],
+  "line": "Did you know, Muswell Hill is named after a healing spring that drew medieval pilgrims?",
+  "fact": "Muswell Hill is named after a mossy well, a spring said to heal. It drew medieval pilgrims, and one story says it cured the Scottish king Malcolm IV.",
+  "source": "Wikipedia: Muswell Hill",
+  "year": 1160,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-first-wetherspoons",
+  "kind": "modern",
+  "score": 7,
+  "place": "Colney Hatch Lane, Muswell Hill",
+  "points": [
+   [
+    51.592,
+    -0.143,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Wetherspoons pub chain began with one pub in Muswell Hill?",
+  "fact": "The pub chain Wetherspoons opened its very first pub in 1979, on Colney Hatch Lane in Muswell Hill, under the name Martin's Free House.",
+  "source": "Wikipedia: Muswell Hill",
+  "year": 1979,
+  "topic": "shops",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-electronic-exchange",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grand Avenue, Muswell Hill",
+  "points": [
+   [
+    51.5883,
+    -0.1475,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the world's first electronic telephone exchanges was in Muswell Hill?",
+  "fact": "A 1962 telephone exchange on Grand Avenue, Muswell Hill, was one of the world's first all-electronic ones. It proved unreliable and was shut in 1965.",
+  "source": "Wikipedia: Highgate Wood telephone exchange",
+  "year": 1962,
+  "topic": "science",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-parkland-walk-northern-line",
+  "kind": "modern",
+  "score": 8,
+  "place": "Muswell Hill station, Muswell Hill",
+  "points": [
+   [
+    51.5909,
+    -0.1406,
+    400
+   ]
+  ],
+  "line": "Did you know, the Parkland Walk was meant to become part of the Northern line?",
+  "fact": "A railway through Muswell Hill was meant to join the Northern line; maps showed it being built until 1950. It became the Parkland Walk, a path.",
+  "source": "Wikipedia: Muswell Hill railway station",
+  "year": 1950,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-kinks-clissold-arms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clissold Arms, Fortis Green",
+  "points": [
+   [
+    51.592,
+    -0.152,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Kinks are said to have played their first gig in a Fortis Green pub?",
+  "fact": "The band the Kinks, formed by Muswell Hill brothers Ray and Dave Davies, are said to have first played live at the Clissold Arms, a Fortis Green pub.",
+  "source": "Wikipedia: Muswell Hill",
+  "year": 1964,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-fairport-house",
+  "kind": "modern",
+  "score": 7,
+  "place": "Fairport, Fortis Green",
+  "points": [
+   [
+    51.592,
+    -0.152,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the band Fairport Convention started in a Fortis Green house called Fairport?",
+  "fact": "The band Fairport Convention began in a family house called Fairport, on Fortis Green near Tetherdown. It was the home of the musician Simon Nicol.",
+  "source": "Wikipedia: Muswell Hill",
+  "year": 1967,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-coldfall-ice-age",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Coldfall Wood, Muswell Hill",
+  "points": [
+   [
+    51.5969,
+    -0.15917,
+    500
+   ]
+  ],
+  "line": "Did you know, stones found at Coldfall Wood proved glaciers once reached southern England?",
+  "fact": "In 1835 rocks and fossils from northern England turned up at Coldfall Wood, Muswell Hill. They showed that glaciers had once reached southern England.",
+  "source": "Wikipedia: Coldfall Wood",
+  "year": 1835,
+  "topic": "science",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-pally-fire-1873",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Alexandra Palace, Muswell Hill",
+  "points": [
+   [
+    51.59417,
+    -0.13083,
+    400
+   ]
+  ],
+  "line": "Did you know, Alexandra Palace burned down 16 days after it opened?",
+  "fact": "Alexandra Palace opened in May 1873 and burned down just 16 days later. The fire killed three staff and left only the outer walls standing.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1873,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-pally-internment",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alexandra Palace, Muswell Hill",
+  "points": [
+   [
+    51.59417,
+    -0.13083,
+    400
+   ]
+  ],
+  "line": "Did you know, Alexandra Palace held German civilians in a camp during the First World War?",
+  "fact": "In the First World War Alexandra Palace first sheltered Belgian refugees, then from 1915 to 1919 was a camp holding German and Austrian civilians.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1915,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-pally-jamming",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alexandra Palace mast, Muswell Hill",
+  "points": [
+   [
+    51.59444,
+    -0.12917,
+    300
+   ]
+  ],
+  "line": "Did you know, Alexandra Palace's television transmitter jammed German bombers in the Second World War?",
+  "fact": "In the Second World War the BBC's television transmitter at Alexandra Palace was put to new use: jamming the navigation systems of German bombers.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1940,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-pally-1984-film",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alexandra Palace, Muswell Hill",
+  "points": [
+   [
+    51.59417,
+    -0.13083,
+    400
+   ]
+  ],
+  "line": "Did you know, burnt-out Alexandra Palace played Victory Square in the film Nineteen Eighty-Four?",
+  "fact": "After a fire in 1980, the burnt-out Great Hall of Alexandra Palace became Victory Square in the 1984 film of George Orwell's Nineteen Eighty-Four.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1984,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-park-stadium",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alexandra Park, Muswell Hill",
+  "points": [
+   [
+    51.59469,
+    -0.12675,
+    600
+   ]
+  ],
+  "line": "Did you know, a stadium shared by Arsenal and Tottenham Hotspur was once planned for Alexandra Park?",
+  "fact": "In 1977 a 75,000-seat stadium for both Arsenal and Tottenham Hotspur was proposed for Alexandra Park. It was dropped over fears of football hooligans.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1977,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-lennon-ono-ally-pally",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alexandra Palace, Muswell Hill",
+  "points": [
+   [
+    51.59427,
+    -0.13064,
+    400
+   ]
+  ],
+  "line": "Did you know, John Lennon watched Yoko Ono perform at Alexandra Palace before they were a couple?",
+  "fact": "At a benefit event at Alexandra Palace in April 1967, John Lennon watched the artist Yoko Ono perform. She soon became his partner.",
+  "source": "Wikipedia: Alexandra Palace",
+  "year": 1967,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-ally-pally-theatre-yeti",
+  "kind": "modern",
+  "score": 7,
+  "place": "Alexandra Palace Theatre, Muswell Hill",
+  "points": [
+   [
+    51.59446,
+    -0.12965,
+    300
+   ]
+  ],
+  "line": "Did you know, Doctor Who's last original Yeti was kept in Alexandra Palace's theatre?",
+  "fact": "The theatre at Alexandra Palace became a BBC store, holding Doctor Who props until the mid-1980s, among them the last original Yeti monster.",
+  "source": "Wikipedia: Alexandra Palace Theatre",
+  "year": 1980,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-frying-pan-racecourse",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Alexandra Park, Muswell Hill",
+  "points": [
+   [
+    51.59316,
+    -0.12227,
+    500
+   ]
+  ],
+  "line": "Did you know, Alexandra Park had a racecourse nicknamed the Frying Pan for its shape?",
+  "fact": "Alexandra Park held horse races from 1868 to 1970 on a track nicknamed the Frying Pan: a pear-shaped loop with a long straight for a handle.",
+  "source": "Wikipedia: Alexandra Park Racecourse",
+  "year": 1868,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-golf-course-allotments",
+  "kind": "modern",
+  "score": 6,
+  "place": "Golf Course Allotments, Muswell Hill",
+  "points": [
+   [
+    51.6044,
+    -0.1347,
+    400
+   ]
+  ],
+  "line": "Did you know, allotments in Muswell Hill took over a golf course in the First World War?",
+  "fact": "Muswell Hill's Golf Course Allotments were golf links until the First World War, when the club had to give up land for growing. It never got it back.",
+  "source": "Wikipedia: Golf Course Allotments",
+  "year": 1915,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-bounds-green-plaque",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bounds Green station, Bounds Green",
+  "points": [
+   [
+    51.60694,
+    -0.12417,
+    300
+   ]
+  ],
+  "line": "Did you know, the war memorial plaque at Bounds Green station got its facts wrong?",
+  "fact": "A 1994 plaque at Bounds Green station named sixteen Belgian refugees as killed by a 1940 bomb. In fact sixteen people died, three of them Belgian.",
+  "source": "Wikipedia: Bounds Green tube station",
+  "year": 1940,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-jerry-springer-highgate",
+  "kind": "modern",
+  "score": 9,
+  "place": "Highgate station, Highgate",
+  "points": [
+   [
+    51.57778,
+    -0.14583,
+    300
+   ]
+  ],
+  "line": "Did you know, Jerry Springer was born at Highgate tube station during an air raid?",
+  "fact": "The talk show host Jerry Springer was born in February 1944 at Highgate tube station, as a Luftwaffe bombing raid went on.",
+  "source": "Wikipedia: Highgate tube station",
+  "year": 1944,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-archway-road-tunnel",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Archway Road, Highgate",
+  "points": [
+   [
+    51.5773,
+    -0.1463,
+    400
+   ]
+  ],
+  "line": "Did you know, Archway Road was meant to go through a tunnel that collapsed in 1812?",
+  "fact": "Archway Road in Highgate was meant to run through a tunnel, called an archway. In 1812 the tunnel fell in, so a deep cutting was dug instead.",
+  "source": "Wikipedia: A1 in London",
+  "year": 1812,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-cromwell-house-da-costa",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Cromwell House, Highgate",
+  "points": [
+   [
+    51.5698,
+    -0.14301,
+    300
+   ]
+  ],
+  "line": "Did you know, a Portuguese Jewish merchant bought Highgate's Cromwell House in 1675?",
+  "fact": "In 1675 Cromwell House on Highgate Hill was bought by Alvares da Costa, a Portuguese Jewish merchant. England had expelled its Jews in 1290.",
+  "source": "Wikipedia: Cromwell House",
+  "year": 1675,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-cholmeley-lodge-bournemouth",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cholmeley Lodge, Highgate",
+  "points": [
+   [
+    51.57064,
+    -0.14444,
+    300
+   ]
+  ],
+  "line": "Did you know, a block of Highgate flats was first meant for Bournemouth seafront?",
+  "fact": "Cholmeley Lodge, curving flats built on Highgate Hill in 1934, was first planned for Bournemouth seafront. The council there refused its modern look.",
+  "source": "Wikipedia: Cholmeley Lodge",
+  "year": 1934,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-hitler-relatives-highgate",
+  "kind": "modern",
+  "score": 9,
+  "place": "Priory Gardens, Highgate",
+  "points": [
+   [
+    51.57778,
+    -0.14583,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Adolf Hitler's nephew and sister-in-law lived on a Highgate street until 1939?",
+  "fact": "Adolf Hitler's sister-in-law Bridget and her son William Patrick lived at 26 Priory Gardens, Highgate, from 1930 to 1939.",
+  "source": "Wikipedia: Highgate",
+  "year": 1930,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-highgate-wood-roman-pottery",
+  "kind": "roman",
+  "score": 7,
+  "place": "Highgate Wood, Highgate",
+  "points": [
+   [
+    51.583,
+    -0.15,
+    600
+   ]
+  ],
+  "line": "Did you know, people were making pottery in Highgate Wood in Roman times?",
+  "fact": "Excavations at the north end of Highgate Wood found that people in Roman times made pottery there from local materials, between AD 50 and 100.",
+  "source": "Wikipedia: Highgate Wood",
+  "year": 75,
+  "topic": "ancient",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-rossetti-refuge",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Highgate",
+  "points": [
+   [
+    51.5716,
+    -0.1448,
+    600
+   ]
+  ],
+  "line": "Did you know, the poet Christina Rossetti volunteered at a Highgate refuge for women?",
+  "fact": "The poet Christina Rossetti volunteered from 1859 to 1870 at a Highgate refuge for former prostitutes. It may have inspired her poem Goblin Market.",
+  "source": "Wikipedia: Highgate",
+  "year": 1859,
+  "topic": "books",
+  "area": "Haringey"
+ },
+ {
+  "id": "hw-highpoint-avengers",
+  "kind": "modern",
+  "score": 6,
+  "place": "Highpoint, Highgate",
+  "points": [
+   [
+    51.57486,
+    -0.15081,
+    300
+   ]
+  ],
+  "line": "Did you know, Emma Peel's flat in the television series The Avengers was a Highgate block?",
+  "fact": "Highpoint II, a 1938 block of modernist flats in Highgate, was filmed as the outside of Emma Peel's flat in the 1960s television series The Avengers.",
+  "source": "Wikipedia: Highpoint I",
+  "year": 1965,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-arsenal-harringay-dump",
+  "kind": "modern",
+  "score": 8,
+  "place": "Harringay Stadium site, Harringay",
+  "points": [
+   [
+    51.577,
+    -0.09527,
+    400
+   ]
+  ],
+  "line": "Did you know, Arsenal nearly built its ground on a Harringay rubbish dump instead of Highbury?",
+  "fact": "In 1912 Woolwich Arsenal Football Club eyed a Harringay rubbish dump for its new ground, then picked Highbury for its better transport links.",
+  "source": "Wikipedia: Harringay Stadium",
+  "year": 1912,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-harringay-hosed-crowd",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harringay Stadium site, Harringay",
+  "points": [
+   [
+    51.577,
+    -0.09527,
+    400
+   ]
+  ],
+  "line": "Did you know, firemen once hosed down rioting greyhound fans at Harringay Stadium?",
+  "fact": "In 1957 a crowd at a Harringay Stadium dog race rioted over a disqualified greyhound, until firemen turned their hoses on the fans.",
+  "source": "Wikipedia: Harringay Stadium",
+  "year": 1957,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-arena-baby-elephants",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harringay Arena site, Green Lanes, Harringay",
+  "points": [
+   [
+    51.5763,
+    -0.0977,
+    400
+   ]
+  ],
+  "line": "Did you know, baby elephants were shipped from Ceylon for a circus on Green Lanes in Harringay?",
+  "fact": "For the first Harringay Arena circus in 1947, a herd of baby elephants was shipped from Ceylon, landing at London's George V Dock.",
+  "source": "Wikipedia: Harringay Arena",
+  "year": 1947,
+  "topic": "animals",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-arena-english-national-ballet",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harringay Arena site, Green Lanes, Harringay",
+  "points": [
+   [
+    51.5763,
+    -0.0977,
+    400
+   ]
+  ],
+  "line": "Did you know, English National Ballet grew out of shows at a Harringay ice hockey arena?",
+  "fact": "English National Ballet grew out of five gala ballet nights in 1949, some of them held at Harringay Arena, an ice hockey venue.",
+  "source": "Wikipedia: Harringay Arena",
+  "year": 1949,
+  "topic": "art",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-arena-colliery-bands",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harringay Arena site, Green Lanes, Harringay",
+  "points": [
+   [
+    51.5763,
+    -0.0977,
+    400
+   ]
+  ],
+  "line": "Did you know, miners' brass bands and choirs from across the UK once filled a Harringay arena?",
+  "fact": "In 1948 brass bands and male voice choirs from coal mines across the UK met at Harringay Arena, ending with a 700-strong choir.",
+  "source": "Wikipedia: Harringay Arena",
+  "year": 1948,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-lotus-pub-stables",
+  "kind": "modern",
+  "score": 8,
+  "place": "Railway Hotel, Tottenham Lane, Hornsey",
+  "points": [
+   [
+    51.58372,
+    -0.11653,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the car maker Lotus started out in the stables behind a Hornsey pub?",
+  "fact": "Lotus Cars began in 1951 in stables behind the Railway Hotel on Tottenham Lane, Hornsey, a pub owned by founder Colin Chapman's father.",
+  "source": "Wikipedia: Hornsey",
+  "year": 1951,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-david-greig-mother",
+  "kind": "victorian",
+  "score": 7,
+  "place": "32 Hornsey High Street, Hornsey",
+  "points": [
+   [
+    51.587,
+    -0.118,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a big grocery chain began with a shop opened by a mother on Hornsey High Street?",
+  "fact": "The grocery chain David Greig, once a rival to Sainsbury's, began in 1870 when Greig's mother opened a shop at 32 Hornsey High Street.",
+  "source": "Wikipedia: Hornsey",
+  "year": 1870,
+  "topic": "shops",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-harringay-pavement-border",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Harringay, Harringay",
+  "points": [
+   [
+    51.5819,
+    -0.0994,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an old borough border in Harringay showed up as a change in the pavement?",
+  "fact": "Until 1965 Harringay was split between Hornsey and Tottenham. In West Harringay the old border showed underfoot, where paving stones met tarmac.",
+  "source": "Wikipedia: Harringay",
+  "year": 1965,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-haering-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Green Lanes, Harringay",
+  "points": [
+   [
+    51.5819,
+    -0.0994,
+    600
+   ]
+  ],
+  "line": "Did you know, Harringay, Haringey and Hornsey are all named after the same Saxon chieftain?",
+  "fact": "Harringay, Haringey and Hornsey all grew from one Saxon name, Haering's Hege: the enclosure of a chieftain called Haering.",
+  "source": "Wikipedia: Harringay",
+  "year": 1195,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-hornsey-tower-rocked",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's Tower, Hornsey High Street, Hornsey",
+  "points": [
+   [
+    51.5873,
+    -0.11582,
+    300
+   ]
+  ],
+  "line": "Did you know, Hornsey's old church tower rocked when just one of its bells was rung?",
+  "fact": "In 1959 ringing one bell made St Mary's Tower, the last part of Hornsey's medieval church, rock alarmingly. Its bells were moved elsewhere.",
+  "source": "Wikipedia: St Mary's Tower, Hornsey",
+  "year": 1959,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-salisbury-long-good-friday",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Salisbury, Green Lanes, Harringay",
+  "points": [
+   [
+    51.58226,
+    -0.09942,
+    300
+   ]
+  ],
+  "line": "Did you know, the film The Long Good Friday was shot partly in a Harringay pub?",
+  "fact": "The 1980 film The Long Good Friday was shot partly at the Salisbury, a grand late Victorian pub on Green Lanes in Harringay.",
+  "source": "Wikipedia: The Salisbury",
+  "year": 1980,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-konk-kinks-studio",
+  "kind": "modern",
+  "score": 7,
+  "place": "Konk Studios, Tottenham Lane, Hornsey",
+  "points": [
+   [
+    51.58535,
+    -0.11473,
+    300
+   ]
+  ],
+  "line": "Did you know, the Kinks built their own recording studio in Hornsey?",
+  "fact": "In the early 1970s the rock band the Kinks put money from hits such as the song Lola into their own recording studio, Konk, in Hornsey.",
+  "source": "Wikipedia: Konk (recording studio)",
+  "year": 1971,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-bjork-debut-church-hall",
+  "kind": "modern",
+  "score": 7,
+  "place": "Livingston Studios, Brook Road, Wood Green",
+  "points": [
+   [
+    51.5941,
+    -0.1116,
+    300
+   ]
+  ],
+  "line": "Did you know, Björk's album Debut was made in an old church hall in Wood Green?",
+  "fact": "The singer Björk's album Debut was recorded and mixed in 1993 at Livingston Studios, a recording studio in an old church hall in Wood Green.",
+  "source": "Wikipedia: Livingston Recording Studios",
+  "year": 1993,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-buena-vista-mixed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Livingston Studios, Brook Road, Wood Green",
+  "points": [
+   [
+    51.5941,
+    -0.1116,
+    300
+   ]
+  ],
+  "line": "Did you know, the album Buena Vista Social Club, recorded in Havana, was mixed in Wood Green?",
+  "fact": "The album Buena Vista Social Club was recorded in Havana but mixed at Livingston Studios in Wood Green, then sold millions after its 1997 release.",
+  "source": "Wikipedia: Livingston Recording Studios",
+  "year": 1997,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-fishmongers-arms-gigs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fishmongers Arms, High Road, Wood Green",
+  "points": [
+   [
+    51.6009,
+    -0.112,
+    300
+   ]
+  ],
+  "line": "Did you know, Led Zeppelin and Pink Floyd played early gigs at a Wood Green pub?",
+  "fact": "In the 1960s the Fishmongers Arms, a pub on Wood Green's High Road, put on early gigs by the bands Led Zeppelin, Pink Floyd and Cream.",
+  "source": "Wikipedia: Fishmongers Arms",
+  "year": 1965,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-civic-centre-fallout-shelter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Haringey Civic Centre, High Road, Wood Green",
+  "points": [
+   [
+    51.6,
+    -0.11214,
+    300
+   ]
+  ],
+  "line": "Did you know, Wood Green's 1958 town hall had a nuclear fall-out shelter in its basement?",
+  "fact": "Haringey Civic Centre, the 1958 town hall on Wood Green's High Road, was given a nuclear fall-out shelter in its basement.",
+  "source": "Wikipedia: Haringey Civic Centre",
+  "year": 1958,
+  "topic": "secrets",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-chung-ling-soo",
+  "kind": "modern",
+  "score": 9,
+  "place": "Wood Green Empire, High Road, Wood Green",
+  "points": [
+   [
+    51.5945,
+    -0.1084,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a magician was shot on stage during a bullet-catching trick in Wood Green?",
+  "fact": "In 1918 the magician Chung Ling Soo, really William Ellsworth Robinson, died after a bullet-catching trick failed at the Wood Green Empire theatre.",
+  "source": "Wikipedia: Wood Green",
+  "year": 1918,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-on-the-buses-depot",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bus depot site, Lordship Lane, Wood Green",
+  "points": [
+   [
+    51.59719,
+    -0.10972,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the TV comedy On the Buses was filmed at a bus depot in Wood Green?",
+  "fact": "The 1970s TV sitcom On the Buses filmed its outdoor scenes at a bus depot on Lordship Lane in Wood Green, later turned into a bingo hall.",
+  "source": "Wikipedia: Lordship Lane, Haringey",
+  "year": 1970,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-spouters-corner-hiring",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Spouters Corner, Wood Green",
+  "points": [
+   [
+    51.59722,
+    -0.11,
+    300
+   ]
+  ],
+  "line": "Did you know, workers once gathered at a Wood Green street corner hoping to be hired?",
+  "fact": "Until Labour Exchanges opened in 1910, Spouters Corner by Wood Green tube station was where local workers gathered hoping to be hired.",
+  "source": "Wikipedia: Lordship Lane, Haringey",
+  "year": 1900,
+  "topic": "work",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-noel-park-no-pubs",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Noel Park estate, Wood Green",
+  "points": [
+   [
+    51.5965,
+    -0.1022,
+    600
+   ]
+  ],
+  "line": "Did you know, the Noel Park estate in Wood Green was built without a single pub?",
+  "fact": "Noel Park, a Wood Green estate of 2,200 homes for working families begun in 1883, was built without a single pub because its founders opposed drink.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1883,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-austin-scarecrow",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Noel Park estate, Wood Green",
+  "points": [
+   [
+    51.5965,
+    -0.1022,
+    600
+   ]
+  ],
+  "line": "Did you know, the man behind Wood Green's Noel Park estate began work as a human scarecrow?",
+  "fact": "William Austin, who founded the firm that built Wood Green's Noel Park estate, couldn't read and began as a farm scarecrow boy paid 1 penny a day.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1867,
+  "topic": "work",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-darwin-road-investor",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Darwin Road, Noel Park, Wood Green",
+  "points": [
+   [
+    51.5965,
+    -0.1022,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Charles Darwin put money into the company that built Wood Green's Noel Park estate?",
+  "fact": "Darwin Road on Wood Green's Noel Park estate was named after the naturalist Charles Darwin, an early investor in the company that built the estate.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1883,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-noel-park-punk-squatters",
+  "kind": "modern",
+  "score": 7,
+  "place": "Noel Park estate, Wood Green",
+  "points": [
+   [
+    51.5965,
+    -0.1022,
+    600
+   ]
+  ],
+  "line": "Did you know, young punks from Ireland, Wales and Scotland once squatted on Wood Green's Noel Park estate?",
+  "fact": "Through the 1980s, Wood Green's Noel Park estate housed a large squatter community, mostly young punks from Ireland, Wales and Scotland.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1985,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-high-road-through-mall",
+  "kind": "modern",
+  "score": 6,
+  "place": "Shopping City, High Road, Wood Green",
+  "points": [
+   [
+    51.5945,
+    -0.1084,
+    400
+   ]
+  ],
+  "line": "Did you know, Wood Green's High Road runs through a shopping centre because a road plan was dropped?",
+  "fact": "Wood Green High Road was left running through the Shopping City mall because a 1970s plan to divert it, flattening much of Noel Park, was dropped.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1975,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-mallard-goods-yard",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old goods yard, Wood Green",
+  "points": [
+   [
+    51.5954,
+    -0.10727,
+    400
+   ]
+  ],
+  "line": "Did you know, the record-breaking steam engine Mallard once went on show in a Wood Green goods yard?",
+  "fact": "In 1958 the steam engine Mallard, holder of the speed record, went on show at Wood Green's railway goods yard. Some 14,000 people came in three days.",
+  "source": "Wikipedia: Noel Park",
+  "year": 1958,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-wightman-road-mosque-guyana",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wightman Road Mosque, Wightman Road, Hornsey",
+  "points": [
+   [
+    51.5873,
+    -0.10925,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hornsey mosque began in a former synagogue bought by Muslims from Guyana?",
+  "fact": "Hornsey's Wightman Road Mosque was started by Muslims from Guyana, who in 1987 bought the former Wood Green & Hornsey synagogue at auction.",
+  "source": "Wikipedia: London Islamic Cultural Society",
+  "year": 1987,
+  "topic": "religion",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-catherine-smithies",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Woodside Park, High Road, Wood Green",
+  "points": [
+   [
+    51.6042,
+    -0.1108,
+    400
+   ]
+  ],
+  "line": "Did you know, a founder of an animal welfare group later merged into the RSPCA lived in Wood Green?",
+  "fact": "Catherine Smithies, who founded the Bands of Mercy, an animal welfare group later merged into the RSPCA, lived at Earlham Grove House in Wood Green.",
+  "source": "Wikipedia: Woodside Park, Haringey",
+  "year": 1865,
+  "topic": "animals",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-arthur-c-clarke-bowes-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "88 Nightingale Road, Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the science fiction writer Arthur C Clarke once lived in Bowes Park?",
+  "fact": "From 1946 the science fiction writer Arthur C Clarke lived at 88 Nightingale Road, Bowes Park, with his brother Fred and Fred's wife.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1946,
+  "topic": "books",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-spaced-myddleton-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Myddleton Road, Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the sitcom Spaced featured a Bowes Park shopping street in its first episode?",
+  "fact": "The 1999 Channel 4 sitcom Spaced used shops on Myddleton Road in Bowes Park in its very first episode. Its director, Edgar Wright, lived on the road.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1999,
+  "topic": "film",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-beatles-harringay-west-ticket",
+  "kind": "modern",
+  "score": 8,
+  "place": "Harringay station, Harringay",
+  "points": [
+   [
+    51.577,
+    -0.1052,
+    300
+   ]
+  ],
+  "line": "Did you know, a giant Harringay West ticket hung behind the Beatles in their Ticket To Ride film?",
+  "fact": "A giant ticket to Harringay West, the station's name 1951 to 1971, hung behind the band the Beatles in their 1965 film for the song Ticket To Ride.",
+  "source": "Wikipedia: Harringay railway station",
+  "year": 1965,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-haringey-knotweed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Railway Fields, Harringay",
+  "points": [
+   [
+    51.5767,
+    -0.10142,
+    300
+   ]
+  ],
+  "line": "Did you know, a new hybrid plant was discovered at a Harringay nature reserve in 1987?",
+  "fact": "A new plant, Haringey Knotweed, a cross of Japanese knotweed and Russian vine, was found in 1987 at Railway Fields nature reserve, Harringay.",
+  "source": "Wikipedia: Railway Fields",
+  "year": 1987,
+  "topic": "nature",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-hornsey-wood-tavern",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Finsbury Park, Finsbury Park",
+  "points": [
+   [
+    51.5712,
+    -0.1009,
+    600
+   ]
+  ],
+  "line": "Did you know, Finsbury Park's hilltop was once a tavern with boating, shooting and archery?",
+  "fact": "Before Finsbury Park opened in 1869, its hilltop held the Hornsey Wood Tavern, a day-out spot with a boating lake, a shooting range and archery.",
+  "source": "Wikipedia: Finsbury Park",
+  "year": 1800,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-finsbury-park-reservoir",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Finsbury Park, Finsbury Park",
+  "points": [
+   [
+    51.5712,
+    -0.1009,
+    600
+   ]
+  ],
+  "line": "Did you know, a huge reservoir was built underneath Finsbury Park?",
+  "fact": "Under part of Finsbury Park lies Hornsey Wood Reservoir, built by 1868 for five million gallons. The soil dug out shaped the park above.",
+  "source": "Wikipedia: Finsbury Park",
+  "year": 1868,
+  "topic": "secrets",
+  "area": "Haringey"
+ },
+ {
+  "id": "hm-stroud-green-station-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Stapleton Hall Road, Stroud Green",
+  "points": [
+   [
+    51.5731,
+    -0.1129,
+    300
+   ]
+  ],
+  "line": "Did you know, Stroud Green nearly got a Northern line station before the war stopped the work?",
+  "fact": "Stroud Green station, on a bridge over Stapleton Hall Road, was due to join the Northern line until the Second World War halted work. It shut in 1954.",
+  "source": "Wikipedia: Stroud Green railway station",
+  "year": 1954,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-pudding",
+  "kind": "modern",
+  "score": 8,
+  "place": "Tottenham Refuse Works, Tottenham",
+  "points": [
+   [
+    51.5975,
+    -0.06806,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Queen Mary named a wartime pig feed made from Tottenham's food scraps?",
+  "fact": "In the Second World War, Tottenham turned household food waste into feed for pigs and poultry. Queen Mary named it Tottenham Pudding on a visit.",
+  "source": "Wikipedia: Tottenham",
+  "year": 1940,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-cake",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tottenham Friends burial ground, Tottenham",
+  "points": [
+   [
+    51.5975,
+    -0.06806,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Tottenham cake got its pink colour from mulberries in a Quaker burial ground?",
+  "fact": "Tottenham cake, a pink-iced sponge sold by a Quaker baker from 1901, took its colour from mulberries growing in Tottenham's Quaker burial ground.",
+  "source": "Wikipedia: Tottenham",
+  "year": 1901,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-all-hallows-quebec-bell",
+  "kind": "georgian",
+  "score": 7,
+  "place": "All Hallows' Church, Tottenham",
+  "points": [
+   [
+    51.6008,
+    -0.07651,
+    300
+   ]
+  ],
+  "line": "Did you know, a bell in a Tottenham church tower came from the cathedral in Quebec?",
+  "fact": "One of the bells of All Hallows', Tottenham's medieval parish church, was taken from the cathedral in Quebec in 1759 and given to the church in 1801.",
+  "source": "Wikipedia: All Hallows' Church, Tottenham",
+  "year": 1759,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-bruce-castle-no-castle",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Bruce Castle, Tottenham",
+  "points": [
+   [
+    51.59917,
+    -0.07528,
+    300
+   ]
+  ],
+  "line": "Did you know, Bruce Castle in Tottenham was never a castle?",
+  "fact": "Bruce Castle, a 16th-century Tottenham manor house, was never a castle. A lord renamed it in the 1600s after the Bruce family, who once held the land.",
+  "source": "Wikipedia: Bruce Castle",
+  "year": 1680,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-bruce-castle-pupil-court",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Bruce Castle, Tottenham",
+  "points": [
+   [
+    51.59917,
+    -0.07528,
+    300
+   ]
+  ],
+  "line": "Did you know, pupils at a school in Bruce Castle put their wrongdoing classmates on trial?",
+  "fact": "The Hill family's school at Bruce Castle, Tottenham, opened in 1827 and banned caning. A pupil accused of misbehaving was tried by a court of pupils.",
+  "source": "Wikipedia: Bruce Castle",
+  "year": 1827,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-bruce-castle-henrietta",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Bruce Castle, Tottenham",
+  "points": [
+   [
+    51.59917,
+    -0.07528,
+    300
+   ]
+  ],
+  "line": "Did you know, a four-year-old heiress to Bruce Castle was turned down for being French?",
+  "fact": "In 1749 a French girl of four, Henrietta, inherited Bruce Castle, Tottenham, but was refused as French. After years in court it went to her husband.",
+  "source": "Wikipedia: Bruce Castle",
+  "year": 1749,
+  "topic": "law",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-bruce-castle-moat",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bruce Castle, Tottenham",
+  "points": [
+   [
+    51.59917,
+    -0.07528,
+    300
+   ]
+  ],
+  "line": "Did you know, Bruce Castle in Tottenham once had a moat and a drawbridge?",
+  "fact": "Bruce Castle, a Tottenham manor house, once had a moat: manor records from 1742 mention repairs to its drawbridge.",
+  "source": "Wikipedia: Bruce Castle",
+  "year": 1742,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-brook-street-hidden-church",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Brook Street Chapel, Tottenham",
+  "points": [
+   [
+    51.59319,
+    -0.06906,
+    250
+   ]
+  ],
+  "line": "Did you know, a Tottenham chapel got the nickname the hidden church?",
+  "fact": "Brook Street Chapel, built in 1839 just off Tottenham High Road, was nicknamed the hidden church once newer buildings in front blocked it from view.",
+  "source": "Wikipedia: Brook Street Chapel",
+  "year": 1839,
+  "topic": "religion",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-brook-street-burial-playground",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brook Street Chapel, Tottenham",
+  "points": [
+   [
+    51.59319,
+    -0.06906,
+    250
+   ]
+  ],
+  "line": "Did you know, a children's playground in Tottenham was once a chapel's burial ground?",
+  "fact": "The children's playground by Brook Street Chapel in Tottenham was once the chapel's burial ground, made public space when it could no longer be used.",
+  "source": "Wikipedia: Brook Street Chapel",
+  "year": 1900,
+  "topic": "secrets",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-little-russia-horses",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lorenco Road, Tottenham",
+  "points": [
+   [
+    51.6082,
+    -0.0722,
+    400
+   ]
+  ],
+  "line": "Did you know, Tottenham street traders once led their horses through their houses?",
+  "fact": "A memoir of Lorenco Road, in Tottenham's Little Russia, recalls street traders leading horses through the house to stable them in the back garden.",
+  "source": "Wikipedia: Little Russia, London",
+  "year": 1920,
+  "topic": "everyday",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-lordship-model-traffic",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lordship Recreation Ground, Tottenham",
+  "points": [
+   [
+    51.5943,
+    -0.0874,
+    500
+   ]
+  ],
+  "line": "Did you know, a Tottenham park built a miniature road network to teach children traffic sense?",
+  "fact": "In 1938 Lordship Recreation Ground in Tottenham opened a Model Traffic Area, a tiny road network where children learned road safety in model cars.",
+  "source": "Wikipedia: Lordship Recreation Ground",
+  "year": 1938,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-royal-dave-clark-five",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tottenham Royal dance hall, Tottenham",
+  "points": [
+   [
+    51.59075,
+    -0.07039,
+    250
+   ]
+  ],
+  "line": "Did you know, the band the Dave Clark Five was based at a Tottenham dance hall?",
+  "fact": "In the 1960s the band the Dave Clark Five were based at the Tottenham Royal, a dance hall on the High Road where the Who and the Animals also played.",
+  "source": "Wikipedia: Mecca Dance Hall, Tottenham",
+  "year": 1964,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-royal-reggae",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tottenham Royal dance hall, Tottenham",
+  "points": [
+   [
+    51.59075,
+    -0.07039,
+    250
+   ]
+  ],
+  "line": "Did you know, reggae star Desmond Dekker played a Tottenham dance hall in the 1970s?",
+  "fact": "By the 1970s the Tottenham Royal dance hall held soul and reggae nights for local black youths, with stars such as Desmond Dekker and Gregory Isaacs.",
+  "source": "Wikipedia: Mecca Dance Hall, Tottenham",
+  "year": 1975,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-seven-sisters-name",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Page Green, Seven Sisters",
+  "points": [
+   [
+    51.58221,
+    -0.07371,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Seven Sisters is named after a ring of seven elm trees?",
+  "fact": "Seven Sisters got its name from seven elms planted in a circle around a walnut tree on Page Green. The clump was called the Seven Sisters by 1732.",
+  "source": "Wikipedia: Seven Sisters, London",
+  "year": 1732,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-seven-sisters-hornbeams",
+  "kind": "modern",
+  "score": 8,
+  "place": "Page Green Common, Seven Sisters",
+  "points": [
+   [
+    51.58221,
+    -0.07371,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the tree ring on Page Green was planted at a ceremony led by families of seven sisters?",
+  "fact": "The ring of hornbeams on Page Green Common, Seven Sisters, was planted in 1997 at a ceremony led by five families who each had seven sisters.",
+  "source": "Wikipedia: Seven Sisters, London",
+  "year": 1997,
+  "topic": "traditions",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-seven-sisters-market",
+  "kind": "modern",
+  "score": 7,
+  "place": "Seven Sisters Market, Seven Sisters",
+  "points": [
+   [
+    51.58341,
+    -0.07271,
+    250
+   ]
+  ],
+  "line": "Did you know, an old department store at Seven Sisters became a hub for Latin American migrants?",
+  "fact": "Seven Sisters Market, started by Jill Oakley in 1984 in an old department store, became a first stop for Latin American migrants new to London.",
+  "source": "Wikipedia: Seven Sisters Market",
+  "year": 1984,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-st-anns-road-station",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Ann's Road station, St Ann's",
+  "points": [
+   [
+    51.5794,
+    -0.08083,
+    250
+   ]
+  ],
+  "line": "Did you know, a Tottenham railway station shut for the war in 1942 and never reopened?",
+  "fact": "St Ann's Road railway station, on the corner of Seven Sisters Road in Tottenham, shut in 1942 to save resources in the war and never reopened.",
+  "source": "Wikipedia: St Ann's Road railway station",
+  "year": 1942,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tower-gardens-whitechapel",
+  "kind": "modern",
+  "score": 8,
+  "place": "Tower Gardens Estate, Tottenham",
+  "points": [
+   [
+    51.6,
+    -0.087,
+    500
+   ]
+  ],
+  "line": "Did you know, a Tottenham estate's homes were promised first to people from Whitechapel?",
+  "fact": "A banker, Samuel Montagu, gave £10,000 to Tottenham's Tower Gardens estate if its homes went first to Whitechapel people of any race or creed.",
+  "source": "Wikipedia: Tower Gardens Estate",
+  "year": 1904,
+  "topic": "people",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-hale-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Tottenham Hale",
+  "points": [
+   [
+    51.5883,
+    -0.05972,
+    500
+   ]
+  ],
+  "line": "Did you know, Tottenham Hale is named after hauling timber off the River Lea?",
+  "fact": "Tottenham Hale's name comes from an old English word, hale, meaning to hoist or pull, because timber was unloaded from the River Lea there.",
+  "source": "Wikipedia: Tottenham Hale",
+  "year": 1300,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-hale-cattle",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Tottenham Hale station, Tottenham Hale",
+  "points": [
+   [
+    51.58898,
+    -0.05966,
+    300
+   ]
+  ],
+  "line": "Did you know, cattle unloaded from trains at Tottenham Hale were driven on foot towards London?",
+  "fact": "Until 1868 cattle from East Anglia came by train to Tottenham Hale, then were driven for miles on foot towards London along what became the A10.",
+  "source": "Wikipedia: Tottenham Hale station",
+  "year": 1860,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-marshes-spurs-free-pitch",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Tottenham Marshes, Tottenham",
+  "points": [
+   [
+    51.5959,
+    -0.05383,
+    600
+   ]
+  ],
+  "line": "Did you know, Tottenham Hotspur's first pitch was free to watch because it was on public land?",
+  "fact": "Tottenham Hotspur's first pitch, in 1882, was on public land at Tottenham Marshes, so the club couldn't charge fans to watch and took no gate money.",
+  "source": "Wikipedia: White Hart Lane",
+  "year": 1882,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-white-hart-lane-nursery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "White Hart Lane stadium site, Tottenham",
+  "points": [
+   [
+    51.60333,
+    -0.06583,
+    350
+   ]
+  ],
+  "line": "Did you know, Spurs' White Hart Lane ground was built on a brewery's plant nursery?",
+  "fact": "Spurs' White Hart Lane ground was built in 1899 on a plant nursery owned by the brewer Charringtons.",
+  "source": "Wikipedia: White Hart Lane",
+  "year": 1899,
+  "topic": "sport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-white-hart-lane-gas-masks",
+  "kind": "modern",
+  "score": 7,
+  "place": "White Hart Lane stadium site, Tottenham",
+  "points": [
+   [
+    51.60333,
+    -0.06583,
+    350
+   ]
+  ],
+  "line": "Did you know, a stand at Spurs' White Hart Lane became a gas mask factory in the First World War?",
+  "fact": "In the First World War, the East Stand at White Hart Lane, Spurs' football ground, was taken over and turned into a factory making gas masks.",
+  "source": "Wikipedia: White Hart Lane",
+  "year": 1915,
+  "topic": "war",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-white-hart-lane-nazi-germany",
+  "kind": "modern",
+  "score": 8,
+  "place": "White Hart Lane stadium site, Tottenham",
+  "points": [
+   [
+    51.60333,
+    -0.06583,
+    350
+   ]
+  ],
+  "line": "Did you know, England played Nazi Germany at White Hart Lane in 1935?",
+  "fact": "In 1935 England played Nazi Germany at White Hart Lane, Spurs' ground in Tottenham, and Jewish groups protested against the match.",
+  "source": "Wikipedia: White Hart Lane",
+  "year": 1935,
+  "topic": "politics",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-high-cross-brick",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Tottenham High Cross, Tottenham",
+  "points": [
+   [
+    51.58889,
+    -0.07028,
+    250
+   ]
+  ],
+  "line": "Did you know, Tottenham High Cross was plain brick until it was dressed up in 1809?",
+  "fact": "Tottenham High Cross, a monument, was built of plain brick in the early 1600s. It got its Gothic look in 1809, when it was plastered and decorated.",
+  "source": "Wikipedia: Tottenham High Cross",
+  "year": 1600,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-outrage-tram",
+  "kind": "modern",
+  "score": 9,
+  "place": "Chesnut Road, Tottenham",
+  "points": [
+   [
+    51.5912,
+    -0.06985,
+    400
+   ]
+  ],
+  "line": "Did you know, two robbers fleeing a 1909 Tottenham raid hijacked a tram?",
+  "fact": "In the Tottenham Outrage of 1909, two armed robbers fleeing police hijacked a tram and forced its conductor, who had never driven one, to drive.",
+  "source": "Wikipedia: Tottenham Outrage",
+  "year": 1909,
+  "topic": "crime",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-outrage-medal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chesnut Road, Tottenham",
+  "points": [
+   [
+    51.5912,
+    -0.06985,
+    400
+   ]
+  ],
+  "line": "Did you know, a 1909 Tottenham robbery led to a new medal for police bravery?",
+  "fact": "The King's Police Medal was created in 1909 after the Tottenham Outrage, an armed robbery and chase, to honour the officers who pursued the robbers.",
+  "source": "Wikipedia: Tottenham Outrage",
+  "year": 1909,
+  "topic": "law",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-broadwater-raf-names",
+  "kind": "modern",
+  "score": 7,
+  "place": "Broadwater Farm Estate, Broadwater Farm",
+  "points": [
+   [
+    51.59472,
+    -0.08139,
+    500
+   ]
+  ],
+  "line": "Did you know, Broadwater Farm's blocks were named after RAF airfields?",
+  "fact": "The 12 linked blocks of Broadwater Farm estate in Tottenham were each named after a World War II RAF airfield, such as Tangmere, Kenley and Northolt.",
+  "source": "Wikipedia: Broadwater Farm",
+  "year": 1967,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-broadwater-no-ground-homes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Broadwater Farm Estate, Broadwater Farm",
+  "points": [
+   [
+    51.59472,
+    -0.08139,
+    500
+   ]
+  ],
+  "line": "Did you know, Broadwater Farm estate had no homes at ground level because of a river?",
+  "fact": "Broadwater Farm estate in Tottenham was built with no homes at ground level, only car parks, because the River Moselle running through it could flood.",
+  "source": "Wikipedia: Broadwater Farm",
+  "year": 1967,
+  "topic": "buildings",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-broadwater-real-farm",
+  "kind": "modern",
+  "score": 7,
+  "place": "Broadwater Farm, Tottenham",
+  "points": [
+   [
+    51.59472,
+    -0.08139,
+    500
+   ]
+  ],
+  "line": "Did you know, Broadwater Farm stayed farmland among Tottenham's houses because a river kept flooding it?",
+  "fact": "By 1920 Broadwater Farm in Tottenham was farmland hemmed in by houses on all sides, left unbuilt because the River Moselle kept flooding it.",
+  "source": "Wikipedia: Broadwater Farm",
+  "year": 1920,
+  "topic": "nature",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-moselle-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Moselle Brook, Tottenham",
+  "points": [
+   [
+    51.6045,
+    -0.0736,
+    500
+   ]
+  ],
+  "line": "Did you know, Tottenham's River Moselle has nothing to do with the river in France?",
+  "fact": "The Moselle, a brook under Tottenham, isn't named after the river in France. Its name comes from Mosse-Hill in Hornsey, as does Muswell Hill's.",
+  "source": "Wikipedia: Moselle Brook",
+  "year": 1200,
+  "topic": "names",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-harringay-pianos",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harringay Warehouse District, Seven Sisters Road",
+  "points": [
+   [
+    51.576,
+    -0.088,
+    500
+   ]
+  ],
+  "line": "Did you know, the streets off Seven Sisters Road were once one of the UK's piano-making hubs?",
+  "fact": "Harringay's warehouse district, by Seven Sisters Road, was one of the UK's main centres of piano making, home to firms such as Challen and Eavestaff.",
+  "source": "Wikipedia: Harringay Warehouse District",
+  "year": 1910,
+  "topic": "work",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-harringay-rough-trade",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harringay Warehouse District, Seven Sisters Road",
+  "points": [
+   [
+    51.576,
+    -0.088,
+    500
+   ]
+  ],
+  "line": "Did you know, the record label Rough Trade moved into Harringay's old factory district?",
+  "fact": "After Harringay's big factories left in the 1980s, garment workshops moved in, then creative firms such as the record label Rough Trade Records.",
+  "source": "Wikipedia: Harringay Warehouse District",
+  "year": 1995,
+  "topic": "music",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-bruce-grove-workmens-fares",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bruce Grove station, Bruce Grove",
+  "points": [
+   [
+    51.594,
+    -0.0704,
+    300
+   ]
+  ],
+  "line": "Did you know, cheap rail fares from 1872 let poor workers live in Tottenham and commute?",
+  "fact": "From 1872 a new line through Bruce Grove offered cheap workmen's fares, so poor commuters could live in Tottenham and work in central London.",
+  "source": "Wikipedia: Bruce Castle",
+  "year": 1872,
+  "topic": "transport",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-river-lea-danelaw",
+  "kind": "saxon",
+  "score": 7,
+  "place": "River Lea at Tottenham Lock, Tottenham Hale",
+  "points": [
+   [
+    51.5881,
+    -0.05638,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the River Lea at Tottenham once marked the edge of Viking-ruled England?",
+  "fact": "The River Lea, Tottenham's eastern edge, once formed the western border of the Danelaw, the part of England controlled by the Vikings.",
+  "source": "Wikipedia: Tottenham",
+  "year": 886,
+  "topic": "politics",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tournament-of-tottenham",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Tottenham",
+  "points": [
+   [
+    51.5975,
+    -0.06806,
+    600
+   ]
+  ],
+  "line": "Did you know, a comic poem from around 1400 has Tottenham peasants fighting a mock battle for a girl?",
+  "fact": "The Tournament of Tottenham, a comic poem written around 1400, describes local peasants fighting a mock battle to win a village official's daughter.",
+  "source": "Wikipedia: Tottenham",
+  "year": 1400,
+  "topic": "books",
+  "area": "Haringey"
+ },
+ {
+  "id": "he-tottenham-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Tottenham",
+  "points": [
+   [
+    51.5975,
+    -0.06806,
+    600
+   ]
+  ],
+  "line": "Did you know, Tottenham has nothing to do with Tottenham Court Road?",
+  "fact": "Tottenham is thought to be named after Tota, a farmer whose hamlet was in the Domesday Book. It has no link to Tottenham Court Road in central London.",
+  "source": "Wikipedia: Tottenham",
+  "year": 1086,
+  "topic": "names",
+  "area": "Haringey"
+ }
+]

@@ -40,3 +40,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 2 Dec 2026, early hours: nightly run 6 (no pages to answer)
 - No page was open (batch 20 closed 12 of 12), so nothing from Tony to log. Camden (122) and Croydon (114) shipped on the automatic gate; spot check batch 21 published (not blocking).
 - Writing followed the same brief as 1 Dec (every card names its place, subject and kind; one detail; no jargon). The blind read flagged 23 of 236 (10%, down from 14% on 1 Dec): mostly unexplained names or terms (Gorsedd, the Nest, Aintree, an atmospheric railway) and stray second details. All fixed before shipping.
+
+## 2 Dec 2026, morning: extra area run 1 (no answers to log)
+- Spot check batch 21 (Camden and Croydon) still unanswered: collection empty, no comments. Nothing pulled.
+- Haringey (106) and Barking and Dagenham plus Havering (107) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 25 of 213 (12%): unnamed kinds and stray details again, all fixed before shipping.

@@ -1,0 +1,2055 @@
+[
+ {
+  "id": "bd-whitebait-cabinet",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Dagenham Breach, Dagenham",
+  "points": [
+   [
+    51.519,
+    0.141,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the whole cabinet once came to Dagenham each spring to eat whitebait?",
+  "fact": "The government's cabinet once travelled to Dagenham every spring for a whitebait feast, held to celebrate closing a breach in the Thames sea wall.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1720,
+  "topic": "traditions",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-breach-lake",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Dagenham Breach, Dagenham",
+  "points": [
+   [
+    51.519,
+    0.141,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 1707 flood at Dagenham left behind a lake that became an anglers' haunt?",
+  "fact": "In 1707 a freak high tide burst the Thames bank at Dagenham. When the gap was finally plugged, it left a big lake behind that drew anglers.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1707,
+  "topic": "nature",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-roundhouse-zeppelin",
+  "kind": "modern",
+  "score": 8,
+  "place": "Roundhouse, Lodge Avenue, Dagenham",
+  "points": [
+   [
+    51.54158,
+    0.11326,
+    300
+   ]
+  ],
+  "line": "Did you know, Led Zeppelin once played a pub gig in Dagenham?",
+  "fact": "In April 1969 the band Led Zeppelin played the Roundhouse, a pub on Lodge Avenue in Dagenham that was east London's leading rock venue until 1975.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1969,
+  "topic": "music",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-bragg-close",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bragg Close, Dagenham",
+  "points": [
+   [
+    51.54158,
+    0.11326,
+    300
+   ]
+  ],
+  "line": "Did you know, a Dagenham street was named after the singer Billy Bragg, who opened it himself?",
+  "fact": "Bragg Close, a street on the old car park of the Roundhouse pub in Dagenham, was named after the singer Billy Bragg, who opened it in 1999.",
+  "source": "Wikipedia: Dagenham Roundhouse",
+  "year": 1999,
+  "topic": "music",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-neil-young-harvest",
+  "kind": "modern",
+  "score": 9,
+  "place": "Broadway theatre, Barking",
+  "points": [
+   [
+    51.5355,
+    0.0777,
+    300
+   ]
+  ],
+  "line": "Did you know, part of Neil Young's album Harvest was recorded in Barking?",
+  "fact": "In 1971 the singer Neil Young recorded two songs for his album Harvest with the London Symphony Orchestra in Barking Assembly Hall.",
+  "source": "Wikipedia: The Broadway (theatre)",
+  "year": 1971,
+  "topic": "music",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-codbangers",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    600
+   ]
+  ],
+  "line": "Did you know, Barking's fishermen were once known as codbangers?",
+  "fact": "Barking fishermen kept cod alive in tanks inside their boats, then killed each with a blow to the head just before sale. They were called codbangers.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1850,
+  "topic": "work",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-fishing-ice-fields",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    600
+   ]
+  ],
+  "line": "Did you know, Barking's fishing fleet made its ice by flooding fields in winter?",
+  "fact": "Around 1870 Barking's fishing fleet began staying at sea for months, keeping the catch fresh with ice made by flooding local fields each winter.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1870,
+  "topic": "work",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-filthy-thames-fishery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Barking Creek, Barking",
+  "points": [
+   [
+    51.5162,
+    0.0975,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a filthy Thames helped kill off Barking's fishing fleet?",
+  "fact": "Barking's fishing trade withered from the 1850s partly because the Thames grew so filthy that fish kept alive in cages in the river quickly died.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1850,
+  "topic": "nature",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-wulfhilda-drains",
+  "kind": "saxon",
+  "score": 9,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, a future abbess of Barking once escaped a lovestruck king through the drains?",
+  "fact": "The nun Wulfhilda escaped King Edgar's advances by fleeing through the drains, leaving her sleeve in his hand. He later made her abbess of Barking.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 963,
+  "topic": "royals",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-conqueror-nunnery",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, William the Conqueror lived in a Barking nunnery while the Tower of London went up?",
+  "fact": "William the Conqueror stayed with the nuns of Barking Abbey in 1066 while his Tower of London was being built.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1066,
+  "topic": "royals",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becket-sister",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, Thomas Becket's sister was made abbess of Barking to make up for his murder?",
+  "fact": "In 1173 Mary Becket was made abbess of Barking Abbey to make amends for the murder of her brother, Archbishop Thomas Becket.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1173,
+  "topic": "religion",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-tudor-boys",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry VII's father was brought up by the abbess of Barking Abbey?",
+  "fact": "The boys Edmund and Jasper Tudor, half brothers of Henry VI, were brought up by the abbess of Barking Abbey. Edmund later fathered Henry VII.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1440,
+  "topic": "royals",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-abbey-water-ransom",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking Abbey's water supply was held to ransom in 1462?",
+  "fact": "In 1462 a neighbour mended Barking Abbey's broken water pipe, then charged a yearly fee for the water. The abbess hunted for a spring of her own.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1462,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-clemence-author",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barking Abbey nun wrote books in the 1100s, when women authors were rare?",
+  "fact": "In the 12th century Clemence of Barking, a nun at Barking Abbey, wrote an inventive life of St Catherine, at a time when women authors were rare.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1150,
+  "topic": "books",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-daniel-day-coffin",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Margaret's Church, Barking",
+  "points": [
+   [
+    51.5355,
+    0.07575,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barking church holds a coffin made from the Fairlop Oak?",
+  "fact": "Daniel Day, founder of the Fairlop Fair, was buried at St Margaret's Church in Barking in 1767 in a coffin made from a branch of the Fairlop Oak.",
+  "source": "Wikipedia: St Margaret's Church, Barking",
+  "year": 1767,
+  "topic": "traditions",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-cook-wedding",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Margaret's Church, Barking",
+  "points": [
+   [
+    51.5355,
+    0.07575,
+    300
+   ]
+  ],
+  "line": "Did you know, Captain Cook got married in Barking?",
+  "fact": "The explorer Captain James Cook married Elizabeth Batts, daughter of a Wapping innkeeper, at St Margaret's Church in Barking in December 1762.",
+  "source": "Wikipedia: St Margaret's Church, Barking",
+  "year": 1762,
+  "topic": "people",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-wollstonecraft-childhood",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    600
+   ]
+  ],
+  "line": "Did you know, the writer Mary Wollstonecraft spent part of her childhood in Barking?",
+  "fact": "The writer Mary Wollstonecraft spent part of her childhood in Barking, then a small country town, where her weaver father tried to become a farmer.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1765,
+  "topic": "people",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-huggett-suffragette-line",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barking station, Barking",
+  "points": [
+   [
+    51.5393,
+    0.0817,
+    350
+   ]
+  ],
+  "line": "Did you know, an Overground line was to be renamed after a Barking Suffragette who lived to 104?",
+  "fact": "Annie Huggett, a Barking Suffragette who lived to 104, was honoured in a plan to rename the Overground line to Barking the Suffragette Line.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1996,
+  "topic": "politics",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-church-tower-late-vicar",
+  "kind": "georgian",
+  "score": 9,
+  "place": "St Peter and St Paul, Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.16194,
+    300
+   ]
+  ],
+  "line": "Did you know, a vicar running late saved Dagenham's congregation when the church tower fell in 1800?",
+  "fact": "One Sunday in 1800 the tower of Dagenham's parish church fell in, wrecking the nave. The vicar was late with the keys, so everyone was still outside.",
+  "source": "Wikipedia: St Peter and St Paul, Dagenham",
+  "year": 1800,
+  "topic": "religion",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-ford-piles",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ford Dagenham, Dagenham",
+  "points": [
+   [
+    51.515,
+    0.15306,
+    400
+   ]
+  ],
+  "line": "Did you know, Ford's Dagenham plant needed 22,000 concrete piles driven into the marsh beneath it?",
+  "fact": "Ford's Dagenham car plant was built on marshland, so about 22,000 concrete piles had to be driven down through the clay to hold it up.",
+  "source": "Wikipedia: Ford Dagenham",
+  "year": 1929,
+  "topic": "buildings",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-fordson-tractors",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ford Dagenham, Dagenham",
+  "points": [
+   [
+    51.515,
+    0.15306,
+    400
+   ]
+  ],
+  "line": "Did you know, nearly every tractor built in the UK once came from Dagenham?",
+  "fact": "At one point Fordson tractors, made from 1933 at Ford's Dagenham plant, were 95% of all the tractors made in the UK.",
+  "source": "Wikipedia: Ford Dagenham",
+  "year": 1933,
+  "topic": "work",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-ford-machinists-strike",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ford Dagenham, Dagenham",
+  "points": [
+   [
+    51.515,
+    0.15306,
+    400
+   ]
+  ],
+  "line": "Did you know, women at Ford's Dagenham plant walked out over unequal pay in 1968?",
+  "fact": "In 1968 the women sewing machinists at Ford's Dagenham car plant walked out over unequal pay and sex discrimination.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1968,
+  "topic": "politics",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-rhubarb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, Becontree's first tenants picked vegetables from the fields their homes replaced?",
+  "fact": "The first tenants on the Becontree estate in Dagenham picked rhubarb, peas and cabbages from the old market gardens left between the new houses.",
+  "source": "Wikipedia: Becontree",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-phones",
+  "kind": "modern",
+  "score": 8,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, London's council thought phones too posh for Becontree tenants in 1927?",
+  "fact": "In 1927 the London County Council resisted phone lines for its Becontree estate, feeling a telephone was too great a luxury for council tenants.",
+  "source": "Wikipedia: Becontree",
+  "year": 1927,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-railway-jetty",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, the Becontree estate had its own railway and Thames jetty while it was built?",
+  "fact": "A railway was laid from Goodmayes to a new Thames jetty to build the Becontree estate, with steam cranes unloading seven barges at a time.",
+  "source": "Wikipedia: Becontree",
+  "year": 1921,
+  "topic": "transport",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-no-parking",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, the Becontree estate was built with no parking at all?",
+  "fact": "The Becontree estate was built with no parking because nobody expected its tenants to own cars. In 1937 there were just eleven garages for rent.",
+  "source": "Wikipedia: Becontree",
+  "year": 1937,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-firewood-cart",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, the 1952 smog ruined a couple who sold firewood round Becontree?",
+  "fact": "A Chadwell Heath couple sold firewood round the Becontree estate by horse and cart. When the 1952 smog made it a smokeless zone, their trade died.",
+  "source": "Wikipedia: Becontree",
+  "year": 1952,
+  "topic": "work",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-becontree-station-no-roads",
+  "kind": "modern",
+  "score": 6,
+  "place": "Becontree station, Becontree",
+  "points": [
+   [
+    51.54028,
+    0.12667,
+    300
+   ]
+  ],
+  "line": "Did you know, Becontree station opened with no roads leading to it?",
+  "fact": "Becontree station opened in 1926 as Gale Street Halt, built for the new housing estate. At first not a single road led to it.",
+  "source": "Wikipedia: Becontree tube station",
+  "year": 1926,
+  "topic": "transport",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-civic-blue-lagoons",
+  "kind": "modern",
+  "score": 6,
+  "place": "Civic Centre, Becontree Heath",
+  "points": [
+   [
+    51.56089,
+    0.15559,
+    300
+   ]
+  ],
+  "line": "Did you know, Dagenham's town hall once had lit-up goldfish ponds called the blue lagoons?",
+  "fact": "Dagenham's Civic Centre at Becontree Heath had lit-up lily ponds full of goldfish, which locals called the blue lagoons. They were filled in in 1953.",
+  "source": "Wikipedia: Civic Centre, Dagenham",
+  "year": 1937,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-hospital-radio-174",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rush Green Hospital, Rush Green",
+  "points": [
+   [
+    51.5602,
+    0.1763,
+    400
+   ]
+  ],
+  "line": "Did you know, a Dagenham hospital radio station was named after a bus route?",
+  "fact": "Radio Rush Green, a hospital radio station begun in a porters' lodge in 1969, was renamed Hospital Radio 174 after the bus linking its two hospitals.",
+  "source": "Wikipedia: Rush Green Hospital",
+  "year": 1985,
+  "topic": "names",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-chadwell-parachute-mine",
+  "kind": "modern",
+  "score": 8,
+  "place": "Chadwell Heath station, Chadwell Heath",
+  "points": [
+   [
+    51.5757,
+    0.144,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a train guard found an unexploded wartime mine near Chadwell Heath station?",
+  "fact": "In World War II a parachute mine failed to explode near Chadwell Heath station, its parachute snagged in horse-chestnut trees. A train guard found it.",
+  "source": "Wikipedia: Chadwell Heath",
+  "year": 1940,
+  "topic": "war",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-eva-hart-police-station",
+  "kind": "modern",
+  "score": 8,
+  "place": "High Road, Chadwell Heath",
+  "points": [
+   [
+    51.5757,
+    0.144,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Chadwell Heath police station became a pub named after a Titanic survivor?",
+  "fact": "Chadwell Heath's old police station on the High Road was turned into a pub named after Eva Hart, a local woman who survived the Titanic.",
+  "source": "Wikipedia: Chadwell Heath",
+  "year": 1912,
+  "topic": "people",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-marks-gate-hillfort",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Marks Gate",
+  "points": [
+   [
+    51.593,
+    0.1448,
+    600
+   ]
+  ],
+  "line": "Did you know, there was a fortified village on Marks Gate's hilltop around 600 BC?",
+  "fact": "Marks Gate's hilltop held a fortified village around 600 BC, long before the area's 1950s housing went up.",
+  "source": "Wikipedia: Marks Gate",
+  "year": -600,
+  "topic": "ancient",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-marks-royalists",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Warren Hall Farm, Marks Gate",
+  "points": [
+   [
+    51.58367,
+    0.14256,
+    400
+   ]
+  ],
+  "line": "Did you know, Royalist troops attacked a manor house at Marks Gate in 1648?",
+  "fact": "Marks, a moated manor house near Marks Gate, was attacked by Royalists in June 1648 because its owner was a Parliamentary commander in the Civil War.",
+  "source": "Wikipedia: Marks (manor house)",
+  "year": 1648,
+  "topic": "war",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-valence-house-hq",
+  "kind": "modern",
+  "score": 6,
+  "place": "Valence House, Becontree",
+  "points": [
+   [
+    51.5583,
+    0.1342,
+    300
+   ]
+  ],
+  "line": "Did you know, the building of the Becontree estate was run from an old moated manor house?",
+  "fact": "Valence House, an old moated manor in Dagenham, was the London County Council's headquarters while it built the Becontree estate around it.",
+  "source": "Wikipedia: Valence House Museum",
+  "year": 1921,
+  "topic": "buildings",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-eastbury-gunpowder",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Eastbury Manor House, Barking",
+  "points": [
+   [
+    51.5343,
+    0.0994,
+    300
+   ]
+  ],
+  "line": "Did you know, a story claims the Gunpowder plotters met in a Barking manor house?",
+  "fact": "A tradition claimed the Gunpowder Plot conspirators met at Eastbury Manor House in Barking, though there may be no truth in it.",
+  "source": "Wikipedia: Eastbury Manor House",
+  "year": 1605,
+  "topic": "secrets",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-barking-park-paddle-steamer",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barking Park, Barking",
+  "points": [
+   [
+    51.545,
+    0.088,
+    500
+   ]
+  ],
+  "line": "Did you know, a Mississippi-style paddle steamer once sailed the lake in Barking Park?",
+  "fact": "From 1953 to 1967 a Mississippi-style paddle steamer, the Phoenix II, took passengers round the boating lake in Barking Park.",
+  "source": "Wikipedia: Barking Park",
+  "year": 1953,
+  "topic": "transport",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-creekmouth-village",
+  "kind": "modern",
+  "score": 7,
+  "place": "Creekmouth, Barking",
+  "points": [
+   [
+    51.5169,
+    0.0991,
+    400
+   ]
+  ],
+  "line": "Did you know, a whole village at Creekmouth was pulled down after the 1953 flood?",
+  "fact": "Creekmouth, a riverside village of about fifty houses built for fertiliser workers in the 1850s, was pulled down after the 1953 flood swamped it.",
+  "source": "Wikipedia: Creekmouth",
+  "year": 1953,
+  "topic": "everyday",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-chase-black-poplars",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Chase, Dagenham",
+  "points": [
+   [
+    51.556,
+    0.185,
+    500
+   ]
+  ],
+  "line": "Did you know, a Dagenham nature reserve was home to six of Britain's six hundred female black poplars?",
+  "fact": "The Chase, a nature reserve on old gravel pits in Dagenham, was home to six of the only six hundred female black poplar trees in Britain.",
+  "source": "Wikipedia: The Chase Nature Reserve",
+  "year": 2000,
+  "topic": "nature",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-town-hall-shelter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barking Town Hall, Barking",
+  "points": [
+   [
+    51.5358,
+    0.0784,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking Town Hall's basement was an air raid shelter before the hall was finished?",
+  "fact": "Barking Town Hall was begun in 1939, but war halted work and its finished basement became an air raid shelter. It finally opened in 1958.",
+  "source": "Wikipedia: Barking Town Hall",
+  "year": 1939,
+  "topic": "war",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-dagenham-light-infantry",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.1422,
+    600
+   ]
+  ],
+  "line": "Did you know, an army battalion was nicknamed the Dagenham Light Infantry?",
+  "fact": "Korean War national servicemen from Dagenham and Ilford so filled one Essex Regiment battalion that it was nicknamed the Dagenham Light Infantry.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1951,
+  "topic": "war",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-may-baker-mb693",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rainham Road South, Dagenham",
+  "points": [
+   [
+    51.5463,
+    0.1694,
+    500
+   ]
+  ],
+  "line": "Did you know, a Dagenham chemical works changed how antibiotics were made in 1935?",
+  "fact": "In 1935 May & Baker, a chemical firm on Rainham Road South in Dagenham, transformed antibiotic making with M&B 693, an early man-made drug.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1935,
+  "topic": "science",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-dagenham-girl-pipers",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, Dagenham had one of the world's first all-female bagpipe bands?",
+  "fact": "The Dagenham Girl Pipers, a bagpipe band formed in 1930, were one of the first all-female pipe bands in the world.",
+  "source": "Wikipedia: Becontree",
+  "year": 1930,
+  "topic": "music",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-mayesbrook-matchstick-island",
+  "kind": "modern",
+  "score": 6,
+  "place": "Mayesbrook Park, Becontree",
+  "points": [
+   [
+    51.5403,
+    0.1111,
+    500
+   ]
+  ],
+  "line": "Did you know, nobody knows why Mayesbrook Park is nicknamed Matchstick Island?",
+  "fact": "Mayesbrook Park, opened in 1934 for the Becontree estate, is nicknamed Matchstick Island, and nobody knows why.",
+  "source": "Wikipedia: Mayesbrook Park",
+  "year": 1934,
+  "topic": "names",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-thunderer-jetty",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dagenham Dock, Dagenham",
+  "points": [
+   [
+    51.519,
+    0.141,
+    500
+   ]
+  ],
+  "line": "Did you know, a Thames-built warship was fitted out at Dagenham Dock?",
+  "fact": "The warship HMS Thunderer, built on the Thames, was fitted out early in the 1900s at a new jetty at Dagenham Dock, known as the Thunderer Jetty.",
+  "source": "Wikipedia: Dagenham Dock",
+  "year": 1911,
+  "topic": "war",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "bd-wellington-windmill",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Dukes Court, Barking",
+  "points": [
+   [
+    51.5362,
+    0.06979,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking had a windmill named to celebrate the Battle of Waterloo?",
+  "fact": "Wellington Windmill, built near Dukes Court in Barking in 1815, was named to celebrate Wellington's victory at the Battle of Waterloo.",
+  "source": "Wikipedia: Wellington Mill, Barking",
+  "year": 1815,
+  "topic": "names",
+  "area": "Barking and Dagenham"
+ },
+ {
+  "id": "hvn-pyrgo-henry-daughters",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Pirgo Palace site, Pyrgo Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6195,
+    0.199,
+    400
+   ]
+  ],
+  "line": "Did you know, Henry VIII put Mary and Elizabeth back in line for the throne after a visit to Havering?",
+  "fact": "In 1542 Henry VIII called his estranged daughters Mary and Elizabeth to Pirgo, his Havering house, and decided to restore them as heirs to the throne.",
+  "source": "Wikipedia: Pyrgo Park",
+  "year": 1542,
+  "topic": "royals",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-romford-cheetah-racing",
+  "kind": "modern",
+  "score": 9,
+  "place": "Romford Greyhound Stadium, Romford",
+  "points": [
+   [
+    51.5747,
+    0.165,
+    350
+   ]
+  ],
+  "line": "Did you know, cheetahs from Kenya once raced at the Romford greyhound track?",
+  "fact": "In 1937 the Romford greyhound track raced cheetahs from Kenya. It flopped: racing each other, the cheetahs lost interest and stopped chasing the lure.",
+  "source": "Wikipedia: Romford Greyhound Stadium",
+  "year": 1937,
+  "topic": "animals",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-havering-palace-peasants-revolt",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Havering Palace site, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, rebels from the Peasants' Revolt begged King Richard II for mercy at Havering?",
+  "fact": "In 1381, after the Peasants' Revolt, rebels came to Havering Palace to beg the young King Richard II for mercy, but many were tried and executed.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1381,
+  "topic": "politics",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-havering-palace-marie-de-medici",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Havering Palace site, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, the Queen of France found Havering's royal palace too crumbling and slept at Gidea Hall?",
+  "fact": "In 1638 Marie de Medici, Queen of France and Charles I's mother-in-law, took one look at crumbling Havering Palace and stayed at Gidea Hall instead.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1638,
+  "topic": "royals",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-havering-atte-bower-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Havering-atte-Bower",
+  "points": [
+   [
+    51.6203,
+    0.1877,
+    600
+   ]
+  ],
+  "line": "Did you know, the 'Bower' in Havering-atte-Bower comes from the queens who owned its royal manor?",
+  "fact": "Havering-atte-Bower got the 'Bower' in its name because from 1262 to 1537 its manor and palace usually belonged to the queen of England.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1262,
+  "topic": "names",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-bedfords-park-sparrowhawk",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Bedfords Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6086,
+    0.192,
+    500
+   ]
+  ],
+  "line": "Did you know, part of Bedfords Park was once rented out for one sparrowhawk a year?",
+  "fact": "In 1212 King John took land in what became Bedfords Park from a man as punishment for a killing, and gave it to an earl for one sparrowhawk a year.",
+  "source": "Wikipedia: Bedfords Park",
+  "year": 1212,
+  "topic": "law",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-brooklands-speedway-noise",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brooklands Stadium site, Brooklands Road, Romford",
+  "points": [
+   [
+    51.5825,
+    0.17167,
+    350
+   ]
+  ],
+  "line": "Did you know, one neighbour's court order ended speedway racing in Romford?",
+  "fact": "The Romford Bombers, a speedway team, raced at Brooklands Stadium from 1969 until a local resident won a court order closing the track over the noise.",
+  "source": "Wikipedia: Brooklands Stadium",
+  "year": 1969,
+  "topic": "sport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-coronation-gardens-cemetery",
+  "kind": "modern",
+  "score": 7,
+  "place": "Coronation Gardens, Romford",
+  "points": [
+   [
+    51.58139,
+    0.18525,
+    250
+   ]
+  ],
+  "line": "Did you know, the headstones of a Romford cemetery were cleared in 1953 to make a park?",
+  "fact": "Coronation Gardens in Romford was once a cemetery. In 1953 its headstones were cleared and the new park was named for the Coronation of Elizabeth II.",
+  "source": "Wikipedia: Coronation Gardens",
+  "year": 1953,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-st-edward-regent-street",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Church of St Edward the Confessor, Market Place, Romford",
+  "points": [
+   [
+    51.5792,
+    0.18065,
+    250
+   ]
+  ],
+  "line": "Did you know, Romford's parish church was built partly from a demolished piece of Regent Street?",
+  "fact": "Romford's parish church, St Edward the Confessor, built in 1850, reused materials from John Nash's Quadrant on Regent Street, then being demolished.",
+  "source": "Wikipedia: Church of St Edward the Confessor, Romford",
+  "year": 1850,
+  "topic": "buildings",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-crowlands-unbuilt-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Crowlands, Jutsums Lane, Romford",
+  "points": [
+   [
+    51.5707,
+    0.16046,
+    350
+   ]
+  ],
+  "line": "Did you know, a station near Romford got its platform foundations but never opened?",
+  "fact": "Crowlands, a railway station proposed in 1900 beside Jutsums Lane in Romford, got as far as its platform foundations. It was never finished.",
+  "source": "Wikipedia: Crowlands railway station",
+  "year": 1900,
+  "topic": "transport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-dolphin-centre-netting",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dolphin Centre site, Romford",
+  "points": [
+   [
+    51.579,
+    0.184,
+    300
+   ]
+  ],
+  "line": "Did you know, the roof of a Romford swimming pool had to be draped in netting?",
+  "fact": "The Dolphin Centre, a Romford swimming pool opened in 1982, had a pyramid roof. After one panel collapsed, the roof was draped in netting in 1990.",
+  "source": "Wikipedia: Dolphin Centre",
+  "year": 1990,
+  "topic": "buildings",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-nelmes-demolished-1967",
+  "kind": "modern",
+  "score": 7,
+  "place": "Nelmes, The Witherings, Emerson Park",
+  "points": [
+   [
+    51.5741,
+    0.2304,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 1540 manor house in Hornchurch was knocked down to dodge a preservation order?",
+  "fact": "Nelmes, a manor house built in 1540 in Emerson Park, Hornchurch, was demolished by its owner in 1967 to stop it being protected under a new law.",
+  "source": "Wikipedia: Emerson Park",
+  "year": 1967,
+  "topic": "buildings",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-gallows-corner-gallows",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Gallows Corner roundabout, Gallows Corner",
+  "points": [
+   [
+    51.59279,
+    0.21284,
+    400
+   ]
+  ],
+  "line": "Did you know, Gallows Corner is named after the real gallows of the royal manor of Havering?",
+  "fact": "Gallows Corner, the big A12 and A127 junction near Romford, is where the gallows of the royal manor of Havering stood. They were out of use by 1815.",
+  "source": "Wikipedia: Gallows Corner",
+  "year": 1465,
+  "topic": "law",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-gallows-corner-temporary-flyover",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gallows Corner flyover, Gallows Corner",
+  "points": [
+   [
+    51.59279,
+    0.21284,
+    300
+   ]
+  ],
+  "line": "Did you know, a temporary flyover put up at Gallows Corner in 1970 stayed until 2026?",
+  "fact": "The Gallows Corner flyover was put together in three days in 1970 as a temporary structure. It carried traffic until a new one replaced it in 2026.",
+  "source": "Wikipedia: Gallows Corner",
+  "year": 1970,
+  "topic": "transport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-gidea-hall-pike-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Gidea Hall site, Gidea Park",
+  "points": [
+   [
+    51.5878,
+    0.19418,
+    400
+   ]
+  ],
+  "line": "Did you know, Gidea Hall's name came from old words for pike and water?",
+  "fact": "Gidea Hall in Romford began as Geddy Hall, a name taken from its lake and fish: 'ged' meaning pike, and 'ea' meaning water.",
+  "source": "Wikipedia: Gidea Park",
+  "year": 1466,
+  "topic": "names",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-royal-liberty-school-computer",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Liberty School, Upper Brentwood Road, Gidea Park",
+  "points": [
+   [
+    51.5926,
+    0.2025,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Gidea Park school had its own electronic computer in 1965?",
+  "fact": "In 1965 the Royal Liberty School in Gidea Park became one of the first schools in Britain to install an electronic computer, an Elliot 903.",
+  "source": "Wikipedia: Gidea Park",
+  "year": 1965,
+  "topic": "science",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-grey-towers-new-zealand",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grey Towers site, Hornchurch",
+  "points": [
+   [
+    51.564,
+    0.213,
+    400
+   ]
+  ],
+  "line": "Did you know, some Hornchurch streets got New Zealand names because of a First World War hospital?",
+  "fact": "In 1947 South Hornchurch streets got New Zealand names, recalling Grey Towers, a mansion that became a New Zealand hospital in the First World War.",
+  "source": "Wikipedia: Grey Towers",
+  "year": 1916,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-hylands-park-trotting-track",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hylands Park, Hornchurch",
+  "points": [
+   [
+    51.5709,
+    0.2005,
+    500
+   ]
+  ],
+  "line": "Did you know, the big oval path in Hylands Park was once a trotting track for races?",
+  "fact": "Hylands Park in Hornchurch began as a trotting track for races, laid out in 1925 by a Romford pub's owners. Its big oval path follows the old track.",
+  "source": "Wikipedia: Hylands Park (London)",
+  "year": 1925,
+  "topic": "sport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-harold-hill-ian-dury-verse",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harold Hill",
+  "points": [
+   [
+    51.61,
+    0.2322,
+    600
+   ]
+  ],
+  "line": "Did you know, Ian Dury thought his verse about Harold Hill was the best he ever wrote?",
+  "fact": "The singer Ian Dury set one verse of his song This Is What We Find in Harold Hill. He later said he never wrote another verse as good.",
+  "source": "Wikipedia: Harold Hill",
+  "year": 1979,
+  "topic": "music",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-harold-court-many-lives",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Harold Court, Harold Park",
+  "points": [
+   [
+    51.6,
+    0.243,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, one Harold Park mansion became a children's home, an asylum and a sanatorium in turn?",
+  "fact": "Harold Court, an 1868 mansion in Harold Park, became in turn a children's home, a lunatic asylum, a sanatorium and a teacher training college.",
+  "source": "Wikipedia: Harold Park",
+  "year": 1868,
+  "topic": "buildings",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-harold-wood-grange-children",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harold Wood Hospital site, Gubbins Lane, Harold Wood",
+  "points": [
+   [
+    51.5925,
+    0.2261,
+    400
+   ]
+  ],
+  "line": "Did you know, Harold Wood Hospital began as a home where sick West Ham children got better?",
+  "fact": "Harold Wood Hospital began in 1909 as the Grange, a home where children from West Ham recovered after illness.",
+  "source": "Wikipedia: Harold Wood Hospital",
+  "year": 1909,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-hornchurch-cutting-ice-sheet",
+  "kind": "prehistory",
+  "score": 8,
+  "place": "Hornchurch Cutting, Hornchurch",
+  "points": [
+   [
+    51.5636,
+    0.2308,
+    300
+   ]
+  ],
+  "line": "Did you know, an ice sheet reached Hornchurch 450,000 years ago and left its clay behind?",
+  "fact": "Hornchurch Cutting, beside the Romford to Upminster railway, holds boulder clay dumped at the southern edge of an ice sheet 450,000 years ago.",
+  "source": "Wikipedia: Hornchurch Cutting",
+  "year": -450000,
+  "topic": "ancient",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-langtons-unlicensed-weddings",
+  "kind": "modern",
+  "score": 7,
+  "place": "Langtons House, Hornchurch",
+  "points": [
+   [
+    51.5656,
+    0.21722,
+    300
+   ]
+  ],
+  "line": "Did you know, 193 couples married at a Hornchurch register office while it was unlicensed?",
+  "fact": "Langtons House, the Hornchurch register office, had no wedding licence from October 2004 to March 2005. The High Court ruled all 193 marriages valid.",
+  "source": "Wikipedia: Langtons",
+  "year": 2004,
+  "topic": "law",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-marshalls-octavia-hill",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Marshalls site, Romford",
+  "points": [
+   [
+    51.5843,
+    0.1792,
+    300
+   ]
+  ],
+  "line": "Did you know, Octavia Hill brought poor London children to a Romford house to see the countryside?",
+  "fact": "In 1855 the young teacher Octavia Hill brought poor London children she taught to Marshalls, a Romford house, to give them a taste of the countryside.",
+  "source": "Wikipedia: Marshalls (house)",
+  "year": 1855,
+  "topic": "people",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-marshalls-banker-embezzler",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Marshalls site, Romford",
+  "points": [
+   [
+    51.5843,
+    0.1792,
+    300
+   ]
+  ],
+  "line": "Did you know, a Romford house belonged to a banker MP who embezzled his bank and fled?",
+  "fact": "Rowland Stephenson, a banker and MP who bought Marshalls in Romford in 1816, fled the country in 1828 after embezzling nearly half a million pounds.",
+  "source": "Wikipedia: Marshalls (house)",
+  "year": 1828,
+  "topic": "crime",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-noak-hill-oak-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Noak Hill",
+  "points": [
+   [
+    51.619,
+    0.2327,
+    600
+   ]
+  ],
+  "line": "Did you know, the 'Noak' in Noak Hill means 'at the oak'?",
+  "fact": "The 'Noak' in Noak Hill, a village north of Romford, is a worn-down form of the Middle English words 'atten oak', meaning 'at the oak'.",
+  "source": "Wikipedia: Noak Hill",
+  "year": 1300,
+  "topic": "names",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-raphael-park-percy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Raphael Park, Gidea Park",
+  "points": [
+   [
+    51.589,
+    0.19,
+    500
+   ]
+  ],
+  "line": "Did you know, Percy the Park Keeper was said to be based on a real Raphael Park keeper?",
+  "fact": "The children's book character Percy the Park Keeper, by Nick Butterworth, was said to be inspired by a real park keeper in Raphael Park, Gidea Park.",
+  "source": "Wikipedia: Raphael Park",
+  "year": 1989,
+  "topic": "books",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-romford-canal-unfinished",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Romford",
+  "points": [
+   [
+    51.5768,
+    0.1801,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Romford once started digging a canal to the Thames but never finished it?",
+  "fact": "In the early 1800s Romford tried several times to build a canal to the Thames. Only two miles were dug, and the canal never reached the town.",
+  "source": "Wikipedia: Romford",
+  "year": 1820,
+  "topic": "transport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-romford-underworld-born-slippy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Romford",
+  "points": [
+   [
+    51.5768,
+    0.1801,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the band Underworld name-checked Romford in their hit Born Slippy?",
+  "fact": "The electronic music group Underworld name-checked Romford in their hit song Born Slippy, which was linked to the film Trainspotting.",
+  "source": "Wikipedia: Romford",
+  "year": 1996,
+  "topic": "music",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-romford-orwell-romton",
+  "kind": "modern",
+  "score": 6,
+  "place": "Romford",
+  "points": [
+   [
+    51.5768,
+    0.1801,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, George Orwell put Romford in a book under the name 'Romton'?",
+  "fact": "In the book Down and Out in Paris and London by George Orwell, Romford appears under a thin disguise as the town of 'Romton'.",
+  "source": "Wikipedia: Romford",
+  "year": 1933,
+  "topic": "books",
+  "area": "Havering"
+ },
+ {
+  "id": "hvn-romford-market-sheep-drive",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Romford Market, Romford",
+  "points": [
+   [
+    51.57912,
+    0.1817,
+    300
+   ]
+  ],
+  "line": "Did you know, Havering Council used Romford Market's rights from 1247 to object to a market in Ilford in 1989?",
+  "fact": "Romford Market's 1247 rights barred rival markets within a day's sheep drive. In 1989 Havering Council used them to object to a new market in Ilford.",
+  "source": "Wikipedia: Romford Market",
+  "year": 1247,
+  "topic": "law",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-oglethorpe-vault",
+  "kind": "modern",
+  "score": 8,
+  "place": "All Saints' Church, Cranham",
+  "points": [
+   [
+    51.55229,
+    0.26613,
+    300
+   ]
+  ],
+  "line": "Did you know, a university in Atlanta once dug into a Cranham church vault for the bones of Georgia's founder?",
+  "fact": "In the 1930s an Atlanta university dug into the vault of Georgia's founder James Oglethorpe at All Saints' Church, Cranham, hoping to move his bones.",
+  "source": "Wikipedia: All Saints' Church, Cranham",
+  "year": 1935,
+  "topic": "secrets",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-alice-perrers",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Church of St Laurence, Upminster",
+  "points": [
+   [
+    51.555,
+    0.248,
+    300
+   ]
+  ],
+  "line": "Did you know, King Edward III's mistress was buried in Upminster with nothing to mark her grave?",
+  "fact": "Alice Perrers, mistress of King Edward III, was buried at St Laurence's Church, Upminster, in 1400, with no memorial to her.",
+  "source": "Wikipedia: Church of St Laurence, Upminster",
+  "year": 1400,
+  "topic": "royals",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-becket-church",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Church of St Helen and St Giles, Rainham",
+  "points": [
+   [
+    51.5183,
+    0.1905,
+    300
+   ]
+  ],
+  "line": "Did you know, Rainham's Norman church was founded by one of the men behind Thomas Becket's killing?",
+  "fact": "Rainham's Norman church, St Helen and St Giles, was founded by Richard de Lucy, one of the men who stirred up the 1170 killing of Thomas Becket.",
+  "source": "Wikipedia: Church of St Helen and St Giles",
+  "year": 1160,
+  "topic": "religion",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-pilgrim-ferry",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Coldharbour Point, Coldharbour",
+  "points": [
+   [
+    51.4913,
+    0.1882,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a ferry crossed the Thames from Coldharbour Point to Erith for hundreds of years?",
+  "fact": "From the Middle Ages until the 19th century, a short ferry carried people across the Thames from Coldharbour Point, near Rainham, to Erith in Kent.",
+  "source": "Wikipedia: Coldharbour, Havering",
+  "year": 1300,
+  "topic": "transport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-bretons-sewage",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Bretons, Hornchurch",
+  "points": [
+   [
+    51.5423,
+    0.18611,
+    400
+   ]
+  ],
+  "line": "Did you know, a Hornchurch manor house spent a century as a sewage farm?",
+  "fact": "Bretons, a Hornchurch manor house on a site lived on since the 12th century, was run as a sewage farm by Romford's council from 1869 to 1969.",
+  "source": "Wikipedia: Bretons Manor",
+  "year": 1869,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-st-bernard-hospice",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Andrew's Church, Hornchurch",
+  "points": [
+   [
+    51.5565,
+    0.21281,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hornchurch's parish church once belonged to a hospice in Savoy?",
+  "fact": "In 1163 Henry II gave St Andrew's Church in Hornchurch to the Great St Bernard Hospice in Savoy, which ran a priory beside it until 1385.",
+  "source": "Wikipedia: Hornchurch",
+  "year": 1163,
+  "topic": "religion",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-pell-street",
+  "kind": "medieval",
+  "score": 6,
+  "place": "High Street, Hornchurch",
+  "points": [
+   [
+    51.5565,
+    0.21281,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hornchurch's high street was once named after the leather trade?",
+  "fact": "Hornchurch's high street was once called Pell Street, after the leather making that mattered so much to the area from the 13th to the 16th century.",
+  "source": "Wikipedia: Hornchurch",
+  "year": 1300,
+  "topic": "work",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-robinson-bullets",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sutton's Farm airfield, South Hornchurch",
+  "points": [
+   [
+    51.5386,
+    0.20472,
+    600
+   ]
+  ],
+  "line": "Did you know, a Hornchurch pilot downed a German airship in 1916 with banned bullets?",
+  "fact": "In 1916 William Leefe Robinson, flying from Hornchurch, downed a German airship with incendiary bullets banned by treaty, and was told to keep quiet.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1916,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-tempest-fuel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sutton's Farm airfield, South Hornchurch",
+  "points": [
+   [
+    51.5386,
+    0.20472,
+    600
+   ]
+  ],
+  "line": "Did you know, a Hornchurch pilot pumped his fuel by hand while fighting a German airship?",
+  "fact": "Wulstan Tempest, a First World War pilot from Hornchurch, pumped fuel by hand as he flew, yet downed a German airship and found his way home in fog.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1916,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-barking-creek",
+  "kind": "modern",
+  "score": 9,
+  "place": "RAF Hornchurch, South Hornchurch",
+  "points": [
+   [
+    51.5386,
+    0.20472,
+    600
+   ]
+  ],
+  "line": "Did you know, three days into the Second World War, Hornchurch Spitfires shot down two British planes?",
+  "fact": "Three days into the Second World War, Hornchurch Spitfires shot down two British Hurricanes by mistake, later called the Battle of Barking Creek.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1939,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-sanders-draper",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sanders Draper School, Hornchurch",
+  "points": [
+   [
+    51.5386,
+    0.20472,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hornchurch school is named after a pilot who steered his failing plane away from it?",
+  "fact": "A Hornchurch school was renamed in 1973 after Sanders Draper, an American RAF pilot who stayed at his failing plane's controls to spare the school.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1973,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-good-intent-dome",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southend Road, Hornchurch",
+  "points": [
+   [
+    51.5386,
+    0.20472,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hornchurch pub once had a concrete dome next door for training air gunners?",
+  "fact": "The Good Intent, a pub on Southend Road in Hornchurch loved by RAF aircrews, once had a big concrete dome next door, used for training air gunners.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1940,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-curtis-goring",
+  "kind": "modern",
+  "score": 9,
+  "place": "Rainham War Memorial, Rainham",
+  "points": [
+   [
+    51.5186,
+    0.19028,
+    250
+   ]
+  ],
+  "line": "Did you know, a teenage pilot named on Rainham's war memorial fought Hermann Göring in the air?",
+  "fact": "Ralph Luxmore Curtis, a teenage flying ace named on Rainham War Memorial, fought Hermann Göring, the future Luftwaffe chief, in the air.",
+  "source": "Wikipedia: Rainham War Memorial",
+  "year": 1917,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-harle-showcase",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Rainham Hall, Rainham",
+  "points": [
+   [
+    51.5179,
+    0.1907,
+    300
+   ]
+  ],
+  "line": "Did you know, Rainham Hall was built as a showcase for building materials?",
+  "fact": "Rainham Hall was built in 1729 by sea captain John Harle, a merchant, with top quality materials to show off the building products he sold.",
+  "source": "Wikipedia: Rainham Hall",
+  "year": 1729,
+  "topic": "buildings",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-hall-nursery",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rainham Hall, Rainham",
+  "points": [
+   [
+    51.5179,
+    0.1907,
+    300
+   ]
+  ],
+  "line": "Did you know, a Georgian merchant's house in Rainham became a nursery so mothers could work?",
+  "fact": "In the Second World War, Rainham Hall, a Georgian merchant's house, became a nursery so mothers could go out to work, and stayed one until 1954.",
+  "source": "Wikipedia: Rainham Hall",
+  "year": 1940,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-rainham-manure",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Rainham station, Rainham",
+  "points": [
+   [
+    51.5169,
+    0.1905,
+    300
+   ]
+  ],
+  "line": "Did you know, Rainham station's goods yard handled horse manure from London?",
+  "fact": "When Rainham station opened in 1854, its goods yard handled horse manure brought out from London to feed the area's market gardens.",
+  "source": "Wikipedia: Rainham railway station (London)",
+  "year": 1854,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-rainham-resort",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Riverside, Rainham",
+  "points": [
+   [
+    51.5177,
+    0.1948,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Rainham once had a little riverside resort for day-trippers?",
+  "fact": "From around 1880 a riverside pub in Rainham grew a small resort for day-trippers, which faded as the Thames turned industrial and was gone by 1945.",
+  "source": "Wikipedia: Rainham, London",
+  "year": 1880,
+  "topic": "everyday",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-havering-hoard",
+  "kind": "prehistory",
+  "score": 8,
+  "place": "Rainham",
+  "points": [
+   [
+    51.5177,
+    0.1948,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, 453 bronze age objects were dug up in Rainham in 2018?",
+  "fact": "In 2018, 453 bronze age objects from around 900 BC, including swords and bracelets, were found buried in Rainham: the Havering hoard.",
+  "source": "Wikipedia: Rainham, London",
+  "year": -900,
+  "topic": "ancient",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-diver",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Diver, Rainham",
+  "points": [
+   [
+    51.4974,
+    0.18236,
+    300
+   ]
+  ],
+  "line": "Did you know, a steel diver stands in the Thames at Rainham, honouring a docks diver?",
+  "fact": "The Diver, a steel sculpture in the Thames at Rainham, honours sculptor John Kaufman's grandfather, a diver in the London Docks around 1900.",
+  "source": "Wikipedia: The Diver",
+  "year": 2000,
+  "topic": "art",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-rom-skatepark",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Rom, Hornchurch",
+  "points": [
+   [
+    51.55624,
+    0.18849,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1978 skatepark in Hornchurch is a listed structure?",
+  "fact": "The Rom, a concrete skatepark in Hornchurch built in 1978, was given Grade II listed status in 2014, the same protection as a historic building.",
+  "source": "Wikipedia: The Rom",
+  "year": 1978,
+  "topic": "sport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-mill-steamboat",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Upminster Windmill, Upminster",
+  "points": [
+   [
+    51.558,
+    0.2451,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster Windmill's steam engine once powered a Thames steamboat?",
+  "fact": "Upminster Windmill also turned its millstones by steam, and the steam engine had first worked in a Thames steamboat.",
+  "source": "Wikipedia: Upminster Windmill",
+  "year": 1811,
+  "topic": "invention",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-bell-foundry-bridge",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Upminster Bridge, Upminster",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster Bridge once had sides cast by the makers of Big Ben?",
+  "fact": "Until the 1980s, Upminster Bridge over the River Ingrebourne had low cast-iron sides made by the Whitechapel Bell Foundry, which cast Big Ben.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1892,
+  "topic": "design",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-bridge-upkeep",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Upminster Bridge, Upminster",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster had to pay for every bridge it shared with Hornchurch?",
+  "fact": "For centuries Upminster paid for every bridge over the River Ingrebourne, as Hornchurch claimed its royal charter excused it from the cost.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1465,
+  "topic": "law",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-swastika-floor",
+  "kind": "modern",
+  "score": 8,
+  "place": "Upminster Bridge station, Upminster Bridge",
+  "points": [
+   [
+    51.55806,
+    0.23417,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster Bridge station's floor was laid in a swastika pattern?",
+  "fact": "Upminster Bridge station opened in 1934 with its ticket hall floor tiled in a reversed swastika pattern, then a popular decorative design.",
+  "source": "Wikipedia: Upminster Bridge tube station",
+  "year": 1934,
+  "topic": "design",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-station-for-hornchurch",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Upminster station, Upminster",
+  "points": [
+   [
+    51.55917,
+    0.25111,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster station's Victorian buildings were meant for Hornchurch?",
+  "fact": "Upminster station's red brick Victorian buildings of 1885 were first designed for Hornchurch, but a change of plans put them at Upminster.",
+  "source": "Wikipedia: Upminster station",
+  "year": 1885,
+  "topic": "transport",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-kew-garden",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Stubbers, North Ockendon",
+  "points": [
+   [
+    51.5384,
+    0.26727,
+    400
+   ]
+  ],
+  "line": "Did you know, a garden in North Ockendon helped stock Kew Gardens?",
+  "fact": "The walled garden that botanist William Coys planted at Stubbers, a country house in North Ockendon, later gave plants to help set up Kew Gardens.",
+  "source": "Wikipedia: Stubbers",
+  "year": 1610,
+  "topic": "nature",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-wennington-swarthy",
+  "kind": "saxon",
+  "score": 6,
+  "place": "St Mary and St Peter's Church, Wennington",
+  "points": [
+   [
+    51.5065,
+    0.21741,
+    300
+   ]
+  ],
+  "line": "Did you know, Wennington's church may have been a gift from a man called Ætsere the Swarthy?",
+  "fact": "Wennington's parish church may have been given to Westminster Abbey before the Norman Conquest by Ætsere the Swarthy and his wife Ælfgyth.",
+  "source": "Wikipedia: St Mary and St Peter's Church, Wennington",
+  "year": 1050,
+  "topic": "religion",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-new-road-troops",
+  "kind": "georgian",
+  "score": 7,
+  "place": "New Road, South Hornchurch",
+  "points": [
+   [
+    51.518,
+    0.164,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, New Road in South Hornchurch was built to rush troops to a fort?",
+  "fact": "New Road, the A1306 on the edge of South Hornchurch, was built in 1810 to cut the journey for troops heading to Tilbury Fort in the Napoleonic War.",
+  "source": "Wikipedia: Hornchurch Marshes",
+  "year": 1810,
+  "topic": "war",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-elm-park-name",
+  "kind": "modern",
+  "score": 6,
+  "place": "Elm Park",
+  "points": [
+   [
+    51.5482,
+    0.1987,
+    600
+   ]
+  ],
+  "line": "Did you know, the name Elm Park was invented in 1933?",
+  "fact": "Elm Park was a made-up name, devised in 1933 for the developer Costain's new garden city and borrowed from Elm Farm, first recorded there in 1777.",
+  "source": "Wikipedia: Elm Park",
+  "year": 1933,
+  "topic": "names",
+  "area": "Havering"
+ },
+ {
+  "id": "hvs-speedwell-cycles",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Hornchurch Road, Hornchurch",
+  "points": [
+   [
+    51.5565,
+    0.21281,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hornchurch Road once had a bicycle factory?",
+  "fact": "The Speedwell cycle factory stood on Hornchurch Road from around 1879 to 1900, and in 1897 it employed 100 men and boys.",
+  "source": "Wikipedia: Hornchurch",
+  "year": 1897,
+  "topic": "work",
+  "area": "Havering"
+ }
+]
