@@ -26,6 +26,12 @@ def inpatch(x):
     if PATCH == "eastlon-bd": return x.get("bd")  # keep file merges two boroughs; bd marks Barking and Dagenham
     if PATCH == "eastlon-hn": return not x.get("bd") and la >= 51.56
     if PATCH == "eastlon-hs": return not x.get("bd") and la < 51.56
+    if PATCH == "nwlon-bs": return x.get("boro") == "brent" and la < 51.550
+    if PATCH == "nwlon-bn": return x.get("boro") == "brent" and la >= 51.550
+    if PATCH == "nwlon-hw": return x.get("boro") == "harrow"
+    if PATCH == "swlon-su": return x.get("boro") == "sutton"
+    if PATCH == "swlon-kn": return x.get("boro") == "kingston" and la >= 51.395
+    if PATCH == "swlon-ks": return x.get("boro") == "kingston" and la < 51.395
 arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
 def clean(t):
     t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)

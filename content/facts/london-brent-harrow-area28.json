@@ -1,0 +1,2267 @@
+[
+ {
+  "id": "br-s-ace-cafe-vicar",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ace Cafe, North Circular Road",
+  "points": [
+   [
+    51.5412,
+    -0.2778,
+    300
+   ]
+  ],
+  "line": "Did you know, a motorbike-riding vicar went to the Ace Cafe to recruit young rockers?",
+  "fact": "In the 1960s Bill Shergold, a biker vicar, visited the Ace Cafe on the North Circular Road to sign up young rockers to his 59 Club, a youth club.",
+  "source": "Wikipedia: Ace Cafe",
+  "year": 1960,
+  "topic": "people",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-alperton-escalator",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alperton station, Alperton",
+  "points": [
+   [
+    51.54083,
+    -0.29972,
+    300
+   ]
+  ],
+  "line": "Did you know, Alperton tube station's escalator came second-hand from the Festival of Britain?",
+  "fact": "In 1955 Alperton tube station got an escalator first used at the Festival of Britain. It stopped in 1988 and its machine was walled up in place.",
+  "source": "Wikipedia: Alperton tube station",
+  "year": 1955,
+  "topic": "transport",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-den-watts-canal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grand Union Canal towpath, Alperton",
+  "points": [
+   [
+    51.5405,
+    -0.2994,
+    500
+   ]
+  ],
+  "line": "Did you know, Den Watts of EastEnders was shot on the canal towpath at Alperton?",
+  "fact": "In the BBC soap EastEnders, the character Den Watts was shot on the Grand Union Canal towpath at Alperton, in an episode aired on 23 February 1989.",
+  "source": "Wikipedia: Alperton",
+  "year": 1989,
+  "topic": "film",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-battery-iron-maiden",
+  "kind": "modern",
+  "score": 7,
+  "place": "Battery Studios, Willesden",
+  "points": [
+   [
+    51.54667,
+    -0.23389,
+    300
+   ]
+  ],
+  "line": "Did you know, Iron Maiden made The Number of the Beast in a Willesden studio?",
+  "fact": "The band Iron Maiden recorded their 1982 album The Number of the Beast at Battery Studios, a recording studio in Willesden.",
+  "source": "Wikipedia: Battery Studios",
+  "year": 1982,
+  "topic": "music",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-jive-willesden",
+  "kind": "modern",
+  "score": 7,
+  "place": "Willesden",
+  "points": [
+   [
+    51.5468,
+    -0.2295,
+    600
+   ]
+  ],
+  "line": "Did you know, Jive Records, the label behind Britney Spears, began in Willesden?",
+  "fact": "Jive Records, the label that later put out Britney Spears, started in Willesden and stayed there for years before it was bought and moved to New York.",
+  "source": "Wikipedia: Willesden",
+  "year": 1981,
+  "topic": "music",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-brothers-pearse",
+  "kind": "modern",
+  "score": 6,
+  "place": "Brothers Pearse GAA, Willesden",
+  "points": [
+   [
+    51.54,
+    -0.23,
+    600
+   ]
+  ],
+  "line": "Did you know, a Willesden hurling club is named after two brothers executed in 1916?",
+  "fact": "Willesden's Brothers Pearse Gaelic games club, founded in 1920, was named after Patrick and Willie Pearse, executed for the 1916 Easter Rising.",
+  "source": "Wikipedia: Brothers Pearse GAA",
+  "year": 1920,
+  "topic": "sport",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-cmh-workhouse",
+  "kind": "modern",
+  "score": 6,
+  "place": "Central Middlesex Hospital, Park Royal",
+  "points": [
+   [
+    51.53103,
+    -0.26914,
+    300
+   ]
+  ],
+  "line": "Did you know, Central Middlesex Hospital began as an infirmary at Willesden's workhouse?",
+  "fact": "Central Middlesex Hospital in Park Royal began in 1903 as the Willesden Workhouse's infirmary, where sick paupers were nursed.",
+  "source": "Wikipedia: Central Middlesex Hospital",
+  "year": 1903,
+  "topic": "everyday",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-gaumont-state-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gaumont State Cinema, Kilburn",
+  "points": [
+   [
+    51.5413,
+    -0.19757,
+    300
+   ]
+  ],
+  "line": "Did you know, the Gaumont State cinema in Kilburn may owe its name to the Empire State Building?",
+  "fact": "The Gaumont State, a 1937 Kilburn cinema, was said to be named after its tall tower, modelled on New York's Empire State Building.",
+  "source": "Wikipedia: Gaumont State Cinema",
+  "year": 1937,
+  "topic": "buildings",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-twain-library",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Kensal Rise Library, Kensal Rise",
+  "points": [
+   [
+    51.5339,
+    -0.2261,
+    300
+   ]
+  ],
+  "line": "Did you know, Mark Twain opened the public library in Kensal Rise?",
+  "fact": "Kensal Rise Library was opened in 1900 by the American writer Mark Twain, who was staying nearby at Dollis Hill House. He gave it five of his books.",
+  "source": "Wikipedia: Kensal Rise Library",
+  "year": 1900,
+  "topic": "books",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-kensal-gliders",
+  "kind": "modern",
+  "score": 7,
+  "place": "National Athletic Ground, Kensal Rise",
+  "points": [
+   [
+    51.5342,
+    -0.2208,
+    500
+   ]
+  ],
+  "line": "Did you know, early aviators tested gliders at Kensal Rise before 1914?",
+  "fact": "Before 1914 the Aeroplane Building and Flying Society flew test gliders from the National Athletic Ground by Kensal Rise station.",
+  "source": "Wikipedia: Kensal Green",
+  "year": 1913,
+  "topic": "invention",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-masons-arms",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Masons Arms, Kensal Green",
+  "points": [
+   [
+    51.53004,
+    -0.22647,
+    250
+   ]
+  ],
+  "line": "Did you know, a Kensal Green pub was named after the cemetery's gravestone makers?",
+  "fact": "The Masons Arms, a pub built in 1870 on Harrow Road, was named after the masons who made gravestones for Kensal Green Cemetery next door.",
+  "source": "Wikipedia: Masons Arms, Kensal Green",
+  "year": 1870,
+  "topic": "names",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-black-madonna",
+  "kind": "tudor",
+  "score": 7,
+  "place": "St Mary's Church, Willesden",
+  "points": [
+   [
+    51.549,
+    -0.24988,
+    300
+   ]
+  ],
+  "line": "Did you know, Willesden's Black Madonna was dragged to Chelsea and burned in 1538?",
+  "fact": "St Mary's Church, Willesden, drew pilgrims to its Black Madonna, a statue of the Virgin Mary. In 1538 it was dragged to Chelsea and burned.",
+  "source": "Wikipedia: Our Lady of Willesden",
+  "year": 1538,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-wembley-crowning",
+  "kind": "modern",
+  "score": 8,
+  "place": "Our Lady of Willesden Church, Harlesden",
+  "points": [
+   [
+    51.53598,
+    -0.24917,
+    300
+   ]
+  ],
+  "line": "Did you know, a Harlesden church's statue was crowned at Wembley Stadium before 94,000 people?",
+  "fact": "In 1954 Our Lady of Willesden, a Catholic statue kept in a Harlesden church, was crowned at Wembley Stadium before about 94,000 people.",
+  "source": "Wikipedia: Our Lady of Willesden",
+  "year": 1954,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-tombstone-honey",
+  "kind": "modern",
+  "score": 6,
+  "place": "Paddington Old Cemetery, Kilburn",
+  "points": [
+   [
+    51.54068,
+    -0.20431,
+    400
+   ]
+  ],
+  "line": "Did you know, a Kilburn cemetery made its own Tombstone honey?",
+  "fact": "Paddington Old Cemetery, on Willesden Lane in Kilburn, kept bees among the graves. Their honey went by the name Tombstone honey.",
+  "source": "Wikipedia: Paddington Old Cemetery",
+  "year": 2000,
+  "topic": "nature",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-park-royal-dogs",
+  "kind": "modern",
+  "score": 6,
+  "place": "Park Royal Stadium, Park Royal",
+  "points": [
+   [
+    51.53333,
+    -0.27361,
+    400
+   ]
+  ],
+  "line": "Did you know, Park Royal's greyhound stadium shut overnight in 1969 without warning?",
+  "fact": "Park Royal Stadium, a greyhound track, closed overnight on 22 January 1969 after a deal to redevelop the site, with no warning to trainers or owners.",
+  "source": "Wikipedia: Park Royal Stadium",
+  "year": 1969,
+  "topic": "sport",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-queens-park-show",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Salusbury Road, Queen's Park",
+  "points": [
+   [
+    51.5338,
+    -0.2026,
+    500
+   ]
+  ],
+  "line": "Did you know, a special road of brick was laid for Queen Victoria's visit to Queen's Park?",
+  "fact": "In 1879 a royal farm show filled the land that became Queen's Park. Queen Victoria rode in along Salusbury Road on a drive specially built of brick.",
+  "source": "Wikipedia: Queen's Park, London",
+  "year": 1879,
+  "topic": "royals",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-qpr-origin",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Queen's Park",
+  "points": [
+   [
+    51.5338,
+    -0.2026,
+    500
+   ]
+  ],
+  "line": "Did you know, Queens Park Rangers began as a boys' team set up by a local vicar?",
+  "fact": "Queens Park Rangers, the football club, began as a boys' team set up by a local vicar, and took its name from Queen's Park.",
+  "source": "Wikipedia: Queen's Park, London",
+  "year": 1886,
+  "topic": "sport",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-jam-bandstand",
+  "kind": "modern",
+  "score": 7,
+  "place": "Queen's Park bandstand, Queen's Park",
+  "points": [
+   [
+    51.5338,
+    -0.2026,
+    400
+   ]
+  ],
+  "line": "Did you know, the Jam filmed a music video at the bandstand in Queen's Park?",
+  "fact": "In summer 1979 the band the Jam filmed a music video in Queen's Park, using the park's 1887 bandstand.",
+  "source": "Wikipedia: Queen's Park, London",
+  "year": 1979,
+  "topic": "music",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-sanatan-teresa",
+  "kind": "modern",
+  "score": 6,
+  "place": "Shree Sanatan Hindu Mandir, Ealing Road",
+  "points": [
+   [
+    51.5435,
+    -0.2982,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hindu temple off Ealing Road has a carving of Mother Teresa?",
+  "fact": "The carvings in the Shree Sanatan Hindu Mandir, a temple off Ealing Road opened in 2010, include Mother Teresa and the Sikh Guru Nanak.",
+  "source": "Wikipedia: Shree Sanatan Hindu Mandir",
+  "year": 2010,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-baps-cans",
+  "kind": "modern",
+  "score": 9,
+  "place": "BAPS Shri Swaminarayan Mandir, Neasden",
+  "points": [
+   [
+    51.5475,
+    -0.26167,
+    400
+   ]
+  ],
+  "line": "Did you know, recycling 7 million drinks cans helped build Neasden's Hindu temple?",
+  "fact": "Volunteers helped pay for the Neasden Temple, a Hindu temple of carved stone, by recycling over 7 million aluminium cans. It was finished in 1995.",
+  "source": "Wikipedia: BAPS Shri Swaminarayan Mandir London",
+  "year": 1995,
+  "topic": "work",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-tricycle-parliament",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kiln Theatre, Kilburn",
+  "points": [
+   [
+    51.5433,
+    -0.2,
+    300
+   ]
+  ],
+  "line": "Did you know, a play from a Kilburn theatre was staged inside the Houses of Parliament?",
+  "fact": "In 1994 Kilburn's Tricycle theatre staged Half the Picture, a play drawn from an inquiry into arms sales to Iraq. It was also performed in Parliament.",
+  "source": "Wikipedia: Kiln Theatre",
+  "year": 1994,
+  "topic": "politics",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-franklin-grave",
+  "kind": "modern",
+  "score": 6,
+  "place": "Willesden Jewish Cemetery, Willesden",
+  "points": [
+   [
+    51.5447,
+    -0.2399,
+    400
+   ]
+  ],
+  "line": "Did you know, Rosalind Franklin, who helped find the structure of DNA, lies in Willesden?",
+  "fact": "Rosalind Franklin, the scientist who co-discovered the structure of DNA, is buried in Willesden Jewish Cemetery on Beaconsfield Road.",
+  "source": "Wikipedia: Willesden Jewish Cemetery",
+  "year": 1958,
+  "topic": "science",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-taylors-lane-jet",
+  "kind": "modern",
+  "score": 7,
+  "place": "Taylors Lane Power Station, Willesden",
+  "points": [
+   [
+    51.546,
+    -0.2575,
+    300
+   ]
+  ],
+  "line": "Did you know, a Willesden power station was built around jet engines?",
+  "fact": "Taylors Lane Power Station in Willesden, opened in 1979, was built with gas generators adapted from the Rolls-Royce Olympus jet engine.",
+  "source": "Wikipedia: Taylors Lane Power Station",
+  "year": 1979,
+  "topic": "invention",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-stonebridge-name",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Stonebridge",
+  "points": [
+   [
+    51.5412,
+    -0.2638,
+    500
+   ]
+  ],
+  "line": "Did you know, Stonebridge was named after a stone bridge built when most bridges were wooden?",
+  "fact": "Stonebridge took its name from a stone bridge over the River Brent, built in the late 17th century when most bridges were made of wood.",
+  "source": "Wikipedia: Stonebridge, London",
+  "year": 1680,
+  "topic": "names",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-monks-park",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Monks Park, Tokyngton",
+  "points": [
+   [
+    51.5476,
+    -0.277,
+    500
+   ]
+  ],
+  "line": "Did you know, Monks Park near Wembley is named after a house in Wiltshire?",
+  "fact": "Monks Park, the local name for Tokyngton near Wembley, came from the Neeld family, who owned land there but lived at Monk's Park in Wiltshire.",
+  "source": "Wikipedia: Tokyngton",
+  "year": 1800,
+  "topic": "names",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-kilburn-wells",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Kilburn High Road, Kilburn",
+  "points": [
+   [
+    51.5366,
+    -0.2039,
+    500
+   ]
+  ],
+  "line": "Did you know, Kilburn once had a well whose iron-rich water was promoted as a cure?",
+  "fact": "In 1714 iron-rich spring water was found by the Bell Inn, Kilburn. A great room and gardens opened to promote it as a cure for stomach ailments.",
+  "source": "Wikipedia: Kilburn, London",
+  "year": 1714,
+  "topic": "everyday",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-red-lion",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Red Lion, Kilburn High Road",
+  "points": [
+   [
+    51.5366,
+    -0.2039,
+    500
+   ]
+  ],
+  "line": "Did you know, the Red Lion pub in Kilburn may date back to 1444?",
+  "fact": "The Red Lion pub on Kilburn High Road was thought to date from 1444. It may have begun as the guesthouse of Kilburn Priory, a small community of nuns.",
+  "source": "Wikipedia: Kilburn, London",
+  "year": 1444,
+  "topic": "buildings",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-nn-kilburn",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kilburn",
+  "points": [
+   [
+    51.5366,
+    -0.2039,
+    500
+   ]
+  ],
+  "line": "Did you know, a Kilburn club called No Names helped found the Football Association?",
+  "fact": "N.N. Kilburn, a football club formed in 1863, was one of the 12 founders of the Football Association. N.N. was thought to mean No Names.",
+  "source": "Wikipedia: Kilburn, London",
+  "year": 1863,
+  "topic": "sport",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-animal-dispensary",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cambridge Avenue, Kilburn",
+  "points": [
+   [
+    51.535,
+    -0.19389,
+    300
+   ]
+  ],
+  "line": "Did you know, a Kilburn clinic for sick animals was also a war memorial to animals?",
+  "fact": "Kilburn's animal clinic on Cambridge Avenue opened in 1931 in memory of animals killed in the first world war. It treated over 6,000 that first year.",
+  "source": "Wikipedia: Kilburn, London",
+  "year": 1931,
+  "topic": "animals",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-marathon-1908",
+  "kind": "modern",
+  "score": 7,
+  "place": "Jubilee Clock, Harlesden",
+  "points": [
+   [
+    51.536,
+    -0.248,
+    500
+   ]
+  ],
+  "line": "Did you know, the 1908 Olympic marathon ran past Harlesden's Jubilee Clock?",
+  "fact": "The marathon at the 1908 London Olympic Games ran through Harlesden, along Craven Park Road and the High Street and past the Jubilee Clock.",
+  "source": "Wikipedia: Harlesden",
+  "year": 1908,
+  "topic": "sport",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-cimarons",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tavistock community centre, Harlesden",
+  "points": [
+   [
+    51.536,
+    -0.248,
+    500
+   ]
+  ],
+  "line": "Did you know, one of England's first home-grown reggae bands formed in Harlesden?",
+  "fact": "The Cimarons, one of England's first home-grown reggae bands, formed in 1969 at the Tavistock community centre in Harlesden.",
+  "source": "Wikipedia: Harlesden",
+  "year": 1969,
+  "topic": "music",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-queen-vic",
+  "kind": "modern",
+  "score": 9,
+  "place": "College Park Hotel, Harlesden",
+  "points": [
+   [
+    51.536,
+    -0.248,
+    500
+   ]
+  ],
+  "line": "Did you know, the Queen Victoria pub in EastEnders was inspired by the College Park Hotel in Harlesden?",
+  "fact": "The Queen Victoria, the pub in the BBC soap EastEnders, was inspired by the College Park Hotel in Harlesden.",
+  "source": "Wikipedia: Harlesden",
+  "year": 1985,
+  "topic": "film",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-sarah-eco",
+  "kind": "georgian",
+  "score": 8,
+  "place": "St Mary's Church, Willesden",
+  "points": [
+   [
+    51.549,
+    -0.24988,
+    300
+   ]
+  ],
+  "line": "Did you know, Sarah Eco, christened in 1723, is among the first black people recorded in Brent?",
+  "fact": "Sarah Eco was christened at St Mary's Church, Willesden, on 15 September 1723. Records made her one of the first black people known in Brent.",
+  "source": "Wikipedia: Willesden",
+  "year": 1723,
+  "topic": "people",
+  "area": "Brent"
+ },
+ {
+  "id": "br-s-willesden-spelling",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Willesden",
+  "points": [
+   [
+    51.5468,
+    -0.2295,
+    600
+   ]
+  ],
+  "line": "Did you know, Willesden's spelling was chosen by a railway company in 1844?",
+  "fact": "Early 19th century Ordnance Survey maps spelt Willesden as Wilsdon. The London and Birmingham Railway settled the spelling for its station in 1844.",
+  "source": "Wikipedia: Willesden",
+  "year": 1844,
+  "topic": "names",
+  "area": "Brent",
+  "rough": true
+ },
+ {
+  "id": "br-s-dollie-mosque",
+  "kind": "modern",
+  "score": 6,
+  "place": "Willesden New Cemetery, Willesden",
+  "points": [
+   [
+    51.545,
+    -0.243,
+    400
+   ]
+  ],
+  "line": "Did you know, the man who opened one of London's first mosques is buried in Willesden?",
+  "fact": "Hajie Mohammed Dollie, who opened one of London's first mosques, died in 1906 and was buried in Willesden New Cemetery on Franklyn Road.",
+  "source": "Wikipedia: Willesden New Cemetery",
+  "year": 1906,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-neasden-horse-rest",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Home of Rest for Horses, Neasden",
+  "points": [
+   [
+    51.5552,
+    -0.2465,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, worn-out London town horses were once sent to Neasden's fields for a rest?",
+  "fact": "From 1886, London's exhausted town horses could rest in Neasden. For a small fee, the RSPCA's Home of Rest let them graze outdoors for a few weeks.",
+  "source": "Wikipedia: Neasden",
+  "year": 1886,
+  "topic": "animals",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-neasden-dread-radio",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dread Broadcasting Corporation, Neasden",
+  "points": [
+   [
+    51.5552,
+    -0.2465,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a pirate black music radio station once broadcast from a Neasden garden?",
+  "fact": "From 1981 to 1984 the Dread Broadcasting Corporation, a pirate radio station playing black music, went out from a back garden in Neasden.",
+  "source": "Wikipedia: Neasden",
+  "year": 1981,
+  "topic": "music",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-neasden-quainton-streets",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Quainton Street, Neasden",
+  "points": [
+   [
+    51.5578,
+    -0.2586,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Neasden village's streets are named after far-off Metropolitan Railway stops?",
+  "fact": "Streets by the railway depot in Neasden village were named after far ends of the old Metropolitan Railway: Aylesbury, Chesham, Quainton and Verney.",
+  "source": "Wikipedia: Neasden Depot",
+  "year": 1880,
+  "topic": "names",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-raphael-twin-tower",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Raphael's Estate, Neasden",
+  "points": [
+   [
+    51.5504,
+    -0.2649,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a piece of Wembley's Twin Towers ended up on a Neasden housing estate?",
+  "fact": "When old Wembley Stadium's Twin Towers were knocked down in 2003, the top of one was set up on St Raphael's Estate in Neasden as a memorial.",
+  "source": "Wikipedia: Twin Towers, Wembley",
+  "year": 2003,
+  "topic": "buildings",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-dollis-war-hospital",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dollis Hill House, Gladstone Park",
+  "points": [
+   [
+    51.5596,
+    -0.23708,
+    300
+   ]
+  ],
+  "line": "Did you know, Dollis Hill House became a war hospital linked to one run by suffragettes?",
+  "fact": "In 1916 Dollis Hill House became a war hospital for Endell Street Military Hospital, which was run by suffragettes.",
+  "source": "Wikipedia: Dollis Hill House",
+  "year": 1916,
+  "topic": "war",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-colossus-dollis-hill",
+  "kind": "modern",
+  "score": 8,
+  "place": "Post Office Research Station, Dollis Hill",
+  "points": [
+   [
+    51.56163,
+    -0.2384,
+    350
+   ]
+  ],
+  "line": "Did you know, the Bletchley Park codebreakers' Colossus computer was built in Dollis Hill?",
+  "fact": "Colossus, the codebreaking computer used at Bletchley Park, was built in 1943 by Tommy Flowers' team at the Post Office Research Station, Dollis Hill.",
+  "source": "Wikipedia: Post Office Research Station",
+  "year": 1943,
+  "topic": "science",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-paddock-bunker",
+  "kind": "modern",
+  "score": 8,
+  "place": "Paddock, Brook Road",
+  "points": [
+   [
+    51.5622,
+    -0.23859,
+    300
+   ]
+  ],
+  "line": "Did you know, a secret bunker for Churchill's War Cabinet lies under a Dollis Hill street?",
+  "fact": "Under Brook Road in Dollis Hill is Paddock, built in secret in 1939 as a spare bunker for Winston Churchill's War Cabinet. It met there only twice.",
+  "source": "Wikipedia: Paddock (war rooms)",
+  "year": 1939,
+  "topic": "war",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-dollis-synagogue-fee",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dollis Hill Synagogue, Dollis Hill",
+  "points": [
+   [
+    51.5587,
+    -0.2323,
+    300
+   ]
+  ],
+  "line": "Did you know, a Dollis Hill synagogue's designer gave back part of his fee because worshippers disliked it?",
+  "fact": "Dollis Hill Synagogue's congregation disliked their 1938 concrete building so much that its designer, Sir Owen Williams, refunded part of his fee.",
+  "source": "Wikipedia: Dollis Hill Synagogue",
+  "year": 1938,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-grunwick-dispute",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grunwick, Chapter Road, Dollis Hill",
+  "points": [
+   [
+    51.5641,
+    -0.2341,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Dollis Hill film lab was at the centre of a bitter 1970s strike over union rights?",
+  "fact": "In the late 1970s a long strike over union rights at Grunwick, a film lab on Chapter Road, Dollis Hill, drew mass pickets and large numbers of police.",
+  "source": "Wikipedia: Dollis Hill",
+  "year": 1977,
+  "topic": "work",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-dollis-hill-tanks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dollis Hill",
+  "points": [
+   [
+    51.5641,
+    -0.2341,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, some of the first military tanks were tried out in Dollis Hill?",
+  "fact": "Some of the first military tanks were tested in Dollis Hill during World War I. From 1917 the team designing the Mark VIII tank was based there too.",
+  "source": "Wikipedia: Dollis Hill",
+  "year": 1917,
+  "topic": "war",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-bentley-oxgate",
+  "kind": "modern",
+  "score": 7,
+  "place": "Oxgate Lane, Cricklewood",
+  "points": [
+   [
+    51.5681,
+    -0.2297,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bentley, the sports car maker, had its factory in Cricklewood in the 1920s?",
+  "fact": "Bentley, the racing and sports car maker, built a factory on Oxgate Lane in 1920. Cricklewood was its base until Rolls-Royce bought the firm in 1931.",
+  "source": "Wikipedia: Cricklewood",
+  "year": 1920,
+  "topic": "transport",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-cricklewood-lynx",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cricklewood",
+  "points": [
+   [
+    51.5548,
+    -0.2176,
+    600
+   ]
+  ],
+  "line": "Did you know, a lynx was caught in Cricklewood in 2001?",
+  "fact": "In 2001 a lynx was caught in Cricklewood after 10 years of sightings. It is believed to have escaped from an illegal owner, and went to London Zoo.",
+  "source": "Wikipedia: Cricklewood",
+  "year": 2001,
+  "topic": "animals",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-pumping-station-titanic",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cricklewood Pumping Station, Cricklewood",
+  "points": [
+   [
+    51.55861,
+    -0.22694,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cricklewood waterworks played the Titanic's engine rooms in a 1958 film?",
+  "fact": "In the 1958 film A Night to Remember, the Titanic's engine rooms were really the inside of Cricklewood Pumping Station, a 1905 waterworks.",
+  "source": "Wikipedia: Cricklewood",
+  "year": 1958,
+  "topic": "film",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-baird-kingsbury-manor",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kingsbury Manor, Roe Green Park",
+  "points": [
+   [
+    51.587,
+    -0.271,
+    400
+   ]
+  ],
+  "line": "Did you know, television pictures sent from Berlin were picked up in Kingsbury in 1929?",
+  "fact": "In 1929 John Logie Baird's television team at Kingsbury Manor, in Roe Green Park, used two 25-metre masts to pick up moving pictures sent from Berlin.",
+  "source": "Wikipedia: Roe Green Park",
+  "year": 1929,
+  "topic": "invention",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-roe-green-pows",
+  "kind": "modern",
+  "score": 7,
+  "place": "Roe Green Village, Kingsbury",
+  "points": [
+   [
+    51.587,
+    -0.271,
+    400
+   ]
+  ],
+  "line": "Did you know, German prisoners of war helped build Kingsbury's Roe Green Village?",
+  "fact": "Roe Green Village, next to a park in Kingsbury, was built from 1918 to 1920 by German prisoners of war, used as cheap labour after World War I.",
+  "source": "Wikipedia: Roe Green Park",
+  "year": 1918,
+  "topic": "buildings",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-kingsbury-church-moved",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Andrew's Church, Kingsbury",
+  "points": [
+   [
+    51.56775,
+    -0.26087,
+    300
+   ]
+  ],
+  "line": "Did you know, a Marylebone church was taken apart and rebuilt in Kingsbury in 1933?",
+  "fact": "St Andrew's, Kingsbury's newer church, stood on Wells Street in Marylebone from 1847. In 1933 it was taken apart, moved and rebuilt in Kingsbury.",
+  "source": "Wikipedia: Old St Andrew's Church, Kingsbury",
+  "year": 1933,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-stag-lane-moths",
+  "kind": "modern",
+  "score": 7,
+  "place": "Stag Lane Aerodrome, Stag Lane",
+  "points": [
+   [
+    51.59694,
+    -0.27389,
+    400
+   ]
+  ],
+  "line": "Did you know, Tiger Moth planes were built on an airfield off Stag Lane that became housing?",
+  "fact": "From 1920 Stag Lane Aerodrome was de Havilland's base, where it built large numbers of planes such as the Tiger Moth. It was sold for housing in 1933.",
+  "source": "Wikipedia: Stag Lane Aerodrome",
+  "year": 1920,
+  "topic": "transport",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-yaohan-plaza-song",
+  "kind": "modern",
+  "score": 6,
+  "place": "Oriental City, Edgware Road",
+  "points": [
+   [
+    51.5933,
+    -0.26028,
+    300
+   ]
+  ],
+  "line": "Did you know, staff at a Colindale shopping centre sang the company song every morning?",
+  "fact": "Yaohan Plaza, a Japanese shopping centre on Edgware Road in Colindale, opened in 1993. Its 190 staff began each day with rituals and the company song.",
+  "source": "Wikipedia: Oriental City",
+  "year": 1993,
+  "topic": "shops",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-queensbury-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Queensbury station, Queensbury",
+  "points": [
+   [
+    51.59417,
+    -0.28611,
+    400
+   ]
+  ],
+  "line": "Did you know, the name Queensbury was made up in 1934 to match Kingsbury?",
+  "fact": "Queensbury was not a place before its tube station opened in 1934. The name was coined to pair with Kingsbury, the next station down the line.",
+  "source": "Wikipedia: Queensbury tube station",
+  "year": 1934,
+  "topic": "names",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-grange-hill-kingsbury",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kingsbury High School, Kingsbury",
+  "points": [
+   [
+    51.5826,
+    -0.2743,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the BBC school drama Grange Hill was first filmed at a Kingsbury school?",
+  "fact": "Kingsbury High School stood in for Grange Hill, the BBC children's drama, when its first two series were filmed.",
+  "source": "Wikipedia: Kingsbury, London",
+  "year": 1978,
+  "topic": "film",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-watkin-eiffel-refused",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Watkin's Tower, Wembley Park",
+  "points": [
+   [
+    51.55556,
+    -0.27944,
+    350
+   ]
+  ],
+  "line": "Did you know, Gustave Eiffel was asked to build a tower at Wembley and said no?",
+  "fact": "Gustave Eiffel was asked to design a rival to his Paris tower at Wembley Park. He declined: the French \"would not think me so good a Frenchman\".",
+  "source": "Wikipedia: Watkin's Tower",
+  "year": 1890,
+  "topic": "buildings",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-1966-greyhounds",
+  "kind": "modern",
+  "score": 9,
+  "place": "Wembley Stadium, Wembley Park",
+  "points": [
+   [
+    51.55556,
+    -0.27944,
+    350
+   ]
+  ],
+  "line": "Did you know, a 1966 World Cup match was moved from Wembley so the greyhounds could race?",
+  "fact": "During the 1966 World Cup, Wembley Stadium would not call off a greyhound race meeting, so the Uruguay v France match had to move to White City.",
+  "source": "Wikipedia: Wembley Park",
+  "year": 1966,
+  "topic": "sport",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-olympic-way-pows",
+  "kind": "modern",
+  "score": 7,
+  "place": "Olympic Way, Wembley Park",
+  "points": [
+   [
+    51.56,
+    -0.27972,
+    350
+   ]
+  ],
+  "line": "Did you know, German prisoners of war helped build Olympic Way to Wembley Stadium?",
+  "fact": "Olympic Way, the road from Wembley Park station to Wembley Stadium, was built for the 1948 Olympic Games, partly by German prisoners of war.",
+  "source": "Wikipedia: Olympic Way",
+  "year": 1947,
+  "topic": "war",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-bee-butter-prince",
+  "kind": "modern",
+  "score": 9,
+  "place": "British Empire Exhibition, Wembley Park",
+  "points": [
+   [
+    51.55808,
+    -0.27967,
+    500
+   ]
+  ],
+  "line": "Did you know, a life-size butter statue of the Prince of Wales was shown at Wembley in 1924?",
+  "fact": "At Wembley Park's 1924 British Empire Exhibition, Canada showed a life-size Prince of Wales sculpted in butter, kept in a refrigerated case.",
+  "source": "Wikipedia: British Empire Exhibition",
+  "year": 1924,
+  "topic": "royals",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-bee-pears-beauties",
+  "kind": "modern",
+  "score": 7,
+  "place": "British Empire Exhibition, Wembley Park",
+  "points": [
+   [
+    51.55808,
+    -0.27967,
+    500
+   ]
+  ],
+  "line": "Did you know, actresses worked shifts posing as Cleopatra and Helen of Troy in a Wembley soap kiosk?",
+  "fact": "At the Pears' Palace of Beauty, a soap kiosk at the 1924 British Empire Exhibition, actresses took turns posing in glass rooms as historic beauties.",
+  "source": "Wikipedia: British Empire Exhibition",
+  "year": 1924,
+  "topic": "work",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-beatles-empire-pool",
+  "kind": "modern",
+  "score": 8,
+  "place": "Empire Pool, Wembley Park",
+  "points": [
+   [
+    51.55808,
+    -0.28277,
+    300
+   ]
+  ],
+  "line": "Did you know, the Beatles played their last official concert in Britain at Wembley's Empire Pool?",
+  "fact": "In 1966 the Beatles played their last official live show in Britain at the Empire Pool, later Wembley Arena.",
+  "source": "Wikipedia: Wembley Park",
+  "year": 1966,
+  "topic": "music",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-wembley-park-nuns",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wembley Park Mansion, Wembley Park",
+  "points": [
+   [
+    51.5631,
+    -0.27929,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, French nuns found refuge in a Wembley Park mansion in 1905?",
+  "fact": "From 1905 Wembley Park Mansion was a convent for French nuns fleeing their government's split of church and state. It was demolished in 1908.",
+  "source": "Wikipedia: Wembley Park",
+  "year": 1905,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-titus-barham-mayor",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barham Park, Sudbury",
+  "points": [
+   [
+    51.5537,
+    -0.3199,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Sudbury's dairy benefactor died on the very day he was to become mayor?",
+  "fact": "Titus Barham, of the Express Dairy family, left land in Sudbury to the public. He died in 1937 on the day he was due to be the new ward's first mayor.",
+  "source": "Wikipedia: Sudbury, London",
+  "year": 1937,
+  "topic": "people",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-siddiq-railwayman",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sudbury & Harrow Road station, Sudbury",
+  "points": [
+   [
+    51.554,
+    -0.3167,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1973 film showed one railwayman from Delhi running a Sudbury station alone?",
+  "fact": "A 1973 Thames Television film followed Mr. Siddiq, a railwayman from Delhi, who ran Sudbury & Harrow Road station on his own for British Rail.",
+  "source": "Wikipedia: Sudbury & Harrow Road railway station",
+  "year": 1973,
+  "topic": "work",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-st-josephs-irish",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Joseph's Church, Wembley",
+  "points": [
+   [
+    51.55292,
+    -0.28734,
+    300
+   ]
+  ],
+  "line": "Did you know, Wembley's Catholics grew from 120 to 1,650 by the 1950s, mostly Irish families?",
+  "fact": "Wembley had 120 Catholics in 1918. By the early 1950s there were 1,650, mostly Irish families from Willesden, so St Joseph's Church was built in 1957.",
+  "source": "Wikipedia: St Joseph's Church, Wembley",
+  "year": 1957,
+  "topic": "religion",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-fawlty-kenton",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kenton",
+  "points": [
+   [
+    51.583,
+    -0.3032,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Kenton's streets turned up in an episode of Fawlty Towers?",
+  "fact": "Several of Kenton's streets appeared in \"Gourmet Night\", an episode of the BBC comedy Fawlty Towers starring John Cleese.",
+  "source": "Wikipedia: Kenton, London",
+  "year": 1975,
+  "topic": "comedy",
+  "area": "Brent"
+ },
+ {
+  "id": "br-n-omen-northwick-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Northwick Park Hospital, Northwick Park",
+  "points": [
+   [
+    51.576,
+    -0.322,
+    350
+   ]
+  ],
+  "line": "Did you know, the hospital scenes of the 1976 film The Omen were shot at Northwick Park?",
+  "fact": "The hospital scenes in the 1976 film The Omen were shot at Northwick Park Hospital, which the Queen had opened only six years before.",
+  "source": "Wikipedia: Northwick Park Hospital",
+  "year": 1976,
+  "topic": "film",
+  "area": "Brent"
+ },
+ {
+  "id": "hr-oyster-trial",
+  "kind": "modern",
+  "score": 8,
+  "place": "Harrow bus station, Harrow",
+  "points": [
+   [
+    51.5794,
+    -0.337,
+    300
+   ]
+  ],
+  "line": "Did you know, the Oyster card grew out of a 1994 smart card trial on Harrow's buses?",
+  "fact": "In 1994 Harrow bus station handed out smart photocards that worked on 21 local bus routes. The trial's success led to the Oyster card in 2003.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1994,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-grove-hill-crash",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Grove Hill, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an 1899 car crash on Grove Hill, Harrow on the Hill, killed the engineer Edwin Sewell?",
+  "fact": "In 1899 the engineer Edwin Sewell died on Grove Hill, Harrow on the Hill, when a wheel of his Daimler car collapsed.",
+  "source": "Wikipedia: Harrow on the Hill",
+  "year": 1899,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-port-guard",
+  "kind": "victorian",
+  "score": 7,
+  "place": "London and Birmingham Railway, Harrow",
+  "points": [
+   [
+    51.582,
+    -0.3541,
+    400
+   ]
+  ],
+  "line": "Did you know, early train guards near Harrow checked tickets by climbing along the outside of moving carriages?",
+  "fact": "In 1838 guard Thomas Port checked tickets by edging along the outside of a moving train near Harrow. He slipped under it and died that day.",
+  "source": "Wikipedia: 1838 Harrow rail accident",
+  "year": 1838,
+  "topic": "work",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-granada-organ",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sheepcote Road, Harrow",
+  "points": [
+   [
+    51.584,
+    -0.33365,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Harrow gym kept the Wurlitzer organ of the old Granada cinema?",
+  "fact": "The Granada, a 1937 cinema on Sheepcote Road, Harrow, closed in 1996 and became a gym. Its original Wurlitzer organ was kept inside the building.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1996,
+  "topic": "music",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-safari-bollywood",
+  "kind": "modern",
+  "score": 6,
+  "place": "Station Road, Harrow",
+  "points": [
+   [
+    51.58584,
+    -0.334,
+    300
+   ]
+  ],
+  "line": "Did you know, an art deco cinema in Harrow ended up showing Bollywood films?",
+  "fact": "The Dominion, an art deco cinema of 1936 on Station Road, Harrow, was renamed the Safari in the 1990s and showed Bollywood films.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1990,
+  "topic": "film",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-lower-mead-vane",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lower Mead, Station Road, Harrow",
+  "points": [
+   [
+    51.58584,
+    -0.334,
+    300
+   ]
+  ],
+  "line": "Did you know, a Harrow supermarket has a football scene on its weather vane?",
+  "fact": "A Tesco on Station Road, Harrow, was built on Lower Mead, home of Wealdstone Football Club from 1922 to 1991, and given a football weather vane.",
+  "source": "Wikipedia: Lower Mead",
+  "year": 1991,
+  "topic": "sport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-uganda-gujarati",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow town centre, Harrow",
+  "points": [
+   [
+    51.5836,
+    -0.3464,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, many Gujarati families in Harrow came after being expelled from Uganda in 1972?",
+  "fact": "Harrow's large Gujarati community took root after 1972, when Indian families expelled from Uganda settled in the borough in large numbers.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1972,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-allegra-byron",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    300
+   ]
+  ],
+  "line": "Did you know, Lord Byron's daughter Allegra was buried in an unmarked grave at St Mary's, Harrow on the Hill?",
+  "fact": "Lord Byron's daughter Allegra was buried in an unmarked grave by the south porch of St Mary's Church, Harrow on the Hill.",
+  "source": "Wikipedia: St Mary's Church, Harrow on the Hill",
+  "year": 1822,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-school-railway",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Harrow-on-the-Hill station, Harrow",
+  "points": [
+   [
+    51.5794,
+    -0.337,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow-on-the-Hill station is not on the hill, partly because of Harrow School?",
+  "fact": "Harrow-on-the-Hill station sits at the hill's foot. Had Harrow School's governors not objected, the railway might have run nearer the hilltop.",
+  "source": "Wikipedia: Harrow-on-the-Hill station",
+  "year": 1880,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-1940-raid",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow and Wealdstone, Wealdstone",
+  "points": [
+   [
+    51.5934,
+    -0.3333,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Harrow and Wealdstone were bombed on 22 August 1940, before the Blitz began?",
+  "fact": "On 22 August 1940, before the Blitz is usually said to have begun, Luftwaffe bombs hit cinemas, houses and a bank in Harrow and Wealdstone.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1940,
+  "topic": "war",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-agnes-marshall",
+  "kind": "modern",
+  "score": 6,
+  "place": "Pinner village, Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Agnes Marshall, a celebrity chef who wrote about ice cream cones, had a home in Pinner?",
+  "fact": "Agnes Marshall, a celebrity chef who wrote one of the earliest accounts of ice cream eaten from a cone, died at her Pinner country home in 1905.",
+  "source": "Wikipedia: Pinner",
+  "year": 1905,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-horatia-nelson",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Pinner village, Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Lord Nelson's daughter Horatia spent her last years in Pinner?",
+  "fact": "Horatia, Lord Nelson's daughter by Lady Emma Hamilton, made her home in Pinner from 1860 until she died in 1881.",
+  "source": "Wikipedia: Pinner",
+  "year": 1860,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-elton-pinner",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pinner Hill Road, Pinner Green",
+  "points": [
+   [
+    51.598,
+    -0.39404,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Elton John spent his childhood on Pinner Hill Road?",
+  "fact": "The singer and songwriter Elton John lived on Pinner Hill Road, Pinner Green, as a child and went to Pinner Wood Junior School.",
+  "source": "Wikipedia: Pinner Green",
+  "year": 1955,
+  "topic": "music",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-metroland-pinner",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pinner station, Pinner",
+  "points": [
+   [
+    51.5928,
+    -0.3806,
+    400
+   ]
+  ],
+  "line": "Did you know, new houses near Pinner station had to be worth at least £1,000 in the Metro-land boom?",
+  "fact": "Metro-land, a scheme to move people out of London to rural Middlesex, sold some houses for £400. In Pinner, new homes had to be worth at least £1,000.",
+  "source": "Wikipedia: Pinner tube station",
+  "year": 1915,
+  "topic": "buildings",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-loudon-pyramid",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St John the Baptist churchyard, Pinner",
+  "points": [
+   [
+    51.5946,
+    -0.37888,
+    300
+   ]
+  ],
+  "line": "Did you know, a Pinner churchyard has a stone pyramid with a fake coffin inside it?",
+  "fact": "In St John the Baptist's churchyard, Pinner, the botanist John Claudius Loudon raised a stone pyramid for his parents, with a fake coffin inside.",
+  "source": "Wikipedia: St John the Baptist, Pinner",
+  "year": 1810,
+  "topic": "religion",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-pinner-chalk-mines",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Pinner Green",
+  "points": [
+   [
+    51.598,
+    -0.39404,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, chalk was mined at Pinner Green from late medieval times until the Victorian era?",
+  "fact": "Pinner Green had chalk mines, dug in the late medieval period and worked until the Victorian era. They have since been sealed for good.",
+  "source": "Wikipedia: Pinner Green",
+  "year": 1450,
+  "topic": "work",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-hatch-end-wright",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hatch End",
+  "points": [
+   [
+    51.601,
+    -0.3743,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Richard Wright of the band Pink Floyd grew up in Hatch End?",
+  "fact": "Richard Wright, the keyboard player and singer of the band Pink Floyd, grew up in Hatch End.",
+  "source": "Wikipedia: Hatch End",
+  "year": 1955,
+  "topic": "music",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-headstone-archbishops",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Headstone Manor, Harrow",
+  "points": [
+   [
+    51.5947,
+    -0.35424,
+    300
+   ]
+  ],
+  "line": "Did you know, Headstone Manor in Harrow was a home of the Archbishops of Canterbury until Henry VIII took it?",
+  "fact": "From 1344 Headstone Manor, a moated house in Harrow, was the main Middlesex home of an Archbishop of Canterbury. Henry VIII took it in 1546.",
+  "source": "Wikipedia: Headstone Manor",
+  "year": 1344,
+  "topic": "religion",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-kodak-wealdstone",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kodak works, Wealdstone",
+  "points": [
+   [
+    51.5945,
+    -0.3458,
+    400
+   ]
+  ],
+  "line": "Did you know, Kodak's Wealdstone works began by developing and printing customers' photographs?",
+  "fact": "The Kodak works in Wealdstone opened on farmland in 1891 to develop and print customers' photographs. By the 1950s about 6,000 people worked there.",
+  "source": "Wikipedia: Kodak Harrow",
+  "year": 1891,
+  "topic": "work",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-weald-stone",
+  "kind": "tudor",
+  "score": 8,
+  "place": "High Road, Harrow Weald",
+  "points": [
+   [
+    51.604,
+    -0.339,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wealdstone is named after an actual stone on the High Road in Harrow Weald?",
+  "fact": "Wealdstone is named after a real boulder, the Weald Stone, on High Road, Harrow Weald. It was set there to mark the boundary between two parishes.",
+  "source": "Wikipedia: Wealdstone",
+  "year": 1600,
+  "topic": "names",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-skate-park",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow Skate Park, Wealdstone",
+  "points": [
+   [
+    51.593,
+    -0.3255,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow Skate Park's 1978 pool was copied from one in California?",
+  "fact": "Harrow Skate Park in Wealdstone opened in 1978. Its pool copied the keyhole-shaped pool of Skateboard Heaven, a park in Spring Valley, California.",
+  "source": "Wikipedia: Harrow Skate Park",
+  "year": 1978,
+  "topic": "sport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-sweetwine",
+  "kind": "modern",
+  "score": 8,
+  "place": "Harrow & Wealdstone station, Wealdstone",
+  "points": [
+   [
+    51.59171,
+    -0.33452,
+    300
+   ]
+  ],
+  "line": "Did you know, an African American nurse became the Angel of Platform Six after the 1952 Harrow rail crash?",
+  "fact": "Abbie Sweetwine, an African American nurse, helped the injured of the 1952 Harrow and Wealdstone rail crash and was called the Angel of Platform Six.",
+  "source": "Wikipedia: Harrow and Wealdstone rail crash",
+  "year": 1952,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-thames-overflow",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Wealdstone and Kenton, Wealdstone",
+  "points": [
+   [
+    51.5934,
+    -0.3333,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Thames once burst through Wealdstone and Kenton when ice blocked its old course?",
+  "fact": "An ice sheet blocked the Thames near Watford about 450,000 years ago. Its water burst through Wealdstone and Kenton, carving out a clay basin.",
+  "source": "Wikipedia: River Brent",
+  "year": -450000,
+  "topic": "nature",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-arliss",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints churchyard, Harrow Weald",
+  "points": [
+   [
+    51.604,
+    -0.339,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an Academy Award-winning Hollywood actor is buried in Harrow Weald?",
+  "fact": "George Arliss, an English-born Hollywood actor who won the 1930 Academy Award for Best Actor, is buried at All Saints, Harrow Weald.",
+  "source": "Wikipedia: Harrow Weald",
+  "year": 1946,
+  "topic": "film",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-grims-dyke-statue",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Grim's Dyke, Harrow Weald",
+  "points": [
+   [
+    51.6232,
+    -0.3522,
+    300
+   ]
+  ],
+  "line": "Did you know, Soho Square's statue of Charles II once stood on an island in a Harrow Weald lake?",
+  "fact": "Soho Square's 1681 statue of Charles II left for repair in 1875. Until 1938 it stood on a lake island at Grim's Dyke, a Harrow Weald country house.",
+  "source": "Wikipedia: Grim's Dyke",
+  "year": 1875,
+  "topic": "art",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-gilbert-drowning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grim's Dyke lake, Harrow Weald",
+  "points": [
+   [
+    51.6232,
+    -0.3522,
+    300
+   ]
+  ],
+  "line": "Did you know, W. S. Gilbert died in his own lake at Grim's Dyke, trying to save a drowning girl?",
+  "fact": "In 1911 W. S. Gilbert of Gilbert and Sullivan died in his lake at Grim's Dyke, Harrow Weald, swimming out to help a 17-year-old girl who was drowning.",
+  "source": "Wikipedia: Grim's Dyke",
+  "year": 1911,
+  "topic": "people",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-daleks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grim's Dyke, Harrow Weald",
+  "points": [
+   [
+    51.6232,
+    -0.3522,
+    300
+   ]
+  ],
+  "line": "Did you know, Grim's Dyke in Harrow Weald was a filming location for a 1967 Doctor Who story?",
+  "fact": "Grim's Dyke, a Victorian country house in Harrow Weald, was a filming location for The Evil of the Daleks, a 1967 story in the TV series Doctor Who.",
+  "source": "Wikipedia: Grim's Dyke",
+  "year": 1967,
+  "topic": "film",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-stanmore-church-station",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Gordon Avenue, Stanmore",
+  "points": [
+   [
+    51.6131,
+    -0.3131,
+    300
+   ]
+  ],
+  "line": "Did you know, Stanmore's first railway station was built to look like a village church?",
+  "fact": "Stanmore's first station, opened in 1890, was built like a village church with a spire and gargoyles, because the parish council insisted on quality.",
+  "source": "Wikipedia: Stanmore Village railway station",
+  "year": 1890,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-branch-gentry-hours",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Belmont Trail, Belmont",
+  "points": [
+   [
+    51.60169,
+    -0.31876,
+    400
+   ]
+  ],
+  "line": "Did you know, the Stanmore branch railway first ran only from mid-morning to early evening?",
+  "fact": "The Stanmore branch railway, built in 1890 for a hotel's rich guests, ran only from mid-morning to early evening, no use to ordinary workers.",
+  "source": "Wikipedia: Stanmore branch line",
+  "year": 1890,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-belmont-mound",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Stanmore Golf Course, Belmont",
+  "points": [
+   [
+    51.6013,
+    -0.31929,
+    500
+   ]
+  ],
+  "line": "Did you know, Belmont is named after a man-made mound built for a duke's summer house?",
+  "fact": "Belmont is named after a man-made mound the first Duke of Chandos raised in the early 18th century, topped with a summer house for the view.",
+  "source": "Wikipedia: Belmont, Harrow",
+  "year": 1715,
+  "topic": "names",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-adelaide-stone",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St John the Evangelist, Stanmore",
+  "points": [
+   [
+    51.61611,
+    -0.31556,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Adelaide's last public appearance was at the laying of a Stanmore church's foundation stone?",
+  "fact": "Queen Adelaide, King William IV's widow, made her last public appearance at the stone-laying for St John the Evangelist church, Stanmore.",
+  "source": "Wikipedia: St John the Evangelist, Great Stanmore",
+  "year": 1849,
+  "topic": "royals",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-bletchley-stanmore",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Stanmore housed some of Bletchley Park's codebreaking machines in World War II?",
+  "fact": "In World War II Stanmore held a Bletchley Park outstation, with some of the Bombes, machines used to crack German Enigma messages.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1942,
+  "topic": "war",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-bentley-dday",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bentley Priory, Stanmore",
+  "points": [
+   [
+    51.62665,
+    -0.33423,
+    400
+   ]
+  ],
+  "line": "Did you know, the King, Churchill and Eisenhower followed D-Day from a bunker in Stanmore?",
+  "fact": "On D-Day, George VI, Churchill and Eisenhower followed the landings from a war room in the underground bunker at Bentley Priory, Stanmore.",
+  "source": "Wikipedia: RAF Bentley Priory",
+  "year": 1944,
+  "topic": "war",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-bentley-airstrip",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bentley Priory, Stanmore",
+  "points": [
+   [
+    51.62665,
+    -0.33423,
+    400
+   ]
+  ],
+  "line": "Did you know, Bentley Priory's airstrips took four days to lay, not the six months officials predicted?",
+  "fact": "In 1943 officials said airstrips at Bentley Priory, Stanmore, would take six months. The United States Army Air Forces laid them in four days.",
+  "source": "Wikipedia: RAF Bentley Priory",
+  "year": 1943,
+  "topic": "war",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-bentley-hotel",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bentley Priory, Stanmore",
+  "points": [
+   [
+    51.62665,
+    -0.33423,
+    400
+   ]
+  ],
+  "line": "Did you know, before it was an RAF base, Bentley Priory in Stanmore was a hotel?",
+  "fact": "Before Bentley Priory in Stanmore became an RAF base, the hotel millionaire Frederick Gordon ran it from 1882 as a country house hotel for the rich.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1882,
+  "topic": "buildings",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-rnoh-hips",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal National Orthopaedic Hospital, Stanmore",
+  "points": [
+   [
+    51.632,
+    -0.305,
+    400
+   ]
+  ],
+  "line": "Did you know, hip implants fitted in Stanmore in 1948 were still working 67 years later?",
+  "fact": "In 1948 Norman Sharp, aged 23, had two metal hip implants fitted at the Royal National Orthopaedic Hospital, Stanmore. They lasted 67 years.",
+  "source": "Wikipedia: Royal National Orthopaedic Hospital",
+  "year": 1948,
+  "topic": "science",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-caesar-obelisk",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Brockley Hill, Stanmore",
+  "points": [
+   [
+    51.632,
+    -0.305,
+    400
+   ]
+  ],
+  "line": "Did you know, an obelisk at a Stanmore hospital marks where Julius Caesar is said to have fought a battle?",
+  "fact": "An obelisk at Stanmore's orthopaedic hospital marked where Julius Caesar's army was said to have fought the Catuvellauni tribe in 54BC.",
+  "source": "Wikipedia: Stanmore",
+  "year": -54,
+  "topic": "ancient",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-synagogue-north",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Road, Stanmore",
+  "points": [
+   [
+    51.6208,
+    -0.29889,
+    300
+   ]
+  ],
+  "line": "Did you know, Stanmore's big synagogue was built facing north instead of east towards Jerusalem?",
+  "fact": "Stanmore and Canons Park Synagogue on London Road, consecrated in 1951, was built facing north rather than east towards Jerusalem.",
+  "source": "Wikipedia: Stanmore and Canons Park Synagogue",
+  "year": 1951,
+  "topic": "religion",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-cannons-one-way",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, a lost palace in Canons Park drew such crowds that its duke brought in a one-way system?",
+  "fact": "Cannons, the Duke of Chandos's palace in Little Stanmore, drew such crowds of sightseers that he brought in crowd control, including a one-way system.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1720,
+  "topic": "buildings",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-cannons-caravaggio",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, a Caravaggio painting was sold off from a Stanmore palace in 1747 as someone else's work?",
+  "fact": "At the 1747 sale of Cannons, Little Stanmore, Caravaggio's Boy Bitten by a Lizard was listed as another artist's. The National Gallery got it in 1986.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1747,
+  "topic": "art",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-cannons-witley",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, the chapel of a demolished Stanmore palace lives on inside a Worcestershire church?",
+  "fact": "When Cannons, a Little Stanmore palace, was broken up in 1747, its chapel's ceiling paintings and stained glass went to a Worcestershire church.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1747,
+  "topic": "art",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-harmonious-blacksmith",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Lawrence's Church, Little Stanmore",
+  "points": [
+   [
+    51.6083,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, a Little Stanmore grave may belong to the blacksmith who inspired a Handel piece?",
+  "fact": "A tombstone at St Lawrence's Church, Little Stanmore, is to William Powell, said to be the Harmonious Blacksmith behind a Handel keyboard work.",
+  "source": "Wikipedia: Little Stanmore",
+  "year": 1718,
+  "topic": "music",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-chandos-roman",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Chandos Mausoleum, Canons Park",
+  "points": [
+   [
+    51.6084,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, the Duke of Chandos is carved in a wig and Roman dress in his Canons Park mausoleum?",
+  "fact": "In the Chandos Mausoleum, Canons Park, the Duke of Chandos is carved in a wig and Roman dress, with two of his wives kneeling beside him.",
+  "source": "Wikipedia: Chandos Mausoleum",
+  "year": 1735,
+  "topic": "art",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-pneumonia-junction",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rayners Lane station, Rayners Lane",
+  "points": [
+   [
+    51.57511,
+    -0.37103,
+    300
+   ]
+  ],
+  "line": "Did you know, Rayners Lane station was once nicknamed Pneumonia Junction?",
+  "fact": "Rayners Lane opened in 1906 as a halt named after a local farmer, Daniel Rayner. Its exposed spot earned it the nickname Pneumonia Junction.",
+  "source": "Wikipedia: Rayners Lane tube station",
+  "year": 1906,
+  "topic": "transport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-nash-arch",
+  "kind": "modern",
+  "score": 7,
+  "place": "Alexandra Avenue, Rayners Lane",
+  "points": [
+   [
+    51.5737,
+    -0.3735,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a builder put a giant lit-up arch across Alexandra Avenue to sell 1930s homes?",
+  "fact": "In 1933 the builder T.F. Nash put up a 35-foot illuminated wooden arch over Alexandra Avenue, Rayners Lane, to advertise his cheap new homes.",
+  "source": "Wikipedia: Rayners Lane",
+  "year": 1933,
+  "topic": "buildings",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-ace-elephant",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grosvenor Cinema, Rayners Lane",
+  "points": [
+   [
+    51.5739,
+    -0.37067,
+    300
+   ]
+  ],
+  "line": "Did you know, a Rayners Lane cinema with an elephant's trunk on its front became a Zoroastrian centre?",
+  "fact": "The Grosvenor, a 1936 Art Deco cinema in Rayners Lane with a stylised elephant's head on its front, became the Zoroastrian Centre for Europe in 2000.",
+  "source": "Wikipedia: Ace Cinema",
+  "year": 2000,
+  "topic": "religion",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-headmaster-streets",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bessborough Estate, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, West Harrow's streets are named after Harrow School headmasters?",
+  "fact": "The Bessborough Estate roads in West Harrow, begun in 1898, were named after Harrow School headmasters such as Vaughan, Butler, Sumner and Drury.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1898,
+  "topic": "names",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-bannister",
+  "kind": "modern",
+  "score": 7,
+  "place": "Butler Road, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the runner Roger Bannister lived on Butler Road in West Harrow?",
+  "fact": "Roger Bannister, the neurologist who ran a mile in under four minutes, lived at 77 Butler Road, West Harrow.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1960,
+  "topic": "sport",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-earlsmead-biscuit",
+  "kind": "modern",
+  "score": 7,
+  "place": "Earlsmead, South Harrow",
+  "points": [
+   [
+    51.5584,
+    -0.3723,
+    300
+   ]
+  ],
+  "line": "Did you know, a Harrow football ground made its wartime signs from biscuit tins?",
+  "fact": "In the Second World War, Harrow Borough's Earlsmead football ground lit its 'way in' signs with lamps under biscuit tins, the words punched through.",
+  "source": "Wikipedia: Rogers Family Stadium",
+  "year": 1940,
+  "topic": "war",
+  "area": "Harrow"
+ },
+ {
+  "id": "hr-greenhill-1852",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Greenhill, Harrow",
+  "points": [
+   [
+    51.584,
+    -0.33365,
+    500
+   ]
+  ],
+  "line": "Did you know, Harrow's town centre was a hamlet of 141 people around 1852?",
+  "fact": "Harrow's town centre was once a farming hamlet called Greenhill. In about 1852 it had 8 houses, 17 cottages, one inn and 141 people.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1852,
+  "topic": "everyday",
+  "area": "Harrow"
+ }
+]
