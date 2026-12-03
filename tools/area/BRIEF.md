@@ -46,3 +46,13 @@ Rejected cards were nearly all compression problems, not dull facts:
 
 ## Before you finish
 Read each card on its own, covering the line, as a stranger in London would. Does it name the place, the subject and the kind of thing? One detail? Under 150 characters (count)? Run `python3 -I SCRATCH/art.py PATCH check` which reports lengths, banned words and missing names/numbers for your output; fix everything it flags. Then reply with just: the number of cards, the ids of any you're unsure about and why.
+
+## Learned from the last five runs' blind reads (3 Dec)
+A separate reader checks every card WITHOUT its line. It flagged 7 to 20% of cards for these, so get them right first time:
+- Explain every person who isn't a household name in two or three words (the suffragette Minnie Lansbury, the architect Hawksmoor, the gangster Alice Diamond) or leave them out. Same for every organisation, event or thing (the London Internet Exchange, a data hub; the Nore mutiny, a 1797 navy revolt).
+- Name the kind even for clubs and teams (Millwall, the football club) and for statues and objects.
+- Pubs, shops, clubs, plaques: past tense always ("the Grapes was a Limehouse pub where...").
+- No stray second detail: cut any clause that doesn't serve the one surprise.
+- Re-read for garbled sentences: the card must make sense to someone who has never been to the borough.
+- Before writing, grep /home/claude/forn/app/src/main/assets/spots.json for your main subject's name, so a story already shipped anywhere in London isn't told twice.
+- Don't write more than 3 cards on one spot (one article's point); spread them.

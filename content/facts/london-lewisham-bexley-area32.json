@@ -1,0 +1,2294 @@
+[
+ {
+  "id": "lw-n-trinity-house-founded",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Royal dockyard, Deptford",
+  "points": [
+   [
+    51.478,
+    -0.0265,
+    600
+   ]
+  ],
+  "line": "Did you know, Trinity House, which guards safe navigation, began in Deptford in 1514?",
+  "fact": "Trinity House, the body that oversees safe navigation round the British Isles, began in Deptford in 1514, by the royal dockyard.",
+  "source": "Wikipedia: Deptford",
+  "year": 1514,
+  "topic": "names",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-equiano-sold",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Royal dockyard, Deptford",
+  "points": [
+   [
+    51.478,
+    -0.0265,
+    600
+   ]
+  ],
+  "line": "Did you know, Olaudah Equiano, who helped end the slave trade, was himself sold at Deptford?",
+  "fact": "In about 1760 Olaudah Equiano, an enslaved man who later helped end the slave trade, was sold at Deptford, passed between two ships' captains.",
+  "source": "Wikipedia: Deptford",
+  "year": 1760,
+  "topic": "people",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-emperor-norton",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Old Deptford, Deptford",
+  "points": [
+   [
+    51.478,
+    -0.0265,
+    600
+   ]
+  ],
+  "line": "Did you know, the self-proclaimed Emperor of the United States was born in Deptford?",
+  "fact": "Joshua Norton, the San Francisco eccentric who proclaimed himself Emperor of the United States, was born in Deptford in 1818.",
+  "source": "Wikipedia: Deptford",
+  "year": 1818,
+  "topic": "people",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-crossfield-squeeze-straits",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crossfield Estate, Deptford",
+  "points": [
+   [
+    51.478,
+    -0.0265,
+    500
+   ]
+  ],
+  "line": "Did you know, members of Squeeze and Dire Straits were neighbours on a Deptford estate?",
+  "fact": "In the late 1970s members of two rock bands, Squeeze and Dire Straits, lived on the same Deptford housing estate, the Crossfield Estate.",
+  "source": "Wikipedia: Deptford",
+  "year": 1978,
+  "topic": "music",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-n-cattle-market-none-alive",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Foreign Cattle Market, Deptford",
+  "points": [
+   [
+    51.4865,
+    -0.0276,
+    400
+   ]
+  ],
+  "line": "Did you know, no animal left Deptford's Foreign Cattle Market alive?",
+  "fact": "From 1872 Deptford's old royal dockyard was a market for foreign cattle. None could leave alive: to stop disease, all were killed within 10 days.",
+  "source": "Wikipedia: Foreign Cattle Market",
+  "year": 1872,
+  "topic": "animals",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-gut-girls",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Foreign Cattle Market, Deptford",
+  "points": [
+   [
+    51.4865,
+    -0.0276,
+    400
+   ]
+  ],
+  "line": "Did you know, a royal visit put the gut girls of Deptford's cattle market out of work?",
+  "fact": "Women cleaned guts for sausage skins at Deptford's cattle market until Queen Victoria's daughter-in-law saw it, complained, and they lost their jobs.",
+  "source": "Wikipedia: Foreign Cattle Market",
+  "year": 1895,
+  "topic": "work",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-welsh-mutton",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Foreign Cattle Market, Deptford",
+  "points": [
+   [
+    51.4865,
+    -0.0276,
+    400
+   ]
+  ],
+  "line": "Did you know, foreign sheep killed in Deptford were sold in London as Welsh mutton?",
+  "fact": "In Victorian times foreign sheep killed at Deptford's cattle market were sent to Cardiff, then back to London, and sold there as Welsh mutton.",
+  "source": "Wikipedia: Foreign Cattle Market",
+  "year": 1890,
+  "topic": "crime",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-dockyard-buried",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Convoys Wharf, Deptford",
+  "points": [
+   [
+    51.486,
+    -0.027,
+    400
+   ]
+  ],
+  "line": "Did you know, Henry VIII's Deptford dockyard was found buried, largely intact, under Convoys Wharf?",
+  "fact": "Surveys in 2000 and 2001 found most of Henry VIII's Deptford dockyard buried intact under Convoys Wharf, a riverside site.",
+  "source": "Wikipedia: Convoys Wharf",
+  "year": 1869,
+  "topic": "secrets",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-sayes-court-national-trust",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Sayes Court, Deptford",
+  "points": [
+   [
+    51.4849,
+    -0.02879,
+    350
+   ]
+  ],
+  "line": "Did you know, a lost Deptford garden helped give rise to the National Trust?",
+  "fact": "In 1884 John Evelyn's old Deptford garden was to be made public, but no group could legally hold it. So the National Trust was proposed.",
+  "source": "Wikipedia: Sayes Court",
+  "year": 1884,
+  "topic": "nature",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-sayes-court-wheelbarrows",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Sayes Court, Deptford",
+  "points": [
+   [
+    51.4849,
+    -0.02879,
+    350
+   ]
+  ],
+  "line": "Did you know, Russia's Tsar Peter and his party raced wheelbarrows through a Deptford garden?",
+  "fact": "In 1698 Russia's Tsar Peter stayed in the diarist John Evelyn's Deptford house. His party shot at its paintings and raced wheelbarrows in the garden.",
+  "source": "Wikipedia: Sayes Court",
+  "year": 1698,
+  "topic": "royals",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-albury-street-doorcases",
+  "kind": "modern",
+  "score": 7,
+  "place": "Albury Street, Deptford",
+  "points": [
+   [
+    51.48065,
+    -0.02516,
+    300
+   ]
+  ],
+  "line": "Did you know, carved doorways saved from Deptford's Albury Street were stolen from storage?",
+  "fact": "A plan to save Deptford's Albury Street went badly wrong: most of its early 1700s south side was demolished, and its stored carved doorways stolen.",
+  "source": "Wikipedia: Albury Street",
+  "year": 1960,
+  "topic": "buildings",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-john-gast-pub",
+  "kind": "georgian",
+  "score": 6,
+  "place": "6 Albury Street, Deptford",
+  "points": [
+   [
+    51.48065,
+    -0.02516,
+    300
+   ]
+  ],
+  "line": "Did you know, the early trade unionist John Gast ran a pub on Deptford's Albury Street?",
+  "fact": "John Gast, a Deptford Dockyard shipwright and early trade unionist, later ran a pub, the King of Prussia, at number 6 Albury Street.",
+  "source": "Wikipedia: Albury Street",
+  "year": 1820,
+  "topic": "work",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-goebel-bakery-riot",
+  "kind": "modern",
+  "score": 8,
+  "place": "Deptford High Street, Deptford",
+  "points": [
+   [
+    51.4785,
+    -0.02605,
+    300
+   ]
+  ],
+  "line": "Did you know, a mob threw a German baker's piano into Deptford High Street in 1914?",
+  "fact": "In October 1914 an anti-German mob looted Goebel's bakery on Deptford High Street and threw his piano, beds and clocks out of the windows.",
+  "source": "Wikipedia: Deptford High Street",
+  "year": 1914,
+  "topic": "war",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-stratton-fingerprints",
+  "kind": "modern",
+  "score": 8,
+  "place": "34 Deptford High Street, Deptford",
+  "points": [
+   [
+    51.4785,
+    -0.02605,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1905 Deptford High Street murder trial turned on fingerprint evidence?",
+  "fact": "In 1905 the Stratton brothers were executed for killing an elderly couple in a Deptford High Street shop, a case won with fingerprint evidence.",
+  "source": "Wikipedia: Deptford High Street",
+  "year": 1905,
+  "topic": "crime",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-grove-street-steam",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Grove Street, Deptford",
+  "points": [
+   [
+    51.49177,
+    -0.03179,
+    500
+   ]
+  ],
+  "line": "Did you know, steam trains once ran down the middle of a Deptford street?",
+  "fact": "From 1899 steam trains ran down the middle of Grove Street, a Deptford residential street, hauling wagons to the cattle market and navy supply yard.",
+  "source": "Wikipedia: Deptford Wharf",
+  "year": 1899,
+  "topic": "transport",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-n-town-hall-secret-trials",
+  "kind": "modern",
+  "score": 7,
+  "place": "Deptford Town Hall, New Cross Road, New Cross",
+  "points": [
+   [
+    51.47528,
+    -0.03782,
+    300
+   ]
+  ],
+  "line": "Did you know, Deptford Town Hall held secret trials of First World War objectors?",
+  "fact": "In the First World War, Deptford's conscientious objectors, men who refused to fight, were all tried in secret at Deptford Town Hall, New Cross.",
+  "source": "Wikipedia: Deptford Town Hall",
+  "year": 1916,
+  "topic": "war",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-vic-reeves-big-night-out",
+  "kind": "modern",
+  "score": 8,
+  "place": "Goldsmiths Tavern, New Cross Road, New Cross",
+  "points": [
+   [
+    51.47551,
+    -0.0369,
+    300
+   ]
+  ],
+  "line": "Did you know, Vic Reeves met Bob Mortimer at a New Cross pub?",
+  "fact": "The comedian Vic Reeves started his comedy night Big Night Out in 1986 at the Goldsmiths Tavern, a New Cross pub, and met his comedy partner there.",
+  "source": "Wikipedia: Goldsmiths Tavern",
+  "year": 1986,
+  "topic": "comedy",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-ladywell-eye-well",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ladywell station road, Ladywell",
+  "points": [
+   [
+    51.4558,
+    -0.01811,
+    350
+   ]
+  ],
+  "line": "Did you know, Ladywell's old well, reputed to cure eye complaints, lies under the station road?",
+  "fact": "A medicinal well in Ladywell, first recorded in 1472, was reputed to cure eye complaints. It lies buried under the access road to Ladywell station.",
+  "source": "Wikipedia: Ladywell Fields",
+  "year": 1472,
+  "topic": "traditions",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-long-good-friday-pool",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ladywell Leisure Centre, Lewisham",
+  "points": [
+   [
+    51.4565,
+    -0.0135,
+    300
+   ]
+  ],
+  "line": "Did you know, The Long Good Friday's swimming pool murder was filmed at a Lewisham leisure centre?",
+  "fact": "Ladywell Leisure Centre in Lewisham, pulled down in 2014, was where the film The Long Good Friday shot its swimming pool murder scene.",
+  "source": "Wikipedia: Ladywell Leisure Centre",
+  "year": 1980,
+  "topic": "film",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-lewisham-ghent-abbey",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Lewisham",
+  "points": [
+   [
+    51.46146,
+    -0.00537,
+    600
+   ]
+  ],
+  "line": "Did you know, Lewisham once belonged to an abbey in Ghent?",
+  "fact": "In about 918 King Alfred's niece Elthruda gave the manor of Lewisham to Saint Peter's Abbey in Ghent, and Lewisham became an outpost of the abbey.",
+  "source": "Wikipedia: Lewisham",
+  "year": 918,
+  "topic": "religion",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-battle-of-lewisham",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Cross and Lewisham, Lewisham",
+  "points": [
+   [
+    51.4709,
+    -0.0337,
+    600
+   ]
+  ],
+  "line": "Did you know, in 1977 local people and anti-fascists beat back the National Front in Lewisham?",
+  "fact": "On 13 August 1977, in the Battle of Lewisham, militant anti-fascists and local people beat back the far-right National Front.",
+  "source": "Wikipedia: New Cross",
+  "year": 1977,
+  "topic": "politics",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-n-georgie-fame-audition",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lewisham Odeon site, Lewisham",
+  "points": [
+   [
+    51.46394,
+    -0.01212,
+    300
+   ]
+  ],
+  "line": "Did you know, Georgie Fame was hired as a pianist after an audition in a Lewisham cinema?",
+  "fact": "In 1959 Clive Powell auditioned for a pop manager at Lewisham's Gaumont cinema and was hired as a pianist. He became the singer Georgie Fame.",
+  "source": "Wikipedia: Lewisham Odeon",
+  "year": 1959,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-last-tram-new-cross",
+  "kind": "modern",
+  "score": 8,
+  "place": "New Cross tram depot, New Cross",
+  "points": [
+   [
+    51.4709,
+    -0.0337,
+    500
+   ]
+  ],
+  "line": "Did you know, London's last tram ended its run at New Cross in 1952?",
+  "fact": "London's last tram ran from Woolwich to New Cross in July 1952. It was driven through enormous crowds, arriving in the early hours of 6 July.",
+  "source": "Wikipedia: New Cross",
+  "year": 1952,
+  "topic": "transport",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-n-synagogue-jakobovits",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Cross Road, New Cross",
+  "points": [
+   [
+    51.4709,
+    -0.0337,
+    500
+   ]
+  ],
+  "line": "Did you know, a future Chief Rabbi, Immanuel Jakobovits, was rabbi of a New Cross synagogue?",
+  "fact": "From 1945 the rabbi of the South East London Synagogue, founded on New Cross Road in 1888 by Jews from Eastern Europe, was a future Chief Rabbi.",
+  "source": "Wikipedia: New Cross",
+  "year": 1945,
+  "topic": "religion",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-n-blur-seymour-goldsmiths",
+  "kind": "modern",
+  "score": 8,
+  "place": "Goldsmiths, New Cross",
+  "points": [
+   [
+    51.47427,
+    -0.03541,
+    350
+   ]
+  ],
+  "line": "Did you know, Blur played their second ever gig at Goldsmiths, while still called Seymour?",
+  "fact": "The band Blur, then called Seymour, played their second ever gig at the Goldsmiths students' union in New Cross.",
+  "source": "Wikipedia: New Cross",
+  "year": 1989,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-stock-car-crowd",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Cross Stadium, New Cross",
+  "points": [
+   [
+    51.4819,
+    -0.04889,
+    400
+   ]
+  ],
+  "line": "Did you know, 26,000 people packed a New Cross stock car race in 1954?",
+  "fact": "At Easter 1954 New Cross Stadium, a greyhound and speedway track, held a stock car race. 26,000 people watched, with thousands more locked outside.",
+  "source": "Wikipedia: New Cross",
+  "year": 1954,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-anarchist-social-evening",
+  "kind": "victorian",
+  "score": 7,
+  "place": "New Cross Inn, New Cross Road, New Cross",
+  "points": [
+   [
+    51.47577,
+    -0.03715,
+    300
+   ]
+  ],
+  "line": "Did you know, anarchists held a social evening with songs at the New Cross Inn in the 1890s?",
+  "fact": "In the 1890s the New Cross Inn, a pub on New Cross Road, hosted an anarchist group's social evening: songs at the piano, then anarchist speeches.",
+  "source": "Wikipedia: New Cross Inn",
+  "year": 1895,
+  "topic": "politics",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-montague-cave-smith-macgowan",
+  "kind": "modern",
+  "score": 8,
+  "place": "Montague Arms, Queens Road, New Cross",
+  "points": [
+   [
+    51.47356,
+    -0.05132,
+    300
+   ]
+  ],
+  "line": "Did you know, Nick Cave, Mark E Smith and Shane MacGowan jammed together in a New Cross pub?",
+  "fact": "In 1989 the singers Nick Cave, Mark E Smith and Shane MacGowan met the music paper NME at the Montague Arms, a New Cross pub, then jammed.",
+  "source": "Wikipedia: The Montague Arms",
+  "year": 1989,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-montague-dover-coaches",
+  "kind": "modern",
+  "score": 7,
+  "place": "Montague Arms, Queens Road, New Cross",
+  "points": [
+   [
+    51.47356,
+    -0.05132,
+    300
+   ]
+  ],
+  "line": "Did you know, a New Cross pub was a regular coach stop on the way to the Dover ferry?",
+  "fact": "The Montague Arms, a New Cross pub, had a Coaches Welcome sign. Before cheap flights, it was a regular stop for coaches heading for the Dover ferry.",
+  "source": "Wikipedia: The Montague Arms",
+  "year": 1980,
+  "topic": "everyday",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-rivoli-private-dancer",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rivoli Ballroom, Brockley Road, Brockley",
+  "points": [
+   [
+    51.4554,
+    -0.0374,
+    300
+   ]
+  ],
+  "line": "Did you know, Tina Turner shot her Private Dancer video in a Brockley ballroom?",
+  "fact": "Tina Turner's 1984 Private Dancer video was shot at the Rivoli Ballroom in Brockley, a 1913 cinema turned into a dance hall in 1959.",
+  "source": "Wikipedia: Rivoli Ballroom",
+  "year": 1984,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-fever-hospital-ring",
+  "kind": "victorian",
+  "score": 7,
+  "place": "New Cross Hospital site, New Cross",
+  "points": [
+   [
+    51.4791,
+    -0.0517,
+    350
+   ]
+  ],
+  "line": "Did you know, New Cross had one of five smallpox hospitals ringing central London?",
+  "fact": "New Cross Hospital opened in 1877 to treat smallpox. It was one of five fever hospitals placed in a ring around central London.",
+  "source": "Wikipedia: New Cross Hospital, Deptford",
+  "year": 1877,
+  "topic": "science",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-st-pauls-reggae-crypt",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Paul's Church, Deptford",
+  "points": [
+   [
+    51.4796,
+    -0.02444,
+    300
+   ]
+  ],
+  "line": "Did you know, the crypt of St Paul's church in Deptford was a reggae club in the 1970s?",
+  "fact": "In the 1970s a basement room under St Paul's, Deptford's grand baroque church, was a reggae club known as The Crypt.",
+  "source": "Wikipedia: St Paul's, Deptford",
+  "year": 1975,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-st-pauls-win-back",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Paul's Church, Deptford",
+  "points": [
+   [
+    51.4796,
+    -0.02444,
+    300
+   ]
+  ],
+  "line": "Did you know, St Paul's in Deptford was built to stop workers drifting from the Church of England?",
+  "fact": "St Paul's, Deptford, built from 1712, was meant to win back the town's skilled, literate workers, who were drifting away from the Church of England.",
+  "source": "Wikipedia: St Paul's, Deptford",
+  "year": 1712,
+  "topic": "religion",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-deptford-new-town-rice",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Johns, Lewisham",
+  "points": [
+   [
+    51.4694,
+    -0.0222,
+    500
+   ]
+  ],
+  "line": "Did you know, St Johns was built with a fortune from South Carolina rice mills?",
+  "fact": "St Johns, a Lewisham neighbourhood, was built as Deptford New Town by the Lucas family, rich from water-powered rice mills in South Carolina.",
+  "source": "Wikipedia: St Johns, London",
+  "year": 1860,
+  "topic": "buildings",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-telegraph-hill-waterloo",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Telegraph Hill, New Cross",
+  "points": [
+   [
+    51.466,
+    -0.044,
+    500
+   ]
+  ],
+  "line": "Did you know, news of Waterloo was flashed to London from Telegraph Hill?",
+  "fact": "Telegraph Hill was once Plowed Garlic Hill. It took its new name from a signal station built about 1795, which flashed news of the Battle of Waterloo.",
+  "source": "Wikipedia: Telegraph Hill, Lewisham",
+  "year": 1815,
+  "topic": "names",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-comical-house",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Stone House, Lewisham Way, St Johns",
+  "points": [
+   [
+    51.4686,
+    -0.02521,
+    300
+   ]
+  ],
+  "line": "Did you know, old maps labelled a house on Lewisham Way the Comical House?",
+  "fact": "Stone House on Lewisham Way, built by the architect George Gibson from 1771, looked so odd that 19th century maps labelled it the Comical House.",
+  "source": "Wikipedia: Stone House, Deptford",
+  "year": 1773,
+  "topic": "buildings",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-old-den-wrong-end",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Den site, Cold Blow Lane, New Cross",
+  "points": [
+   [
+    51.48088,
+    -0.04818,
+    350
+   ]
+  ],
+  "line": "Did you know, the FA's President was hauled over a wall to open Millwall's Den in 1910?",
+  "fact": "When the Den, Millwall football club's ground in Cold Blow Lane, opened in 1910, the FA President went to the wrong end and was hauled over the wall.",
+  "source": "Wikipedia: The Old Den",
+  "year": 1910,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-terry-waite-candle",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints' Church, Blackheath",
+  "points": [
+   [
+    51.46825,
+    0.0077,
+    300
+   ]
+  ],
+  "line": "Did you know, a Blackheath church kept a candle lit for the hostage Terry Waite for five years?",
+  "fact": "From 1987 to 1991, while Terry Waite, who worked at All Saints' Blackheath, was a hostage in Lebanon, the church's vicar kept a candle lit.",
+  "source": "Wikipedia: All Saints' Blackheath",
+  "year": 1987,
+  "topic": "religion",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-blackheath-circus-trains",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Blackheath station, Blackheath",
+  "points": [
+   [
+    51.4658,
+    0.0089,
+    300
+   ]
+  ],
+  "line": "Did you know, circus animals arrived by train at Blackheath station on their way to the heath?",
+  "fact": "When a circus came to Blackheath, many of its animals came by railway van to the station's spare platform, then went through the village to the heath.",
+  "source": "Wikipedia: Blackheath railway station",
+  "year": 1900,
+  "topic": "animals",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-quaker-letter-q",
+  "kind": "modern",
+  "score": 7,
+  "place": "Quaker Meeting House, Blackheath",
+  "points": [
+   [
+    51.46512,
+    0.00701,
+    300
+   ]
+  ],
+  "line": "Did you know, Blackheath's Quaker meeting house is laid out in the shape of a letter Q?",
+  "fact": "In plan, Blackheath's Quaker meeting house, a concrete Brutalist building finished in 1972, forms a large letter Q.",
+  "source": "Wikipedia: Blackheath Quaker Meeting House",
+  "year": 1972,
+  "topic": "design",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-marathon-new-york",
+  "kind": "modern",
+  "score": 7,
+  "place": "Marathon start, Blackheath",
+  "points": [
+   [
+    51.47278,
+    0.00944,
+    600
+   ]
+  ],
+  "line": "Did you know, the London Marathon, which starts in Blackheath, was inspired by New York's?",
+  "fact": "The London Marathon, which starts in Blackheath, began in 1981 after Chris Brasher, an Olympic champion, ran New York's marathon and wrote about it.",
+  "source": "Wikipedia: London Marathon",
+  "year": 1981,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-jubilee-line-tunnel",
+  "kind": "modern",
+  "score": 9,
+  "place": "New Cross station, New Cross",
+  "points": [
+   [
+    51.47667,
+    -0.03278,
+    350
+   ]
+  ],
+  "line": "Did you know, a stretch of Jubilee line tunnel was dug at New Cross for a line that never came?",
+  "fact": "The Jubilee line was once planned to run via New Cross to Lewisham. It never did, but in 1972 a stretch of its tunnel was dug near New Cross station.",
+  "source": "Wikipedia: New Cross railway station",
+  "year": 1972,
+  "topic": "secrets",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-amersham-caribbean-meeting",
+  "kind": "modern",
+  "score": 8,
+  "place": "Amersham Arms, New Cross Road, New Cross",
+  "points": [
+   [
+    51.47577,
+    -0.03255,
+    300
+   ]
+  ],
+  "line": "Did you know, Windrush-era migrants held their first big meeting at a New Cross pub in 1954?",
+  "fact": "In 1954 a New Cross pub, the Amersham Arms, held the first big meeting of the Anglo Caribbean Association, set up by Windrush-era migrants.",
+  "source": "Wikipedia: Amersham Arms",
+  "year": 1954,
+  "topic": "politics",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-amersham-suede",
+  "kind": "modern",
+  "score": 8,
+  "place": "Amersham Arms, New Cross Road, New Cross",
+  "points": [
+   [
+    51.47577,
+    -0.03255,
+    300
+   ]
+  ],
+  "line": "Did you know, Suede once played the Amersham Arms in New Cross to a single person?",
+  "fact": "In February 1992 the band Suede played the Amersham Arms, a New Cross pub. The singer Brett Anderson remembered only one person turning up.",
+  "source": "Wikipedia: Amersham Arms",
+  "year": 1992,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-boones-chapel-hooke",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Boone's Chapel, Lee High Road, Lee",
+  "points": [
+   [
+    51.4587,
+    0.00292,
+    300
+   ]
+  ],
+  "line": "Did you know, a tiny 1683 chapel in Lee is credited to Wren but was built by Robert Hooke?",
+  "fact": "Boone's Chapel, a tiny 1683 chapel on Lee High Road, is credited to Sir Christopher Wren, but it appears his colleague Robert Hooke actually built it.",
+  "source": "Wikipedia: Boone's Chapel",
+  "year": 1683,
+  "topic": "buildings",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-n-hilly-fields-nicely",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hilly Fields, Brockley",
+  "points": [
+   [
+    51.46,
+    -0.025,
+    500
+   ]
+  ],
+  "line": "Did you know, a 1982 single by Nick Nicely was named after Hilly Fields park?",
+  "fact": "In 1982 the musician Nick Nicely, then living in Brockley, released a single named after the local park: Hilly Fields (1892).",
+  "source": "Wikipedia: Hilly Fields, Lewisham",
+  "year": 1982,
+  "topic": "music",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-catford-stadium-heated-track",
+  "kind": "modern",
+  "score": 7,
+  "place": "Catford Stadium, Catford",
+  "points": [
+   [
+    51.4489,
+    -0.02444,
+    350
+   ]
+  ],
+  "line": "Did you know, Catford's greyhound track had electric heating buried under its turf?",
+  "fact": "After 1963 the owners of Catford Stadium, a greyhound racing track, heated it with electric cables laid eight inches under the turf.",
+  "source": "Wikipedia: Catford Stadium",
+  "year": 1963,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-excalibur-pows",
+  "kind": "modern",
+  "score": 7,
+  "place": "Excalibur Estate, Catford",
+  "points": [
+   [
+    51.4452,
+    -0.0207,
+    600
+   ]
+  ],
+  "line": "Did you know, prisoners of war built a Catford housing estate after the Second World War?",
+  "fact": "German and Italian prisoners of war built the Excalibur Estate, Catford's prefab bungalows for the post-Blitz housing shortage, in 1945 and 1946.",
+  "source": "Wikipedia: Excalibur Estate",
+  "year": 1945,
+  "topic": "war",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-fellowship-henry-cooper",
+  "kind": "modern",
+  "score": 9,
+  "place": "Fellowship Inn, Bellingham",
+  "points": [
+   [
+    51.43286,
+    -0.0198,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry Cooper lived and trained in a Bellingham pub before fighting Cassius Clay?",
+  "fact": "Before his 1963 fight with Cassius Clay, the boxer Henry Cooper used the Fellowship Inn, a Bellingham pub, as both his gym and his home.",
+  "source": "Wikipedia: The Fellowship and Star",
+  "year": 1963,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-forster-park-sons",
+  "kind": "modern",
+  "score": 7,
+  "place": "Forster Memorial Park, Catford",
+  "points": [
+   [
+    51.43041,
+    -0.00484,
+    500
+   ]
+  ],
+  "line": "Did you know, a Catford park was given in memory of two brothers killed in World War I?",
+  "fact": "Forster Memorial Park in Catford was given by H.W. Forster, later Governor-General of Australia, in memory of his two sons who died in World War I.",
+  "source": "Wikipedia: Forster Memorial Park",
+  "year": 1922,
+  "topic": "war",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-bell-green-booth",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bell Green, Sydenham",
+  "points": [
+   [
+    51.43078,
+    -0.03359,
+    500
+   ]
+  ],
+  "line": "Did you know, Bell Green's gasworks families were once among the poorest in south-east London?",
+  "fact": "Lewisham's Bell Green was known for its gasworks and their poor workers. The researcher Charles Booth called it the one really poor district around.",
+  "source": "Wikipedia: Bell Green, London",
+  "year": 1900,
+  "topic": "work",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-taymount-servant-problem",
+  "kind": "modern",
+  "score": 8,
+  "place": "Taymount Grange, Forest Hill",
+  "points": [
+   [
+    51.4381,
+    -0.0593,
+    300
+   ]
+  ],
+  "line": "Did you know, 1930s flats in Forest Hill came with a separate little flat for the servant?",
+  "fact": "Some 1930s flats at Taymount Grange and Forest Croft, Forest Hill, came with a smaller flat for the servant, advertised as the servant problem solved.",
+  "source": "Wikipedia: Forest Croft and Taymount Grange",
+  "year": 1935,
+  "topic": "everyday",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-forest-hill-pools-class",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Forest Hill Pools, Forest Hill",
+  "points": [
+   [
+    51.43611,
+    -0.05556,
+    300
+   ]
+  ],
+  "line": "Did you know, Forest Hill's Victorian baths had separate pools for upper and working class swimmers?",
+  "fact": "Forest Hill's Victorian baths, a public swimming pool, had separate pools for the upper and the working classes.",
+  "source": "Wikipedia: Forest Hill Pools",
+  "year": 1885,
+  "topic": "everyday",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-horniman-mosaic-women",
+  "kind": "modern",
+  "score": 7,
+  "place": "Horniman Museum, Forest Hill",
+  "points": [
+   [
+    51.44056,
+    -0.06083,
+    300
+   ]
+  ],
+  "line": "Did you know, a team of young women pieced together the Horniman Museum's huge mosaic?",
+  "fact": "The mosaic on the front of the Horniman Museum in Forest Hill was put together by a group of young women, from over 117,000 pieces in 210 days.",
+  "source": "Wikipedia: Horniman Museum",
+  "year": 1901,
+  "topic": "art",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-horniman-totem",
+  "kind": "modern",
+  "score": 7,
+  "place": "Horniman Museum, Forest Hill",
+  "points": [
+   [
+    51.44056,
+    -0.06083,
+    300
+   ]
+  ],
+  "line": "Did you know, the Horniman Museum's totem pole was carved in 1985 by a Tlingit carver from Alaska?",
+  "fact": "The totem pole at the Horniman Museum in Forest Hill was carved in 1985 by Nathan Jackson, a Tlingit Native American carver from Alaska.",
+  "source": "Wikipedia: Horniman Museum",
+  "year": 1985,
+  "topic": "art",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-mayow-park-morals",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Mayow Park, Sydenham",
+  "points": [
+   [
+    51.42986,
+    -0.04921,
+    400
+   ]
+  ],
+  "line": "Did you know, Mayow Park began with a headmaster's letter about the morals of the young and poor?",
+  "fact": "Mayow Park, Sydenham, opened in 1878 after a headmaster wrote to the local paper that a lack of open space was harming the morals of the poor.",
+  "source": "Wikipedia: Mayow Park",
+  "year": 1878,
+  "topic": "everyday",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-dacres-wood-canal",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Dacres Wood, Forest Hill",
+  "points": [
+   [
+    51.4317,
+    -0.0522,
+    300
+   ]
+  ],
+  "line": "Did you know, a canal once ran through Forest Hill, and its ponds survive in a nature reserve?",
+  "fact": "The Croydon Canal, opened in 1809, ran through Forest Hill. About its only traces were ponds in Dacres Wood nature reserve and a wall by a pub.",
+  "source": "Wikipedia: Forest Hill, London",
+  "year": 1809,
+  "topic": "transport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-a-ha-kirkdale",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kirkdale, Sydenham",
+  "points": [
+   [
+    51.4254,
+    -0.0544,
+    600
+   ]
+  ],
+  "line": "Did you know, the Norwegian band A-ha recorded early demos in a Sydenham studio?",
+  "fact": "The Norwegian pop band A-ha lived in Sydenham, and recorded early demos at Rendezvous, a studio on Kirkdale.",
+  "source": "Wikipedia: Sydenham, London",
+  "year": 1983,
+  "topic": "music",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-sydenham-logue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Beechgrove, Sydenham",
+  "points": [
+   [
+    51.4254,
+    -0.0544,
+    600
+   ]
+  ],
+  "line": "Did you know, the speech therapist who treated King George VI lived in Sydenham?",
+  "fact": "Lionel Logue, the Australian speech therapist who treated King George VI, lived in Sydenham in a villa called Beechgrove from 1933 to 1940.",
+  "source": "Wikipedia: Sydenham, London",
+  "year": 1933,
+  "topic": "royals",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-antholin-spire",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Round Hill, Forest Hill",
+  "points": [
+   [
+    51.4457,
+    -0.053,
+    600
+   ]
+  ],
+  "line": "Did you know, a church spire by Christopher Wren stands in Forest Hill, miles from its church?",
+  "fact": "A spire from St Antholin's, a Christopher Wren church that once stood in the City of London, stands on its own in Round Hill, Forest Hill.",
+  "source": "Wikipedia: Forest Hill, London",
+  "year": 1680,
+  "topic": "buildings",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-henry-price-cpo",
+  "kind": "modern",
+  "score": 8,
+  "place": "Forest Hill",
+  "points": [
+   [
+    51.4457,
+    -0.053,
+    600
+   ]
+  ],
+  "line": "Did you know, the council tried to take a Forest Hill politician's home to build council housing?",
+  "fact": "In 1954 the London County Council tried to force the sale of the Forest Hill home of Henry Price, a Conservative MP, to build council housing on it.",
+  "source": "Wikipedia: Forest Hill, London",
+  "year": 1954,
+  "topic": "politics",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-grove-park-tutu",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Augustine's Church, Grove Park",
+  "points": [
+   [
+    51.4313,
+    0.021,
+    600
+   ]
+  ],
+  "line": "Did you know, Desmond Tutu served at a Grove Park church in the early 1970s?",
+  "fact": "From 1970 to 1974 Desmond Tutu served at St Augustine's Church in Grove Park. He lived nearby, at 29 Chinbrook Road.",
+  "source": "Wikipedia: Grove Park, Lewisham",
+  "year": 1970,
+  "topic": "religion",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-nesbit-three-gables",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Railway Children Walk, Grove Park",
+  "points": [
+   [
+    51.437,
+    0.016,
+    400
+   ]
+  ],
+  "line": "Did you know, the author of The Railway Children lived in a Grove Park house by the tracks?",
+  "fact": "From 1894 to 1899 the writer Edith Nesbit lived at Three Gables, by the railway in Grove Park. In The Railway Children the house is Three Chimneys.",
+  "source": "Wikipedia: Grove Park Nature Reserve",
+  "year": 1894,
+  "topic": "books",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-hither-green-romborough",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Hither Green",
+  "points": [
+   [
+    51.4522,
+    0.0,
+    600
+   ]
+  ],
+  "line": "Did you know, Hither Green may stand on a hamlet wiped out by the Black Death?",
+  "fact": "Hither Green is thought to stand where Romborough once was, a hamlet wiped out by the Black Death.",
+  "source": "Wikipedia: Hither Green",
+  "year": 1348,
+  "topic": "ancient",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-corbett-estate-no-pub",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Corbett Estate, Hither Green",
+  "points": [
+   [
+    51.4522,
+    0.0,
+    600
+   ]
+  ],
+  "line": "Did you know, Hither Green's big Victorian Corbett Estate was built without a single pub?",
+  "fact": "The Corbett Estate in Hither Green, built by the Scottish MP Archibald Cameron Corbett, was laid out without a pub, because of his Quaker roots.",
+  "source": "Wikipedia: Hither Green",
+  "year": 1895,
+  "topic": "buildings",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-st-swithun-blenheim-organ",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Swithun's Church, Hither Green",
+  "points": [
+   [
+    51.4522,
+    0.0,
+    600
+   ]
+  ],
+  "line": "Did you know, a Hither Green church's organ came from Blenheim Palace?",
+  "fact": "St. Swithun's, a church in Hither Green finished in 1904, got its organ second-hand from Blenheim Palace.",
+  "source": "Wikipedia: Hither Green",
+  "year": 1904,
+  "topic": "religion",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-marshalling-yard-fruit",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hither Green marshalling yard, Hither Green",
+  "points": [
+   [
+    51.4413,
+    0.0098,
+    400
+   ]
+  ],
+  "line": "Did you know, Hither Green's rail yard once handled millions of tonnes of fruit and veg a year?",
+  "fact": "From 1960 a freight depot at the Hither Green rail yard handled continental fruit and vegetables, over two million tonnes a year at its peak.",
+  "source": "Wikipedia: Hither Green marshalling yard",
+  "year": 1960,
+  "topic": "work",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-mountsfield-charlton",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mountsfield Park, Catford",
+  "points": [
+   [
+    51.447,
+    -0.009,
+    400
+   ]
+  ],
+  "line": "Did you know, Charlton Athletic once left the Valley to play in Catford?",
+  "fact": "In 1923 Charlton Athletic football club moved to The Mount, a Catford ground later part of Mountsfield Park, but few fans came and in 1924 they left.",
+  "source": "Wikipedia: Mountsfield Park",
+  "year": 1923,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-town-hall-norton",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lewisham Town Hall, Catford",
+  "points": [
+   [
+    51.4452,
+    -0.0208,
+    250
+   ]
+  ],
+  "line": "Did you know, a 13-year-old led the fight to save Catford's 1875 town hall?",
+  "fact": "In 1961 William Norton, 13, led a petition to save the 1875 town hall in Catford. The poet John Betjeman backed it, but it was pulled down in 1968.",
+  "source": "Wikipedia: Lewisham Town Hall",
+  "year": 1961,
+  "topic": "buildings",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-end-of-part-one-catford",
+  "kind": "modern",
+  "score": 7,
+  "place": "Catford station, Catford",
+  "points": [
+   [
+    51.4447,
+    -0.0261,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1979 television comedy sent Christopher Columbus on the tube, but only as far as Catford?",
+  "fact": "In End of Part One, a 1979 television comedy, Christopher Columbus asks for a tube train to America and is told it only goes as far as Catford.",
+  "source": "Wikipedia: Catford railway station",
+  "year": 1979,
+  "topic": "comedy",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-private-banks-hearne",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Private Banks Sports Ground, Catford",
+  "points": [
+   [
+    51.4434,
+    -0.02378,
+    300
+   ]
+  ],
+  "line": "Did you know, three sons of a Catford groundsman played cricket for England?",
+  "fact": "George Hearne became groundsman at the Private Banks cricket ground in Catford when it opened in 1872. Three of his sons played for Kent and England.",
+  "source": "Wikipedia: Private Banks Sports Ground",
+  "year": 1872,
+  "topic": "sport",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-brockley-jack-whale",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Brockley Jack, Crofton Park",
+  "points": [
+   [
+    51.4535,
+    -0.03839,
+    250
+   ]
+  ],
+  "line": "Did you know, a Crofton Park pub once hung its sign on a whale's shoulder blade?",
+  "fact": "The Brockley Jack, a Crofton Park pub, once had its sign painted on a whale's shoulder blade. The bone was later shown above a fireplace by the bar.",
+  "source": "Wikipedia: Crofton Park",
+  "year": 1898,
+  "topic": "traditions",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-brockley-hall-noakes-pets",
+  "kind": "modern",
+  "score": 8,
+  "place": "Brockley Hall, Crofton Park",
+  "points": [
+   [
+    51.4523,
+    -0.0333,
+    600
+   ]
+  ],
+  "line": "Did you know, a Crofton Park woman gave each of her pets a gravestone, even her pigs and cows?",
+  "fact": "Maude Noakes, last of a brewing family at Brockley Hall, Crofton Park, buried her many pets in its grounds with gravestones, even her pigs and cows.",
+  "source": "Wikipedia: Crofton Park",
+  "year": 1931,
+  "topic": "animals",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-crofton-park-name",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Crofton Park",
+  "points": [
+   [
+    51.4523,
+    -0.0333,
+    600
+   ]
+  ],
+  "line": "Did you know, Crofton Park was the real old Brockley, renamed by a railway station?",
+  "fact": "Crofton Park was the old heart of Brockley. Its name was made up for its 1892 railway station, as two stations further north already used Brockley.",
+  "source": "Wikipedia: Crofton Park",
+  "year": 1892,
+  "topic": "names",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-japan-catford-boys",
+  "kind": "modern",
+  "score": 7,
+  "place": "Catford Boys School, Catford",
+  "points": [
+   [
+    51.4452,
+    -0.0207,
+    600
+   ]
+  ],
+  "line": "Did you know, the whole of the 1980s band Japan went to school in Catford?",
+  "fact": "David Sylvian and the other three members of Japan, a new wave band, grew up in Catford and went to Catford Boys School.",
+  "source": "Wikipedia: Catford",
+  "year": 1975,
+  "topic": "music",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-dowson-phrases",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Catford",
+  "points": [
+   [
+    51.4452,
+    -0.0207,
+    600
+   ]
+  ],
+  "line": "Did you know, the phrases days of wine and roses and gone with the wind came from a Catford poet?",
+  "fact": "The poet Ernest Dowson, who lived and died in Catford, introduced the phrases Days of wine and roses and Gone with the wind.",
+  "source": "Wikipedia: Catford",
+  "year": 1896,
+  "topic": "books",
+  "area": "Lewisham"
+ },
+ {
+  "id": "lw-s-catford-name-crossing",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Catford Bridge, Catford",
+  "points": [
+   [
+    51.4446,
+    -0.025,
+    500
+   ]
+  ],
+  "line": "Did you know, Catford first meant only a river crossing, while the village was called Rushy Green?",
+  "fact": "Catford first meant only a crossing of the river Ravensbourne; the village was Rushy Green. Catford Bridge station, of the 1850s, spread the name.",
+  "source": "Wikipedia: Catford",
+  "year": 1857,
+  "topic": "names",
+  "area": "Lewisham",
+  "rough": true
+ },
+ {
+  "id": "lw-s-confait-doggett-road",
+  "kind": "modern",
+  "score": 8,
+  "place": "Doggett Road, Catford",
+  "points": [
+   [
+    51.4455,
+    -0.0244,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1972 Catford murder case changed how police question young suspects?",
+  "fact": "After a 1972 murder at 27 Doggett Road, Catford, three boys were convicted on dubious confessions. Their case, won on appeal in 1975, changed the law.",
+  "source": "Wikipedia: Murder of Maxwell Confait",
+  "year": 1972,
+  "topic": "law",
+  "area": "Lewisham"
+ },
+ {
+  "id": "bx-belvedere-1864-blast",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Erith Marshes, Belvedere",
+  "points": [
+   [
+    51.4856,
+    0.1541,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a gunpowder blast at Belvedere in 1864 made central London think it had an earthquake?",
+  "fact": "In 1864 two gunpowder factories on Belvedere's marshes blew up. The blast was heard 50 miles away, and central London thought it was an earthquake.",
+  "source": "Wikipedia: Belvedere, London",
+  "year": 1864,
+  "topic": "work",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-erith-riverside-resort",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Riverside, Erith",
+  "points": [
+   [
+    51.4763,
+    0.1681,
+    500
+   ]
+  ],
+  "line": "Did you know, Erith had a short spell as a riverside resort for day-trippers in 1849?",
+  "fact": "In 1849 Erith had a short spell as a riverside resort, with a pier, a hotel and pleasure grounds for day-trippers coming by Thames boat or train.",
+  "source": "Wikipedia: Erith",
+  "year": 1849,
+  "topic": "everyday",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-erith-dockyard-flooding",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Erith Dockyard, Erith",
+  "points": [
+   [
+    51.4825,
+    0.18167,
+    400
+   ]
+  ],
+  "line": "Did you know, Henry VIII's naval dockyard at Erith shut within a decade because it kept flooding?",
+  "fact": "Henry VIII opened a naval dockyard at Erith in 1512 to look after his warships. It flooded so often that it shut in 1521.",
+  "source": "Wikipedia: Erith Dockyard",
+  "year": 1512,
+  "topic": "war",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-belvedere-tower-name",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Lessness Heath, Belvedere",
+  "points": [
+   [
+    51.4856,
+    0.1541,
+    600
+   ]
+  ],
+  "line": "Did you know, Belvedere takes its name from a wooden lookout tower on the heath?",
+  "fact": "Belvedere is named after a wooden tower the landowner Sir Culling Eardley built on the heath for views of the Thames. It's Italian for beautiful view.",
+  "source": "Wikipedia: Belvedere, London",
+  "year": 1850,
+  "topic": "names",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-belvedere-gypsies-1953",
+  "kind": "modern",
+  "score": 7,
+  "place": "Belvedere Marshes, Belvedere",
+  "points": [
+   [
+    51.4856,
+    0.1541,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the 1953 flood left 1700 gypsies on Belvedere Marshes with nothing?",
+  "fact": "In 1953 some 1700 gypsies lived on Belvedere Marshes. The North Sea Flood that year hit the marshes badly and left them with nothing.",
+  "source": "Wikipedia: Belvedere, London",
+  "year": 1953,
+  "topic": "people",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-crayford-palace-floor",
+  "kind": "georgian",
+  "score": 7,
+  "place": "River Cray, Crayford",
+  "points": [
+   [
+    51.4491,
+    0.1812,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the timber for Buckingham Palace's floor came from a saw mill in Crayford?",
+  "fact": "The timber for the floor of Buckingham Palace was cut at a Crayford saw mill, built in 1765 where an iron mill had stood.",
+  "source": "Wikipedia: Crayford",
+  "year": 1765,
+  "topic": "buildings",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-crayford-crecganford",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Crayford",
+  "points": [
+   [
+    51.4491,
+    0.1812,
+    600
+   ]
+  ],
+  "line": "Did you know, Anglo-Saxon invaders won a battle at Crayford in 457 and soon took all of Kent?",
+  "fact": "Crayford is thought to be Crecganford, where Anglo-Saxon invaders won a battle in 457 and shortly after claimed all of Kent.",
+  "source": "Wikipedia: Erith",
+  "year": 457,
+  "topic": "war",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-slade-green-1924-blast",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crayford Marshes, Slade Green",
+  "points": [
+   [
+    51.4668,
+    0.1964,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, 12 teenage girls died in a 1924 munitions blast near Slade Green?",
+  "fact": "In 1924 explosions at an old arms factory near Slade Green killed 12 teenage girls and their foreman.",
+  "source": "Wikipedia: Slade Green",
+  "year": 1924,
+  "topic": "work",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-hall-place-abbey-stone",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Hall Place, Bexley",
+  "points": [
+   [
+    51.4479,
+    0.15931,
+    300
+   ]
+  ],
+  "line": "Did you know, Hall Place was built with stone from a nearby abbey?",
+  "fact": "Hall Place in Bexley, built in 1537 for a Lord Mayor of London, was partly made with stone taken from Lesnes Abbey, a nearby monastery.",
+  "source": "Wikipedia: Hall Place",
+  "year": 1537,
+  "topic": "buildings",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-hall-place-santa-fe",
+  "kind": "modern",
+  "score": 9,
+  "place": "Hall Place, Bexley",
+  "points": [
+   [
+    51.4479,
+    0.15931,
+    300
+   ]
+  ],
+  "line": "Did you know, American soldiers listened in on German signals from Hall Place in Bexley in 1944?",
+  "fact": "In 1944 American soldiers ran a listening station code-named Santa Fe at Hall Place, picking up German air force signals for Enigma codebreakers.",
+  "source": "Wikipedia: Hall Place",
+  "year": 1944,
+  "topic": "war",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-hall-place-mock-tudor",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hall Place, Bexley",
+  "points": [
+   [
+    51.4479,
+    0.15931,
+    300
+   ]
+  ],
+  "line": "Did you know, Hall Place's last tenant added mock-Tudor beams to a real Tudor house?",
+  "fact": "Hall Place's mock-Tudor beams and fireplaces were added by Lady Limerick, who lived there alone from 1917 to 1943, to a real house of 1537.",
+  "source": "Wikipedia: Hall Place",
+  "year": 1917,
+  "topic": "buildings",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-danson-sarah-watercolours",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Danson House, Welling",
+  "points": [
+   [
+    51.4565,
+    0.11833,
+    300
+   ]
+  ],
+  "line": "Did you know, a daughter's 1860s watercolours guided the restoration of Danson House?",
+  "fact": "In the 1860s Sarah Johnston painted detailed watercolours of the rooms at Danson House, her family's home. They later guided its restoration.",
+  "source": "Wikipedia: Danson House",
+  "year": 1860,
+  "topic": "art",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-danson-greek-temple",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Danson Park, Welling",
+  "points": [
+   [
+    51.4566,
+    0.11729,
+    500
+   ]
+  ],
+  "line": "Did you know, Danson Park's Greek temple was taken apart and moved to Hertfordshire in 1961?",
+  "fact": "A mock ancient Greek temple stood by the lake in Danson Park from 1773. In 1961 it was taken apart and moved to a garden in Hertfordshire.",
+  "source": "Wikipedia: Danson Park",
+  "year": 1773,
+  "topic": "buildings",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-welling-name",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Welling Corner, Welling",
+  "points": [
+   [
+    51.4624,
+    0.1076,
+    500
+   ]
+  ],
+  "line": "Did you know, Welling's name probably comes from a spring, not from being well in to Kent?",
+  "fact": "Welling was long said to be named for being well in to Kent after Shooters Hill. Local historians think it more likely means place of the spring.",
+  "source": "Wikipedia: Welling Cannon",
+  "year": 1675,
+  "topic": "names",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-kate-bush-east-wickham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wickham Street, East Wickham",
+  "points": [
+   [
+    51.469,
+    0.096,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the singer Kate Bush grew up on a farm in East Wickham?",
+  "fact": "The singer Kate Bush grew up at East Wickham Farm, on Wickham Street in East Wickham.",
+  "source": "Wikipedia: Welling Cannon",
+  "year": 1960,
+  "topic": "music",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-crossness-1953-flood",
+  "kind": "modern",
+  "score": 8,
+  "place": "Crossness Pumping Station, Crossness",
+  "points": [
+   [
+    51.5091,
+    0.13833,
+    300
+   ]
+  ],
+  "line": "Did you know, an 1865 steam engine at Crossness was put back to work for the 1953 floods?",
+  "fact": "Prince Consort, one of Crossness Pumping Station's 1865 steam engines, was restarted in 1953 to help drain floods at the Royal Arsenal and Abbey Wood.",
+  "source": "Wikipedia: Crossness Pumping Station",
+  "year": 1953,
+  "topic": "everyday",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-crossness-left-to-rust",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crossness Pumping Station, Crossness",
+  "points": [
+   [
+    51.5091,
+    0.13833,
+    300
+   ]
+  ],
+  "line": "Did you know, the huge engines at Crossness were left to rust because removing them cost too much?",
+  "fact": "When Crossness Pumping Station shut in the 1950s, removing its huge engines would have cost more than their scrap value, so they were left to rust.",
+  "source": "Wikipedia: Crossness Pumping Station",
+  "year": 1956,
+  "topic": "buildings",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-crossness-sludge-ships",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crossness Sewage Treatment Works, Crossness",
+  "points": [
+   [
+    51.5054,
+    0.14202,
+    400
+   ]
+  ],
+  "line": "Did you know, sewage sludge from Crossness was dumped at sea until 1998?",
+  "fact": "Until 1998, sludge from Crossness sewage works was taken out by ship and dumped at sea. In 1919 to 1920 alone that took 767 voyages.",
+  "source": "Wikipedia: Crossness Sewage Treatment Works",
+  "year": 1920,
+  "topic": "everyday",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-belvedere-iridium",
+  "kind": "modern",
+  "score": 8,
+  "place": "Belvedere Power Station, Belvedere",
+  "points": [
+   [
+    51.5044,
+    0.15935,
+    400
+   ]
+  ],
+  "line": "Did you know, radioactive material went missing from a Belvedere power station lorry in 1959?",
+  "fact": "In 1959 a lorry heading from Belvedere power station to Derby lost a small piece of radioactive iridium. It was found in West London the next day.",
+  "source": "Wikipedia: Belvedere Power Station",
+  "year": 1959,
+  "topic": "science",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-abbey-wood-morris-train",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Abbey Wood station, Abbey Wood",
+  "points": [
+   [
+    51.491,
+    0.1214,
+    300
+   ]
+  ],
+  "line": "Did you know, William Morris used Abbey Wood station to get home to Red House?",
+  "fact": "In the 1860s the designer William Morris often went home to Red House via Abbey Wood station, bringing guests from the Arts and Crafts movement.",
+  "source": "Wikipedia: Abbey Wood railway station",
+  "year": 1860,
+  "topic": "transport",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-black-prince-gigs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Black Prince, Bexley",
+  "points": [
+   [
+    51.44639,
+    0.15444,
+    300
+   ]
+  ],
+  "line": "Did you know, the bands Cream and Genesis played the Black Prince pub in Bexley?",
+  "fact": "The Black Prince, a roadhouse pub by the A2 in Bexley, was a live music venue in the 1960s and 1970s, with the bands Cream and Genesis on stage.",
+  "source": "Wikipedia: Black Prince, Bexley",
+  "year": 1966,
+  "topic": "music",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-erith-playhouse-bells",
+  "kind": "modern",
+  "score": 8,
+  "place": "Erith Playhouse, Erith",
+  "points": [
+   [
+    51.4763,
+    0.1681,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Erith Playhouse rang its curtain-up bells in the pubs next door?",
+  "fact": "Erith Playhouse, a theatre, long had no bar, so its curtain-up warning bells were relayed to the pubs either side, where some of its audience drank.",
+  "source": "Wikipedia: Erith Playhouse",
+  "year": 1950,
+  "topic": "traditions",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-erith-underground-hospital",
+  "kind": "modern",
+  "score": 7,
+  "place": "Erith and District Hospital, Erith",
+  "points": [
+   [
+    51.4771,
+    0.1667,
+    300
+   ]
+  ],
+  "line": "Did you know, Erith's hospital built an underground hospital in 1938?",
+  "fact": "In 1938 Erith and District Hospital built an underground hospital, which was in use right through the Second World War.",
+  "source": "Wikipedia: Erith and District Hospital",
+  "year": 1938,
+  "topic": "war",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-northumberland-heath-spike",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Northumberland Heath",
+  "points": [
+   [
+    51.4727,
+    0.1679,
+    500
+   ]
+  ],
+  "line": "Did you know, Northumberland Heath was once nicknamed Spike Island after its workhouse?",
+  "fact": "Northumberland Heath was once called Spike Island after its workhouse. Spike was slang for a workhouse, from the tool inmates used on old rope.",
+  "source": "Wikipedia: Northumberland Heath",
+  "year": 1870,
+  "topic": "names",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-red-barn-jazz",
+  "kind": "modern",
+  "score": 8,
+  "place": "Red Barn, Barnehurst",
+  "points": [
+   [
+    51.4648,
+    0.1595,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Barnehurst pub helped keep jazz alive in Britain after the Second World War?",
+  "fact": "The Red Barn, a pub by Barnehurst station, helped jazz survive in Britain just after the Second World War, largely thanks to the pianist George Webb.",
+  "source": "Wikipedia: Barnehurst",
+  "year": 1946,
+  "topic": "music",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-albany-park-cheap-homes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Albany Park",
+  "points": [
+   [
+    51.4264,
+    0.1026,
+    600
+   ]
+  ],
+  "line": "Did you know, Albany Park was built extra dense in the 1930s to sell cheap homes?",
+  "fact": "In the 1930s Albany Park was built at almost double the density the council advised, so working-class families leaving Inner London could afford it.",
+  "source": "Wikipedia: Albany Park, Bexley",
+  "year": 1935,
+  "topic": "everyday",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-blackfen-oval-shelter",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Oval, Blackfen",
+  "points": [
+   [
+    51.4508,
+    0.09255,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a big air-raid shelter lies under a little garden in Blackfen?",
+  "fact": "Under the oval public garden in front of the shops at The Oval in Blackfen lies a large World War II air-raid shelter.",
+  "source": "Wikipedia: Blackfen",
+  "year": 1940,
+  "topic": "war",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-sidcup-ethel-smyth",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St John's Road, Sidcup",
+  "points": [
+   [
+    51.4263,
+    0.1024,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the composer and suffragette Ethel Smyth was born in Sidcup?",
+  "fact": "The composer and suffragette Ethel Smyth was born on St John's Road in Sidcup in 1858.",
+  "source": "Wikipedia: Sidcup",
+  "year": 1858,
+  "topic": "people",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-sidcup-macmillan",
+  "kind": "modern",
+  "score": 7,
+  "place": "Knoll Road, Sidcup",
+  "points": [
+   [
+    51.4263,
+    0.1024,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Macmillan Cancer Support was once run from a house in Sidcup?",
+  "fact": "Douglas Macmillan, founder of Macmillan Cancer Support, ran the charity from his home on Knoll Road in Sidcup, where he lived from 1924 until 1966.",
+  "source": "Wikipedia: Sidcup",
+  "year": 1924,
+  "topic": "people",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-sidcup-caretaker",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sidcup",
+  "points": [
+   [
+    51.4263,
+    0.1024,
+    600
+   ]
+  ],
+  "line": "Did you know, a character in a Harold Pinter play keeps saying his papers are in Sidcup?",
+  "fact": "In The Caretaker, a play by Harold Pinter, the character Davies keeps saying all his papers are in Sidcup and he will go back once the weather breaks.",
+  "source": "Wikipedia: Sidcup",
+  "year": 1960,
+  "topic": "books",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-foots-cray-godwin-fot",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Foots Cray",
+  "points": [
+   [
+    51.416,
+    0.115,
+    600
+   ]
+  ],
+  "line": "Did you know, Foots Cray is named after a Saxon landowner called Godwin Fot?",
+  "fact": "Foots Cray is named after Godwin Fot, a Saxon landowner in the Domesday Book of 1086, and after the River Cray that runs through it.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1086,
+  "topic": "names",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-foots-cray-lavender",
+  "kind": "victorian",
+  "score": 8,
+  "place": "All Saints Church, Foots Cray",
+  "points": [
+   [
+    51.416,
+    0.115,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a church brass of 1440 in Foots Cray was found with lavender under it?",
+  "fact": "When All Saints Church in Foots Cray was rebuilt in 1863, builders found a brass plate dated 1440 with a bunch of lavender lying under it.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1863,
+  "topic": "religion",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-bexley-mill-chimney",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Old Mill, Bexley",
+  "points": [
+   [
+    51.441,
+    0.149,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a man fell from the top of Bexley mill's tall chimney and lived?",
+  "fact": "A Mr Hart from Lancashire, who built the tall chimney at Bexley's corn mill, fell from its top during repairs. The engine house roof broke his fall.",
+  "source": "Wikipedia: Hundred of Ruxley",
+  "year": 1884,
+  "topic": "work",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-foots-cray-place-villa-capra",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Foots Cray Place, Foots Cray",
+  "points": [
+   [
+    51.427,
+    0.12,
+    400
+   ]
+  ],
+  "line": "Did you know, a lost Foots Cray mansion copied the same villa by Palladio as Chiswick House?",
+  "fact": "Foots Cray Place, a mansion built in 1754, was one of four English houses modelled on the Villa Capra, an Italian villa by the architect Palladio.",
+  "source": "Wikipedia: Foots Cray Place",
+  "year": 1754,
+  "topic": "design",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-joydens-faesten-dic",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Joyden's Wood",
+  "points": [
+   [
+    51.42,
+    0.14,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1,500-year-old Saxon dike runs through Joyden's Wood?",
+  "fact": "Faesten Dic, the strong dike, is a boundary bank built by Saxon settlers about 1,500 years ago. It runs for over a kilometre through Joyden's Wood.",
+  "source": "Wikipedia: Joyden's Wood",
+  "year": 500,
+  "topic": "ancient",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-joydens-lost-hall",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Summerhouse Drive, Joyden's Wood",
+  "points": [
+   [
+    51.42,
+    0.14,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a medieval hall lies under houses on the Joyden's Wood estate?",
+  "fact": "Under houses east of Summerhouse Drive in Joyden's Wood, 1950s digs found a medieval hall that was lived in only from about 1280 to 1320.",
+  "source": "Wikipedia: Joyden's Wood",
+  "year": 1300,
+  "topic": "ancient",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-ruxley-rokesley",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ruxley",
+  "points": [
+   [
+    51.4131,
+    0.1364,
+    600
+   ]
+  ],
+  "line": "Did you know, a medieval Lord Mayor of London came from Ruxley?",
+  "fact": "Gregory de Rokesley, a wool merchant and goldsmith from Ruxley, moved to London in the 13th century and served as its Lord Mayor.",
+  "source": "Wikipedia: Ruxley",
+  "year": 1280,
+  "topic": "people",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-loring-castlereagh",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Loring Hall, North Cray",
+  "points": [
+   [
+    51.4308,
+    0.13944,
+    300
+   ]
+  ],
+  "line": "Did you know, Foreign Secretary Castlereagh died at his North Cray country house in 1822?",
+  "fact": "In 1822 the Foreign Secretary, Viscount Castlereagh, took his own life at his country house in North Cray, the house later renamed Loring Hall.",
+  "source": "Wikipedia: Loring Hall",
+  "year": 1822,
+  "topic": "politics",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-bexley-john-shaw",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Bexley",
+  "points": [
+   [
+    51.441,
+    0.149,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, one of the first designers of semi-detached houses is buried in Bexley?",
+  "fact": "The architect John Shaw, buried at St Mary's Church in Bexley, was among the first to design semi-detached houses in the capital.",
+  "source": "Wikipedia: Bexley",
+  "year": 1820,
+  "topic": "design",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-abbey-wood-fossils",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Lesnes Abbey Woods, Abbey Wood",
+  "points": [
+   [
+    51.4871,
+    0.12942,
+    400
+   ]
+  ],
+  "line": "Did you know, shark teeth have been dug up in Lesnes Abbey Woods?",
+  "fact": "A fossil bed in Lesnes Abbey Woods, 50 to 60 million years old, has given up 22 species of mammals and many shark teeth.",
+  "source": "Wikipedia: Abbey Wood SSSI",
+  "year": -55000000,
+  "topic": "ancient",
+  "area": "Bexley"
+ },
+ {
+  "id": "bx-red-house-vow",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Red House, Upton",
+  "points": [
+   [
+    51.459,
+    0.13612,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, William Morris vowed never to see Red House again after selling it?",
+  "fact": "The designer William Morris sold Red House, his Upton home, in 1865 to save money. He vowed never to return: it would be more than he could bear.",
+  "source": "Wikipedia: Bexleyheath",
+  "year": 1865,
+  "topic": "people",
+  "area": "Bexley"
+ }
+]

@@ -38,6 +38,12 @@ def inpatch(x):
     if PATCH == "sl-thw": return x.get("boro") == "towerhamlets" and ln < -0.055
     if PATCH == "sl-thn": return x.get("boro") == "towerhamlets" and ln >= -0.055 and la >= 51.515
     if PATCH == "sl-ths": return x.get("boro") == "towerhamlets" and ln >= -0.055 and la < 51.515
+    if PATCH == "selon-ln": return x.get("boro") == "lewisham" and la >= 51.455
+    if PATCH == "selon-ls": return x.get("boro") == "lewisham" and la < 51.455
+    if PATCH == "selon-bx": return x.get("boro") == "bexley"
+    if PATCH == "nlon-bs": return x.get("boro") == "barnet" and la < 51.605
+    if PATCH == "nlon-bn": return x.get("boro") == "barnet" and la >= 51.605
+    if PATCH == "nlon-en": return x.get("boro") == "enfield"
 arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
 def clean(t):
     t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)

@@ -56,3 +56,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 2 Dec 2026, late evening: extra area run 5 (no answers to log)
 - Spot check batch 21 (Camden and Croydon) still unanswered: collection empty. Nothing pulled.
 - Southwark (113) and Tower Hamlets (111) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 33 of 226 (15%): unexplained people (Alice Diamond, John Wilkes, Kate Macintosh), kinds not named (Trajan's statue, the London Internet Exchange, Millwall), a few garbled sentences and stray details. 31 fixed, 2 dropped before shipping.
+
+## 3 Dec 2026, early hours: nightly run 7 (no answers to log)
+- Spot check batch 21 (Camden and Croydon) still unanswered: collection empty, no comments. Nothing pulled.
+- Lewisham plus Bexley (119) and Barnet plus Enfield (124) shipped on the automatic gate. Spot check batch 22 published from everything shipped 2 and 3 Dec (areas 22 to 33); backlog cleared. Two pages wait.
+- The writer brief gained a section listing what the last five blind reads caught (unexplained people and organisations, kinds not named, present-tense pubs, stray details). Even so the blind read flagged 59 of 245 (24%, highest yet): mostly people and kinds left unexplained (Vic Reeves, NME, William Morris, Lord Rothermere, the Spectator, Trent Park), stray second details and some jargon (doorcases, milliners, Parkinsonism). 57 fixed, 2 dropped before shipping. Worth checking in Tony's next answers whether the outer north reads drier or more confusing.
