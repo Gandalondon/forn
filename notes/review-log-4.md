@@ -74,3 +74,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - 12 of 12 new kept, 8 of 8 older kept, all four nights rated good. No notes, no comments.
 - Nothing pulled from spots.json. Reject rate: 22: 0 of 12.
 - The sample fell north and east (Newham, Waltham Forest, Redbridge, Havering, Barking and Dagenham, Hackney, Islington, Haringey, Kingston): the six-writer extra runs hold Tony's bar. Keep the same brief and gate. Batch 21 (Camden and Croydon) is the only page still open.
+
+## 3 Dec 2026, 09:08: spot check batch 21 (Camden and Croydon, shipped on the gate 2 Dec)
+- 12 of 12 new kept, 8 of 8 older kept, all four nights rated good. No notes, no comments.
+- Nothing pulled from spots.json. Reject rate: 21: 0 of 12. Kept on purpose cards flagged for his eye: crs-cane-hill-chaplin-mother (psychiatric hospital patient), cs-gays-the-word-customs-raid, crs-airport-gold-robbery.
+- Four spot checks in a row at 0 of 12 (19 to 22). No pages open.

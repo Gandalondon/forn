@@ -41,7 +41,7 @@ After launch
 
 ## Open area review pages (nightly run reads these first)
 - Closed 3 Dec, 09:06: spot check batch 22 (areas 22 to 33, shipped 2 and 3 Dec): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled.
-- **Spot check batch 21 (not blocking): https://claude.ai/artifact/YH2cG3zKRt2UgJ6CSi5Edn** (Camden and Croydon, 12 new of 20 cards over four nights; answers in collection review-batch-21, empty at publish, 2 Dec 02:20).
+- Closed 3 Dec, 09:08: spot check batch 21 (Camden and Croydon): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled. No pages open now.
 - None open. Closed 1 Dec, 14:05: spot check batch 20 (City and Greenwich): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled.
 - Closed 1 Dec, earlier: batch 19 (12 of 12 kept; Lambeth shipped). Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
 - **From 30 Nov (Tony said yes): new areas ship once the automatic gate passes, two a night; each night adds one spot-check page of 12 shipped cards, which never blocks a run.** Rejected cards come out of spots.json at once; 2 or more rejects of 12 and the pattern is fixed across that area. 5 or more pages waiting: one area a night.
