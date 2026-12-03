@@ -87,3 +87,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 3 Dec 2026, afternoon: quality pass over the 629 cards shipped before 2 Dec (no answers to log)
 - Blind read by six fresh agents flagged 152 of 629 (24%); with 11 script flags, 134 changed and 20 dropped. Main patterns: one-source firsts (39), kinds and people not named (32), cards leaning on the line (25), garbled (25), second facts (18), present-tense pubs and customs (13). Drops were mostly guidebook headlines and dull cards, plus Markov's 1978 murder.
 - Spot check batch 23 published (12 changes with old text, 8 drops with reasons); not blocking. Rejected changes go back to their old text.
+
+## 3 Dec 2026, evening: extra area run 11 (no answers to log)
+- Spot check batch 23 (quality pass) still unanswered: collection empty. Nothing pulled.
+- Merton, Tony's home borough, shipped on the automatic gate in two halves, west (65) and east (66), and went to the spot-check backlog (no page this run). The blind read flagged 28 of 140 (20%): things left unexplained (Cannizaro House, Cinque Cottages, Motes Firs), stray second details (the Fox and Grapes, North Morden), a few confusing cards (Fishpond Wood's pollen, Merton Grove) and thin ones. 19 fixed, 9 dropped before shipping. Merton's Wikipedia seam is nearly used up.
+

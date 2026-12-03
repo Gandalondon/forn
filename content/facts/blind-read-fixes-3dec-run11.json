@@ -1,0 +1,137 @@
+{
+ "dropped": {
+  "mwc-lsgc-red-tops": {
+   "fact": "Under local byelaws, golfers on the London Scottish course on Wimbledon Common had to wear a pillar box red top.",
+   "reason": "no cause in the source; a byelaw in force, would go stale (blind read)"
+  },
+  "mwc-tighe-murder": {
+   "fact": "In 1917 a burglar attacked Captain Edward Bunbury-Tighe, an army officer, at his home, 54 Parkside, Wimbledon. The burglar was hanged for murder.",
+   "reason": "an ordinary 1917 burglary murder, no hidden side (blind read)"
+  },
+  "mwt-briggs-tea-room": {
+   "fact": "A building by a Wimbledon Park gate was a pre-war tea room. The illustrator Raymond Briggs showed it boarded up in his book Ethel and Ernest.",
+   "reason": "subject not named, thin (blind read)"
+  },
+  "mws-cannon-hill-steeplechase": {
+   "fact": "Local gentry once held a horse race from Raynes' farm at West Barnes to the lake on Cannon Hill Common, and back along what became Blenheim Road.",
+   "reason": "undated, local names a stranger wouldn't know (blind read)"
+  },
+  "mws-blay-houses": {
+   "fact": "In Raynes Park, many homes are known locally as Blay houses, after George Blay, the developer who built much of the area between the wars.",
+   "reason": "a local nickname, why does it matter (blind read)"
+  },
+  "mws-south-merton-golf": {
+   "fact": "The streets south of South Merton station were once Merton Park golf course. It was later built over with houses.",
+   "reason": "thin, no date (blind read)"
+  },
+  "mew-henry-vi-crowning": {
+   "fact": "In November 1437, just before he turned 16, Henry VI had a crowning ceremony at Merton Priory, a monastery by the Wandle. Its exact nature is unclear.",
+   "reason": "source can't say what the ceremony was (blind read)"
+  },
+  "mew-lazarus-visit": {
+   "fact": "In 1886 the American poet Emma Lazarus toured William Morris's factory at Merton Abbey. She wrote that there \"toil looks like pleasure\".",
+   "reason": "poet needs explaining, ends on a quote (blind read)"
+  },
+  "mem-mi-common-farmed": {
+   "fact": "In World War II, Mitcham Common, 460 acres of open land in south London, was ploughed up for farming.",
+   "reason": "common wartime fact, no cause in the source (blind read)"
+  }
+ },
+ "changed": {
+  "mwc-cannizaro-sicilian-count": {
+   "old": "Cannizaro Park in Wimbledon is named after the title of a Sicilian count, who left his wife Sophia at the house in 1832 and went home to Italy.",
+   "new": "Cannizaro House, in Wimbledon's Cannizaro Park, took the title of a Sicilian count who left his wife Sophia there in 1832 and went home to Italy.",
+   "line": "Did you know, Cannizaro Park is named after a Sicilian nobleman who walked out on his wife?"
+  },
+  "mwc-cannizaro-hermitage": {
+   "old": "Catherine II of Russia bought the classical sculpture of John Lyde-Brown, a Bank of England director living at Cannizaro House, in 1787.",
+   "new": "In 1787 Catherine II of Russia bought the classical sculpture collection of John Lyde-Brown, of Cannizaro House, Wimbledon, for the Hermitage.",
+   "line": "Did you know, Catherine II of Russia bought a sculpture collection from Cannizaro House?"
+  },
+  "mwc-old-centrals-wimbledon-fc": {
+   "old": "Wimbledon F.C., the football club, began as the Old Centrals, old boys of a school on Wimbledon Common. They changed in a pub, the Fox and Grapes.",
+   "new": "Wimbledon F.C., the football club, began as the Old Centrals, a team of old boys from a school on Wimbledon Common.",
+   "line": "Did you know, Wimbledon F.C. began as an old boys' team from a school on Wimbledon Common?"
+  },
+  "mwc-cinque-cottages": {
+   "old": "Crooked Billet's Cinque Cottages, in Wimbledon, were built in 1872 by the politician Sir Henry Peek, for poor men of good character aged 54 or over.",
+   "new": "Cinque Cottages, almshouses at Crooked Billet by Wimbledon Common, were built in 1872 by the politician Sir Henry Peek for poor men aged 54 or over.",
+   "line": "Did you know, cottages at Crooked Billet were built for poor men aged 54 or over?"
+  },
+  "mwc-wimbledon-college-one-pupil": {
+   "old": "Wimbledon College, a Jesuit boys' school, had one pupil on its first day in 1892, Thomas Lloyd. His brother William was ill.",
+   "new": "Wimbledon College, a Jesuit boys' school, opened in 1892 with a single pupil on its first day, Thomas Lloyd.",
+   "line": "Did you know, Wimbledon College had just one pupil on its first day?"
+  },
+  "mwc-fishpond-wood-pollen": {
+   "old": "The trees of Fishpond Wood, by Wimbledon Common, grew only after a medieval mill on Beverley Brook burnt down in Tudor times, as pond pollen shows.",
+   "new": "Fishpond Wood, by Wimbledon Common, only grew after a medieval mill on Beverley Brook burnt down in Tudor times. Pollen in its ponds shows it.",
+   "line": "Did you know, pollen shows Fishpond Wood by Wimbledon Common was open meadow until a Tudor mill burnt down?"
+  },
+  "mwt-elm-grove-tennis-ground": {
+   "old": "A Wimbledon station called Elm Grove, or Tennis Ground, was planned by the All England Club's first ground. The line came in the 1920s, without it.",
+   "new": "A station called Elm Grove, or Tennis Ground, was planned beside the All England Club's first Wimbledon ground. The 1920s line left it out.",
+   "line": "Did you know, Wimbledon nearly had a station called Tennis Ground?"
+  },
+  "mwt-worple-girls-field": {
+   "old": "Until 1922, Wimbledon High School's playing field off Worple Road was the All England Club's ground. Its parents and old girls raised £6000 to buy it.",
+   "new": "Until 1922, Wimbledon High School's playing field off Worple Road was the All England Club's ground. Parents and old girls raised £6000 to buy it.",
+   "line": "Did you know, the first Wimbledon tennis ground became a girls' school playing field?"
+  },
+  "mws-cannon-hill-not-common": {
+   "old": "Cannon Hill Common was never common land. The old farmland was bought by Merton's council for £17,610 and opened as a park in 1927.",
+   "new": "Cannon Hill Common was never common land. Merton's council bought the old farmland for about £18,000 and opened it as a park in 1927.",
+   "line": "Did you know, Cannon Hill Common was never common land, but old farmland the council bought in 1927?"
+  },
+  "mws-motspur-name": {
+   "old": "Motspur Park is named after the Mot family, landowners in the 14th century. By 1627 their farm was Motes Firs, after the gorse nearby.",
+   "new": "Motspur Park is named after the Mot family, 14th-century landowners. By 1627 their farm was Motes Firs, from furze, another word for gorse.",
+   "line": "Did you know, Motspur Park is named after the Mot family, landowners there in the 14th century?"
+  },
+  "mws-merton-parkas": {
+   "old": "The Merton Parkas, a mod band named after Merton Park and the mods' hooded coats, reached No. 40 in 1979 with their only hit.",
+   "new": "The Merton Parkas, a mod band named after Merton Park and the mods' hooded coats, reached No. 40 in the UK chart in 1979.",
+   "line": "Did you know, a 1970s mod band named itself after Merton Park?"
+  },
+  "mew-priory-under-sainsburys": {
+   "old": "Merton Priory, the monastery Henry VIII pulled down in 1538, lies under Sainsbury's in Colliers Wood. Its remains are in a museum under Merantun Way.",
+   "new": "Merton Priory, the monastery Henry VIII pulled down in 1538, was buried under what became the Sainsbury's site in Colliers Wood.",
+   "line": "Did you know, Merton Priory was buried under what became a Sainsbury's site in Colliers Wood?"
+  },
+  "mew-morris-wandle-blue": {
+   "old": "At Merton Abbey Works, his print factory on the Wandle, William Morris at last got the lasting blue dye he wanted. He named a fabric after the river.",
+   "new": "At Merton Abbey Works, his print factory on the Wandle, William Morris at last got a vivid blue dye that didn't fade, after years of failures.",
+   "line": "Did you know, William Morris found the blue dye he wanted on the Wandle?"
+  },
+  "mew-merton-grove": {
+   "old": "South Wimbledon tube station was to be called Merton Grove. As it's really in Merton, tube maps from 1928 called it South Wimbledon (Merton).",
+   "new": "South Wimbledon tube station was planned as Merton Grove. As it's really in Merton, tube maps from 1928 showed it as South Wimbledon (Merton).",
+   "line": "Did you know, South Wimbledon tube station was planned as Merton Grove?"
+  },
+  "mew-reynolds-four-headers": {
+   "old": "In the 1963 FA Amateur Cup final at Wembley, Eddie Reynolds, Wimbledon F.C.'s top scorer of all time, headed in all four of the club's goals.",
+   "new": "In the 1963 FA Amateur Cup final at Wembley, Eddie Reynolds of Wimbledon F.C., the football club, headed in all four of its goals.",
+   "line": "Did you know, a Wimbledon footballer headed in all four goals of a Wembley final?"
+  },
+  "mew-power-strike": {
+   "old": "In the 1926 general strike, 113 of Wimbledon's electricity workers walked out. Seven leaders weren't taken back; the 60 who didn't strike got a bonus.",
+   "new": "In the 1926 general strike, 113 workers at Wimbledon's electricity works walked out. Seven leaders weren't taken back; the 60 who stayed got a bonus.",
+   "line": "Did you know, Wimbledon's electricity workers were punished for the 1926 general strike?"
+  },
+  "mem-unbuilt-station": {
+   "old": "A station for Morden's old village was planned on Central Road but never built. The tube station that did open was to be called North Morden.",
+   "new": "A tube station for Morden's old village was planned on Central Road but never built.",
+   "line": "Did you know, a station for Morden village was planned on Central Road but never built?"
+  },
+  "mem-depot-army-word": {
+   "old": "Before Morden Depot opened in 1926, the Underground called its train yards works. Depot was probably borrowed from First World War army stores.",
+   "new": "Before Morden Depot opened in 1926, the Underground called its train yards 'works'. 'Depot' was probably borrowed from First World War army stores.",
+   "line": "Did you know, the tube's word depot probably came from First World War army stores?"
+  },
+  "mem-mi-pollards-hillfort": {
+   "old": "Mitcham was a Celtic settlement before the Romans arrived, and there are signs of a hill fort in the Pollards Hill area.",
+   "new": "Signs of a hill fort have been found around Pollards Hill in Mitcham, which was a Celtic settlement before the Romans came.",
+   "line": "Did you know, there are signs of an ancient hill fort at Pollards Hill?"
+  }
+ }
+}

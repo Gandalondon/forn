@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "mew-becket-merton-priory",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Merton Priory, Colliers Wood",
+  "points": [
+   [
+    51.4142,
+    -0.18123,
+    350
+   ]
+  ],
+  "line": "Did you know, Thomas Becket once studied at Merton Priory?",
+  "fact": "Thomas Becket studied at Merton Priory, a monastery by the Wandle, around 1130. In later years he liked to dress in the priory's robes.",
+  "source": "Wikipedia: Merton Priory",
+  "year": 1130,
+  "topic": "religion",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-priory-under-sainsburys",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Merantun Way, Colliers Wood",
+  "points": [
+   [
+    51.4142,
+    -0.18123,
+    300
+   ]
+  ],
+  "line": "Did you know, Merton Priory was buried under what became a Sainsbury's site in Colliers Wood?",
+  "fact": "Merton Priory, the monastery Henry VIII pulled down in 1538, was buried under what became the Sainsbury's site in Colliers Wood.",
+  "source": "Wikipedia: Merton Priory",
+  "year": 1538,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-morris-wandle-blue",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Merton Abbey Works, Merton Abbey",
+  "points": [
+   [
+    51.4115,
+    -0.188,
+    300
+   ]
+  ],
+  "line": "Did you know, William Morris found the blue dye he wanted on the Wandle?",
+  "fact": "At Merton Abbey Works, his print factory on the Wandle, William Morris at last got a vivid blue dye that didn't fade, after years of failures.",
+  "source": "Wikipedia: Merton Abbey Works",
+  "year": 1884,
+  "topic": "design",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-dearle-patterns",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Morris & Co. works, Merton Abbey",
+  "points": [
+   [
+    51.411,
+    -0.187,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, many William Morris patterns weren't drawn by William Morris?",
+  "fact": "John Henry Dearle, the designer who ran William Morris's textile works at Merton Abbey until 1932, drew many of the patterns sold as Morris's own.",
+  "source": "Wikipedia: Morris & Co.",
+  "year": 1890,
+  "topic": "design",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-blenheim-turrets",
+  "kind": "modern",
+  "score": 6,
+  "place": "Merton Abbey Mills, Merton Abbey",
+  "points": [
+   [
+    51.4131,
+    -0.1834,
+    300
+   ]
+  ],
+  "line": "Did you know, a Merton fabric works built gun turrets in World War II?",
+  "fact": "In World War II, part of Merton Abbey Mills, a fabric works on the Wandle, made gun turrets for the Bristol Blenheim, a fighter-bomber.",
+  "source": "Wikipedia: Merton Abbey Mills",
+  "year": 1940,
+  "topic": "war",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-liberty-fabrics",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Merton Abbey Mills, Merton Abbey",
+  "points": [
+   [
+    51.4131,
+    -0.1834,
+    300
+   ]
+  ],
+  "line": "Did you know, Liberty's fabrics were nearly all made beside the Wandle in Merton?",
+  "fact": "Liberty & Co., the London shop, had nearly all its dress and furniture fabrics made at Merton Abbey Mills. In 1904 it took over the site.",
+  "source": "Wikipedia: Merton Abbey Mills",
+  "year": 1904,
+  "topic": "shops",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-merton-abbey-station",
+  "kind": "modern",
+  "score": 6,
+  "place": "Merantun Way, Merton Abbey",
+  "points": [
+   [
+    51.4141,
+    -0.1819,
+    300
+   ]
+  ],
+  "line": "Did you know, a railway station lies under Merantun Way in Merton?",
+  "fact": "Merton Abbey railway station lost its passengers to the new tube and closed to them in 1929. It lies under Merantun Way; only Station Road recalls it.",
+  "source": "Wikipedia: Merton Abbey railway station",
+  "year": 1929,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-triang-siding",
+  "kind": "modern",
+  "score": 6,
+  "place": "Merantun Way, Merton Abbey",
+  "points": [
+   [
+    51.4141,
+    -0.1819,
+    350
+   ]
+  ],
+  "line": "Did you know, goods trains served a Merton toy factory until 1975?",
+  "fact": "Until 1975 goods trains ran on the old Merton Abbey railway line to a private siding at the Lines Brothers factory, which made Tri-ang toys.",
+  "source": "Wikipedia: Merton Abbey railway station",
+  "year": 1975,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-kings-head-post",
+  "kind": "stuart",
+  "score": 5,
+  "place": "King's Head, Merton High Street",
+  "points": [
+   [
+    51.41661,
+    -0.1814,
+    300
+   ]
+  ],
+  "line": "Did you know, Merton's post was once handled at an inn on Merton High Street?",
+  "fact": "In 1684 a daily post to Epsom began, and the King's Head, an old inn on Merton High Street, became the post house for Merton.",
+  "source": "Wikipedia: King's Head, Merton",
+  "year": 1684,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-colliers-wood-roundels",
+  "kind": "modern",
+  "score": 6,
+  "place": "Colliers Wood station, Colliers Wood",
+  "points": [
+   [
+    51.41817,
+    -0.17791,
+    300
+   ]
+  ],
+  "line": "Did you know, Colliers Wood station's columns are topped with Underground signs?",
+  "fact": "The front columns of Colliers Wood tube station, opened in 1926, are topped with 3D versions of the roundel, the Underground's circle sign.",
+  "source": "Wikipedia: Colliers Wood tube station",
+  "year": 1926,
+  "topic": "design",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-merton-grove",
+  "kind": "modern",
+  "score": 6,
+  "place": "South Wimbledon station, Merton",
+  "points": [
+   [
+    51.41528,
+    -0.19208,
+    300
+   ]
+  ],
+  "line": "Did you know, South Wimbledon tube station was planned as Merton Grove?",
+  "fact": "South Wimbledon tube station was planned as Merton Grove. As it's really in Merton, tube maps from 1928 showed it as South Wimbledon (Merton).",
+  "source": "Wikipedia: South Wimbledon tube station",
+  "year": 1926,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-wandle-womble",
+  "kind": "modern",
+  "score": 7,
+  "place": "Plough Lane, Wimbledon",
+  "points": [
+   [
+    51.4314,
+    -0.1866,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Wombles' creator took back Wimbledon F.C.'s mascot?",
+  "fact": "Wimbledon F.C.'s mascot was a Womble named Wandle, after the river. When the club left for Milton Keynes in 2003, the Wombles' creator withdrew it.",
+  "source": "Wikipedia: Wimbledon F.C.",
+  "year": 2003,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-plough-lane-8250",
+  "kind": "modern",
+  "score": 7,
+  "place": "Reynolds Gate, Plough Lane",
+  "points": [
+   [
+    51.42847,
+    -0.18967,
+    300
+   ]
+  ],
+  "line": "Did you know, Wimbledon F.C.'s ground could never be worth more than £8,250?",
+  "fact": "In 1959 Wimbledon F.C. got Plough Lane, its ground, for £8,250. The council could buy it back for that same sum once it stopped being for sport.",
+  "source": "Wikipedia: Plough Lane (1912)",
+  "year": 1959,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-charles-i-market",
+  "kind": "modern",
+  "score": 8,
+  "place": "Reynolds Gate, Plough Lane",
+  "points": [
+   [
+    51.42847,
+    -0.18967,
+    300
+   ]
+  ],
+  "line": "Did you know, a law of Charles I stopped a market at Wimbledon's football ground?",
+  "fact": "In 1971 Wimbledon F.C. tried to start a market at Plough Lane, its ground. A court stopped it: Charles I had banned markets near Kingston in 1628.",
+  "source": "Wikipedia: Plough Lane (1912)",
+  "year": 1971,
+  "topic": "law",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-reynolds-four-headers",
+  "kind": "modern",
+  "score": 7,
+  "place": "Plough Lane, Wimbledon",
+  "points": [
+   [
+    51.42847,
+    -0.18967,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Wimbledon footballer headed in all four goals of a Wembley final?",
+  "fact": "In the 1963 FA Amateur Cup final at Wembley, Eddie Reynolds of Wimbledon F.C., the football club, headed in all four of its goals.",
+  "source": "Wikipedia: Wimbledon F.C.",
+  "year": 1963,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-bicycle-race",
+  "kind": "modern",
+  "score": 8,
+  "place": "Old greyhound stadium, Plough Lane",
+  "points": [
+   [
+    51.4314,
+    -0.18667,
+    350
+   ]
+  ],
+  "line": "Did you know, Queen filmed nude cyclists at Wimbledon's greyhound stadium?",
+  "fact": "In 1978 the band Queen shot part of the video for Bicycle Race at Wimbledon Stadium, a dog track. 65 models rode bikes round it, nude or nearly.",
+  "source": "Wikipedia: Wimbledon Stadium",
+  "year": 1978,
+  "topic": "music",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-mick-the-miller",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old greyhound stadium, Plough Lane",
+  "points": [
+   [
+    51.4314,
+    -0.18667,
+    350
+   ]
+  ],
+  "line": "Did you know, a champion greyhound was bought as a present for a wife?",
+  "fact": "In 1929 the greyhound Mick the Miller was bought for £2,000 as a man's present for his wife. His 1930 Derby win made Wimbledon's dog track famous.",
+  "source": "Wikipedia: Wimbledon Stadium",
+  "year": 1929,
+  "topic": "animals",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-power-strike",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wimbledon power station, Durnsford Road",
+  "points": [
+   [
+    51.43111,
+    -0.1925,
+    350
+   ]
+  ],
+  "line": "Did you know, Wimbledon's electricity workers were punished for the 1926 general strike?",
+  "fact": "In the 1926 general strike, 113 workers at Wimbledon's electricity works walked out. Seven leaders weren't taken back; the 60 who stayed got a bonus.",
+  "source": "Wikipedia: Wimbledon power station",
+  "year": 1926,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-wandle-meadow-stadium",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wandle Meadow Nature Park, Colliers Wood",
+  "points": [
+   [
+    51.424,
+    -0.183,
+    400
+   ]
+  ],
+  "line": "Did you know, locals stopped a football stadium being built on Wandle Meadow in Colliers Wood?",
+  "fact": "Wimbledon F.C. once planned a stadium on Wandle Meadow, an old sewage works in Colliers Wood. After protests, it became a nature reserve in 1989.",
+  "source": "Wikipedia: Wandle Meadow Nature Park",
+  "year": 1989,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-pickle-ditch",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Pickle Ditch, Colliers Wood",
+  "points": [
+   [
+    51.41648,
+    -0.18066,
+    300
+   ]
+  ],
+  "line": "Did you know, a small ditch in Colliers Wood is the Wandle's old course?",
+  "fact": "Pickle Ditch, a small stream in Colliers Wood, is the last stretch of the River Wandle's original course through Merton. The rest was straightened.",
+  "source": "Wikipedia: Pickle Ditch",
+  "year": 1750,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-pypesbrige",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Phipps Bridge, Mitcham",
+  "points": [
+   [
+    51.40583,
+    -0.18194,
+    400
+   ]
+  ],
+  "line": "Did you know, Phipps Bridge was first written down as Pypesbrige?",
+  "fact": "Phipps Bridge, the Mitcham estate, is named after a bridge on the Wandle first written down in 1535 as Pypesbrige, likely after a family called Pipp.",
+  "source": "Wikipedia: Phipps Bridge",
+  "year": 1535,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-mia-phipps-bridge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Phipps Bridge, Mitcham",
+  "points": [
+   [
+    51.40583,
+    -0.18194,
+    400
+   ]
+  ],
+  "line": "Did you know, the rapper M.I.A. grew up on a Mitcham council estate?",
+  "fact": "The rapper M.I.A. grew up on the Phipps Bridge estate in Mitcham. Her family moved there in 1986, refugees from the Sri Lankan civil war.",
+  "source": "Wikipedia: Phipps Bridge",
+  "year": 1986,
+  "topic": "music",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-phipps-coach-tours",
+  "kind": "modern",
+  "score": 6,
+  "place": "Phipps Bridge, Mitcham",
+  "points": [
+   [
+    51.40583,
+    -0.18194,
+    400
+   ]
+  ],
+  "line": "Did you know, coach tours once came to admire a new Mitcham council estate?",
+  "fact": "In summer 1965 coach tours came to Phipps Bridge, a new council estate in Mitcham, to show it off. In under ten years vandalism there was common.",
+  "source": "Wikipedia: Phipps Bridge",
+  "year": 1965,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mew-the-bill-warehouse",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wimbledon Studios, Colliers Wood",
+  "points": [
+   [
+    51.4104,
+    -0.1865,
+    300
+   ]
+  ],
+  "line": "Did you know, The Bill was made in an old wine warehouse in Colliers Wood?",
+  "fact": "In the early 1990s Thames Television turned a wine warehouse in Colliers Wood into studios. The police drama The Bill was made there until 2010.",
+  "source": "Wikipedia: Wimbledon Studios",
+  "year": 1992,
+  "topic": "film",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-hole-in-the-wall",
+  "kind": "modern",
+  "score": 8,
+  "place": "Morden station, Morden",
+  "points": [
+   [
+    51.40222,
+    -0.195,
+    300
+   ]
+  ],
+  "line": "Did you know, Morden station was meant to be just a hole in the wall?",
+  "fact": "Frank Pick, who ran the Underground, had all ornament stripped from Morden station. He wanted it to be \"simply a hole in the wall\".",
+  "source": "Wikipedia: Morden tube station",
+  "year": 1926,
+  "topic": "design",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-tube-petrol-station",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Road, Morden",
+  "points": [
+   [
+    51.40222,
+    -0.195,
+    300
+   ]
+  ],
+  "line": "Did you know, the Underground ran a petrol station opposite Morden station for its commuters?",
+  "fact": "When the tube reached Morden in 1926, the Underground opened a petrol station and garage over the road, where commuters left cars or bikes all day.",
+  "source": "Wikipedia: Morden tube station",
+  "year": 1926,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-bus-hub",
+  "kind": "modern",
+  "score": 6,
+  "place": "Morden station, Morden",
+  "points": [
+   [
+    51.40222,
+    -0.195,
+    300
+   ]
+  ],
+  "line": "Did you know, buses from Morden station cost the Southern Railway four million passengers a year?",
+  "fact": "Once the tube reached Morden, buses from its station spread into Surrey. By 1928 the Southern Railway reckoned it lost four million passengers a year.",
+  "source": "Wikipedia: Morden tube station",
+  "year": 1928,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-unbuilt-station",
+  "kind": "modern",
+  "score": 7,
+  "place": "Central Road, Morden",
+  "points": [
+   [
+    51.39346,
+    -0.19956,
+    300
+   ]
+  ],
+  "line": "Did you know, a station for Morden village was planned on Central Road but never built?",
+  "fact": "A tube station for Morden's old village was planned on Central Road but never built.",
+  "source": "Wikipedia: Morden tube station (District Railway)",
+  "year": 1922,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-depot-by-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Morden Depot, Morden",
+  "points": [
+   [
+    51.398,
+    -0.197,
+    300
+   ]
+  ],
+  "line": "Did you know, Morden's first tube carriages arrived by road, towed by traction engines?",
+  "fact": "The first tube carriages for Morden Depot came by road, towed by traction engines in 1925, and waited there until the line from Clapham opened.",
+  "source": "Wikipedia: Morden Depot",
+  "year": 1925,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-depot-army-word",
+  "kind": "modern",
+  "score": 6,
+  "place": "Morden Depot, Morden",
+  "points": [
+   [
+    51.398,
+    -0.197,
+    300
+   ]
+  ],
+  "line": "Did you know, the tube's word depot probably came from First World War army stores?",
+  "fact": "Before Morden Depot opened in 1926, the Underground called its train yards 'works'. 'Depot' was probably borrowed from First World War army stores.",
+  "source": "Wikipedia: Morden Depot",
+  "year": 1926,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-name-marsh-hill",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Morden",
+  "points": [
+   [
+    51.4015,
+    -0.1949,
+    500
+   ]
+  ],
+  "line": "Did you know, Morden's name is thought to mean a hill in marshy ground?",
+  "fact": "Morden is thought to mean hill in marshy ground, in Old English. The old village sat on higher land between the Beverley Brook and the River Wandle.",
+  "source": "Wikipedia: Morden",
+  "year": 1015,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-ethelstan-will",
+  "kind": "saxon",
+  "score": 6,
+  "place": "St Lawrence Church, Morden",
+  "points": [
+   [
+    51.39225,
+    -0.2042,
+    300
+   ]
+  ],
+  "line": "Did you know, a Saxon prince left land at Morden to an abbey in his will of 1015?",
+  "fact": "In 1015 Ethelstan, son of the Saxon king Ethelred the Unready, willed land at Morden to an abbey. Morden's first church, St Lawrence, was built on it.",
+  "source": "Wikipedia: Morden",
+  "year": 1015,
+  "topic": "royals",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-garth-lions",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Morden",
+  "points": [
+   [
+    51.4015,
+    -0.1949,
+    500
+   ]
+  ],
+  "line": "Did you know, the lions on Merton's coat of arms come from the family that once owned Morden?",
+  "fact": "The two lions on the London Borough of Merton's coat of arms come from the arms of the Garths, the family that owned Morden until 1872.",
+  "source": "Wikipedia: Morden",
+  "year": 1872,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-lady-st-helier",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Helier estate, St Helier",
+  "points": [
+   [
+    51.3826,
+    -0.1836,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the St Helier estate is named after a London councillor, Lady St Helier?",
+  "fact": "The St Helier estate is named after a woman: Lady St Helier, who sat on the London County Council, the estate's builder, from 1910 to 1927.",
+  "source": "Wikipedia: St Helier, London",
+  "year": 1928,
+  "topic": "people",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-st-helier-lavender",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Helier estate, St Helier",
+  "points": [
+   [
+    51.3826,
+    -0.1836,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the St Helier estate was built on the last of Mitcham's lavender fields?",
+  "fact": "Before the St Helier estate went up from 1928, its land was mostly lavender fields, the last of Mitcham's lavender growing trade.",
+  "source": "Wikipedia: St Helier, London",
+  "year": 1928,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-rolling-stones-studio",
+  "kind": "modern",
+  "score": 8,
+  "place": "RG Jones studios, Morden Park",
+  "points": [
+   [
+    51.3936,
+    -0.2052,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Rolling Stones recorded at a studio next to the George Inn in Morden?",
+  "fact": "In the 1960s the band the Rolling Stones recorded at RG Jones, a recording studio next to the George Inn on the edge of Morden Park.",
+  "source": "Wikipedia: Morden Park",
+  "year": 1965,
+  "topic": "music",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-park-mound",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Morden Park mound, Morden Park",
+  "points": [
+   [
+    51.393,
+    -0.212,
+    500
+   ]
+  ],
+  "line": "Did you know, the round mound in Morden Park may be an ancient burial mound?",
+  "fact": "The big round mound in Morden Park may be a burial mound from Iron Age, Roman or Saxon times. It was later given a spiral path, as a viewing platform.",
+  "source": "Wikipedia: Morden Park",
+  "year": 0,
+  "topic": "ancient",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-hall-film-party",
+  "kind": "modern",
+  "score": 7,
+  "place": "Morden Hall Park, Morden",
+  "points": [
+   [
+    51.4011,
+    -0.1875,
+    500
+   ]
+  ],
+  "line": "Did you know, film stars like Alec Guinness came to garden parties at Morden Hall Park?",
+  "fact": "In the 1940s, actors such as Alec Guinness and Richard Attenborough came to garden parties at Morden Hall Park for the NSPCC, a children's charity.",
+  "source": "Wikipedia: Morden Hall Park",
+  "year": 1948,
+  "topic": "film",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-battersea-cemetery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Morden Cemetery, Lower Morden",
+  "points": [
+   [
+    51.3907,
+    -0.2306,
+    400
+   ]
+  ],
+  "line": "Did you know, Morden Cemetery was built for the dead of Battersea?",
+  "fact": "Morden Cemetery opened in 1891 as Battersea New Cemetery. Battersea's burial board had bought Hobald's Farm in Lower Morden for it.",
+  "source": "Wikipedia: Morden Cemetery",
+  "year": 1891,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-derwent-floodwash",
+  "kind": "modern",
+  "score": 6,
+  "place": "Derwent Floodwash, Morden Park",
+  "points": [
+   [
+    51.3922,
+    -0.2263,
+    300
+   ]
+  ],
+  "line": "Did you know, a meadow in Morden Park was designed to flood?",
+  "fact": "Derwent Floodwash, a wet meadow by Pyl Brook in Morden Park, was designed to flood: it stores the brook's overflow so homes downstream stay dry.",
+  "source": "Wikipedia: Derwent Floodwash",
+  "year": 1990,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-ravensbury-calico",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Ravensbury Park, Ravensbury",
+  "points": [
+   [
+    51.397,
+    -0.18,
+    400
+   ]
+  ],
+  "line": "Did you know, Ravensbury Park by the Wandle once had a calico mill and pleasure gardens?",
+  "fact": "In the 17th and 18th centuries Ravensbury Park, beside the Wandle, was home to a mill making calico, a cotton cloth, and to pleasure gardens.",
+  "source": "Wikipedia: Ravensbury Park",
+  "year": 1700,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-stadium-stand",
+  "kind": "modern",
+  "score": 8,
+  "place": "Mitcham Stadium, Fowler Road, Mitcham",
+  "points": [
+   [
+    51.40944,
+    -0.15528,
+    350
+   ]
+  ],
+  "line": "Did you know, a Mitcham stadium's grandstand was taken apart and rebuilt by Leyton Orient?",
+  "fact": "Mitcham Stadium, a ground for 60,000, stood where Fowler Road is. When it shut in 1955, the football club Leyton Orient bought a stand and rebuilt it.",
+  "source": "Wikipedia: Mitcham Stadium",
+  "year": 1955,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-stadium-fulham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mitcham Stadium, Fowler Road, Mitcham",
+  "points": [
+   [
+    51.40944,
+    -0.15528,
+    350
+   ]
+  ],
+  "line": "Did you know, Fulham nearly moved to a stadium in Mitcham in 1938?",
+  "fact": "In 1938 Fulham, the football club, was close to moving to Mitcham Stadium, a sports ground on the site of Fowler Road. World War II ended the plan.",
+  "source": "Wikipedia: Mitcham Stadium",
+  "year": 1938,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-sunshine-tb",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sunshine Way, Mitcham",
+  "points": [
+   [
+    51.4092,
+    -0.16444,
+    300
+   ]
+  ],
+  "line": "Did you know, some Mitcham houses had roof patios so TB patients could sleep outdoors?",
+  "fact": "Sunshine Way, a Mitcham street built in 1936, had 6 houses for people prone to TB. Each had a roof patio where a patient could sleep in the open air.",
+  "source": "Wikipedia: Sunshine Way",
+  "year": 1936,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-eagle-house",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Eagle House, London Road, Mitcham",
+  "points": [
+   [
+    51.4078,
+    -0.16416,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles II's doctor built a Dutch-style house in Mitcham?",
+  "fact": "Eagle House, a Dutch-style house on London Road, Mitcham, was built in 1705 for Fernando Mendes, who had been doctor to Charles II.",
+  "source": "Wikipedia: Eagle House, Mitcham",
+  "year": 1705,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-renshaw-marzipan",
+  "kind": "modern",
+  "score": 7,
+  "place": "Renshaw Corner, Mitcham",
+  "points": [
+   [
+    51.403,
+    -0.166,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a corner of Mitcham is named after a marzipan factory?",
+  "fact": "Renshaw Corner in Mitcham is named after a marzipan factory. Renshaw's made marzipan on Locks Lane from 1924 until 1991, then moved to Liverpool.",
+  "source": "Wikipedia: Mitcham",
+  "year": 1924,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-pascall-peppermint",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Figge's Marsh, Mitcham",
+  "points": [
+   [
+    51.414,
+    -0.16,
+    500
+   ]
+  ],
+  "line": "Did you know, a sweet factory came to Mitcham in 1888 for the local peppermint?",
+  "fact": "In 1888 Pascall's, a sweet maker, built a factory at the south end of Figge's Marsh in Mitcham, to use the peppermint oil grown nearby.",
+  "source": "Wikipedia: Figges Marsh",
+  "year": 1888,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-tate-almshouses",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Tate Almshouses, Cricket Green, Mitcham",
+  "points": [
+   [
+    51.4011,
+    -0.1672,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Mary Tate built homes for twelve poor Mitcham women in 1829?",
+  "fact": "The Tate Almshouses on Cricket Green, Mitcham, were built in 1829 by Mary Tate, last of her family, as homes for twelve poor widows or single women.",
+  "source": "Wikipedia: Mitcham",
+  "year": 1829,
+  "topic": "people",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-australians-cricketers",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mitcham Cricket Green, Cricket Green",
+  "points": [
+   [
+    51.40111,
+    -0.16717,
+    350
+   ]
+  ],
+  "line": "Did you know, touring Australian cricketers once stayed at a Mitcham pub and practised on its green?",
+  "fact": "In the 19th century, touring Australian cricket teams stayed at the Cricketers, a pub overlooking Mitcham Cricket Green, and practised on the green.",
+  "source": "Wikipedia: Mitcham Cricket Green",
+  "year": 1880,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-women-1937",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mitcham Cricket Green, Cricket Green",
+  "points": [
+   [
+    51.40111,
+    -0.16717,
+    350
+   ]
+  ],
+  "line": "Did you know, over 10,000 people came to Mitcham in 1937 to watch women play cricket?",
+  "fact": "Mitcham Cricket Green drew a crowd of over 10,000, by press reports, for a women's cricket match in 1937: Surrey against Australia.",
+  "source": "Wikipedia: Mitcham Cricket Green",
+  "year": 1937,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-molly-hide",
+  "kind": "modern",
+  "score": 6,
+  "place": "Mitcham Cricket Club, Cricket Green",
+  "points": [
+   [
+    51.4005,
+    -0.1665,
+    350
+   ]
+  ],
+  "line": "Did you know, England's women's cricket captain for 17 years played for a Mitcham club?",
+  "fact": "Molly Hide, who captained England's women's cricket team for 17 years, played for the ladies' side of Mitcham Cricket Club.",
+  "source": "Wikipedia: Mitcham Cricket Club",
+  "year": 1937,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-umpires-kings-head",
+  "kind": "modern",
+  "score": 6,
+  "place": "Burn Bullock, London Road, Mitcham",
+  "points": [
+   [
+    51.40064,
+    -0.1684,
+    300
+   ]
+  ],
+  "line": "Did you know, cricket's umpires and scorers formed their association in a Mitcham pub?",
+  "fact": "The Association of Cricket Umpires and Scorers was set up in 1953 at the King's Head, a Mitcham pub later renamed the Burn Bullock.",
+  "source": "Wikipedia: Burn Bullock (public house)",
+  "year": 1953,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-vestry-lockup",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mitcham Vestry Hall, London Road, Mitcham",
+  "points": [
+   [
+    51.402,
+    -0.168,
+    300
+   ]
+  ],
+  "line": "Did you know, Mitcham's old village jail cell ended up in the basement of its town hall?",
+  "fact": "Mitcham's Vestry Hall, the parish's meeting hall of 1887, was built over the old village lock-up, a holding cell, and kept it in its basement.",
+  "source": "Wikipedia: Mitcham Vestry Hall",
+  "year": 1887,
+  "topic": "law",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-common-gravel-bidder",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mitcham Common, Mitcham",
+  "points": [
+   [
+    51.3936,
+    -0.14694,
+    600
+   ]
+  ],
+  "line": "Did you know, Mitcham Common was nearly dug away for road gravel?",
+  "fact": "In the 19th century, gravel pits for road building ate into Mitcham Common, until a campaign led by the lawyer George Parker Bidder got it protected.",
+  "source": "Wikipedia: Mitcham Common",
+  "year": 1870,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-hooper-cable",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hooper's Telegraph Works, Mitcham",
+  "points": [
+   [
+    51.3936,
+    -0.14694,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a firm that began in Mitcham made undersea cable linking Vladivostok and Hong Kong?",
+  "fact": "Hooper's Telegraph Works began in Mitcham, making rubber cores for undersea telegraph cables. Its first big order linked Vladivostok with Hong Kong.",
+  "source": "Wikipedia: Hooper's Telegraph Works",
+  "year": 1871,
+  "topic": "invention",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-cemetery-variety",
+  "kind": "modern",
+  "score": 7,
+  "place": "Streatham Park Cemetery, Streatham Vale",
+  "points": [
+   [
+    51.406,
+    -0.145,
+    400
+   ]
+  ],
+  "line": "Did you know, about 200 music hall performers were buried in one Streatham Vale cemetery?",
+  "fact": "Streatham Park Cemetery in Streatham Vale took in about 200 music hall and variety performers, buried there between 1921 and 1944.",
+  "source": "Wikipedia: Streatham Park Cemetery",
+  "year": 1921,
+  "topic": "people",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-cemetery-fifth",
+  "kind": "modern",
+  "score": 7,
+  "place": "Streatham Park Cemetery, Streatham Vale",
+  "points": [
+   [
+    51.406,
+    -0.145,
+    400
+   ]
+  ],
+  "line": "Did you know, one Streatham Vale cemetery once took a fifth of all South London's burials?",
+  "fact": "Until World War II, Streatham Park Cemetery in Streatham Vale, opened in 1909, took one fifth of all burials in South London.",
+  "source": "Wikipedia: Streatham Park Cemetery",
+  "year": 1909,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-cemetery-soho-jews",
+  "kind": "modern",
+  "score": 6,
+  "place": "Streatham Park Cemetery, Streatham Vale",
+  "points": [
+   [
+    51.406,
+    -0.145,
+    400
+   ]
+  ],
+  "line": "Did you know, Soho's Jewish tailors were buried in a cemetery out in Streatham Vale?",
+  "fact": "Streatham Park Jewish Cemetery, opened in 1915, holds mostly Jews from eastern Europe who settled in Soho as tailors, cabinetmakers and shopkeepers.",
+  "source": "Wikipedia: Streatham Park Cemetery",
+  "year": 1915,
+  "topic": "religion",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-tower-restart",
+  "kind": "modern",
+  "score": 8,
+  "place": "Colliers Wood Tower, Colliers Wood",
+  "points": [
+   [
+    51.41918,
+    -0.16778,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Colliers Wood Tower was knocked down at three storeys and begun again?",
+  "fact": "Colliers Wood Tower, built in 1966, had reached its third storey when a building error was found. It was knocked down and started again.",
+  "source": "Wikipedia: Colliers Wood",
+  "year": 1966,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-pollards-prefabs",
+  "kind": "modern",
+  "score": 6,
+  "place": "Pollards Hill, Pollards Hill",
+  "points": [
+   [
+    51.4045,
+    -0.1318,
+    600
+   ]
+  ],
+  "line": "Did you know, prefab homes on Pollards Hill meant to last 10 years stood into the 1960s?",
+  "fact": "On Pollards Hill, prefab bungalows put up from 1946, after the London Blitz, were meant to last about 10 years. Many stood until the mid-1960s.",
+  "source": "Wikipedia: Pollards Hill",
+  "year": 1946,
+  "topic": "buildings",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mem-mi-pollards-hillfort",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Pollards Hill, Pollards Hill",
+  "points": [
+   [
+    51.4045,
+    -0.1318,
+    600
+   ]
+  ],
+  "line": "Did you know, there are signs of an ancient hill fort at Pollards Hill?",
+  "fact": "Signs of a hill fort have been found around Pollards Hill in Mitcham, which was a Celtic settlement before the Romans came.",
+  "source": "Wikipedia: Mitcham",
+  "year": -100,
+  "topic": "ancient",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mem-mi-asprey-silk",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Mitcham",
+  "points": [
+   [
+    51.4009,
+    -0.1517,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Asprey, the luxury goods firm, began as a Mitcham silk printer?",
+  "fact": "Asprey, the luxury goods company, started out in Mitcham in 1781 as a silk-printing business.",
+  "source": "Wikipedia: Mitcham",
+  "year": 1781,
+  "topic": "shops",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-lavender-plague-air",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Mitcham",
+  "points": [
+   [
+    51.4009,
+    -0.1517,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, people moved to Mitcham in times of plague for its soothing air?",
+  "fact": "In Queen Elizabeth I's reign, Mitcham's many lavender fields gave it a name for soothing air, and it drew settlers in times of plague.",
+  "source": "Wikipedia: Mitcham",
+  "year": 1580,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-nimrod-donkey",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Mitcham",
+  "points": [
+   [
+    51.4009,
+    -0.1517,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Mitcham blacksmith fed his speedy donkey like a racehorse?",
+  "fact": "In the early 19th century Nimrod, a sporting writer, traced a very fast donkey to a Mitcham blacksmith, who fed it oats and beans like a racehorse.",
+  "source": "Wikipedia: Mitcham",
+  "year": 1820,
+  "topic": "animals",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-sandy-lane-roads",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sandy Lane, Mitcham",
+  "points": [
+   [
+    51.403,
+    -0.166,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Mitcham housing estate's roads were named after local footballers?",
+  "fact": "A housing estate at Sandy Lane, Mitcham, has roads named after Tooting & Mitcham United players. The football club's ground stood there until 2002.",
+  "source": "Wikipedia: Tooting & Mitcham United F.C.",
+  "year": 2002,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mem-mi-saxon-graveyard",
+  "kind": "saxon",
+  "score": 7,
+  "place": "River Wandle, Mitcham",
+  "points": [
+   [
+    51.3975,
+    -0.17112,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, finds from an Anglo-Saxon graveyard by the Wandle went to the British Museum?",
+  "fact": "A large Anglo-Saxon graveyard was found on the north bank of the River Wandle at Mitcham, and many of its finds went on show at the British Museum.",
+  "source": "Wikipedia: Mitcham",
+  "year": 500,
+  "topic": "ancient",
+  "area": "Merton"
+ }
+]

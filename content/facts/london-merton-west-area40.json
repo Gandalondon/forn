@@ -1,0 +1,1263 @@
+[
+ {
+  "id": "mwc-ct-scanner-secret",
+  "kind": "modern",
+  "score": 9,
+  "place": "Atkinson Morley Hospital, Copse Hill",
+  "points": [
+   [
+    51.4178,
+    -0.2375,
+    300
+   ]
+  ],
+  "line": "Did you know, the CT scanner was built and tested in secret at a Copse Hill hospital?",
+  "fact": "Atkinson Morley Hospital staff on Copse Hill were sworn to secrecy while an early CT scanner was built there. Its first patient was scanned in 1971.",
+  "source": "Wikipedia: Atkinson Morley Hospital",
+  "year": 1971,
+  "topic": "science",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-morley-hotelier",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Atkinson Morley Hospital, Copse Hill",
+  "points": [
+   [
+    51.4178,
+    -0.2375,
+    300
+   ]
+  ],
+  "line": "Did you know, a rich hotelier paid for a Copse Hill hospital where poor patients could recover?",
+  "fact": "Atkinson Morley Hospital on Copse Hill opened in 1869 for poor patients to recover in. A rich hotelier, Atkinson Morley, gave £100,000 for it.",
+  "source": "Wikipedia: Atkinson Morley Hospital",
+  "year": 1869,
+  "topic": "people",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-cannizaro-sicilian-count",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cannizaro Park, Wimbledon",
+  "points": [
+   [
+    51.4242,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, Cannizaro Park is named after a Sicilian nobleman who walked out on his wife?",
+  "fact": "Cannizaro House, in Wimbledon's Cannizaro Park, took the title of a Sicilian count who left his wife Sophia there in 1832 and went home to Italy.",
+  "source": "Wikipedia: Cannizaro Park",
+  "year": 1841,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-cannizaro-hermitage",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Cannizaro House, Wimbledon",
+  "points": [
+   [
+    51.4242,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, Catherine II of Russia bought a sculpture collection from Cannizaro House?",
+  "fact": "In 1787 Catherine II of Russia bought the classical sculpture collection of John Lyde-Brown, of Cannizaro House, Wimbledon, for the Hermitage.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1787,
+  "topic": "art",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-old-centrals-wimbledon-fc",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Camp Road, Wimbledon Common",
+  "points": [
+   [
+    51.4242,
+    -0.23083,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wimbledon F.C. began as an old boys' team from a school on Wimbledon Common?",
+  "fact": "Wimbledon F.C., the football club, began as the Old Centrals, a team of old boys from a school on Wimbledon Common.",
+  "source": "Wikipedia: Wimbledon Common",
+  "year": 1890,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-lsgc-rifle-ranges",
+  "kind": "victorian",
+  "score": 7,
+  "place": "London Scottish Golf Club, Wimbledon Common",
+  "points": [
+   [
+    51.435,
+    -0.235,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a golf course on Wimbledon Common was laid out along soldiers' rifle ranges?",
+  "fact": "London Scottish Golf Club on Wimbledon Common was set up in 1865 by volunteer soldiers stationed there. Some holes followed their rifle ranges.",
+  "source": "Wikipedia: London Scottish Golf Club",
+  "year": 1865,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-the-plain-air-base",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Plain, Wimbledon Common",
+  "points": [
+   [
+    51.42972,
+    -0.23833,
+    600
+   ]
+  ],
+  "line": "Did you know, part of Wimbledon Common was an air base defending London in World War One?",
+  "fact": "In World War One, an area of Wimbledon Common called The Plain was one of ten air bases protecting London.",
+  "source": "Wikipedia: Wimbledon Common",
+  "year": 1914,
+  "topic": "war",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-nra-tent-camps",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Wimbledon Common",
+  "points": [
+   [
+    51.42972,
+    -0.23833,
+    600
+   ]
+  ],
+  "line": "Did you know, nearly 2,500 marksmen once camped on Wimbledon Common for a two-week shooting contest?",
+  "fact": "In 1878 nearly 2,500 marksmen camped on Wimbledon Common for two weeks of contests run by the National Rifle Association, a shooting body.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1878,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-spencer-enclosure",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wimbledon Common",
+  "points": [
+   [
+    51.42972,
+    -0.23833,
+    600
+   ]
+  ],
+  "line": "Did you know, Wimbledon Common nearly became a private park with houses built on it?",
+  "fact": "In 1864 Earl Spencer, owner of Wimbledon Common, tried to make it a private park and sell part for building. He was refused, and the common was saved.",
+  "source": "Wikipedia: Wimbledon Common",
+  "year": 1864,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-maton-rugby-laws",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wimbledon RFC, Barham Road, Wimbledon",
+  "points": [
+   [
+    51.41976,
+    -0.24649,
+    400
+   ]
+  ],
+  "line": "Did you know, the laws of rugby union were drafted by the captain of a Wimbledon club?",
+  "fact": "L J Maton, captain of Wimbledon Hornets, a rugby club on Wimbledon Common, drafted the laws of the game for the new Rugby Football Union in 1871.",
+  "source": "Wikipedia: Wimbledon RFC",
+  "year": 1871,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-calonne-road",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Calonne Road, Wimbledon",
+  "points": [
+   [
+    51.4307,
+    -0.2206,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Calonne Road in Wimbledon is named after an exiled French statesman?",
+  "fact": "Calonne Road in Wimbledon is named after the Vicomte de Calonne, an exiled French statesman who lived at Wimbledon House, Parkside, in the 1790s.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1790,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-wat-murals",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wat Buddhapadipa, Calonne Road, Wimbledon",
+  "points": [
+   [
+    51.4307,
+    -0.2206,
+    300
+   ]
+  ],
+  "line": "Did you know, the murals in a Wimbledon temple marked a turning point in Thai art?",
+  "fact": "Thai artists painted the murals in Wat Buddhapadipa, a Thai temple in Wimbledon, from 1984 to 1992. Their bold style was a turning point in Thai art.",
+  "source": "Wikipedia: Wat Buddhapadipa",
+  "year": 1984,
+  "topic": "art",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-dog-and-fox-stagecoach",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Dog and Fox, Wimbledon Village",
+  "points": [
+   [
+    51.4235,
+    -0.2171,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wimbledon Village Stables began as the stables of a pub that was a stagecoach stop?",
+  "fact": "The Dog and Fox, a Wimbledon Village pub, was an 18th-century stagecoach stop. Its coach horses were kept in what became Wimbledon Village Stables.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1750,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-war-of-the-worlds",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wimbledon",
+  "points": [
+   [
+    51.4235,
+    -0.2171,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, H. G. Wells landed a Martian invasion cylinder in Wimbledon?",
+  "fact": "In H. G. Wells' novel The War of the Worlds, the sixth cylinder carrying Martian invaders comes down in Wimbledon.",
+  "source": "Wikipedia: Wimbledon, London",
+  "year": 1898,
+  "topic": "books",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-cinque-cottages",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Crooked Billet, Wimbledon",
+  "points": [
+   [
+    51.42139,
+    -0.2275,
+    300
+   ]
+  ],
+  "line": "Did you know, cottages at Crooked Billet were built for poor men aged 54 or over?",
+  "fact": "Cinque Cottages, almshouses at Crooked Billet by Wimbledon Common, were built in 1872 by the politician Sir Henry Peek for poor men aged 54 or over.",
+  "source": "Wikipedia: Crooked Billet",
+  "year": 1872,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-southside-plague",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Southside House, Woodhayes Road, Wimbledon",
+  "points": [
+   [
+    51.4157,
+    -0.23263,
+    300
+   ]
+  ],
+  "line": "Did you know, Southside House in Wimbledon was built as a refuge from the Great Plague?",
+  "fact": "Southside House, by Wimbledon Common, was built by Robert Pennington, a friend of Charles II, as a safe haven after his son died in the Great Plague.",
+  "source": "Wikipedia: Crooked Billet",
+  "year": 1665,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-eagle-house-eagle",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Eagle House, Wimbledon Village",
+  "points": [
+   [
+    51.426,
+    -0.21959,
+    300
+   ]
+  ],
+  "line": "Did you know, Eagle House in Wimbledon is named after a stone eagle a headmaster brought from his old school?",
+  "fact": "Eagle House in Wimbledon was built in 1613 but got its name in 1860, when a headmaster, Dr Huntingford, put a stone eagle from his old school on top.",
+  "source": "Wikipedia: Eagle House, Wimbledon",
+  "year": 1860,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-kcs-strand-basement",
+  "kind": "georgian",
+  "score": 6,
+  "place": "King's College School, Wimbledon",
+  "points": [
+   [
+    51.423,
+    -0.224,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, King's College School began in a basement on the Strand?",
+  "fact": "King's College School, by Wimbledon Common, began in 1829 in the basement of King's College on the Strand. It moved out to Wimbledon in 1897.",
+  "source": "Wikipedia: King's College School",
+  "year": 1829,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-kingston-bottom",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Kingston Vale",
+  "points": [
+   [
+    51.4294,
+    -0.2513,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Kingston Vale was called Kingston Bottom until the 1800s?",
+  "fact": "Kingston Vale was known as Kingston Bottom until the mid-1800s. Its residents' association named its newsletter the Bottom Line after it.",
+  "source": "Wikipedia: Kingston Vale",
+  "year": 1861,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-robin-hood-gate",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Robin Hood Gate, Kingston Vale",
+  "points": [
+   [
+    51.4294,
+    -0.2513,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Robin Hood Gate in Kingston Vale is thought to be named after plays for Henry VIII?",
+  "fact": "Robin Hood Gate, an entrance to Richmond Park at Kingston Vale, is thought to be named after Robin Hood plays put on in the park for Henry VIII.",
+  "source": "Wikipedia: Kingston Vale",
+  "year": 1548,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-kingsnympton-mansion",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kingsnympton Park, Kingston Vale",
+  "points": [
+   [
+    51.4294,
+    -0.2513,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Kingston Vale housing estate was once a mansion's grounds, with its own golf course?",
+  "fact": "Kingsnympton Park, a Kingston Vale housing estate, was once the grounds of Haygreen, a mansion with a golf course and lakes, bombed in 1940.",
+  "source": "Wikipedia: Kingston Vale",
+  "year": 1940,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-sacred-heart-arendrup",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Sacred Heart Church, Edge Hill, Wimbledon",
+  "points": [
+   [
+    51.4177,
+    -0.2194,
+    300
+   ]
+  ],
+  "line": "Did you know, a Wimbledon church began as Mass said in one woman's house?",
+  "fact": "Sacred Heart Church, Edge Hill, Wimbledon, began as Mass in the home of Edith Arendrup, of the rich Courtauld family. She then paid for the church.",
+  "source": "Wikipedia: Sacred Heart Church, Wimbledon",
+  "year": 1877,
+  "topic": "religion",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-wimbledon-college-one-pupil",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wimbledon College, Edge Hill, Wimbledon",
+  "points": [
+   [
+    51.418,
+    -0.223,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wimbledon College had just one pupil on its first day?",
+  "fact": "Wimbledon College, a Jesuit boys' school, opened in 1892 with a single pupil on its first day, Thomas Lloyd.",
+  "source": "Wikipedia: Wimbledon College",
+  "year": 1892,
+  "topic": "everyday",
+  "area": "Merton"
+ },
+ {
+  "id": "mwc-fishpond-wood-pollen",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Fishpond Wood, Wimbledon Common",
+  "points": [
+   [
+    51.42471,
+    -0.24955,
+    400
+   ]
+  ],
+  "line": "Did you know, pollen shows Fishpond Wood by Wimbledon Common was open meadow until a Tudor mill burnt down?",
+  "fact": "Fishpond Wood, by Wimbledon Common, only grew after a medieval mill on Beverley Brook burnt down in Tudor times. Pollen in its ponds shows it.",
+  "source": "Wikipedia: Fishpond Wood and Beverley Meads",
+  "year": 1500,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-elm-grove-tennis-ground",
+  "kind": "modern",
+  "score": 7,
+  "place": "Elm Grove, Wimbledon",
+  "points": [
+   [
+    51.41614,
+    -0.21409,
+    300
+   ]
+  ],
+  "line": "Did you know, Wimbledon nearly had a station called Tennis Ground?",
+  "fact": "A station called Elm Grove, or Tennis Ground, was planned beside the All England Club's first Wimbledon ground. The 1920s line left it out.",
+  "source": "Wikipedia: Elm Grove tube station",
+  "year": 1910,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-worple-suffragette",
+  "kind": "modern",
+  "score": 7,
+  "place": "Worple Road, Wimbledon",
+  "points": [
+   [
+    51.41614,
+    -0.21409,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a suffragette was caught sneaking into the Wimbledon tennis ground with paraffin in 1913?",
+  "fact": "In February 1913 a suffragette was caught at midnight climbing a hedge into Wimbledon's tennis ground off Worple Road, with paraffin to start fires.",
+  "source": "Wikipedia: All England Lawn Tennis and Croquet Club",
+  "year": 1913,
+  "topic": "politics",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-worple-girls-field",
+  "kind": "modern",
+  "score": 6,
+  "place": "Nursery Road, Wimbledon",
+  "points": [
+   [
+    51.41614,
+    -0.21409,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the first Wimbledon tennis ground became a girls' school playing field?",
+  "fact": "Until 1922, Wimbledon High School's playing field off Worple Road was the All England Club's ground. Parents and old girls raised £6000 to buy it.",
+  "source": "Wikipedia: Wimbledon High School",
+  "year": 1922,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-high-school-apple",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wimbledon Hill Road, Wimbledon",
+  "points": [
+   [
+    51.4214,
+    -0.2064,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Wimbledon girls' school took its emblem from its very first lesson?",
+  "fact": "The very first lesson at Wimbledon High School, a girls' school opened in 1880, was about the apple. The fruit became the school's emblem.",
+  "source": "Wikipedia: Wimbledon High School",
+  "year": 1880,
+  "topic": "traditions",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-perry-statue-pass",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fred Perry statue, Wimbledon",
+  "points": [
+   [
+    51.43438,
+    -0.21349,
+    300
+   ]
+  ],
+  "line": "Did you know, Fred Perry used his own statue as his pass into Wimbledon?",
+  "fact": "The tennis champion Fred Perry sometimes arrived at the All England Club without a pass. He got in by pointing the guards to his own statue.",
+  "source": "Wikipedia: Statue of Fred Perry",
+  "year": 1984,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-perry-statue-kgb",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fred Perry statue, Wimbledon",
+  "points": [
+   [
+    51.43438,
+    -0.21349,
+    300
+   ]
+  ],
+  "line": "Did you know, Fred Perry's Wimbledon statue showed up on a spy satellite photo?",
+  "fact": "In Russia, a former KGB man showed the tennis champion Fred Perry a spy satellite photo of the All England Club, and pointed out Perry's statue in it.",
+  "source": "Wikipedia: Statue of Fred Perry",
+  "year": 1984,
+  "topic": "secrets",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-club-colours-marines",
+  "kind": "modern",
+  "score": 7,
+  "place": "All England Club, Wimbledon",
+  "points": [
+   [
+    51.43449,
+    -0.21445,
+    300
+   ]
+  ],
+  "line": "Did you know, Wimbledon's green and purple came from a clash with the Royal Marines?",
+  "fact": "The All England Club's dark green and purple date from 1909. Its first colours had turned out to be almost the same as the Royal Marines'.",
+  "source": "Wikipedia: All England Lawn Tennis and Croquet Club",
+  "year": 1909,
+  "topic": "design",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-lenglen-move",
+  "kind": "modern",
+  "score": 7,
+  "place": "All England Club, Wimbledon",
+  "points": [
+   [
+    51.43449,
+    -0.21445,
+    300
+   ]
+  ],
+  "line": "Did you know, one French tennis star forced Wimbledon's tennis club to move?",
+  "fact": "The All England Club left Worple Road for Church Road in 1922 largely because of one player: the Frenchwoman Suzanne Lenglen, who drew huge crowds.",
+  "source": "Wikipedia: All England Lawn Tennis and Croquet Club",
+  "year": 1922,
+  "topic": "sport",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-ball-boys-homes",
+  "kind": "modern",
+  "score": 7,
+  "place": "All England Club, Wimbledon",
+  "points": [
+   [
+    51.434,
+    -0.214,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wimbledon's ball boys once came from children's homes?",
+  "fact": "From the 1920s, ball boys at the Wimbledon Championships came from a children's home. From 1947 they came from Goldings, a Barnardo's school.",
+  "source": "Wikipedia: Wimbledon Championships",
+  "year": 1947,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-centre-court-not-centre",
+  "kind": "modern",
+  "score": 7,
+  "place": "Centre Court, Wimbledon",
+  "points": [
+   [
+    51.43372,
+    -0.21406,
+    300
+   ]
+  ],
+  "line": "Did you know, Wimbledon's Centre Court wasn't actually in the centre until 1980?",
+  "fact": "Centre Court wasn't in the centre of the All England Club when it opened in 1922. It only matched its name after four courts were added in 1980.",
+  "source": "Wikipedia: Centre Court",
+  "year": 1922,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-town-hall-tesco",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wimbledon Town Hall, The Broadway",
+  "points": [
+   [
+    51.42079,
+    -0.20508,
+    300
+   ]
+  ],
+  "line": "Did you know, a supermarket moved into Wimbledon's old town hall?",
+  "fact": "Wimbledon's town hall, opened in 1931, became shops in 1990 after the council moved out to Morden. Tesco took over its ground floor.",
+  "source": "Wikipedia: Wimbledon Town Hall",
+  "year": 1990,
+  "topic": "shops",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-borough-eagle",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wimbledon Town Hall, Wimbledon",
+  "points": [
+   [
+    51.42079,
+    -0.20508,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wimbledon's old coat of arms had an eagle because of a Julius Caesar legend?",
+  "fact": "Wimbledon's coat of arms, granted in 1906, had a black double-headed eagle. It stood for a legend that Julius Caesar once camped on the common.",
+  "source": "Wikipedia: Municipal Borough of Wimbledon",
+  "year": 1906,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-theatre-turkish-bath",
+  "kind": "modern",
+  "score": 8,
+  "place": "New Wimbledon Theatre, The Broadway",
+  "points": [
+   [
+    51.4194,
+    -0.20165,
+    300
+   ]
+  ],
+  "line": "Did you know, a Wimbledon theatre had a Turkish bath in the basement?",
+  "fact": "The New Wimbledon Theatre, opened on The Broadway in 1910, had a Victorian-style Turkish bath in its basement.",
+  "source": "Wikipedia: New Wimbledon Theatre",
+  "year": 1910,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-eurythmics-angel",
+  "kind": "modern",
+  "score": 7,
+  "place": "New Wimbledon Theatre, The Broadway",
+  "points": [
+   [
+    51.4194,
+    -0.20165,
+    300
+   ]
+  ],
+  "line": "Did you know, Eurythmics filmed their There Must Be an Angel video in a Wimbledon theatre?",
+  "fact": "The band Eurythmics shot the video for their song There Must Be an Angel at the New Wimbledon Theatre in June 1985.",
+  "source": "Wikipedia: New Wimbledon Theatre",
+  "year": 1985,
+  "topic": "music",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-polka-puppets",
+  "kind": "modern",
+  "score": 6,
+  "place": "Polka Theatre, Wimbledon",
+  "points": [
+   [
+    51.4197,
+    -0.19499,
+    300
+   ]
+  ],
+  "line": "Did you know, Wimbledon's children's theatre started out as a touring puppet company?",
+  "fact": "Polka Theatre, Wimbledon's children's theatre, began in 1967 as a touring puppet company. It moved into the old Holy Trinity Halls in 1979.",
+  "source": "Wikipedia: Polka Theatre",
+  "year": 1967,
+  "topic": "art",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-south-wimbledon-merton",
+  "kind": "victorian",
+  "score": 7,
+  "place": "South Wimbledon",
+  "points": [
+   [
+    51.41963,
+    -0.19652,
+    600
+   ]
+  ],
+  "line": "Did you know, South Wimbledon was once in the parish of Merton, not Wimbledon?",
+  "fact": "South Wimbledon wasn't in Wimbledon parish. It was the north-east corner of Merton parish, and an 1876 map called it New Wimbledon.",
+  "source": "Wikipedia: South Wimbledon",
+  "year": 1876,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-fairport-unhalfbricking",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's Church, Wimbledon",
+  "points": [
+   [
+    51.4285,
+    -0.21053,
+    300
+   ]
+  ],
+  "line": "Did you know, a Wimbledon church tower is on a 1969 Fairport Convention album cover?",
+  "fact": "The tower of St Mary's Church, Wimbledon, appears in the cover photo of Unhalfbricking, a 1969 album by the band Fairport Convention.",
+  "source": "Wikipedia: St Mary's Church, Wimbledon",
+  "year": 1969,
+  "topic": "music",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-paxton-garden-boy",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Arthur Road, Wimbledon",
+  "points": [
+   [
+    51.4295,
+    -0.20884,
+    400
+   ]
+  ],
+  "line": "Did you know, the man who designed the Crystal Palace started out as a Wimbledon garden boy?",
+  "fact": "Joseph Paxton, who later designed the Crystal Palace, started out as a garden boy at Wimbledon Park House, helping his brother, the head gardener.",
+  "source": "Wikipedia: Wimbledon Manor House",
+  "year": 1820,
+  "topic": "people",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-duchess-gout",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Arthur Road, Wimbledon",
+  "points": [
+   [
+    51.4295,
+    -0.20884,
+    400
+   ]
+  ],
+  "line": "Did you know, a Wimbledon mansion was built with a sunken ground floor for a duchess with gout?",
+  "fact": "Sarah Churchill, Duchess of Marlborough, had gout, so her Wimbledon manor house, finished in 1733, had a sunken ground floor to spare her the steps.",
+  "source": "Wikipedia: Wimbledon Manor House",
+  "year": 1733,
+  "topic": "buildings",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-manor-title-brazil",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wimbledon Manor House, Wimbledon",
+  "points": [
+   [
+    51.4295,
+    -0.20884,
+    400
+   ]
+  ],
+  "line": "Did you know, the title lord of the manor of Wimbledon was sold to a buyer from Brazil?",
+  "fact": "In 1996 Earl Spencer sold Wimbledon's lord of the manor title for £171,000, to a buyer from Brazil. It was thought to bring no land or powers.",
+  "source": "Wikipedia: Wimbledon Manor House",
+  "year": 1996,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-lambert-tulips",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Home Park Road, Wimbledon Park",
+  "points": [
+   [
+    51.4361,
+    -0.2074,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, one of Cromwell's generals retired to Wimbledon to grow tulips?",
+  "fact": "John Lambert, a Civil War general sacked by Cromwell, retired to Wimbledon's manor house, where he grew tulips and painted the flowers he raised.",
+  "source": "Wikipedia: Wimbledon Manor House",
+  "year": 1657,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mwt-christ-the-king-name",
+  "kind": "modern",
+  "score": 6,
+  "place": "Christ the King Church, Wimbledon Park",
+  "points": [
+   [
+    51.4347,
+    -0.19841,
+    300
+   ]
+  ],
+  "line": "Did you know, a Wimbledon Park church changed its name because a Pope created a new feast day?",
+  "fact": "Christ the King, a Wimbledon Park Catholic church, was to be St Austin's until the Pope created the Feast of Christ the King in 1925.",
+  "source": "Wikipedia: Christ the King Church, Wimbledon Park",
+  "year": 1925,
+  "topic": "religion",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-cannon-hill-not-common",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cannon Hill Common",
+  "points": [
+   [
+    51.401,
+    -0.22,
+    500
+   ]
+  ],
+  "line": "Did you know, Cannon Hill Common was never common land, but old farmland the council bought in 1927?",
+  "fact": "Cannon Hill Common was never common land. Merton's council bought the old farmland for about £18,000 and opened it as a park in 1927.",
+  "source": "Wikipedia: Cannon Hill Common",
+  "year": 1927,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-cannon-hill-tube",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cannon Hill Lane, Cannon Hill",
+  "points": [
+   [
+    51.4073,
+    -0.21147,
+    300
+   ]
+  ],
+  "line": "Did you know, Cannon Hill Lane was meant to get its own Underground station on a line to Sutton?",
+  "fact": "Cannon Hill Lane nearly got a station on the District Railway. In 1911 it agreed to run trains to Sutton, stopping on a bridge over the lane.",
+  "source": "Wikipedia: Cannon Hill tube station",
+  "year": 1911,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-cherry-wood-dump",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cherry Wood, Morden Park",
+  "points": [
+   [
+    51.3974,
+    -0.21461,
+    300
+   ]
+  ],
+  "line": "Did you know, Cherry Wood, a nature reserve in Morden Park, was a rubbish dump until 1990?",
+  "fact": "Cherry Wood, an oak and ash wood in Morden Park, was a rubbish dump until 1990, when it was cleaned up as a nature reserve.",
+  "source": "Wikipedia: Cherry Wood",
+  "year": 1990,
+  "topic": "nature",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-thornless-blackberry",
+  "kind": "modern",
+  "score": 7,
+  "place": "John Innes Horticultural Institution, Merton Park",
+  "points": [
+   [
+    51.4106,
+    -0.2017,
+    500
+   ]
+  ],
+  "line": "Did you know, a blackberry without thorns was bred in Merton Park?",
+  "fact": "A thornless blackberry, Merton Thornless, was bred in Merton Park by the John Innes Horticultural Institution, a plant research centre, in 1941.",
+  "source": "Wikipedia: Merton Park",
+  "year": 1941,
+  "topic": "nature",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-pm-roads",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Gladstone Road, Merton Park",
+  "points": [
+   [
+    51.4106,
+    -0.2017,
+    500
+   ]
+  ],
+  "line": "Did you know, several streets in Merton Park are named after former Prime Ministers?",
+  "fact": "Several streets in Merton Park, including Gladstone Road, Russell Road and Pelham Road, are named after former Prime Ministers.",
+  "source": "Wikipedia: Merton Park",
+  "year": 1890,
+  "topic": "names",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-ronnie-wood",
+  "kind": "modern",
+  "score": 6,
+  "place": "Mostyn Road, Merton Park",
+  "points": [
+   [
+    51.4106,
+    -0.2017,
+    500
+   ]
+  ],
+  "line": "Did you know, Ronnie Wood of the Rolling Stones lived on Mostyn Road in Merton Park?",
+  "fact": "Ronnie Wood of the band the Rolling Stones lived on Mostyn Road in Merton Park from 1986 to 1991, after moving back from America.",
+  "source": "Wikipedia: Merton Park",
+  "year": 1986,
+  "topic": "music",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-losey-pseudonyms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Merton Park Studios, Kingston Road",
+  "points": [
+   [
+    51.41161,
+    -0.20838,
+    300
+   ]
+  ],
+  "line": "Did you know, a blacklisted American film director made his first British films under false names on Kingston Road?",
+  "fact": "Joseph Losey, a blacklisted American film director, made his first British films under false names at Merton Park Studios on Kingston Road.",
+  "source": "Wikipedia: Merton Park Studios",
+  "year": 1954,
+  "topic": "film",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-tooting-line",
+  "kind": "modern",
+  "score": 6,
+  "place": "Merton Park station, Merton Park",
+  "points": [
+   [
+    51.4134,
+    -0.2006,
+    300
+   ]
+  ],
+  "line": "Did you know, trains once ran from Merton Park to Tooting, with goods trains lasting until 1975?",
+  "fact": "Merton Park station once had trains to Tooting too. That line lost its passengers in 1929, but goods trains used it until 1975.",
+  "source": "Wikipedia: Merton Park railway station",
+  "year": 1929,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-milk-train-david",
+  "kind": "modern",
+  "score": 6,
+  "place": "Morden South station, Morden",
+  "points": [
+   [
+    51.3965,
+    -0.199,
+    300
+   ]
+  ],
+  "line": "Did you know, milk trains ran into Morden South station until 1978, moved about by an engine named David?",
+  "fact": "Until 1978 milk trains ran into a siding at Morden South station for an Express Dairies bottling plant. A small engine named David moved the wagons.",
+  "source": "Wikipedia: Morden South railway station",
+  "year": 1978,
+  "topic": "work",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-raynes-station-wait",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Raynes Park station, Raynes Park",
+  "points": [
+   [
+    51.4094,
+    -0.2299,
+    300
+   ]
+  ],
+  "line": "Did you know, trains crossed Raynes Park from 1838, but its station only opened in 1871?",
+  "fact": "From 1838 trains crossed Raynes Park without stopping. A station only opened in 1871, after the landowner Richard Garth talked the railway into it.",
+  "source": "Wikipedia: Raynes Park",
+  "year": 1871,
+  "topic": "transport",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-garth-bengal",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Grand Drive, Raynes Park",
+  "points": [
+   [
+    51.4033,
+    -0.2321,
+    500
+   ]
+  ],
+  "line": "Did you know, Raynes Park's garden suburb stalled because its landowner was a judge in Bengal?",
+  "fact": "Richard Garth's garden suburb at Raynes Park stalled while the landowner was a judge in Bengal, so much of it became golf and cricket grounds.",
+  "source": "Wikipedia: Raynes Park",
+  "year": 1875,
+  "topic": "buildings",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-west-barnes-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "West Barnes Lane, West Barnes",
+  "points": [
+   [
+    51.4,
+    -0.23947,
+    500
+   ]
+  ],
+  "line": "Did you know, West Barnes is named after real barns belonging to Merton Abbey?",
+  "fact": "West Barnes is named after the barns of Merton Abbey, a monastery, at the west end of its lands, near where West Barnes Lane meets Crossway.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1400,
+  "topic": "names",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-park-sales-pitch",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Motspur Park",
+  "points": [
+   [
+    51.4,
+    -0.23947,
+    600
+   ]
+  ],
+  "line": "Did you know, the Park in Motspur Park was added to make farmland sound grand to buyers?",
+  "fact": "The Park in Motspur Park was a sales pitch. It was added to make market gardens sound like a landscaped estate and draw richer commuters.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1890,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-motspur-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Motspur Park",
+  "points": [
+   [
+    51.4,
+    -0.23947,
+    600
+   ]
+  ],
+  "line": "Did you know, Motspur Park is named after the Mot family, landowners there in the 14th century?",
+  "fact": "Motspur Park is named after the Mot family, 14th-century landowners. By 1627 their farm was Motes Firs, from furze, another word for gorse.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1350,
+  "topic": "names",
+  "area": "Merton"
+ },
+ {
+  "id": "mws-laundry-sports",
+  "kind": "modern",
+  "score": 8,
+  "place": "University of London athletics ground, Motspur Park",
+  "points": [
+   [
+    51.3958,
+    -0.2397,
+    600
+   ]
+  ],
+  "line": "Did you know, London's laundry workers held their own sports day at Motspur Park in the 1930s?",
+  "fact": "In the 1930s the University of London's athletics ground at Motspur Park hosted the Laundry Sports, a yearly sports day for London's laundry workers.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1935,
+  "topic": "work",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-chariots-track",
+  "kind": "modern",
+  "score": 7,
+  "place": "University of London athletics ground, Motspur Park",
+  "points": [
+   [
+    51.3958,
+    -0.2397,
+    600
+   ]
+  ],
+  "line": "Did you know, scenes for the film Chariots of Fire were shot on a running track in Motspur Park?",
+  "fact": "The 1981 film Chariots of Fire shot scenes on the University of London's running track at Motspur Park. In 1996 the track was grassed over.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1981,
+  "topic": "film",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-bbc-ground-python",
+  "kind": "modern",
+  "score": 6,
+  "place": "BBC sports ground, Motspur Park",
+  "points": [
+   [
+    51.3958,
+    -0.2397,
+    600
+   ]
+  ],
+  "line": "Did you know, the BBC's staff sports ground at Motspur Park turned up in Monty Python's Flying Circus?",
+  "fact": "The BBC's staff sports ground at Motspur Park turned up in its comedy shows, including Monty Python's Flying Circus and The Two Ronnies.",
+  "source": "Wikipedia: West Barnes",
+  "year": 1970,
+  "topic": "comedy",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-rutlish-embroiderer",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Rutlish School, Merton Park",
+  "points": [
+   [
+    51.41,
+    -0.205,
+    500
+   ]
+  ],
+  "line": "Did you know, Rutlish School in Merton Park grew from money left by Charles II's embroiderer?",
+  "fact": "Rutlish School in Merton Park grew from £400 left in 1687 by William Rutlish, embroiderer to Charles II, to educate the poor children of Merton.",
+  "source": "Wikipedia: Rutlish School",
+  "year": 1687,
+  "topic": "people",
+  "area": "Merton",
+  "rough": true
+ },
+ {
+  "id": "mws-merton-parkas",
+  "kind": "modern",
+  "score": 5,
+  "place": "Merton Park",
+  "points": [
+   [
+    51.41,
+    -0.205,
+    500
+   ]
+  ],
+  "line": "Did you know, a 1970s mod band named itself after Merton Park?",
+  "fact": "The Merton Parkas, a mod band named after Merton Park and the mods' hooded coats, reached No. 40 in the UK chart in 1979.",
+  "source": "Wikipedia: The Merton Parkas",
+  "year": 1979,
+  "topic": "music",
+  "area": "Merton",
+  "rough": true
+ }
+]

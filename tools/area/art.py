@@ -62,6 +62,14 @@ def inpatch(x):
     if PATCH == "wl-he": return x.get("boro") == "hounslow" and ln >= -0.3136
     if PATCH == "wl-hw": return x.get("boro") == "hounslow" and ln < -0.3136
     if PATCH == "wl-hi": return x.get("boro") == "hillingdon"
+    if PATCH.startswith(("mw-", "me-")):
+        if ln >= -0.172: q = "me-mitcham"
+        elif ln >= -0.193 and la >= 51.403: q = "me-wandle"
+        elif la < 51.395 or (ln >= -0.198 and la < 51.413): q = "me-morden"
+        elif la < 51.415: q = "mw-south"
+        elif ln < -0.2155: q = "mw-common"
+        else: q = "mw-town"
+        return q == PATCH
 arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
 def clean(t):
     t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)
