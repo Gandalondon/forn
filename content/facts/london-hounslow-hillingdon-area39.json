@@ -1,0 +1,2328 @@
+[
+ {
+  "id": "hn-e-chiswick-press-rope-paper",
+  "kind": "georgian",
+  "score": 7,
+  "place": "College House, Chiswick Mall",
+  "points": [
+   [
+    51.48615,
+    -0.25041,
+    300
+   ]
+  ],
+  "line": "Did you know, a Chiswick printer made his paper from old ships' rope?",
+  "fact": "The Chiswick Press, printers on Chiswick Mall from 1809, made its own strong, silky paper by recycling old marine rope landed at the dock nearby.",
+  "source": "Wikipedia: Old Chiswick",
+  "year": 1809,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-cherry-blossom-polish",
+  "kind": "modern",
+  "score": 7,
+  "place": "Burlington Lane, Old Chiswick",
+  "points": [
+   [
+    51.48615,
+    -0.25041,
+    500
+   ]
+  ],
+  "line": "Did you know, Cherry Blossom boot polish was invented in Chiswick?",
+  "fact": "Cherry Blossom boot polish was invented in 1906 by a chemist at the Chiswick Soap Company on Burlington Lane. A small tin first cost a penny.",
+  "source": "Wikipedia: Old Chiswick",
+  "year": 1906,
+  "topic": "invention",
+  "area": "Hounslow",
+  "rough": true
+ },
+ {
+  "id": "hn-e-chiswick-new-town-white-swan",
+  "kind": "modern",
+  "score": 6,
+  "place": "White Swan, Chiswick New Town, Old Chiswick",
+  "points": [
+   [
+    51.48615,
+    -0.25041,
+    400
+   ]
+  ],
+  "line": "Did you know, a whole Chiswick neighbourhood of 375 houses vanished except for one pub?",
+  "fact": "Chiswick New Town, 375 small houses built from the 1820s, was lost to bombs, road widening and slum clearance. Only the White Swan pub survived.",
+  "source": "Wikipedia: Old Chiswick",
+  "year": 1950,
+  "topic": "everyday",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-strand-river-skulls",
+  "kind": "prehistory",
+  "score": 8,
+  "place": "Strand-on-the-Green, Chiswick",
+  "points": [
+   [
+    51.48428,
+    -0.27815,
+    400
+   ]
+  ],
+  "line": "Did you know, over 100 human skulls were found in the Thames at Strand-on-the-Green?",
+  "fact": "In the 1800s over 100 human skulls were pulled from the river at Strand-on-the-Green, then lost. Similar ones have been dated to around 600 BC.",
+  "source": "Wikipedia: Strand-on-the-Green",
+  "year": -600,
+  "topic": "ancient",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-city-barge-help",
+  "kind": "modern",
+  "score": 7,
+  "place": "City Barge, Strand-on-the-Green",
+  "points": [
+   [
+    51.48428,
+    -0.27815,
+    400
+   ]
+  ],
+  "line": "Did you know, the Beatles filmed scenes for Help in a Chiswick riverside pub?",
+  "fact": "In April 1965 the band the Beatles used the City Barge, a riverside pub at Strand-on-the-Green in Chiswick, as a backdrop for their film Help.",
+  "source": "Wikipedia: Chiswick",
+  "year": 1965,
+  "topic": "film",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-olivers-island-toll-barge",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Oliver's Island, Strand-on-the-Green",
+  "points": [
+   [
+    51.485,
+    -0.28111,
+    300
+   ]
+  ],
+  "line": "Did you know, the City Barge pub is named after a floating toll booth?",
+  "fact": "From 1777 a toll barge moored at Oliver's Island, a Thames islet off Strand-on-the-Green, charged passing boats. It gave the City Barge pub its name.",
+  "source": "Wikipedia: Oliver's Island",
+  "year": 1777,
+  "topic": "names",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-trafalgar-news-high-road",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Chiswick High Road, Chiswick",
+  "points": [
+   [
+    51.49264,
+    -0.26582,
+    500
+   ]
+  ],
+  "line": "Did you know, news of Trafalgar travelled to Whitehall along Chiswick High Road?",
+  "fact": "In 1805 navy captain John Richards Lapenotière came along Chiswick High Road, taking news of victory at Trafalgar from Falmouth to Whitehall.",
+  "source": "Wikipedia: Chiswick High Road",
+  "year": 1805,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-empire-thrift-fears",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chiswick Empire, Turnham Green",
+  "points": [
+   [
+    51.49269,
+    -0.26656,
+    300
+   ]
+  ],
+  "line": "Did you know, Chiswick locals fought a music hall in case workers wasted their money?",
+  "fact": "Some locals opposed the Chiswick Empire, a music hall opened on Turnham Green in 1912, fearing it would lead working-class people to waste money.",
+  "source": "Wikipedia: Chiswick Empire",
+  "year": 1912,
+  "topic": "everyday",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-turnham-green-pembroke-murder",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Turnham Green, Chiswick",
+  "points": [
+   [
+    51.49194,
+    -0.26611,
+    400
+   ]
+  ],
+  "line": "Did you know, an earl murdered a night watchman on Turnham Green in 1680?",
+  "fact": "In 1680 Philip Herbert, Earl of Pembroke, murdered William Smeeth, a watchman at Turnham Green, after a drunken evening in the village tavern.",
+  "source": "Wikipedia: Turnham Green",
+  "year": 1680,
+  "topic": "crime",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-pizzey-refuge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Belmont Terrace, Chiswick",
+  "points": [
+   [
+    51.4925,
+    -0.2633,
+    500
+   ]
+  ],
+  "line": "Did you know, a refuge for women fleeing violence opened in Chiswick in 1971?",
+  "fact": "In 1971 Erin Pizzey opened a refuge for women escaping domestic violence at 2 Belmont Terrace, Chiswick. The council tried to evict them and failed.",
+  "source": "Wikipedia: Chiswick",
+  "year": 1971,
+  "topic": "people",
+  "area": "Hounslow",
+  "rough": true
+ },
+ {
+  "id": "hn-e-chiswick-cheese-farm",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Chiswick",
+  "points": [
+   [
+    51.4925,
+    -0.2633,
+    600
+   ]
+  ],
+  "line": "Did you know, Chiswick's name means cheese farm?",
+  "fact": "Chiswick was first written Ceswican, around 1000: Old English for cheese farm. A cheese fair is thought to have run by the river until the 1700s.",
+  "source": "Wikipedia: Chiswick",
+  "year": 1000,
+  "topic": "names",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-chiswick-house-asylum",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Chiswick House, Chiswick",
+  "points": [
+   [
+    51.48361,
+    -0.25861,
+    300
+   ]
+  ],
+  "line": "Did you know, Chiswick House was once a private asylum?",
+  "fact": "From 1892 to 1928 Chiswick House was rented out as an asylum for 30 to 40 private patients. The wings that housed them were pulled down in 1956.",
+  "source": "Wikipedia: Chiswick Asylum",
+  "year": 1892,
+  "topic": "buildings",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-chiswick-house-sphinxes",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Chiswick House, Chiswick",
+  "points": [
+   [
+    51.48361,
+    -0.25861,
+    300
+   ]
+  ],
+  "line": "Did you know, Chiswick House lent its sphinxes to Green Park and never got them back?",
+  "fact": "In 1897 the two sphinxes on Chiswick House's main gate went to Green Park for Queen Victoria's Diamond Jubilee. They never came back.",
+  "source": "Wikipedia: Chiswick House",
+  "year": 1897,
+  "topic": "royals",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-chiswick-house-paperback-writer",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chiswick House Gardens, Chiswick",
+  "points": [
+   [
+    51.48444,
+    -0.26028,
+    400
+   ]
+  ],
+  "line": "Did you know, the Beatles filmed their Paperback Writer promo at Chiswick House?",
+  "fact": "In May 1966 the band the Beatles shot promotional films for both sides of their single, Paperback Writer and Rain, in the gardens of Chiswick House.",
+  "source": "Wikipedia: Chiswick House",
+  "year": 1966,
+  "topic": "music",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-hogarth-house-ruperti-refugees",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Hogarth's House, Chiswick",
+  "points": [
+   [
+    51.4871,
+    -0.25888,
+    250
+   ]
+  ],
+  "line": "Did you know, Hogarth's Chiswick house first belonged to a pastor who helped refugees reach America?",
+  "fact": "Before the painter William Hogarth, his Chiswick house was home to a pastor, George Ruperti, who helped thousands of Rhineland refugees reach America.",
+  "source": "Wikipedia: Hogarth's House",
+  "year": 1709,
+  "topic": "people",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-staveley-road-v2",
+  "kind": "modern",
+  "score": 8,
+  "place": "Staveley Road, Grove Park",
+  "points": [
+   [
+    51.4828,
+    -0.265,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the first V-2 rockets to hit Britain fell on a Chiswick street?",
+  "fact": "On 8 September 1944 one of the first V-2 rockets, fired from Wassenaar in Holland, fell on Staveley Road in Chiswick, killing three people.",
+  "source": "Wikipedia: Staveley Road",
+  "year": 1944,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-cubitts-concrete-barges",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cubitt's Yacht Basin, Grove Park",
+  "points": [
+   [
+    51.4828,
+    -0.265,
+    500
+   ]
+  ],
+  "line": "Did you know, concrete barges for ammunition were cast in a Chiswick pleasure lake?",
+  "fact": "In World War I a pleasure lake off Hartington Road in Chiswick became Cubitt's Yacht Basin, where concrete barges were cast to carry ammunition.",
+  "source": "Wikipedia: Staveley Road",
+  "year": 1915,
+  "topic": "war",
+  "area": "Hounslow",
+  "rough": true
+ },
+ {
+  "id": "hn-e-osborne-houseboat",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cubitt's Yacht Basin, Grove Park",
+  "points": [
+   [
+    51.4828,
+    -0.265,
+    500
+   ]
+  ],
+  "line": "Did you know, Look Back in Anger was written on a Chiswick houseboat?",
+  "fact": "The playwright John Osborne wrote his play Look Back in Anger on board his houseboat, moored at Cubitts Yacht Basin on the Thames in Chiswick.",
+  "source": "Wikipedia: Chiswick",
+  "year": 1956,
+  "topic": "books",
+  "area": "Hounslow",
+  "rough": true
+ },
+ {
+  "id": "hn-e-dukes-meadows-power-station",
+  "kind": "modern",
+  "score": 8,
+  "place": "Dukes Meadows, Chiswick",
+  "points": [
+   [
+    51.4752,
+    -0.2617,
+    500
+   ]
+  ],
+  "line": "Did you know, Dukes Meadows nearly became a power station as big as Battersea?",
+  "fact": "A 1926 plan for a Battersea-sized power station on Dukes Meadows offered Chiswick's council Chiswick House in return. Residents and rowers fought it.",
+  "source": "Wikipedia: Dukes Meadows",
+  "year": 1926,
+  "topic": "buildings",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-barnes-bridge-race-tickets",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barnes Railway Bridge, Chiswick",
+  "points": [
+   [
+    51.47278,
+    -0.25389,
+    300
+   ]
+  ],
+  "line": "Did you know, the railway sold Boat Race fans tickets to stand on Barnes Bridge?",
+  "fact": "In the early 1900s the railway sold Oxford and Cambridge Boat Race fans tickets to watch from Barnes Railway Bridge, on the line from Chiswick.",
+  "source": "Wikipedia: Barnes Railway Bridge",
+  "year": 1920,
+  "topic": "sport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-bus-works-3500-men",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chiswick Business Park, Gunnersbury",
+  "points": [
+   [
+    51.495,
+    -0.275,
+    400
+   ]
+  ],
+  "line": "Did you know, Chiswick Business Park was once a bus works with 3,500 men?",
+  "fact": "Chiswick Business Park was a 33-acre bus repair works from 1921, run by the London General Omnibus Company. At its peak 3,500 men worked there.",
+  "source": "Wikipedia: Chiswick Business Park",
+  "year": 1921,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-gunnersbury-tornado",
+  "kind": "modern",
+  "score": 8,
+  "place": "Gunnersbury station, Gunnersbury",
+  "points": [
+   [
+    51.49126,
+    -0.27574,
+    300
+   ]
+  ],
+  "line": "Did you know, a tornado tore the roof off Gunnersbury station in 1954?",
+  "fact": "In December 1954 a tornado ripped the roof off Gunnersbury station, on Chiswick High Road, and injured six people.",
+  "source": "Wikipedia: Gunnersbury station",
+  "year": 1954,
+  "topic": "nature",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-katyn-monument",
+  "kind": "modern",
+  "score": 8,
+  "place": "Gunnersbury Cemetery, Gunnersbury",
+  "points": [
+   [
+    51.495,
+    -0.2835,
+    400
+   ]
+  ],
+  "line": "Did you know, Britain held up a Polish war memorial in Gunnersbury for years?",
+  "fact": "Soviet pressure made Britain hold up a Gunnersbury Cemetery obelisk to the Poles killed in the Katyn massacre. No official came to its 1976 unveiling.",
+  "source": "Wikipedia: Gunnersbury Cemetery",
+  "year": 1976,
+  "topic": "politics",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-gunnersbury-park-housing",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gunnersbury Park, Gunnersbury",
+  "points": [
+   [
+    51.498,
+    -0.292,
+    600
+   ]
+  ],
+  "line": "Did you know, Ealing bought Gunnersbury Park to keep council houses off its doorstep?",
+  "fact": "In 1925 Ealing and Acton councils bought the Gunnersbury estate, outside both their borders, so Brentford couldn't build council housing beside them.",
+  "source": "Wikipedia: Gunnersbury Park",
+  "year": 1925,
+  "topic": "politics",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-chiswick-flyover-mansfield",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chiswick flyover, Gunnersbury",
+  "points": [
+   [
+    51.492,
+    -0.2827,
+    400
+   ]
+  ],
+  "line": "Did you know, a Hollywood star opened the Chiswick flyover?",
+  "fact": "The Chiswick flyover, later part of the M4, was opened on 30 September 1959 by the Hollywood actress Jayne Mansfield.",
+  "source": "Wikipedia: Chiswick flyover",
+  "year": 1959,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-stamford-brook-ticket-barrier",
+  "kind": "modern",
+  "score": 7,
+  "place": "Stamford Brook station, Chiswick",
+  "points": [
+   [
+    51.495,
+    -0.24583,
+    300
+   ]
+  ],
+  "line": "Did you know, Stamford Brook station tried out an automatic ticket barrier in 1964?",
+  "fact": "In 1964 Stamford Brook station tried out an automatic ticket barrier, which scanned a code printed on each ticket. It could take 30 tickets a minute.",
+  "source": "Wikipedia: Stamford Brook tube station",
+  "year": 1964,
+  "topic": "invention",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-griffin-park-21-wins",
+  "kind": "modern",
+  "score": 7,
+  "place": "Griffin Park, Brentford",
+  "points": [
+   [
+    51.48817,
+    -0.30264,
+    400
+   ]
+  ],
+  "line": "Did you know, Brentford won every home game one season and missed promotion anyway?",
+  "fact": "In 1929–30 Brentford, the football club, won all 21 home games at Griffin Park, yet finished second and missed promotion.",
+  "source": "Wikipedia: Griffin Park",
+  "year": 1930,
+  "topic": "sport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-kew-bridge-tower-not-chimney",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kew Bridge Pumping Station, Brentford",
+  "points": [
+   [
+    51.489,
+    -0.2904,
+    300
+   ]
+  ],
+  "line": "Did you know, the tall tower by Kew Bridge isn't a chimney?",
+  "fact": "The 200 ft tower of the old Kew Bridge Pumping Station, Brentford, was no chimney. It held pipes that water was pumped up before entering the mains.",
+  "source": "Wikipedia: London Museum of Water & Steam",
+  "year": 1867,
+  "topic": "buildings",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-top-of-the-pops-pumping-station",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kew Bridge Pumping Station, Brentford",
+  "points": [
+   [
+    51.489,
+    -0.2904,
+    300
+   ]
+  ],
+  "line": "Did you know, Top of the Pops filmed its opening titles at a Brentford waterworks?",
+  "fact": "The opening titles of Top of the Pops, the BBC music show, were filmed from 1991 to 1995 at the old steam pumping station by Kew Bridge in Brentford.",
+  "source": "Wikipedia: London Museum of Water & Steam",
+  "year": 1991,
+  "topic": "music",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-q-theatre-first-roles",
+  "kind": "modern",
+  "score": 7,
+  "place": "Q Theatre, Kew Bridge, Brentford",
+  "points": [
+   [
+    51.489,
+    -0.2865,
+    300
+   ]
+  ],
+  "line": "Did you know, Vivien Leigh and Joan Collins started out at a small Brentford theatre?",
+  "fact": "The Q Theatre, by Kew Bridge from 1924 to 1958, was where the actors Vivien Leigh, Joan Collins and Dirk Bogarde began their stage careers.",
+  "source": "Wikipedia: Q Theatre",
+  "year": 1924,
+  "topic": "art",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-st-john-irish-railway",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St John the Evangelist Church, Brentford",
+  "points": [
+   [
+    51.48963,
+    -0.31176,
+    300
+   ]
+  ],
+  "line": "Did you know, Brentford's Catholic church began as a mission for Irish railway workers?",
+  "fact": "Brentford's Catholic church, St John the Evangelist, began in 1856 as a mission for Irish railway workers, who first met in an old Baptist chapel.",
+  "source": "Wikipedia: St John the Evangelist Church, Brentford",
+  "year": 1856,
+  "topic": "religion",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-brentford-1642-sacked",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Brentford High Street, Brentford",
+  "points": [
+   [
+    51.47833,
+    -0.30944,
+    500
+   ]
+  ],
+  "line": "Did you know, the sacking of Brentford in 1642 helped turn London against the king?",
+  "fact": "In November 1642 Royalist cavalry stormed and sacked Brentford. The raid pushed Londoners fearing for their property to Parliament's side.",
+  "source": "Wikipedia: Battle of Brentford (1642)",
+  "year": 1642,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-syon-roman-village",
+  "kind": "roman",
+  "score": 8,
+  "place": "Syon Park, Brentford",
+  "points": [
+   [
+    51.4761,
+    -0.308,
+    500
+   ]
+  ],
+  "line": "Did you know, a lost Roman village was found under a hotel site in Syon Park?",
+  "fact": "Before a hotel opened in Syon Park in 2011, a dig on its site found a lost Roman village, with 11,500 bits of pottery and 100 coins.",
+  "source": "Wikipedia: Syon House",
+  "year": 100,
+  "topic": "ancient",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-syon-agnes-smythe",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Syon Abbey site, Syon Park",
+  "points": [
+   [
+    51.47672,
+    -0.31186,
+    400
+   ]
+  ],
+  "line": "Did you know, a Syon nun stood up to Henry VIII's agents?",
+  "fact": "When Henry VIII's agents wanted Syon Abbey's seal to sign away its loyalty to Rome, the nun Agnes Smythe urged her sisters to refuse.",
+  "source": "Wikipedia: Syon Abbey",
+  "year": 1535,
+  "topic": "religion",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-e-syon-princess-anne",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Syon House, Syon Park",
+  "points": [
+   [
+    51.4767,
+    -0.3125,
+    400
+   ]
+  ],
+  "line": "Did you know, the future Queen Anne took refuge at Syon after a row with her sister?",
+  "fact": "In 1692 the future Queen Anne moved into Syon House after her sister, Queen Mary, threw her out of court over her friendship with a countess.",
+  "source": "Wikipedia: Syon House",
+  "year": 1692,
+  "topic": "royals",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-2000-horses",
+  "kind": "victorian",
+  "score": 7,
+  "place": "High Street, Hounslow",
+  "points": [
+   [
+    51.4668,
+    -0.3507,
+    500
+   ]
+  ],
+  "line": "Did you know, Hounslow once stabled 2000 horses for travellers on the Bath Road?",
+  "fact": "Hounslow, a Bath Road coaching town, once stabled 2000 horses. When the railways came in the 1830s and 1840s, its trade collapsed.",
+  "source": "Wikipedia: Hounslow",
+  "year": 1842,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-heath-gibbets",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Gibbets by Staines Road, Hounslow Heath",
+  "points": [
+   [
+    51.4614,
+    -0.38889,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, highwaymen's bodies hung on Hounslow Heath until around 1809?",
+  "fact": "In 1802 the bodies of highwaymen executed at Tyburn hung from gibbets, a kind of gallows, on Hounslow Heath. They came down around 1809.",
+  "source": "Wikipedia: Hounslow",
+  "year": 1802,
+  "topic": "crime",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-town-bus-garage",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hounslow bus garage, Hounslow",
+  "points": [
+   [
+    51.47167,
+    -0.35444,
+    300
+   ]
+  ],
+  "line": "Did you know, Hounslow's bus garage was built on the site of a lost Underground station?",
+  "fact": "Hounslow's bus garage, at the east end of the High Street, took the site of Hounslow Town, an Underground station open on and off from 1883 to 1909.",
+  "source": "Wikipedia: Hounslow Town tube station",
+  "year": 1909,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-hospital-work-in",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hounslow Hospital, Staines Road, Hounslow",
+  "points": [
+   [
+    51.4679,
+    -0.3733,
+    300
+   ]
+  ],
+  "line": "Did you know, staff kept Hounslow Hospital open for over a year after it was meant to close?",
+  "fact": "When Hounslow Hospital was due to close in 1977, its staff kept it running. Even after patients were taken away, the occupation lasted until 1978.",
+  "source": "Wikipedia: Hounslow Hospital",
+  "year": 1977,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-cavalry-barracks-flogging",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cavalry Barracks, Hounslow",
+  "points": [
+   [
+    51.4695,
+    -0.3893,
+    350
+   ]
+  ],
+  "line": "Did you know, a soldier flogged at Hounslow's barracks in 1846 helped bring the end of army flogging?",
+  "fact": "In 1846 Private Frederick John White died after 150 lashes at Hounslow's Cavalry Barracks. His death led to calls in Parliament to ban flogging.",
+  "source": "Wikipedia: Cavalry Barracks, Hounslow",
+  "year": 1846,
+  "topic": "law",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-heath-customs-hangar",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hounslow Heath Aerodrome, Hounslow Heath",
+  "points": [
+   [
+    51.4614,
+    -0.38889,
+    500
+   ]
+  ],
+  "line": "Did you know, an old army hangar on Hounslow Heath was once London's customs hall for air travel?",
+  "fact": "In 1919 a wartime hangar at Hounslow Heath Aerodrome became London's customs hall for flights to Paris, lettered Douane and Customs for pilots to see.",
+  "source": "Wikipedia: Hounslow Heath Aerodrome",
+  "year": 1919,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hounslow-heath-australia-race",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hounslow Heath Aerodrome, Hounslow Heath",
+  "points": [
+   [
+    51.4614,
+    -0.38889,
+    500
+   ]
+  ],
+  "line": "Did you know, the 1919 race to fly to Australia started from Hounslow Heath?",
+  "fact": "In 1919 Australia offered £10,000 to the first Australians to fly home from Great Britain, with planes setting off from Hounslow Heath Aerodrome.",
+  "source": "Wikipedia: Hounslow Heath Aerodrome",
+  "year": 1919,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-heston-services-chamberlain",
+  "kind": "modern",
+  "score": 9,
+  "place": "Heston services, M4, Heston",
+  "points": [
+   [
+    51.48807,
+    -0.39106,
+    400
+   ]
+  ],
+  "line": "Did you know, Heston services was built on the airfield where Chamberlain landed home from Munich in 1938?",
+  "fact": "Heston services on the M4 crosses the old Heston Aerodrome, where Neville Chamberlain landed in 1938 with his peace paper from Hitler at Munich.",
+  "source": "Wikipedia: Heston Aerodrome",
+  "year": 1938,
+  "topic": "politics",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-heston-elizabeth-bread",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Heston village, Heston",
+  "points": [
+   [
+    51.4852,
+    -0.3788,
+    500
+   ]
+  ],
+  "line": "Did you know, Elizabeth I ordered her own supply of bread made from Heston wheat?",
+  "fact": "After tasting bread made from wheat grown in Heston, Elizabeth I insisted on a supply of it for her own use.",
+  "source": "Wikipedia: Heston",
+  "year": 1570,
+  "topic": "royals",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-heston-mrs-victor-bruce",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heston Aerodrome, Heston",
+  "points": [
+   [
+    51.4875,
+    -0.38333,
+    500
+   ]
+  ],
+  "line": "Did you know, Mrs Victor Bruce flew solo round the world in 1930 and 1931?",
+  "fact": "In 1931 the pilot Mrs Victor Bruce flew back to Heston Aerodrome after a solo round-the-world flight of about 19,000 miles, crossing oceans by ship.",
+  "source": "Wikipedia: Heston Aerodrome",
+  "year": 1931,
+  "topic": "people",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-heston-polish-squadrons",
+  "kind": "modern",
+  "score": 6,
+  "place": "Heston Aerodrome, Heston",
+  "points": [
+   [
+    51.4875,
+    -0.38333,
+    500
+   ]
+  ],
+  "line": "Did you know, Polish fighter squadrons of the RAF flew from Heston in the Second World War?",
+  "fact": "In the Second World War, Polish fighter squadrons of the RAF flew mostly Spitfire and Hurricane fighters from Heston Aerodrome.",
+  "source": "Wikipedia: Heston Aerodrome",
+  "year": 1941,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-north-hyde-gunpowder",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Canal at North Hyde, Heston",
+  "points": [
+   [
+    51.4917,
+    -0.3816,
+    500
+   ]
+  ],
+  "line": "Did you know, North Hyde kept 42,000 barrels of gunpowder by the canal in 1830?",
+  "fact": "In the Napoleonic Wars a gunpowder depot was built by the canal at North Hyde, inland and safe from attack by sea. By 1830 it held 42,000 barrels.",
+  "source": "Wikipedia: North Hyde",
+  "year": 1830,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-heston-guitarists",
+  "kind": "modern",
+  "score": 6,
+  "place": "Heston village, Heston",
+  "points": [
+   [
+    51.4852,
+    -0.3788,
+    500
+   ]
+  ],
+  "line": "Did you know, the guitarists Jimmy Page and Ritchie Blackmore both came from Heston?",
+  "fact": "Two rock guitarists came from Heston: Jimmy Page of the band Led Zeppelin was born there, and Ritchie Blackmore of the band Deep Purple grew up there.",
+  "source": "Wikipedia: Heston",
+  "year": 1944,
+  "topic": "music",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-feltham-cabbage-king",
+  "kind": "victorian",
+  "score": 7,
+  "place": "High Street, Feltham",
+  "points": [
+   [
+    51.4496,
+    -0.4089,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Feltham's Cabbage King grew his crops in a Glass City of greenhouses?",
+  "fact": "From the 1860s to the late 1920s, Feltham's High Street had the Glass City, greenhouses of A.W. Smith, a market gardener called the Cabbage King.",
+  "source": "Wikipedia: Feltham",
+  "year": 1880,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-feltham-tram",
+  "kind": "modern",
+  "score": 7,
+  "place": "Leisure West, Feltham",
+  "points": [
+   [
+    51.4496,
+    -0.4089,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Feltham tram was built in Feltham but never ran there?",
+  "fact": "The Feltham, a tramcar built in Feltham, ran on the tracks of many town tram networks, but it never ran in Feltham itself.",
+  "source": "Wikipedia: Feltham",
+  "year": 1929,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-feltham-oasis-video",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Centre, Feltham",
+  "points": [
+   [
+    51.4496,
+    -0.4089,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the band Oasis shot a music video in Feltham's shopping centre in 1997?",
+  "fact": "In 1997 the band Oasis shot the video for their song Stand by Me at the Centre, Feltham's shopping centre, before it was largely rebuilt.",
+  "source": "Wikipedia: Feltham",
+  "year": 1997,
+  "topic": "music",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-feltham-yard-pows",
+  "kind": "modern",
+  "score": 7,
+  "place": "Feltham marshalling yard, Feltham",
+  "points": [
+   [
+    51.45,
+    -0.39,
+    500
+   ]
+  ],
+  "line": "Did you know, German prisoners of war helped build Feltham's railway yard?",
+  "fact": "In 1916 work began on Feltham marshalling yard, a big railway yard for sorting freight wagons, helped by around 200 German prisoners of war.",
+  "source": "Wikipedia: Feltham marshalling yard",
+  "year": 1916,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-radio-feltham",
+  "kind": "modern",
+  "score": 7,
+  "place": "HM Prison Feltham, Feltham",
+  "points": [
+   [
+    51.44051,
+    -0.4353,
+    400
+   ]
+  ],
+  "line": "Did you know, young prisoners at Feltham ran their own radio station from 1994?",
+  "fact": "From 1994 Radio Feltham, one of the first prison radio stations, broadcast to every cell in Feltham's young offenders' prison, run by young inmates.",
+  "source": "Wikipedia: Radio Feltham",
+  "year": 1994,
+  "topic": "everyday",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-feltham-aston-martin",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Whitehead aircraft works, Feltham",
+  "points": [
+   [
+    51.4383,
+    -0.39583,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the carmaker Aston Martin built its cars in Feltham from 1926?",
+  "fact": "In 1926 the carmaker Aston Martin moved into the old Whitehead aircraft works by Hanworth Park, Feltham, and built cars there until 1956.",
+  "source": "Wikipedia: London Air Park",
+  "year": 1926,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hanworth-graf-zeppelin",
+  "kind": "modern",
+  "score": 8,
+  "place": "London Air Park, Hanworth",
+  "points": [
+   [
+    51.4383,
+    -0.39583,
+    500
+   ]
+  ],
+  "line": "Did you know, the Graf Zeppelin airship flew paying passengers over London from Hanworth in 1932?",
+  "fact": "The German airship Graf Zeppelin visited London Air Park in Hanworth in 1931. On its return in 1932 it flew paying passengers over London.",
+  "source": "Wikipedia: London Air Park",
+  "year": 1932,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-hanworth-winifred-brown",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Air Park, Hanworth",
+  "points": [
+   [
+    51.4383,
+    -0.39583,
+    500
+   ]
+  ],
+  "line": "Did you know, the pilot Winifred Brown won the King's Cup air race at Hanworth in 1930?",
+  "fact": "The 1930 King's Cup air race, held at Hanworth's London Air Park, was won by a woman: the pilot Winifred Brown.",
+  "source": "Wikipedia: London Air Park",
+  "year": 1930,
+  "topic": "sport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-kempton-steam-engines",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kempton Park Waterworks, Hanworth",
+  "points": [
+   [
+    51.42557,
+    -0.40368,
+    350
+   ]
+  ],
+  "line": "Did you know, each Kempton waterworks engine was about as big as one on the Titanic?",
+  "fact": "The two steam engines at Kempton Park Waterworks, near Hanworth, were each about the size of one on the Titanic. They pumped water until 1980.",
+  "source": "Wikipedia: Kempton Park Steam Engines",
+  "year": 1929,
+  "topic": "invention",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-bedfont-sword-mill",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Hounslow Sword Mill, Bedfont",
+  "points": [
+   [
+    51.4501,
+    -0.43998,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, sword smiths from Germany made a thousand swords a month near Bedfont for Charles I?",
+  "fact": "In 1630 Charles I licensed the Hounslow Sword Mill near Bedfont. Its sword smiths came from Solingen in Germany and made a thousand swords a month.",
+  "source": "Wikipedia: Bedfont",
+  "year": 1630,
+  "topic": "work",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-bedfont-peacock-yews",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Mary's churchyard, Bedfont",
+  "points": [
+   [
+    51.4501,
+    -0.43998,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a spurned suitor is the local legend behind Bedfont's peacock-shaped yews?",
+  "fact": "Two yews at St Mary's, Bedfont's parish church, were clipped as peacocks. A local legend says a suitor did it to mock two proud women who snubbed him.",
+  "source": "Wikipedia: Bedfont",
+  "year": 1704,
+  "topic": "traditions",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-bedfont-ship-tank",
+  "kind": "modern",
+  "score": 7,
+  "place": "Faggs Lane, Bedfont",
+  "points": [
+   [
+    51.4501,
+    -0.43998,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Prince Philip opened a ship testing tank in Bedfont in 1959?",
+  "fact": "Faggs Lane in Bedfont had a ship testing tank, opened by Prince Philip in 1959. A supermarket replaced it after 1985.",
+  "source": "Wikipedia: Bedfont",
+  "year": 1959,
+  "topic": "science",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-cranford-lock-up",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Village lock-up, Cranford",
+  "points": [
+   [
+    51.4766,
+    -0.4079,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Cranford's 1838 lock-up for drunks was later used as a mortuary?",
+  "fact": "Cranford's lock-up, a village jail built in 1838, held drunks and vagrants overnight. It was later used as the parish council's mortuary.",
+  "source": "Wikipedia: Cranford, London",
+  "year": 1838,
+  "topic": "law",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-cranford-agreement",
+  "kind": "modern",
+  "score": 7,
+  "place": "Under the flight path, Cranford",
+  "points": [
+   [
+    51.4766,
+    -0.4079,
+    600
+   ]
+  ],
+  "line": "Did you know, Cranford won a 1952 promise to keep Heathrow's take-offs away from its houses?",
+  "fact": "In the 1952 Cranford Agreement, Heathrow promised that its northern runway would avoid take-offs to the east over Cranford's houses where possible.",
+  "source": "Wikipedia: Cranford, London",
+  "year": 1952,
+  "topic": "transport",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-cranford-hancock",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Dunstan's Church, Cranford Park, Cranford",
+  "points": [
+   [
+    51.4766,
+    -0.4079,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Tony Hancock's ashes were scattered at a church in Cranford Park?",
+  "fact": "The ashes of the comedian Tony Hancock were scattered at St Dunstan's Church in Cranford Park, by the stable block of Cranford House.",
+  "source": "Wikipedia: Cranford, London",
+  "year": 1968,
+  "topic": "comedy",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-western-market-fountain",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Western International Market, Heston",
+  "points": [
+   [
+    51.4961,
+    -0.40389,
+    350
+   ]
+  ],
+  "line": "Did you know, an 1877 fountain from Kew Bridge ended up at a wholesale market by the M4?",
+  "fact": "When Brentford Market, dating from 1306, moved near the M4 in 1974, its 1877 fountain from the foot of Kew Bridge went with it.",
+  "source": "Wikipedia: Western International Market",
+  "year": 1974,
+  "topic": "shops",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-sunrise-radio-pirate",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sunrise Radio, Hounslow",
+  "points": [
+   [
+    51.47133,
+    -0.35265,
+    300
+   ]
+  ],
+  "line": "Did you know, Sunrise Radio began as Sina Radio, a Southall pirate station, in 1984?",
+  "fact": "Sunrise Radio, an Asian station later based in Hounslow, began in 1984 as Sina Radio, a Southall pirate station run by Avtar Lit and Harjinder Kaur.",
+  "source": "Wikipedia: Sunrise Radio",
+  "year": 1984,
+  "topic": "music",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-isleworth-african-queen",
+  "kind": "modern",
+  "score": 9,
+  "place": "Worton Hall Studios, Isleworth",
+  "points": [
+   [
+    51.4751,
+    -0.3407,
+    350
+   ]
+  ],
+  "line": "Did you know, the water scenes in the film The African Queen were shot in Isleworth?",
+  "fact": "In the 1951 film The African Queen, Bogart and Hepburn's scenes in the water were shot in studio tanks in Isleworth. Africa was thought too dangerous.",
+  "source": "Wikipedia: Isleworth Studios",
+  "year": 1951,
+  "topic": "film",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-isleworth-runaway-slaves",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Old Isleworth, Isleworth",
+  "points": [
+   [
+    51.4666,
+    -0.3363,
+    600
+   ]
+  ],
+  "line": "Did you know, Isleworth had a Black community of enslaved people in the 18th century?",
+  "fact": "Isleworth had a Black community in the 18th century, mostly enslaved people. In 1765 adverts for runaway slaves named two: Marina Dellap and Prince.",
+  "source": "Wikipedia: Isleworth",
+  "year": 1765,
+  "topic": "people",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-firestone-bank-holiday",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great West Road, Brentford",
+  "points": [
+   [
+    51.48497,
+    -0.32186,
+    300
+   ]
+  ],
+  "line": "Did you know, the Art Deco Firestone factory was knocked down over a 1980 bank holiday weekend?",
+  "fact": "The Firestone Tyre Factory, an Art Deco landmark on the Great West Road, was demolished over the August 1980 bank holiday, seemingly to beat listing.",
+  "source": "Wikipedia: Firestone Tyre Factory",
+  "year": 1980,
+  "topic": "buildings",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-isleworth-stairs-jane-grey",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Isleworth Stairs, Church Street, Isleworth",
+  "points": [
+   [
+    51.4711,
+    -0.32087,
+    300
+   ]
+  ],
+  "line": "Did you know, Lady Jane Grey set off from Isleworth Stairs in 1553 to become queen?",
+  "fact": "In 1553 Lady Jane Grey boarded the royal barge at Isleworth Stairs, by the London Apprentice pub, to be queen. She was in the Tower 9 days later.",
+  "source": "Wikipedia: London Apprentice, Isleworth",
+  "year": 1553,
+  "topic": "royals",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-osterley-home-guard-penrose",
+  "kind": "modern",
+  "score": 7,
+  "place": "Osterley Park, Osterley",
+  "points": [
+   [
+    51.48938,
+    -0.35198,
+    600
+   ]
+  ],
+  "line": "Did you know, the painter Roland Penrose taught Home Guard camouflage in Osterley Park in 1940?",
+  "fact": "In 1940 Osterley Park hosted a training school for the Home Guard, and the painter Roland Penrose taught camouflage there.",
+  "source": "Wikipedia: Osterley Park",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hn-w-osterley-child-elopement",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Osterley Park, Osterley",
+  "points": [
+   [
+    51.48938,
+    -0.35198,
+    600
+   ]
+  ],
+  "line": "Did you know, an Osterley heiress's elopement to Gretna Green cost her husband a fortune?",
+  "fact": "In 1782 Sarah Child of Osterley Park eloped to Gretna Green. Her father left his fortune to an unborn grandchild, to keep it from her husband.",
+  "source": "Wikipedia: Osterley Park",
+  "year": 1782,
+  "topic": "people",
+  "area": "Hounslow"
+ },
+ {
+  "id": "hi-crown-treaty-panelling",
+  "kind": "modern",
+  "score": 8,
+  "place": "Crown and Treaty, Uxbridge",
+  "points": [
+   [
+    51.5499,
+    -0.4841,
+    300
+   ]
+  ],
+  "line": "Did you know, an Uxbridge pub's oak panelling once lined an office in the Empire State Building?",
+  "fact": "From 1945 the panelling of the Crown and Treaty, an Uxbridge pub, lined businessman Armand Hammer's office 78 floors up the Empire State Building.",
+  "source": "Wikipedia: Crown and Treaty",
+  "year": 1945,
+  "topic": "buildings",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-kingsmill-name",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Uxbridge Lock, Uxbridge",
+  "points": [
+   [
+    51.5404,
+    -0.4778,
+    600
+   ]
+  ],
+  "line": "Did you know, Kingsmill bread is named after a flour mill in Uxbridge?",
+  "fact": "The bread brand Kingsmill is named after a flour mill near Uxbridge Lock. William King bought it in the 19th century and called it Kingsmill.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1850,
+  "topic": "names",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-wixan-bridge",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Oxford Road, Uxbridge",
+  "points": [
+   [
+    51.5404,
+    -0.4778,
+    600
+   ]
+  ],
+  "line": "Did you know, Uxbridge is named after a Saxon tribe from Lincolnshire?",
+  "fact": "Uxbridge means Wixan's Bridge, after the Wixan, a Saxon tribe from Lincolnshire. Their bridge stood near the bottom of Oxford Road.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 650,
+  "topic": "names",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-polish-tricycles",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Uxbridge, Uxbridge",
+  "points": [
+   [
+    51.5415,
+    -0.4719,
+    400
+   ]
+  ],
+  "line": "Did you know, Polish pilots at RAF Uxbridge practised flying in formation on tricycles?",
+  "fact": "During the war, Polish pilots at RAF Uxbridge practised formation flying on the football pitch, riding tricycles fitted with radios and compasses.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-bader-legs",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Hospital Uxbridge, Uxbridge",
+  "points": [
+   [
+    51.5458,
+    -0.47139,
+    300
+   ]
+  ],
+  "line": "Did you know, the pilot Douglas Bader got his aluminium legs after a stay at an Uxbridge hospital?",
+  "fact": "At Uxbridge's RAF hospital in 1932, the legless pilot Douglas Bader met the Desoutter brothers, who were making light artificial legs from aluminium.",
+  "source": "Wikipedia: RAF Hospital Uxbridge",
+  "year": 1932,
+  "topic": "people",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-hillingdon-house-pow",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hillingdon House, Hillingdon",
+  "points": [
+   [
+    51.5428,
+    -0.46528,
+    300
+   ]
+  ],
+  "line": "Did you know, Hillingdon House nearly became a prisoner of war camp in 1915?",
+  "fact": "In 1915 the government bought Hillingdon House to build a prisoner of war camp. Local protests made it a hospital for Canadian troops instead.",
+  "source": "Wikipedia: Hillingdon House",
+  "year": 1915,
+  "topic": "war",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-lawrence-uxbridge",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Uxbridge, Uxbridge",
+  "points": [
+   [
+    51.5415,
+    -0.4719,
+    400
+   ]
+  ],
+  "line": "Did you know, Lawrence of Arabia trained at Uxbridge under a false name?",
+  "fact": "In 1922 T. E. Lawrence, Lawrence of Arabia, joined the RAF as a recruit at Uxbridge under a false name, John Hume-Ross.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1922,
+  "topic": "people",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-clockwork-brunel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brunel University, Uxbridge",
+  "points": [
+   [
+    51.53306,
+    -0.47278,
+    300
+   ]
+  ],
+  "line": "Did you know, Brunel University's lecture centre was filmed for A Clockwork Orange?",
+  "fact": "In Stanley Kubrick's 1971 film A Clockwork Orange, the brutalist lecture centre at Brunel University, Uxbridge, played the Ludovico Medical Facility.",
+  "source": "Wikipedia: Brunel University lecture centre",
+  "year": 1971,
+  "topic": "film",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-hillingdon-court-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hillingdon Court, Hillingdon",
+  "points": [
+   [
+    51.5433,
+    -0.46062,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman at Hillingdon Court was woken by a bomb that never went off?",
+  "fact": "In 1940 a bomb burst through a bedroom wall at Hillingdon Court, a nursing home, waking the woman asleep there. It never exploded.",
+  "source": "Wikipedia: Hillingdon Court",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-shovel-reach-sky",
+  "kind": "modern",
+  "score": 7,
+  "place": "Iver Lane, Cowley",
+  "points": [
+   [
+    51.52973,
+    -0.48562,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cowley pub played wartime France in a 1956 film?",
+  "fact": "The Malt Shovel, a pub on Iver Lane, Cowley, stood in for rural wartime France in Reach for the Sky, the 1956 film about the RAF pilot Douglas Bader.",
+  "source": "Wikipedia: The Shovel, Cowley",
+  "year": 1956,
+  "topic": "film",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-ickenham-lost-t",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ickenham",
+  "points": [
+   [
+    51.558,
+    -0.4484,
+    600
+   ]
+  ],
+  "line": "Did you know, Ickenham started out with a T at the front?",
+  "fact": "Ickenham was Ticheham in the Domesday Book. It lost its T in the Middle Ages, when people mixed it up with an old word for 'at'.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1300,
+  "topic": "names",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-plague-baby",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Giles' Church, Ickenham",
+  "points": [
+   [
+    51.5649,
+    -0.44399,
+    300
+   ]
+  ],
+  "line": "Did you know, a memorial shaped like a sleeping baby in Ickenham dates from the Great Plague?",
+  "fact": "A sleeping baby memorial in St Giles' Church, Ickenham, is for Robert Clayton, who died hours old in 1665. His parents had fled the Great Plague.",
+  "source": "Wikipedia: St Giles' Church, Ickenham",
+  "year": 1665,
+  "topic": "religion",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-kroger-spies",
+  "kind": "modern",
+  "score": 9,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, a spy couple's radio lay hidden in a Ruislip garden until 1977?",
+  "fact": "In 1961 Peter and Helen Kroger, spies living in Ruislip, were caught. Their radio transmitter, hidden in the garden, was only found in 1977.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1961,
+  "topic": "crime",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-orchard-champagne",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Orchard, Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, a Ruislip hotel opened champagne for every German plane Polish pilots shot down?",
+  "fact": "In the Battle of Britain the Orchard, a Ruislip hotel, opened a bottle of champagne for each German plane downed by Polish pilots of 303 Squadron.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1940,
+  "topic": "war",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-manor-farm-1910-plan",
+  "kind": "modern",
+  "score": 8,
+  "place": "Manor Farm, Ruislip",
+  "points": [
+   [
+    51.5782,
+    -0.42845,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1910 housing plan would have wiped out Ruislip's medieval Manor Farm?",
+  "fact": "A 1910 plan for 7,642 new homes would have demolished Manor Farm and Park Wood in Ruislip. Only St Martin's Church would have been left standing.",
+  "source": "Wikipedia: Manor Farm, Ruislip",
+  "year": 1910,
+  "topic": "buildings",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-copse-wood-saboteurs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Copse Wood, Ruislip",
+  "points": [
+   [
+    51.5942,
+    -0.43722,
+    400
+   ]
+  ],
+  "line": "Did you know, wartime saboteurs trained at a mansion in a Ruislip wood?",
+  "fact": "In the Second World War the United States military trained agents for sabotage missions in occupied France at a mansion hidden in Copse Wood, Ruislip.",
+  "source": "Wikipedia: Battle of Britain House",
+  "year": 1942,
+  "topic": "secrets",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-denville-hall",
+  "kind": "modern",
+  "score": 7,
+  "place": "Denville Hall, Northwood",
+  "points": [
+   [
+    51.6109,
+    -0.43937,
+    300
+   ]
+  ],
+  "line": "Did you know, a Northwood home for retired actors began in memory of a son?",
+  "fact": "In 1925 the actor-manager Alfred Denville made Denville Hall, Northwood, a home for retired actors, in memory of his son Jack, lost to war wounds.",
+  "source": "Wikipedia: Denville Hall",
+  "year": 1925,
+  "topic": "people",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-good-life-northwood",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northwood",
+  "points": [
+   [
+    51.601,
+    -0.4176,
+    600
+   ]
+  ],
+  "line": "Did you know, the TV sitcom The Good Life was filmed in Northwood, not Surbiton?",
+  "fact": "The BBC sitcom The Good Life was set in Surbiton, but the Goods' and Leadbetters' houses and the streets around them were filmed in Northwood.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1975,
+  "topic": "film",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-elton-northwood-hills",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northwood Hills station, Northwood Hills",
+  "points": [
+   [
+    51.60056,
+    -0.40917,
+    300
+   ]
+  ],
+  "line": "Did you know, Elton John is said to have first performed professionally at a Northwood Hills pub?",
+  "fact": "The Northwood Hills Hotel, a pub opposite Northwood Hills tube station, is said to be where the singer Elton John first performed professionally.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1964,
+  "topic": "music",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-eastcote-gchq",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lime Grove, Eastcote",
+  "points": [
+   [
+    51.5822,
+    -0.40583,
+    400
+   ]
+  ],
+  "line": "Did you know, GCHQ's first headquarters was in Eastcote?",
+  "fact": "In 1946 Bletchley Park's codebreakers moved to Eastcote, which became the first home of GCHQ, the government codebreakers, before Cheltenham.",
+  "source": "Wikipedia: RAF Eastcote",
+  "year": 1946,
+  "topic": "secrets",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-haydon-hall",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Haydon Hall, Eastcote",
+  "points": [
+   [
+    51.58833,
+    -0.40611,
+    300
+   ]
+  ],
+  "line": "Did you know, Eastcote's Haydon Hall was built out of fear of a son-in-law?",
+  "fact": "In 1630 the Countess of Derby built Haydon Hall in Eastcote, fearing her son-in-law would try to claim her estate when she died.",
+  "source": "Wikipedia: Haydon Hall",
+  "year": 1630,
+  "topic": "people",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-america-band",
+  "kind": "modern",
+  "score": 9,
+  "place": "RAF South Ruislip, South Ruislip",
+  "points": [
+   [
+    51.5558,
+    -0.3825,
+    400
+   ]
+  ],
+  "line": "Did you know, the band America was formed by teenagers at a South Ruislip air base?",
+  "fact": "The folk rock band America was formed in 1970 by teenagers whose fathers were stationed at RAF South Ruislip, an American air force base.",
+  "source": "Wikipedia: RAF South Ruislip",
+  "year": 1970,
+  "topic": "music",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-panam-northolt",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, a Pan Am jet bound for Heathrow landed at RAF Northolt by mistake?",
+  "fact": "In 1960 a Pan Am Boeing 707 airliner bound for Heathrow landed by mistake at RAF Northolt, an air force base in South Ruislip.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1960,
+  "topic": "transport",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-dakota-rest",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, a South Ruislip house was named after the plane that crashed onto its roof?",
+  "fact": "In 1946 a Dakota airliner from Northolt crashed onto a South Ruislip roof. All aboard escaped through the loft, and the house became Dakota Rest.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1946,
+  "topic": "transport",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-harefield-anzacs",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Mary's churchyard, Harefield",
+  "points": [
+   [
+    51.6034,
+    -0.478,
+    500
+   ]
+  ],
+  "line": "Did you know, over 100 Australian soldiers are buried in a Harefield churchyard?",
+  "fact": "Over 100 Australian soldiers of World War I lie in St Mary's churchyard, Harefield. They died at an Australian military hospital in Harefield Park.",
+  "source": "Wikipedia: Harefield",
+  "year": 1916,
+  "topic": "war",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-harefield-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Harefield",
+  "points": [
+   [
+    51.6034,
+    -0.478,
+    600
+   ]
+  ],
+  "line": "Did you know, Harefield is named after an army, not hares?",
+  "fact": "Harefield has nothing to do with hares. In the Domesday Book it was Herefelle, from Anglo-Saxon words for army and field.",
+  "source": "Wikipedia: Harefield",
+  "year": 1086,
+  "topic": "names",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-orwell-hayes",
+  "kind": "modern",
+  "score": 8,
+  "place": "Church Road, Hayes",
+  "points": [
+   [
+    51.518,
+    -0.42025,
+    500
+   ]
+  ],
+  "line": "Did you know, George Orwell picked his pen name while living in Hayes?",
+  "fact": "George Orwell adopted his pen name while living in Hayes in the early 1930s, teaching at the Hawthorns, a boys' school on Church Road.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1932,
+  "topic": "books",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-mystery-tour-coach",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hayes",
+  "points": [
+   [
+    51.5127,
+    -0.4211,
+    600
+   ]
+  ],
+  "line": "Did you know, the Beatles' Magical Mystery Tour coach came from a Hayes coach firm?",
+  "fact": "The coach in the Beatles' 1967 film Magical Mystery Tour came from Fox Coaches of Hayes. Fox of Hayes shows above its number plate throughout.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1967,
+  "topic": "music",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-sandow-cocoa",
+  "kind": "modern",
+  "score": 8,
+  "place": "Nestlé's Avenue, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    500
+   ]
+  ],
+  "line": "Did you know, a strongman opened a cocoa factory in Hayes?",
+  "fact": "In 1913 Eugen Sandow, a German strongman and music hall star, opened a cocoa factory in Hayes. Its road, Sandow Avenue, became Nestlé's Avenue.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1913,
+  "topic": "work",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-munitions-women",
+  "kind": "modern",
+  "score": 8,
+  "place": "Nestles Avenue, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    600
+   ]
+  ],
+  "line": "Did you know, about 10,000 women made munitions in Hayes in World War I?",
+  "fact": "During World War I about 10,000 women worked at National Filling Factory No. 7, a munitions works in Hayes, on land that later became Nestles Avenue.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1917,
+  "topic": "work",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-blumlein-stereo",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hayes & Harlington station, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    300
+   ]
+  ],
+  "line": "Did you know, an early stereo sound film showed trains at Hayes station?",
+  "fact": "In 1935 the engineer Alan Blumlein filmed Trains at Hayes Station to show off his new stereo sound on film.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1935,
+  "topic": "invention",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-emi-television",
+  "kind": "modern",
+  "score": 8,
+  "place": "Old Vinyl Factory, Hayes",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    400
+   ]
+  ],
+  "line": "Did you know, early BBC television was developed at EMI's labs in Hayes?",
+  "fact": "The 405-line television system the BBC began using in 1936 was developed in 1934 at EMI's research labs in Hayes, by a team under Isaac Shoenberg.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1934,
+  "topic": "invention",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-botwell-stones",
+  "kind": "modern",
+  "score": 8,
+  "place": "Botwell House, Hayes",
+  "points": [
+   [
+    51.5035,
+    -0.4196,
+    400
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones played an early gig at Botwell House in Hayes?",
+  "fact": "The bands the Rolling Stones and the Who played early gigs at Botwell House in Hayes, in 1963 and 1965.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1963,
+  "topic": "music",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-hayes-cranmer",
+  "kind": "tudor",
+  "score": 7,
+  "place": "St Mary's Church, Hayes",
+  "points": [
+   [
+    51.518,
+    -0.42025,
+    400
+   ]
+  ],
+  "line": "Did you know, Hayes belonged to the Archbishops of Canterbury for 700 years?",
+  "fact": "For about 700 years Hayes belonged to the Archbishops of Canterbury, until Henry VIII forced Archbishop Thomas Cranmer to hand it over in 1546.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1546,
+  "topic": "religion",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-women-of-twilight",
+  "kind": "modern",
+  "score": 7,
+  "place": "Station Road, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    500
+   ]
+  ],
+  "line": "Did you know, a 1951 play with only women in its cast opened in Hayes?",
+  "fact": "In 1951 Women of Twilight, a play with only women in its cast, had its premiere at the Regent Theatre on Station Road, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1951,
+  "topic": "art",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-yeading-pigs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Yeading",
+  "points": [
+   [
+    51.5303,
+    -0.3916,
+    600
+   ]
+  ],
+  "line": "Did you know, Yeading's brickworkers kept pigs to make ends meet?",
+  "fact": "Yeading's 19th-century brickworkers kept pigs as a second source of money. Their main trade was making bricks, which the canal carried away.",
+  "source": "Wikipedia: Yeading",
+  "year": 1861,
+  "topic": "work",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-great-west-secret",
+  "kind": "modern",
+  "score": 9,
+  "place": "Heathrow Airport, Heathrow",
+  "points": [
+   [
+    51.4775,
+    -0.46139,
+    800
+   ]
+  ],
+  "line": "Did you know, Heathrow Airport began as a wartime plan kept hidden from parliament?",
+  "fact": "In 1943 the airfield at Heathrow was seized, officially for long-range bombers. The real plan, hidden from parliament, was a new airport for London.",
+  "source": "Wikipedia: Great West Aerodrome",
+  "year": 1943,
+  "topic": "transport",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-covent-garden-night",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Heathrow Road, Heathrow",
+  "points": [
+   [
+    51.4673,
+    -0.4529,
+    600
+   ]
+  ],
+  "line": "Did you know, Heathrow's growers set off for Covent Garden the night before market?",
+  "fact": "Heathrow's market gardeners left for Covent Garden before 10pm, a 6-hour wagon ride, to arrive when the market opened at 4am.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1900,
+  "topic": "work",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-roy-baseline",
+  "kind": "georgian",
+  "score": 8,
+  "place": "King's Arbour, Heathrow",
+  "points": [
+   [
+    51.4673,
+    -0.4529,
+    800
+   ]
+  ],
+  "line": "Did you know, a survey linking Greenwich and Paris began in a Heathrow orchard?",
+  "fact": "In 1784 the mapmaker General William Roy began a survey to link the Paris and Greenwich observatories from an orchard at King's Arbour, Heathrow.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1784,
+  "topic": "science",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-barn-christchurch",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Harmondsworth Great Barn, Harmondsworth",
+  "points": [
+   [
+    51.4897,
+    -0.4799,
+    300
+   ]
+  ],
+  "line": "Did you know, a cathedral in New Zealand was modelled on Harmondsworth's medieval barn?",
+  "fact": "In 1850 the architect George Gilbert Scott based his designs for ChristChurch Cathedral, New Zealand, on Harmondsworth's medieval Great Barn.",
+  "source": "Wikipedia: Harmondsworth Great Barn",
+  "year": 1850,
+  "topic": "buildings",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-penguin-harmondsworth",
+  "kind": "modern",
+  "score": 8,
+  "place": "Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "line": "Did you know, Penguin paperbacks once carried the name of Harmondsworth?",
+  "fact": "From 1937 Penguin Books had its offices and warehouses in Harmondsworth, so for decades its paperbacks bore the words Harmondsworth, Middlesex.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1937,
+  "topic": "books",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-dambusters-harmondsworth",
+  "kind": "modern",
+  "score": 9,
+  "place": "Moor Lane, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    600
+   ]
+  ],
+  "line": "Did you know, Barnes Wallis's bouncing bomb was worked out with model dams at Harmondsworth?",
+  "fact": "In 1941-42 concrete model dams were tested at Harmondsworth's Road Research Laboratory, shaping Barnes Wallis's bouncing bomb for the Ruhr dams.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1942,
+  "topic": "war",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-green-man-hatton",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Green Man, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    400
+   ]
+  ],
+  "line": "Did you know, the Green Man inn at Hatton had a hiding hole behind its chimney?",
+  "fact": "The Green Man, an old coaching inn at Hatton, had a hiding hole behind its chimney, in an area that was long notorious for highway robberies.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1750,
+  "topic": "crime",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-queens-building",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queens Building, Heathrow",
+  "points": [
+   [
+    51.47101,
+    -0.45021,
+    400
+   ]
+  ],
+  "line": "Did you know, a Heathrow office block was one of London's top sights in 1956?",
+  "fact": "In 1956 Heathrow's Queens Building, an office block, was one of London's most visited sights, for its rooftop gardens and runway viewing platforms.",
+  "source": "Wikipedia: Queens Building, Heathrow",
+  "year": 1956,
+  "topic": "transport",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-paget-graves",
+  "kind": "tudor",
+  "score": 8,
+  "place": "St Martin's churchyard, West Drayton",
+  "points": [
+   [
+    51.5043,
+    -0.4646,
+    600
+   ]
+  ],
+  "line": "Did you know, Henry VIII's minister built a West Drayton mansion over village graves?",
+  "fact": "By 1549 Henry VIII's minister William Paget built his West Drayton manor over villagers' homes and churchyard graves, then won a royal pardon.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1549,
+  "topic": "crime",
+  "area": "Hillingdon",
+  "rough": true
+ },
+ {
+  "id": "hi-irish-mass-stable",
+  "kind": "victorian",
+  "score": 8,
+  "place": "The Green, West Drayton",
+  "points": [
+   [
+    51.50429,
+    -0.4763,
+    400
+   ]
+  ],
+  "line": "Did you know, West Drayton's Irish Catholics once heard Mass in a pub's stable?",
+  "fact": "Irish famine refugees at The Green, West Drayton, in the 1840s were far from a Catholic church, so heard Mass in a stable behind the Kings Head pub.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1850,
+  "topic": "religion",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-telegraph-west-drayton",
+  "kind": "victorian",
+  "score": 8,
+  "place": "West Drayton station, West Drayton",
+  "points": [
+   [
+    51.50994,
+    -0.47226,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the first commercial telegraph lines ran to West Drayton station?",
+  "fact": "In 1839 William Fothergill Cooke and Charles Wheatstone opened one of the first commercial telegraph lines, from Paddington to West Drayton station.",
+  "source": "Wikipedia: Yiewsley",
+  "year": 1839,
+  "topic": "invention",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-stockley-starveall",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stockley Park, West Drayton",
+  "points": [
+   [
+    51.51,
+    -0.444,
+    600
+   ]
+  ],
+  "line": "Did you know, the hamlet that gave Stockley Park its name used to be called Starveall?",
+  "fact": "Stockley, by Stockley Park, was Starveall until 1912, when Broad and Co., the local brickmakers, renamed it. Canal bridge 195 kept the old name.",
+  "source": "Wikipedia: Stockley Park",
+  "year": 1912,
+  "topic": "names",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-lido-raf-survival",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip Lido, Ruislip",
+  "points": [
+   [
+    51.5903,
+    -0.4323,
+    500
+   ]
+  ],
+  "line": "Did you know, the RAF secretly taught aircrew water survival at Ruislip Lido?",
+  "fact": "In the Second World War the RAF secretly used Ruislip Lido, an old canal reservoir turned bathing lake, to teach aircrew how to survive in water.",
+  "source": "Wikipedia: Ruislip Lido",
+  "year": 1941,
+  "topic": "war",
+  "area": "Hillingdon"
+ },
+ {
+  "id": "hi-ruislip-manor-boom",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip Manor station, Ruislip Manor",
+  "points": [
+   [
+    51.57333,
+    -0.4125,
+    300
+   ]
+  ],
+  "line": "Did you know, Ruislip Manor station's passengers grew from 17,000 to 1.25 million in six years?",
+  "fact": "Ruislip Manor station had 17,000 passengers in 1931 and 1.25 million in 1937, as new estates spread over the farmland around it.",
+  "source": "Wikipedia: Ruislip Manor tube station",
+  "year": 1937,
+  "topic": "transport",
+  "area": "Hillingdon"
+ }
+]

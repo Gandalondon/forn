@@ -79,3 +79,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - 12 of 12 new kept, 8 of 8 older kept, all four nights rated good. No notes, no comments.
 - Nothing pulled from spots.json. Reject rate: 21: 0 of 12. Kept on purpose cards flagged for his eye: crs-cane-hill-chaplin-mother (psychiatric hospital patient), cs-gays-the-word-customs-raid, crs-airport-gold-robbery.
 - Four spot checks in a row at 0 of 12 (19 to 22). No pages open.
+
+## 3 Dec 2026, midday: extra area run 10 (no answers to log)
+- No spot-check pages open (batches 21 and 22 answered this morning). Nothing pulled.
+- Ealing (98) and Hounslow plus Hillingdon (121) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 28 of 224 (12.5%): people and things left unexplained (Hogarth, the Katyn massacre, Sarah Churchill, the Winchester Club), jargon (Calvary, landplanes, work-in), garbled cards (Pitzhanger's architect sons, the Hanwell brewery law, Ickenham's lost T) and stray second details. 23 fixed, 5 dropped before shipping.

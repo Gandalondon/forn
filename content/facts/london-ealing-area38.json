@@ -1,0 +1,1883 @@
+[
+ {
+  "id": "ea-e-soapsuds-island",
+  "kind": "modern",
+  "score": 8,
+  "place": "Acton Green, South Acton",
+  "points": [
+   [
+    51.5,
+    -0.265,
+    500
+   ]
+  ],
+  "line": "Did you know, South Acton was nicknamed Soapsuds island for its laundries?",
+  "fact": "South Acton was known as Soapsuds island: by 1890 it had over 170 laundries. The 1901 census counted 2,448 women working in them.",
+  "source": "Wikipedia: Acton Green, London",
+  "year": 1901,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-orchard-road-song",
+  "kind": "modern",
+  "score": 9,
+  "place": "Churchfield Road, Acton",
+  "points": [
+   [
+    51.5083,
+    -0.2675,
+    300
+   ]
+  ],
+  "line": "Did you know, Leo Sayer's song Orchard Road was really about Churchfield Road in Acton?",
+  "fact": "The singer Leo Sayer's hit Orchard Road was about Churchfield Road, Acton, where his ex-wife moved. He renamed it: Churchfield Road didn't sing well.",
+  "source": "Wikipedia: Churchfield Road",
+  "year": 1983,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-python-climbing-uxbridge-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Uxbridge Road, Ealing Common",
+  "points": [
+   [
+    51.5103,
+    -0.28777,
+    400
+   ]
+  ],
+  "line": "Did you know, Monty Python once sent a team of mountaineers up the Uxbridge Road?",
+  "fact": "In 1972 the comedy series Monty Python's Flying Circus aired a sketch about mountaineers climbing the Uxbridge Road, through Acton and Ealing.",
+  "source": "Wikipedia: Uxbridge Road",
+  "year": 1972,
+  "topic": "comedy",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-ealing-village-crews",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ealing Village, Hanger Lane",
+  "points": [
+   [
+    51.516,
+    -0.2948,
+    300
+   ]
+  ],
+  "line": "Did you know, Ealing Village's flats were built to lure film stars?",
+  "fact": "Ealing Village, 1930s flats off Hanger Lane with a pool, were aimed at stars from Ealing Studios. In the end, film crews and technicians moved in.",
+  "source": "Wikipedia: Ealing Village",
+  "year": 1936,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-weedkiller-train",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ealing Common Depot, Ealing Common",
+  "points": [
+   [
+    51.5067,
+    -0.2852,
+    350
+   ]
+  ],
+  "line": "Did you know, Ealing Common Depot kept its own weed-killing train?",
+  "fact": "Ealing Common Depot, a District line train yard, kept a weed-killing train from 1935 to 1950: old carriages fitted with tanks to spray the tracks.",
+  "source": "Wikipedia: Ealing Common Depot",
+  "year": 1935,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-platform-five",
+  "kind": "modern",
+  "score": 7,
+  "place": "Acton Town station, Acton Town",
+  "points": [
+   [
+    51.50278,
+    -0.28,
+    300
+   ]
+  ],
+  "line": "Did you know, Acton Town station had a fifth platform for a one-car train?",
+  "fact": "Acton Town station had a short fifth platform for a one-car shuttle to South Acton. The shuttle ended in 1959, but the platform was never removed.",
+  "source": "Wikipedia: Acton Town tube station",
+  "year": 1959,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-express-dairies-milk-trains",
+  "kind": "modern",
+  "score": 6,
+  "place": "South Acton station, South Acton",
+  "points": [
+   [
+    51.4994,
+    -0.2707,
+    300
+   ]
+  ],
+  "line": "Did you know, milk trains once fed a big dairy by South Acton station?",
+  "fact": "Milk trains from two railway companies once fed a big Express Dairies creamery and bottling plant just south of South Acton station.",
+  "source": "Wikipedia: South Acton railway station (England)",
+  "year": 1930,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-chiswick-park-battlefield",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Chiswick Park station, Acton Green",
+  "points": [
+   [
+    51.49438,
+    -0.26775,
+    350
+   ]
+  ],
+  "line": "Did you know, Chiswick Park station stands on a Civil War battlefield?",
+  "fact": "Chiswick Park station stands on the 1642 Civil War battlefield of Turnham Green. The Royalist lines ran south from the station, facing London.",
+  "source": "Wikipedia: Chiswick Park tube station",
+  "year": 1642,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-st-marys-roundheads",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Acton",
+  "points": [
+   [
+    51.50777,
+    -0.27193,
+    300
+   ]
+  ],
+  "line": "Did you know, soldiers burned St Mary's altar rails in an Acton street in 1642?",
+  "fact": "After the 1642 Battle of Turnham Green, Roundhead soldiers wrecked St Mary's Church, Acton, smashing windows and burning altar rails in the street.",
+  "source": "Wikipedia: St Mary's Church, Acton, London",
+  "year": 1642,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-st-saviours-deaf-church",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Thomas Cathedral, Acton",
+  "points": [
+   [
+    51.50843,
+    -0.24599,
+    300
+   ]
+  ],
+  "line": "Did you know, an Acton church was built with two pulpits for deaf worshippers?",
+  "fact": "St Saviour's, an Acton church for deaf people built in 1925, had two pulpits, one for a sign language interpreter, and no pillars to block the view.",
+  "source": "Wikipedia: St Thomas Cathedral, Acton",
+  "year": 1925,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-st-saviours-selfridges",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Thomas Cathedral, Acton",
+  "points": [
+   [
+    51.50843,
+    -0.24599,
+    300
+   ]
+  ],
+  "line": "Did you know, Selfridge's pushed a church for deaf people out of Oxford Street and into Acton?",
+  "fact": "St Saviour's, a church for deaf people, stood on Oxford Street until 1925, when Selfridge's, the department store, wanted the site. It moved to Acton.",
+  "source": "Wikipedia: St Thomas Cathedral, Acton",
+  "year": 1925,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-st-gabriels-abbey-font",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Gabriel's Church, North Acton",
+  "points": [
+   [
+    51.51972,
+    -0.26667,
+    300
+   ]
+  ],
+  "line": "Did you know, a North Acton church has a font from Westminster Abbey?",
+  "fact": "St Gabriel's Church, built in North Acton in the 1930s, has a stone font that came from Westminster Abbey, carved with the abbey's symbols.",
+  "source": "Wikipedia: St Gabriel's Church, North Acton",
+  "year": 1931,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-twyford-abbey-no-monks",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Twyford Abbey, West Twyford",
+  "points": [
+   [
+    51.533,
+    -0.283,
+    500
+   ]
+  ],
+  "line": "Did you know, Twyford Abbey was never an abbey?",
+  "fact": "Twyford Abbey, a big West Twyford house rebuilt from 1807, was called an abbey though no religious order lived there until 1902.",
+  "source": "Wikipedia: West Twyford",
+  "year": 1807,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-bodiam-fields-hops",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Twyford Park, West Twyford",
+  "points": [
+   [
+    51.533,
+    -0.283,
+    500
+   ]
+  ],
+  "line": "Did you know, West Twyford Park was named after hop fields in Sussex?",
+  "fact": "West Twyford Park was once Bodiam Fields, named after the Sussex place that grew hops for the Guinness brewery in Park Royal.",
+  "source": "Wikipedia: West Twyford",
+  "year": 1936,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-guinness-streets",
+  "kind": "modern",
+  "score": 6,
+  "place": "Iveagh Avenue, Park Royal",
+  "points": [
+   [
+    51.5291,
+    -0.27127,
+    600
+   ]
+  ],
+  "line": "Did you know, streets near Park Royal were named after the Guinness family?",
+  "fact": "Guinness built homes for staff at its 1936 brewery in Park Royal, and named their streets after the Guinness family: Iveagh Avenue, Moyne Place.",
+  "source": "Wikipedia: Park Royal",
+  "year": 1936,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-qpr-park-royal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Park Royal Ground, Park Royal",
+  "points": [
+   [
+    51.5291,
+    -0.27127,
+    600
+   ]
+  ],
+  "line": "Did you know, QPR once played in a 60,000-capacity ground at Park Royal?",
+  "fact": "Queens Park Rangers, the football club, played at Park Royal from 1907 in a ground for 60,000 fans, until the Army took it over in February 1915.",
+  "source": "Wikipedia: Park Royal",
+  "year": 1907,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-munitions-women",
+  "kind": "modern",
+  "score": 7,
+  "place": "Park Royal Road, Park Royal",
+  "points": [
+   [
+    51.5291,
+    -0.27127,
+    600
+   ]
+  ],
+  "line": "Did you know, one Park Royal munitions factory had 7,000 workers, mostly women?",
+  "fact": "In World War One a Park Royal munitions factory had 7,000 workers, mainly women.",
+  "source": "Wikipedia: Park Royal",
+  "year": 1915,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-royal-show-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Park Royal station, Park Royal",
+  "points": [
+   [
+    51.5314,
+    -0.28944,
+    400
+   ]
+  ],
+  "line": "Did you know, Park Royal is named after a royal farm show that flopped?",
+  "fact": "Park Royal is named after showgrounds the Royal Agricultural Society opened in 1903. They flopped and closed after only a few years.",
+  "source": "Wikipedia: Park Royal & Twyford Abbey tube station",
+  "year": 1903,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-bbc-rehearsal-castle",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Acton station, North Acton",
+  "points": [
+   [
+    51.52333,
+    -0.25972,
+    350
+   ]
+  ],
+  "line": "Did you know, BBC actors rehearsed their television shows in North Acton?",
+  "fact": "For years the BBC rehearsed its television shows in studios by North Acton station; actors lunched at The Castle, a pub opposite.",
+  "source": "Wikipedia: North Acton",
+  "year": 1970,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-gwr-drivers-estate",
+  "kind": "modern",
+  "score": 6,
+  "place": "GWR estate, West Acton",
+  "points": [
+   [
+    51.5171,
+    -0.2668,
+    500
+   ]
+  ],
+  "line": "Did you know, a railway company built a whole Acton estate for its train drivers?",
+  "fact": "In the 1920s the Great Western Railway built a housing estate between Acton Main Line, West Acton and North Acton stations, mainly for its drivers.",
+  "source": "Wikipedia: Acton Main Line railway station",
+  "year": 1925,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-ontario-coat-of-arms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Acton High Street, Acton",
+  "points": [
+   [
+    51.5065,
+    -0.2677,
+    400
+   ]
+  ],
+  "line": "Did you know, Acton lent its coat of arms to a Canadian village?",
+  "fact": "In 1926 Acton's borough council let Acton, a Canadian village in Ontario, use its coat of arms, with maple leaves in place of the oak leaves.",
+  "source": "Wikipedia: Municipal Borough of Acton",
+  "year": 1926,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-vihara-billiard-room",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Buddhist Vihara, Bedford Park",
+  "points": [
+   [
+    51.49691,
+    -0.25627,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bedford Park Buddhist temple's meditation room was once a billiard hall?",
+  "fact": "The London Buddhist Vihara, a Sri Lankan temple, moved in 1994 into Bedford Park's old social club. Its meditation room was the club's billiard hall.",
+  "source": "Wikipedia: London Buddhist Vihara",
+  "year": 1994,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-bedford-park-356-listed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bedford Park",
+  "points": [
+   [
+    51.5,
+    -0.26167,
+    600
+   ]
+  ],
+  "line": "Did you know, 356 Bedford Park houses were listed in one go in 1967?",
+  "fact": "In 1967, 356 houses in Bedford Park, a Victorian garden suburb, were all listed at once, as Britain had no conservation areas yet.",
+  "source": "Wikipedia: Bedford Park, London",
+  "year": 1967,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-chesterton-saffron-park",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bedford Park",
+  "points": [
+   [
+    51.5,
+    -0.26167,
+    600
+   ]
+  ],
+  "line": "Did you know, Bedford Park is the Saffron Park of G. K. Chesterton's novel The Man Who Was Thursday?",
+  "fact": "Saffron Park, the arty suburb in G. K. Chesterton's novel The Man Who Was Thursday, is Bedford Park, where the writer met his future wife.",
+  "source": "Wikipedia: Bedford Park, London",
+  "year": 1908,
+  "topic": "books",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-hooper-mosquito",
+  "kind": "modern",
+  "score": 6,
+  "place": "Western Avenue, Park Royal",
+  "points": [
+   [
+    51.525,
+    -0.271,
+    500
+   ]
+  ],
+  "line": "Did you know, a royal coachbuilder made Mosquito bomber parts on Western Avenue?",
+  "fact": "In World War II Hooper, coachbuilders with a royal warrant, built Mosquito bomber fuselage parts at a Park Royal factory on Western Avenue.",
+  "source": "Wikipedia: Hooper (coachbuilder)",
+  "year": 1940,
+  "topic": "war",
+  "area": "Ealing",
+  "rough": true
+ },
+ {
+  "id": "ea-e-hanger-lane-underpass",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hanger Lane gyratory, Hanger Lane",
+  "points": [
+   [
+    51.53028,
+    -0.29306,
+    400
+   ]
+  ],
+  "line": "Did you know, the Hanger Lane underpass was only the second road underpass in the country?",
+  "fact": "The A40 underpass beneath the Hanger Lane junction opened in 1960. It was only the country's second underpass; the first was on the A3 in Surrey.",
+  "source": "Wikipedia: Hanger Lane gyratory",
+  "year": 1960,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-hanger-wooded-slope",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Hanger Hill Wood, Hanger Lane",
+  "points": [
+   [
+    51.52471,
+    -0.29113,
+    300
+   ]
+  ],
+  "line": "Did you know, Hanger Lane is named after a wooded slope?",
+  "fact": "Hanger Hill Wood, a small scrap of ancient woodland by Hanger Lane, keeps the meaning of its name: hangra was Old English for a wooded slope.",
+  "source": "Wikipedia: Hanger Hill Wood",
+  "year": 1000,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-bollo-bull-hollow",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Bollo Lane, South Acton",
+  "points": [
+   [
+    51.4998,
+    -0.277,
+    300
+   ]
+  ],
+  "line": "Did you know, Bollo Lane means the lane at Bull Hollow?",
+  "fact": "Bollo Lane, between Chiswick Park and Acton Town stations, was first written in 1408 as Bolhollane: the lane at Bull Hollow.",
+  "source": "Wikipedia: Bollo Lane",
+  "year": 1408,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-iranian-library",
+  "kind": "modern",
+  "score": 5,
+  "place": "Library for Iranian Studies, Acton",
+  "points": [
+   [
+    51.5075,
+    -0.27528,
+    300
+   ]
+  ],
+  "line": "Did you know, an Acton library of Persian books began in 1991 with just 2,500?",
+  "fact": "The Library for Iranian Studies, a Persian library in Acton, opened in 1991 with only 2,500 books in rented rooms. It grew to over 30,000.",
+  "source": "Wikipedia: Library for Iranian Studies",
+  "year": 1991,
+  "topic": "books",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-cemetery-split-by-railway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Acton Cemetery, North Acton",
+  "points": [
+   [
+    51.52332,
+    -0.2641,
+    350
+   ]
+  ],
+  "line": "Did you know, a railway was built straight through Acton Cemetery?",
+  "fact": "In 1903 a railway was built right through Acton Cemetery, opened only 8 years before, cutting it in two. A metal bridge joined the halves.",
+  "source": "Wikipedia: Acton Cemetery",
+  "year": 1903,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-e-french-nuns-irish-mass",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Our Lady of Lourdes Church, Acton",
+  "points": [
+   [
+    51.5068,
+    -0.2697,
+    300
+   ]
+  ],
+  "line": "Did you know, Irish workers once came to Acton for Mass in a house of French nuns?",
+  "fact": "From 1805 French nuns and a priest kept a chapel in Acton House, and Irish workers came over from Turnham Green to hear Mass there.",
+  "source": "Wikipedia: Our Lady of Lourdes Church, Acton",
+  "year": 1805,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-ealing-club-stones",
+  "kind": "modern",
+  "score": 9,
+  "place": "Ealing Jazz Club, The Broadway, Ealing",
+  "points": [
+   [
+    51.51444,
+    -0.3025,
+    250
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones first came together in a basement club on The Broadway, Ealing?",
+  "fact": "In 1962 Mick Jagger and Keith Richards met Brian Jones at the Ealing Jazz Club, a basement on The Broadway, and the Rolling Stones came together.",
+  "source": "Wikipedia: Ealing Jazz Club",
+  "year": 1962,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-fox-wood-reservoir",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fox Wood, Ealing",
+  "points": [
+   [
+    51.5264,
+    -0.299,
+    400
+   ]
+  ],
+  "line": "Did you know, an Ealing reservoir was drained in 1943 so German bombers couldn't steer by it?",
+  "fact": "Fox Wood in Ealing was once part of Fox Reservoir. The reservoir was drained in 1943 so German bombers couldn't use its water to find their way.",
+  "source": "Wikipedia: Fox Wood",
+  "year": 1943,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-blondin-northfields",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Niagara House, Northfield Avenue, Northfields",
+  "points": [
+   [
+    51.4994,
+    -0.31417,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the man who crossed Niagara Falls on a tightrope retired to Northfields?",
+  "fact": "Charles Blondin, the tightrope walker who crossed Niagara Falls, retired to Northfields in 1886. Blondin Park and Niagara Avenue are named after him.",
+  "source": "Wikipedia: Northfields, London",
+  "year": 1886,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-quincy-adams-little-ealing",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Little Boston House, Windmill Road, Northfields",
+  "points": [
+   [
+    51.4994,
+    -0.31417,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a future President of the United States lived on Windmill Road in Little Ealing?",
+  "fact": "John Quincy Adams, later the 6th President of the United States, lived at Little Boston House on Windmill Road, Little Ealing, from 1815 to 1817.",
+  "source": "Wikipedia: Northfields, London",
+  "year": 1815,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-dusty-springfield-convent",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Anne's Convent School, Little Ealing Lane, Northfields",
+  "points": [
+   [
+    51.4994,
+    -0.31417,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the singer Dusty Springfield went to a convent school in Northfields?",
+  "fact": "In the 1950s the pop singer Dusty Springfield was a schoolgirl at St Anne's Convent School on Little Ealing Lane, Northfields.",
+  "source": "Wikipedia: Northfields, London",
+  "year": 1955,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-jackass-common",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Northfields Allotments, Northfields",
+  "points": [
+   [
+    51.50639,
+    -0.31833,
+    300
+   ]
+  ],
+  "line": "Did you know, the Northfields Allotments were once a common nicknamed Jackass Common?",
+  "fact": "Before 1832 the Northfields Allotments were Ealing Dean Common, known as Jackass Common for the donkey and pony races held on it every summer.",
+  "source": "Wikipedia: Northfields Allotments",
+  "year": 1832,
+  "topic": "traditions",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-hanwell-town-geordies",
+  "kind": "modern",
+  "score": 7,
+  "place": "Reynolds Field, Perivale",
+  "points": [
+   [
+    51.53252,
+    -0.32895,
+    300
+   ]
+  ],
+  "line": "Did you know, Hanwell's football club took Newcastle's stripes because men from Newcastle founded it?",
+  "fact": "Hanwell Town, the football club, was set up in 1920 by men from Newcastle working in Hanwell, so it took Newcastle United's black and white stripes.",
+  "source": "Wikipedia: Hanwell Town F.C.",
+  "year": 1920,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-hoover-camouflage",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hoover Building, Perivale",
+  "points": [
+   [
+    51.5336,
+    -0.31889,
+    300
+   ]
+  ],
+  "line": "Did you know, the Hoover Building in Perivale was camouflaged in the Second World War?",
+  "fact": "In the Second World War the Hoover Building, a Perivale vacuum cleaner factory, made aircraft parts and was camouflaged against German bombers.",
+  "source": "Wikipedia: Hoover Building",
+  "year": 1940,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-hoover-costello-song",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hoover Building, Perivale",
+  "points": [
+   [
+    51.5336,
+    -0.31889,
+    300
+   ]
+  ],
+  "line": "Did you know, the singer Elvis Costello wrote a song about the Hoover Building in Perivale?",
+  "fact": "The singer Elvis Costello's 1980 song Hoover Factory describes the Art Deco Hoover Building in Perivale and where it stands in Greater London.",
+  "source": "Wikipedia: Hoover Building",
+  "year": 1980,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-horsenden-chert",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Horsenden Hill, Perivale",
+  "points": [
+   [
+    51.5474,
+    -0.32128,
+    600
+   ]
+  ],
+  "line": "Did you know, the gravel on top of Horsenden Hill came from Surrey, carried by an ancient river?",
+  "fact": "Horsenden Hill's gravel cap holds chert, a stone found only in Surrey. A river flowing up from the south left it there over half a million years ago.",
+  "source": "Wikipedia: Horsenden Hill",
+  "year": -500000,
+  "topic": "nature",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-horsenden-iron-age",
+  "kind": "prehistory",
+  "score": 6,
+  "place": "Horsenden Hill, Perivale",
+  "points": [
+   [
+    51.5474,
+    -0.32128,
+    600
+   ]
+  ],
+  "line": "Did you know, Iron Age people lived on top of Horsenden Hill 2500 years ago?",
+  "fact": "Iron Age people settled on Horsenden Hill in Perivale about 2500 years ago, leaving behind large amounts of pottery.",
+  "source": "Wikipedia: Horsenden Hill",
+  "year": -500,
+  "topic": "ancient",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-perivale-hay",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Perivale",
+  "points": [
+   [
+    51.5383,
+    -0.3192,
+    600
+   ]
+  ],
+  "line": "Did you know, almost all of Perivale once grew hay for London's horses?",
+  "fact": "By 1839 almost all of Perivale's farmland grew hay for London's horses, after the Paddington branch of the Grand Union Canal opened in 1801.",
+  "source": "Wikipedia: Perivale",
+  "year": 1839,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-perivale-doctor-who",
+  "kind": "modern",
+  "score": 7,
+  "place": "Medway Parade, Perivale",
+  "points": [
+   [
+    51.5383,
+    -0.3192,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the BBC's Doctor Who made Perivale the hometown of the Doctor's companion Ace?",
+  "fact": "In 1989 the BBC's Doctor Who made Perivale home to Ace, the Doctor's companion, and filmed the story Survival on Medway Parade and Horsenden Hill.",
+  "source": "Wikipedia: Perivale",
+  "year": 1989,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-perivale-wood-selborne",
+  "kind": "modern",
+  "score": 6,
+  "place": "Perivale Wood, Perivale",
+  "points": [
+   [
+    51.54,
+    -0.329,
+    400
+   ]
+  ],
+  "line": "Did you know, Perivale Wood became a bird sanctuary in 1902?",
+  "fact": "In 1902 the Selborne Society, set up to honour the naturalist Gilbert White, began running Perivale Wood as a bird sanctuary.",
+  "source": "Wikipedia: Perivale Wood",
+  "year": 1902,
+  "topic": "nature",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-st-marys-perivale-a40",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Mary's Church, Perivale Lane, Perivale",
+  "points": [
+   [
+    51.5319,
+    -0.3229,
+    300
+   ]
+  ],
+  "line": "Did you know, the A40 cut Perivale's medieval church off from its own parish?",
+  "fact": "St Mary's, Perivale's medieval church, was cut off from nearly all its parish by the busy A40. The parish was dissolved in 1972.",
+  "source": "Wikipedia: St Mary's Perivale",
+  "year": 1972,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-whetnall-spencer-tracy",
+  "kind": "modern",
+  "score": 7,
+  "place": "8 Castlebar Hill, Ealing",
+  "points": [
+   [
+    51.5214,
+    -0.3121,
+    300
+   ]
+  ],
+  "line": "Did you know, the film star Spencer Tracy helped open a hostel for deaf and blind children on Castlebar Hill?",
+  "fact": "In 1953 the film star Spencer Tracy helped open a Castlebar Hill hostel for deaf and blind children, set up by the ear doctor Edith Whetnall.",
+  "source": "Wikipedia: Castlebar Hill",
+  "year": 1953,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-st-davids-lady-kerr",
+  "kind": "modern",
+  "score": 6,
+  "place": "St David's Home, Castlebar Hill, Ealing",
+  "points": [
+   [
+    51.52222,
+    -0.31472,
+    250
+   ]
+  ],
+  "line": "Did you know, a grieving mother set up a Castlebar Hill home for disabled servicemen in 1918?",
+  "fact": "St David's Home on Castlebar Hill, for disabled servicemen, was set up in 1918 by Lady Anne Kerr in memory of her son David, killed in 1914 aged 21.",
+  "source": "Wikipedia: St David's Home",
+  "year": 1918,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-st-peters-not-st-andrew",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Peter's Church, Mount Park Road, Ealing",
+  "points": [
+   [
+    51.5222,
+    -0.30445,
+    250
+   ]
+  ],
+  "line": "Did you know, St Peter's Church in North Ealing was meant to be called St Andrew's?",
+  "fact": "St Peter's Church, North Ealing, was meant to be St Andrew's. When Presbyterians began building nearby in 1889, Anglicans gave up the Scottish saint.",
+  "source": "Wikipedia: St Peter's Church, Ealing",
+  "year": 1889,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-questors-stoppard",
+  "kind": "modern",
+  "score": 8,
+  "place": "Questors Theatre, Ealing",
+  "points": [
+   [
+    51.5116,
+    -0.3097,
+    250
+   ]
+  ],
+  "line": "Did you know, an early version of Tom Stoppard's Rosencrantz and Guildenstern Are Dead was staged in Ealing?",
+  "fact": "In 1964 the Questors, an Ealing amateur theatre, staged a one-act play by Tom Stoppard that grew into Rosencrantz and Guildenstern Are Dead.",
+  "source": "Wikipedia: The Questors Theatre",
+  "year": 1964,
+  "topic": "books",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-drayton-court-ho-chi-minh",
+  "kind": "modern",
+  "score": 9,
+  "place": "The Drayton Court, West Ealing",
+  "points": [
+   [
+    51.51412,
+    -0.31941,
+    250
+   ]
+  ],
+  "line": "Did you know, Hồ Chí Minh, Vietnam's revolutionary leader, once worked in an Ealing hotel kitchen?",
+  "fact": "In 1914 Hồ Chí Minh, later the revolutionary leader of Vietnam, worked in the kitchens of the Drayton Court, an Ealing hotel.",
+  "source": "Wikipedia: The Drayton Court",
+  "year": 1914,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-west-ealing-milk-platform",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Ealing station, West Ealing",
+  "points": [
+   [
+    51.5137,
+    -0.3203,
+    300
+   ]
+  ],
+  "line": "Did you know, West Ealing station had its own platform for milk trains?",
+  "fact": "West Ealing station once had its own milk train platform, serving the London Co-operative Society's main creamery right next door.",
+  "source": "Wikipedia: West Ealing railway station",
+  "year": 1950,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-ealing-broadway-disc-signs",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ealing Broadway station, Ealing",
+  "points": [
+   [
+    51.51472,
+    -0.30139,
+    300
+   ]
+  ],
+  "line": "Did you know, Ealing Broadway's District line platforms kept a sign older than the Underground roundel?",
+  "fact": "Ealing Broadway's District line platforms kept one original solid-disc Underground sign, used before Edward Johnston designed the roundel in 1919.",
+  "source": "Wikipedia: Ealing Broadway station",
+  "year": 1919,
+  "topic": "design",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-perceval-house",
+  "kind": "modern",
+  "score": 7,
+  "place": "Perceval House, Uxbridge Road, Ealing",
+  "points": [
+   [
+    51.51316,
+    -0.30758,
+    300
+   ]
+  ],
+  "line": "Did you know, Ealing's council offices were named after a prime minister who was assassinated?",
+  "fact": "Perceval House, Ealing's council offices, was named in 1990 after Spencer Perceval, the prime minister assassinated in 1812, who lived in Ealing.",
+  "source": "Wikipedia: Ealing Town Hall",
+  "year": 1990,
+  "topic": "politics",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-soane-sells-pitzhanger",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Pitzhanger Manor, Walpole Park, Ealing",
+  "points": [
+   [
+    51.511,
+    -0.30717,
+    300
+   ]
+  ],
+  "line": "Did you know, the architect John Soane sold his Ealing country house after just a few years?",
+  "fact": "The architect Sir John Soane built Pitzhanger Manor, Ealing, for a line of architects, his sons first. He sold it in 1810 after falling out with both.",
+  "source": "Wikipedia: Pitzhanger Manor",
+  "year": 1810,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-eliza-soane-rakes-progress",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Pitzhanger Manor, Walpole Park, Ealing",
+  "points": [
+   [
+    51.511,
+    -0.30717,
+    300
+   ]
+  ],
+  "line": "Did you know, Hogarth's A Rake's Progress was bought by the architect John Soane's wife?",
+  "fact": "In 1802 Eliza Soane, wife of the architect Sir John Soane, bought Hogarth's paintings A Rake's Progress, thought to have hung in Pitzhanger Manor.",
+  "source": "Wikipedia: Pitzhanger Manor",
+  "year": 1802,
+  "topic": "art",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-ealing-war-memorial-shuffrey",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ealing War Memorial, Walpole Park, Ealing",
+  "points": [
+   [
+    51.511,
+    -0.30717,
+    300
+   ]
+  ],
+  "line": "Did you know, the architect of Ealing's war memorial lost his own son in the war?",
+  "fact": "Ealing's war memorial, a gateway into Walpole Park, was designed by the local architect Leonard Shuffrey. His own son Gilbert is among its names.",
+  "source": "Wikipedia: Pitzhanger Manor",
+  "year": 1919,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-corfton-road-womens-world-cup",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ealing Cricket Club Ground, Corfton Road, Ealing",
+  "points": [
+   [
+    51.5188,
+    -0.2974,
+    300
+   ]
+  ],
+  "line": "Did you know, Jamaica played Trinidad and Tobago at cricket on Corfton Road, Ealing?",
+  "fact": "In 1973 Ealing Cricket Club's ground on Corfton Road hosted Jamaica against Trinidad and Tobago, a match in the Women's Cricket World Cup.",
+  "source": "Wikipedia: Ealing Cricket Club Ground",
+  "year": 1973,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-hanwell-cemetery-15p",
+  "kind": "modern",
+  "score": 8,
+  "place": "City of Westminster Cemetery, Uxbridge Road, Hanwell",
+  "points": [
+   [
+    51.5078,
+    -0.33162,
+    400
+   ]
+  ],
+  "line": "Did you know, Westminster's council sold its Hanwell cemetery to developers for 15p?",
+  "fact": "In 1987 Westminster City Council sold its cemetery in Hanwell, with two others, to land developers for 15p. The city got it back in 1990.",
+  "source": "Wikipedia: City of Westminster Cemetery, Hanwell",
+  "year": 1987,
+  "topic": "politics",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-christie-parents-south-ealing",
+  "kind": "modern",
+  "score": 6,
+  "place": "South Ealing Cemetery, South Ealing",
+  "points": [
+   [
+    51.49679,
+    -0.30163,
+    400
+   ]
+  ],
+  "line": "Did you know, Agatha Christie's parents are buried in South Ealing Cemetery?",
+  "fact": "Fredrick and Margaret Miller, parents of the crime writer Agatha Christie, are buried in South Ealing Cemetery.",
+  "source": "Wikipedia: South Ealing Cemetery",
+  "year": 1901,
+  "topic": "books",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-eric-gill-hanwell-calvary",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Thomas the Apostle, Boston Road, Hanwell",
+  "points": [
+   [
+    51.5012,
+    -0.33028,
+    250
+   ]
+  ],
+  "line": "Did you know, the sculptor Eric Gill carved a Hanwell church's Calvary on the spot from scaffolding?",
+  "fact": "The sculptor Eric Gill carved the crucifixion scene on St Thomas the Apostle, a Hanwell church, from one block of limestone, working on scaffolding.",
+  "source": "Wikipedia: St Thomas the Apostle, Hanwell",
+  "year": 1934,
+  "topic": "art",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-st-johns-summerhayes",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St John's Church, West Ealing",
+  "points": [
+   [
+    51.50994,
+    -0.31714,
+    250
+   ]
+  ],
+  "line": "Did you know, a father and son ran St John's in West Ealing for its first 64 years?",
+  "fact": "The first two vicars of St John's, West Ealing, were father and son, Julius Summerhayes and Julius James Summerhayes. They served 64 years in all.",
+  "source": "Wikipedia: St John's Church, Ealing",
+  "year": 1876,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-christ-church-rosa-lewis",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Christ the Saviour Church, Ealing Broadway",
+  "points": [
+   [
+    51.5135,
+    -0.30498,
+    250
+   ]
+  ],
+  "line": "Did you know, Ealing Broadway's big Gothic church was paid for by one woman?",
+  "fact": "Christ Church on Ealing Broadway, a Gothic church by the architect George Gilbert Scott, was paid for by one woman, Miss Rosa Frances Lewis.",
+  "source": "Wikipedia: Christ the Saviour Church, Ealing",
+  "year": 1850,
+  "topic": "religion",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-m-ealing-rugby-1869",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Trailfinders Sports Ground, West Ealing",
+  "points": [
+   [
+    51.52517,
+    -0.33004,
+    400
+   ]
+  ],
+  "line": "Did you know, Ealing's rugby club played its first match before the Rugby Football Union existed?",
+  "fact": "Ealing Trailfinders, the West Ealing rugby club, played its first match on Ealing Common in 1869, two years before the Rugby Football Union began.",
+  "source": "Wikipedia: Ealing Trailfinders Rugby Club",
+  "year": 1869,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-gasholder-lh",
+  "kind": "modern",
+  "score": 9,
+  "place": "Southall Gas Works, Southall",
+  "points": [
+   [
+    51.5055,
+    -0.39175,
+    400
+   ]
+  ],
+  "line": "Did you know, a Southall gasholder had large letters painted on it to guide pilots to Heathrow?",
+  "fact": "In the mid-1960s the letters LH and an arrow were painted on a Southall gasholder, because pilots kept mixing up Heathrow with RAF Northolt.",
+  "source": "Wikipedia: Southall",
+  "year": 1965,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-motto-omnibus",
+  "kind": "modern",
+  "score": 8,
+  "place": "Southall Town Hall, High Street, Southall",
+  "points": [
+   [
+    51.5113,
+    -0.3752,
+    300
+   ]
+  ],
+  "line": "Did you know, Southall's motto For All came from the Latin word omnibus?",
+  "fact": "Southall's 1936 coat of arms bore the motto For All, which translates the Latin omnibus. It honoured the town's AEC factory, maker of London's buses.",
+  "source": "Wikipedia: Municipal Borough of Southall",
+  "year": 1936,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-maypole-dairy-margarine",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Maypole Dairy, Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Southall's Maypole Dairy made margarine, not milk?",
+  "fact": "In 1894 Otto Monsted, a Danish margarine maker, built the Maypole Dairy in Southall. It became one of the biggest margarine works in the world.",
+  "source": "Wikipedia: Southall",
+  "year": 1894,
+  "topic": "work",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-welsh-accents",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "line": "Did you know, Welsh accents were common in Southall in the 1930s?",
+  "fact": "In the 1920s and 1930s many Welsh people moved to Southall to escape hard times at home. For years, Welsh accents were heard all over the town.",
+  "source": "Wikipedia: Southall",
+  "year": 1925,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-martin-brothers-soap-works",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Grand Union Canal, Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Martinware pottery was made in an old Southall soap works?",
+  "fact": "In 1877 the Martin Brothers, potters, moved into an old soap works by the canal in Southall. They made their Martinware stoneware there until 1923.",
+  "source": "Wikipedia: Southall",
+  "year": 1877,
+  "topic": "art",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-horse-market",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "line": "Did you know, Southall had a horse market until 2007?",
+  "fact": "Until 2007 Southall held a horse market. It ran for 100 years and sold goats, pigs, harness and carts as well as working horses.",
+  "source": "Wikipedia: Southall",
+  "year": 2007,
+  "topic": "animals",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hamborough-cold-war-bunker",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hamborough Primary School, Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Southall primary school had a Cold War command bunker under it?",
+  "fact": "The wartime bunkers at Hamborough Primary School in Southall were enlarged in the Cold War into a command centre for London's civil defence.",
+  "source": "Wikipedia: Southall",
+  "year": 1955,
+  "topic": "secrets",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-clarence-street-laine-middleton",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clarence Street, Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Cleo Laine and Carole Middleton both grew up on the same Southall street?",
+  "fact": "Clarence Street in Southall raised two well-known women: the jazz singer Cleo Laine and Carole Middleton, mother of the Princess of Wales.",
+  "source": "Wikipedia: Southall",
+  "year": 1927,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-glassy-junction-rupees",
+  "kind": "modern",
+  "score": 7,
+  "place": "Glassy Junction, South Road, Southall",
+  "points": [
+   [
+    51.50735,
+    -0.37802,
+    250
+   ]
+  ],
+  "line": "Did you know, a Southall pub took Indian rupees across the bar?",
+  "fact": "Glassy Junction, a pub on South Road in Southall from 1993 to 2011, took payment in Indian rupees as well as British pounds.",
+  "source": "Wikipedia: Glassy Junction, Southall",
+  "year": 1993,
+  "topic": "shops",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-studios-hangar",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southall Studios, Gladstone Road, Southall",
+  "points": [
+   [
+    51.504,
+    -0.3838,
+    300
+   ]
+  ],
+  "line": "Did you know, Southall's film studio started life in an aircraft hangar?",
+  "fact": "In 1924 the film pioneer G. B. Samuelson turned an old aircraft hangar on Gladstone Road in Southall into a film studio, Southall Studios.",
+  "source": "Wikipedia: Southall Studios",
+  "year": 1924,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-studios-locarno",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southall Studios, Gladstone Road, Southall",
+  "points": [
+   [
+    51.504,
+    -0.3838,
+    300
+   ]
+  ],
+  "line": "Did you know, a Southall film studio became a wartime dance hall?",
+  "fact": "From January to November 1940 Southall Studios, a film studio, was the Locarno dance hall. It was fined twice that summer for breaking the blackout.",
+  "source": "Wikipedia: Southall Studios",
+  "year": 1940,
+  "topic": "war",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-southall-studios-jessner",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southall Studios, Gladstone Road, Southall",
+  "points": [
+   [
+    51.504,
+    -0.3838,
+    300
+   ]
+  ],
+  "line": "Did you know, a German exile from Hitler directed a film in Southall in secret?",
+  "fact": "The 1935 film Children of the Fog, made at Southall Studios, was directed anonymously by Leopold Jessner, a German Jew in exile from Hitler.",
+  "source": "Wikipedia: Southall Studios",
+  "year": 1935,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hambrough-tavern-1981",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hambrough Tavern, The Broadway, Southall",
+  "points": [
+   [
+    51.51111,
+    -0.37556,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Southall pub burned down in a riot over a punk gig in 1981?",
+  "fact": "In July 1981 the Hambrough Tavern, a pub on the Broadway in Southall, burned down in a riot that began over a skinhead punk gig held there.",
+  "source": "Wikipedia: Southall",
+  "year": 1981,
+  "topic": "politics",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-three-bridges-brunel-last",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Three Bridges, Windmill Lane, Southall",
+  "points": [
+   [
+    51.5044,
+    -0.35543,
+    300
+   ]
+  ],
+  "line": "Did you know, Brunel's last big project was a three-level crossing in Southall?",
+  "fact": "The Three Bridges in Southall, where a road crosses a canal that crosses a railway, was the engineer Brunel's last major project before his death.",
+  "source": "Wikipedia: Three Bridges, London",
+  "year": 1856,
+  "topic": "transport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-trumpers-crossing-halte",
+  "kind": "modern",
+  "score": 7,
+  "place": "Trumpers Crossing Halte, Hanwell",
+  "points": [
+   [
+    51.5026,
+    -0.3441,
+    300
+   ]
+  ],
+  "line": "Did you know, a station near Hanwell used the French spelling Halte?",
+  "fact": "Trumpers Crossing Halte, a tiny station near Hanwell, used the French spelling because the railway thought the English word Halt unsuitable.",
+  "source": "Wikipedia: Trumpers Crossing Halte railway station",
+  "year": 1904,
+  "topic": "names",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hanwell-asylum-brewery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Bernard's Hospital, Southall",
+  "points": [
+   [
+    51.5064,
+    -0.3516,
+    350
+   ]
+  ],
+  "line": "Did you know, Hanwell Asylum had its own brewery?",
+  "fact": "Hanwell Asylum, a mental hospital opened in 1831, brewed its own beer. It shut the brewery after an 1888 law began sending it drunkards for treatment.",
+  "source": "Wikipedia: St Bernard's Hospital, Hanwell",
+  "year": 1888,
+  "topic": "everyday",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hilda-wolsey-roof",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Bernard's Hospital, Southall",
+  "points": [
+   [
+    51.5064,
+    -0.3516,
+    350
+   ]
+  ],
+  "line": "Did you know, a Hanwell Asylum nurse saved a patient on the roof in 1910?",
+  "fact": "In 1910 Hilda Wolsey, a nurse at Hanwell Asylum, followed a patient onto the ward roof and held on to her until help came. She won a bravery medal.",
+  "source": "Wikipedia: St Bernard's Hospital, Hanwell",
+  "year": 1910,
+  "topic": "people",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hanwell-asylum-pygmalion",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Bernard's Hospital, Southall",
+  "points": [
+   [
+    51.5064,
+    -0.3516,
+    350
+   ]
+  ],
+  "line": "Did you know, Shaw's play Pygmalion has a joke about the Hanwell asylum?",
+  "fact": "In George Bernard Shaw's 1914 play Pygmalion, the accent expert Professor Higgins is jokingly told he comes from Hanwell Insane Asylum.",
+  "source": "Wikipedia: St Bernard's Hospital, Hanwell",
+  "year": 1914,
+  "topic": "books",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-fox-inn-drovers",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Fox, Green Lane, Hanwell",
+  "points": [
+   [
+    51.5044,
+    -0.3434,
+    250
+   ]
+  ],
+  "line": "Did you know, cattle drovers stopped for a drink in Hanwell on the way to London?",
+  "fact": "Green Lane in Hanwell was a drove road for cattle bound for London. At the Fox, an 1848 pub, drovers drank while their animals grazed on the heath.",
+  "source": "Wikipedia: The Fox Inn, Hanwell",
+  "year": 1848,
+  "topic": "everyday",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-billy-wells-gong",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Mary's Church, Church Road, Hanwell",
+  "points": [
+   [
+    51.51375,
+    -0.34761,
+    250
+   ]
+  ],
+  "line": "Did you know, the boxer who struck the Rank film gong rests in a Hanwell church?",
+  "fact": "Bombardier Billy Wells, the heavyweight boxer who struck the gong at the start of Rank films, has his ashes in the crypt of St Mary's Church, Hanwell.",
+  "source": "Wikipedia: St Mary's Church, Hanwell",
+  "year": 1967,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-st-marys-hanwell-horrors",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary's Church, Church Road, Hanwell",
+  "points": [
+   [
+    51.51375,
+    -0.34761,
+    250
+   ]
+  ],
+  "line": "Did you know, the architect of Hanwell's St Mary's Church called it a mass of horrors?",
+  "fact": "St Mary's Church in Hanwell, opened in 1842, was an early church by the architect George Gilbert Scott. He later called it \"a mass of horrors\".",
+  "source": "Wikipedia: St Mary's Church, Hanwell",
+  "year": 1842,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-jim-marshall-hanwell-shop",
+  "kind": "modern",
+  "score": 7,
+  "place": "Uxbridge Road, Hanwell",
+  "points": [
+   [
+    51.5089,
+    -0.3376,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Marshall amplifiers started in a small shop in Hanwell?",
+  "fact": "Jim Marshall began making his Marshall amplifiers at a small Hanwell shop he opened in 1962. So many players came that bands formed there.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1962,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-deep-purple-in-rock",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hanwell Community Centre, Hanwell",
+  "points": [
+   [
+    51.5089,
+    -0.3376,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Deep Purple rehearsed In Rock in an old Hanwell school?",
+  "fact": "The rock band Deep Purple rehearsed their 1970 album Deep Purple in Rock at Hanwell Community Centre, once a school for poor children.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1970,
+  "topic": "music",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-birth-of-beatles-park-hotel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Park Hotel, Greenford Avenue, Hanwell",
+  "points": [
+   [
+    51.5089,
+    -0.3376,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hanwell pub's old theatre stood in for Hamburg in a Beatles film?",
+  "fact": "For the 1979 film Birth of the Beatles, a disused theatre by the Park Hotel, a Hanwell pub, was made up as the Kaiserkeller, a Hamburg club.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1979,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-carry-on-constable-library",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hanwell Library, Hanwell",
+  "points": [
+   [
+    51.5089,
+    -0.3376,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hanwell Library was a police station in a Carry On film?",
+  "fact": "In the 1960 comedy film Carry On Constable, Hanwell Library played the police station in the outdoor shots.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1960,
+  "topic": "film",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hanwell-zoo-quarantine",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brent Lodge Park, Hanwell",
+  "points": [
+   [
+    51.51375,
+    -0.34761,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hanwell Zoo took in animals nobody claimed from quarantine?",
+  "fact": "Hanwell's small zoo in Brent Lodge Park grew from a pen for unwanted pet rabbits. Then came imported animals left unclaimed after quarantine.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1931,
+  "topic": "animals",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-hanwell-saxon-graves",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hanwell Common, Hanwell",
+  "points": [
+   [
+    51.5089,
+    -0.3376,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, gravel diggers found Saxon graves on Hanwell Common in 1886?",
+  "fact": "In 1886 gravel diggers on Hanwell Common found seven Saxon graves from the 5th or 6th century. Some of the men were buried with iron spears.",
+  "source": "Wikipedia: Hanwell",
+  "year": 1886,
+  "topic": "ancient",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-greenford-ready-brek",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lyons factory, Greenford",
+  "points": [
+   [
+    51.5299,
+    -0.3628,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Ready Brek was developed at a Greenford factory?",
+  "fact": "Ready Brek, the breakfast cereal, was developed in the 1950s at the J. Lyons and Co. food factory in Greenford, beside the Grand Union Canal.",
+  "source": "Wikipedia: Greenford",
+  "year": 1955,
+  "topic": "invention",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-tir-chonaill-gaels-donegal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Tír Chonaill Gaels, Greenford",
+  "points": [
+   [
+    51.54635,
+    -0.33495,
+    400
+   ]
+  ],
+  "line": "Did you know, a Greenford Gaelic football club was started by Donegal men in 1962?",
+  "fact": "Tír Chonaill Gaels, a Gaelic football club based in Greenford, was set up in 1962 by men from County Donegal in Ireland.",
+  "source": "Wikipedia: Tír Chonaill Gaels",
+  "year": 1962,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-northolt-population-boom",
+  "kind": "modern",
+  "score": 7,
+  "place": "Northolt",
+  "points": [
+   [
+    51.54667,
+    -0.37,
+    600
+   ]
+  ],
+  "line": "Did you know, Northolt grew from 904 people in 1921 to 26,000 by 1961?",
+  "fact": "Northolt had just 904 people in 1921. By 1961 it had 26,000, after the A40 was built through it in 1935 and thousands of council homes followed.",
+  "source": "Wikipedia: Northolt",
+  "year": 1935,
+  "topic": "everyday",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-northolt-pony-racecourse",
+  "kind": "modern",
+  "score": 7,
+  "place": "Racecourse Estate, Northolt",
+  "points": [
+   [
+    51.5574,
+    -0.3595,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Northolt had a pony racecourse, opened in 1929?",
+  "fact": "Northolt Park had a pony racecourse from 1929. It was built over in the 1950s, but a long flat strip of the old track was left beside Mandeville Road.",
+  "source": "Wikipedia: Northolt",
+  "year": 1929,
+  "topic": "sport",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-northala-wembley-rubble",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northala Fields, Northolt",
+  "points": [
+   [
+    51.5401,
+    -0.37379,
+    500
+   ]
+  ],
+  "line": "Did you know, Northolt's hills are made of the old Wembley Stadium?",
+  "fact": "The four man-made hills of Northala Fields, a Northolt park beside the A40, were built from the rubble of the original Wembley Stadium.",
+  "source": "Wikipedia: Northala Fields",
+  "year": 2003,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-st-mary-northolt-buttresses",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Northolt",
+  "points": [
+   [
+    51.5439,
+    -0.36896,
+    250
+   ]
+  ],
+  "line": "Did you know, Northolt's old church was propped up so it wouldn't slide down its hill?",
+  "fact": "In about 1718 St Mary's in Northolt, a medieval church, got twin brick buttresses on its west wall, as people feared it might slip down the hill.",
+  "source": "Wikipedia: St Mary with St Richard, Northolt",
+  "year": 1718,
+  "topic": "buildings",
+  "area": "Ealing"
+ },
+ {
+  "id": "ea-w-ealing-lawn-tennis-women",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Leonards Road, West Ealing",
+  "points": [
+   [
+    51.509,
+    -0.33998,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a West Ealing tennis club produced three Wimbledon singles champions?",
+  "fact": "Three women from Ealing Lawn Tennis Club, founded in West Ealing in 1882, won Wimbledon singles titles again and again between 1886 and 1906.",
+  "source": "Wikipedia: West Ealing",
+  "year": 1886,
+  "topic": "sport",
+  "area": "Ealing"
+ }
+]
