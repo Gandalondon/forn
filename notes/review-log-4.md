@@ -69,3 +69,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 3 Dec 2026, morning: extra area run 9 (no answers to log)
 - Spot check batches 21 (Camden and Croydon) and 22 (areas 22 to 33) still unanswered: collections empty, no comments. Nothing pulled.
 - Wandsworth (111) and Richmond upon Thames (122) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 31 of 236 (13%): people and places left unexplained (the New Model Army, Barn Elms, Doughty House, Lady Howe), garbled cards (the Morris windows, the Kilmorey Mausoleum's moves, Wren's back pay) and stray second details. 28 fixed, 3 dropped before shipping.
+
+## 3 Dec 2026, 09:06: spot check batch 22 (areas 22 to 33, shipped on the gate 2 and 3 Dec)
+- 12 of 12 new kept, 8 of 8 older kept, all four nights rated good. No notes, no comments.
+- Nothing pulled from spots.json. Reject rate: 22: 0 of 12.
+- The sample fell north and east (Newham, Waltham Forest, Redbridge, Havering, Barking and Dagenham, Hackney, Islington, Haringey, Kingston): the six-writer extra runs hold Tony's bar. Keep the same brief and gate. Batch 21 (Camden and Croydon) is the only page still open.

@@ -40,7 +40,7 @@ After launch
 - Knock-on: the 28/24px step-down adds two font sizes to the card while any long card remains; once all shipped cards are 150 characters or less, check none trigger it and remove the two .long rules.
 
 ## Open area review pages (nightly run reads these first)
-- **Spot check batch 22 (not blocking): https://claude.ai/artifact/J6uMzXujNeq4LbAvoK6BkR** (12 new of 20 cards over four nights, drawn from everything shipped 2 and 3 Dec: areas 22 to 33; answers in collection review-batch-22, empty at publish, 3 Dec 02:20).
+- Closed 3 Dec, 09:06: spot check batch 22 (areas 22 to 33, shipped 2 and 3 Dec): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled.
 - **Spot check batch 21 (not blocking): https://claude.ai/artifact/YH2cG3zKRt2UgJ6CSi5Edn** (Camden and Croydon, 12 new of 20 cards over four nights; answers in collection review-batch-21, empty at publish, 2 Dec 02:20).
 - None open. Closed 1 Dec, 14:05: spot check batch 20 (City and Greenwich): 12 of 12 new kept, 8 of 8 older kept, all four nights good, no notes or comments. Nothing pulled.
 - Closed 1 Dec, earlier: batch 19 (12 of 12 kept; Lambeth shipped). Closed 30 Nov: batches 16, 17 and 18 (notes/review-log-4.md).
