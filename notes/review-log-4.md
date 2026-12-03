@@ -92,3 +92,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - Spot check batch 23 (quality pass) still unanswered: collection empty. Nothing pulled.
 - Merton, Tony's home borough, shipped on the automatic gate in two halves, west (65) and east (66), and went to the spot-check backlog (no page this run). The blind read flagged 28 of 140 (20%): things left unexplained (Cannizaro House, Cinque Cottages, Motes Firs), stray second details (the Fox and Grapes, North Morden), a few confusing cards (Fishpond Wood's pollen, Merton Grove) and thin ones. 19 fixed, 9 dropped before shipping. Merton's Wikipedia seam is nearly used up.
 
+
+## 3 Dec 2026, late evening: extra area run 12 (no answers to log)
+- Spot check batch 23 (quality pass) still unanswered: collection empty. Nothing pulled.
+- Second passes on Bexley (55) and Hammersmith and Fulham (89) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 25 of 153 (16%): unexplained people and things (Rose Bruford College, the GLC, Alfred Drury, Renton), garbled cards (the Welling cannon, the Grove Road bananas, the Golden Lion), stray second facts (Yeats) and dull ones. 16 fixed, 9 dropped before shipping. Bexley's Wikipedia seam is used up.

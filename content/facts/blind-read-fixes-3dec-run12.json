@@ -1,0 +1,131 @@
+{
+ "fixed": [
+  {
+   "id": "bx2-n-thamesmead-homes-upstairs",
+   "old": "The 1953 flood had swamped the marshes, so the first homes in Thamesmead were built with living space upstairs and garages on the ground floor.",
+   "new": "Thamesmead's marshes were underwater in the Flood of 1953, so its first homes, from 1968, had living space upstairs and garages on the ground floor."
+  },
+  {
+   "id": "bx2-s-magill-breathing-tube",
+   "old": "At Sidcup's Queen's Hospital from 1919, the anaesthetist Ivan Magill gave gas through a tube down the windpipe, as masks hid the faces being rebuilt.",
+   "new": "At Queen's Hospital, Sidcup, surgeons rebuilt soldiers' faces. As masks got in the way, the anaesthetist Ivan Magill gave anaesthetic down a tube."
+  },
+  {
+   "id": "bx2-s-theatre-of-black-women",
+   "old": "Bernardine Evaristo, later a Booker Prize winner, met two fellow students at Rose Bruford College and founded Theatre of Black Women with them.",
+   "new": "At Rose Bruford College, a Lamorbey drama school, Bernardine Evaristo, later a Booker Prize winner, co-founded a theatre company of black women."
+  },
+  {
+   "id": "bx2-s-danson-oxford-history",
+   "old": "In 1622 the scholar William Camden bought the manor of Bexley, Danson's lands included, and gave it to Oxford University to fund a history chair.",
+   "new": "In 1622 the scholar William Camden bought the manor of Bexley, Danson's lands among it, and gave it to Oxford University to pay a history professor."
+  },
+  {
+   "id": "bx2-s-bexley-ohio",
+   "old": "A suburb of Columbus in Ohio is called Bexley after this one. James Kilbourne, an early resident with family roots in Bexley, suggested the name.",
+   "new": "Bexley, a suburb of Columbus in Ohio, was named after Bexley in England by James Kilbourne, an early resident whose family came from there."
+  },
+  {
+   "id": "bx2-s-civic-offices-pagoda",
+   "old": "Bexley council's offices on Watling Street in Bexleyheath began as the Woolwich Building Society's head office, designed in the style of a pagoda.",
+   "new": "Bexley council's Watling Street offices in Bexleyheath were built in 1989 as the Woolwich Building Society's head office, in the style of a pagoda."
+  },
+  {
+   "id": "hf2-bush-ruji-suruchan",
+   "old": "Ruji Suruchan, a Taiwanese man shown at White City's 1910 Japan–British Exhibition, died there and was buried unmarked as Ruggi Swinehard.",
+   "new": "Ruji Suruchan, a Taiwanese man put on show in a mock village at White City's 1910 exhibition, died there and was buried under a misspelt name."
+  },
+  {
+   "id": "hf2-hw-yeats-godolphin",
+   "old": "From 1877 to 1881 the poet W. B. Yeats went to the Godolphin School on Iffley Road, Hammersmith, then a boys' school. It reopened for girls in 1905.",
+   "new": "From 1877 to 1881 the poet W. B. Yeats was a pupil at the Godolphin School on Iffley Road, Hammersmith, long before it became a school for girls."
+  },
+  {
+   "id": "hf2-hw-grove-road-bananas",
+   "old": "Hammersmith Grove Road, a railway station closed in 1916, ended up storing bananas, kept there until 1954, shortly before it was knocked down.",
+   "new": "Hammersmith Grove Road, a railway station that closed in 1916, was used to store bananas until 1954, shortly before it was knocked down."
+  },
+  {
+   "id": "hf2-hw-town-house-drums",
+   "old": "In the 1980s drummers sought out the Stone Room at the Town House studio, Goldhawk Road, for the drum sound of Phil Collins's song In the Air Tonight.",
+   "new": "Phil Collins's drums on In the Air Tonight made the Stone Room at the Town House, a Goldhawk Road recording studio, a 1980s favourite for drummers."
+  },
+  {
+   "id": "hf2-he-trainspotting-flat",
+   "old": "In the film Trainspotting, the flat Renton shows a couple round as an estate agent was 78A North End Road, opposite West Kensington tube station.",
+   "new": "In the film Trainspotting, the flat its hero shows a young couple round while working as an estate agent was 78A North End Road, West Kensington."
+  },
+  {
+   "id": "hf2-ful-golden-lion-led-zeppelin",
+   "old": "In the 1970s the Golden Lion, a pub on Fulham High Street, was a rock venue where the band Led Zeppelin met while at recording sessions nearby.",
+   "new": "In the 1970s the Golden Lion, a Fulham High Street pub, was where the band Led Zeppelin met up while recording at Manticore, a studio nearby."
+  },
+  {
+   "id": "hf2-ful-stamford-bridge-fulham-refused",
+   "old": "Fulham, the football club, turned down Stamford Bridge for lack of money. Its owner, Gus Mears, then founded Chelsea in 1905 to play there.",
+   "new": "Fulham, the football club, turned down Stamford Bridge for lack of money, so in 1905 the ground's owner, Gus Mears, founded Chelsea to play there."
+  },
+  {
+   "id": "hf2-ful-stamford-bridge-electric-fence",
+   "old": "In 1984–85 Chelsea's chairman Ken Bates put an electric cattle fence round the Stamford Bridge pitch. London's council never let it be switched on.",
+   "new": "In 1984–85 Chelsea's chairman Ken Bates put an electric cattle fence round the Stamford Bridge pitch. The GLC, London's council, never let it be used."
+  },
+  {
+   "id": "hf2-ful-our-lady-rubbish-tip",
+   "old": "In 1922 a Fulham woman whose son died in the First World War bought the rubbish tip and built Our Lady of Perpetual Help, a Catholic church, on it.",
+   "new": "In 1922 a Fulham woman whose son died in the First World War bought a rubbish tip and built a Catholic church on it, Our Lady of Perpetual Help."
+  },
+  {
+   "id": "hf2-ful-glass-house-lowndes",
+   "old": "In 1906 Mary Lowndes, a stained-glass artist, and Alfred Drury built the Glass House studio on Lettice Street. She trained many women artists there.",
+   "new": "In 1906 the stained-glass artist Mary Lowndes had the Glass House studio built on Lettice Street, Fulham. She trained many women glass artists there."
+  }
+ ],
+ "dropped": [
+  {
+   "id": "bx2-n-erith-reckenzaun-classes",
+   "fact": "Anthony Reckenzaun, an Austrian engineer from Graz, set up evening classes at Erith's ironworks, teaching its workmen machine drawing and steam.",
+   "reason": "dull, unexplained person"
+  },
+  {
+   "id": "bx2-n-slade-green-mary-sheffield",
+   "fact": "In 1918 Mary Edith Sheffield, a superintendent at the Thames Ammunition Works on Crayford Marshes by Slade Green, was made an MBE.",
+   "reason": "dull, unexplained person"
+  },
+  {
+   "id": "bx2-n-slade-green-church-hall-lunches",
+   "fact": "In the Second World War a canteen in St Augustine's Church Hall, Slade Green, served up to 250 lunches a day to locals, the school and factories.",
+   "reason": "dull"
+  },
+  {
+   "id": "bx2-n-northumberland-heath-vickers-cottages",
+   "fact": "In 1916 a cottage estate was built in Northumberland Heath to house local workers at Vickers, an arms maker.",
+   "reason": "dull"
+  },
+  {
+   "id": "bx2-n-welling-cannon-munitions-huts",
+   "fact": "A Russian Crimean War cannon was lent to Welling corner to recall the huts built at East Wickham for Woolwich munitions workers in the Great War.",
+   "reason": "garbled, the cannon is a loan (present tense)"
+  },
+  {
+   "id": "bx2-s-maxim-stoneyhurst",
+   "fact": "The gun inventor Hiram Maxim, whose firm had a factory in Crayford, lived from 1884 to 1889 at Stoneyhurst, on the site of St Catherine's School.",
+   "reason": "dull, near the Crayford Maxim card"
+  },
+  {
+   "id": "hf2-bush-st-stephens-housing",
+   "fact": "In 1966 John Asbridge, vicar of St Stephen's, Shepherd's Bush, ran a new housing association for poor parishioners from his church's choir room.",
+   "reason": "dull"
+  },
+  {
+   "id": "hf2-bush-loftus-39-houses",
+   "fact": "In 1948 QPR, the Shepherd's Bush football club, bought its Loftus Road ground and 39 houses in the next streets, selling the houses in the late 1950s.",
+   "reason": "dull"
+  },
+  {
+   "id": "hf2-bush-lester-holloway",
+   "fact": "In 1986 the birdwatcher Lester Holloway fought a British Rail plan for train depots on Scrubs Wood, Wormwood Scrubs, and won concessions.",
+   "reason": "private person, vague"
+  }
+ ]
+}

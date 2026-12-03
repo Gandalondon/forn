@@ -1,13 +1,20 @@
 import json, sys, glob, os, re
 S = os.path.dirname(os.path.abspath(__file__))
 PATCH, cmd = sys.argv[1], sys.argv[2]
-boro = PATCH.split("-")[0]
+boro = {"bx":"bexley"}.get(PATCH.split("-")[0], PATCH.split("-")[0])
 meta = {x["title"]: x for x in json.load(open(f"{S}/{boro}-keep.json"))}
 raw = {}
 for f in glob.glob(f"{S}/raw-{boro}-*/raw.json"):
     raw.update(json.load(open(f)))
 def inpatch(x):
     la = x["lat"]
+    if x.get("patch"): return x["patch"] == PATCH
+    if PATCH == "bx-n": return x.get("boro") == "bexley" and la >= 51.462
+    if PATCH == "bx-s": return x.get("boro") == "bexley" and la < 51.462
+    if PATCH == "hf-bush": return x.get("boro") == "hf" and la >= 51.502
+    if PATCH == "hf-hw": return x.get("boro") == "hf" and 51.488 <= la < 51.502 and x["lng"] < -0.225
+    if PATCH == "hf-he": return x.get("boro") == "hf" and 51.488 <= la < 51.502 and x["lng"] >= -0.225
+    if PATCH == "hf-ful": return x.get("boro") == "hf" and la < 51.488
     if PATCH == "camden-s": return la < 51.530
     if PATCH == "camden-m": return 51.530 <= la < 51.552
     if PATCH == "camden-n": return la >= 51.552

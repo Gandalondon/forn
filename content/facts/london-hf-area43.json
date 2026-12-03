@@ -1,0 +1,1793 @@
+[
+ {
+  "id": "hf2-bush-sindercombe-cromwell-plot",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Miles Sindercombe's cottage, Goldhawk Road",
+  "points": [
+   [
+    51.502,
+    -0.227,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a man living on Goldhawk Road built a musket machine to kill Oliver Cromwell?",
+  "fact": "In 1657 the plotter Miles Sindercombe, of a cottage on Goldhawk Road, planned to ambush Oliver Cromwell with a machine of muskets fixed to a frame.",
+  "source": "Wikipedia: Goldhawk Road",
+  "year": 1657,
+  "topic": "crime",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-bush-theatre-dance-studio",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Bush pub, Shepherd's Bush Green",
+  "points": [
+   [
+    51.5053,
+    -0.22594,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Bush Theatre began in a dancer's old studio above a Shepherd's Bush pub?",
+  "fact": "The Bush Theatre began in 1972 above the Bush, a pub on Shepherd's Bush Green, in a room that had been the dance studio of Lionel Blair, the dancer.",
+  "source": "Wikipedia: Bush Theatre",
+  "year": 1972,
+  "topic": "art",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-empire-bbc-studio",
+  "kind": "modern",
+  "score": 6,
+  "place": "Shepherd's Bush Empire, Shepherd's Bush Green",
+  "points": [
+   [
+    51.50349,
+    -0.22433,
+    300
+   ]
+  ],
+  "line": "Did you know, the Shepherd's Bush Empire music hall was once a BBC television studio?",
+  "fact": "From 1953 to 1991 the Shepherd's Bush Empire, a 1903 music hall, was a BBC television studio, making shows such as Crackerjack and Juke Box Jury.",
+  "source": "Wikipedia: Shepherd's Bush Empire",
+  "year": 1953,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-bushmen-drill-hall",
+  "kind": "modern",
+  "score": 6,
+  "place": "Shepherd's Bush Village Hall, Wood Lane",
+  "points": [
+   [
+    51.5057,
+    -0.22438,
+    300
+   ]
+  ],
+  "line": "Did you know, a Shepherd's Bush home guard of men judged unfit to fight had to bring their own uniforms?",
+  "fact": "In the Great War the Bushmen, volunteers judged unfit to fight, met at a Wood Lane drill hall in Shepherd's Bush, in uniforms they had to supply.",
+  "source": "Wikipedia: Shepherd's Bush Village Hall",
+  "year": 1916,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-lime-grove-beatles",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lime Grove Studios, Lime Grove, Shepherd's Bush",
+  "points": [
+   [
+    51.50361,
+    -0.22722,
+    300
+   ]
+  ],
+  "line": "Did you know, the Beatles first appeared on BBC Television from a Shepherd's Bush studio?",
+  "fact": "The band the Beatles first appeared on BBC Television in April 1963, in a show recorded at Lime Grove Studios, Shepherd's Bush.",
+  "source": "Wikipedia: Shepherd's Bush",
+  "year": 1963,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-queen-charlottes-isolation",
+  "kind": "modern",
+  "score": 6,
+  "place": "Queen Charlotte's Hospital, Goldhawk Road",
+  "points": [
+   [
+    51.502,
+    -0.227,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Goldhawk Road hospital block was built to fight a fever that killed new mothers?",
+  "fact": "In 1931 Queen Charlotte's maternity hospital built an isolation block on Goldhawk Road for childbed fever, a deadly infection of mothers after birth.",
+  "source": "Wikipedia: Queen Charlotte's and Chelsea Hospital",
+  "year": 1931,
+  "topic": "science",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-stadium-olympic-pool",
+  "kind": "modern",
+  "score": 7,
+  "place": "White City Stadium, White City",
+  "points": [
+   [
+    51.51362,
+    -0.2274,
+    400
+   ]
+  ],
+  "line": "Did you know, 1908 Olympic swimmers raced in a pool dug inside White City Stadium?",
+  "fact": "Swimming races at the 1908 Olympics were held in a 100 metre pool dug into the middle of White City Stadium, inside the running track.",
+  "source": "Wikipedia: White City Stadium",
+  "year": 1908,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-kinks-white-city-quit",
+  "kind": "modern",
+  "score": 6,
+  "place": "White City Stadium, White City",
+  "points": [
+   [
+    51.51362,
+    -0.2274,
+    400
+   ]
+  ],
+  "line": "Did you know, Ray Davies of the Kinks quit the band on stage at White City in 1973?",
+  "fact": "At a July 1973 show at White City Stadium, Ray Davies of the band the Kinks swore on stage, then announced he was leaving the group.",
+  "source": "Wikipedia: White City Stadium",
+  "year": 1973,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-ruji-suruchan",
+  "kind": "modern",
+  "score": 8,
+  "place": "Japan–British Exhibition, White City",
+  "points": [
+   [
+    51.511,
+    -0.224,
+    500
+   ]
+  ],
+  "line": "Did you know, a Taiwanese man put on show at a 1910 White City exhibition lies in an unmarked grave?",
+  "fact": "Ruji Suruchan, a Taiwanese man put on show in a mock village at White City's 1910 exhibition, died there and was buried under a misspelt name.",
+  "source": "Wikipedia: Japan–British Exhibition",
+  "year": 1910,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-churchill-monorail",
+  "kind": "modern",
+  "score": 7,
+  "place": "Japan–British Exhibition, White City",
+  "points": [
+   [
+    51.511,
+    -0.224,
+    500
+   ]
+  ],
+  "line": "Did you know, Winston Churchill drove a monorail round a White City exhibition in 1910?",
+  "fact": "At White City's 1910 Japan–British Exhibition, Winston Churchill drove a lap on the engineer Louis Brennan's monorail, kept upright by gyroscopes.",
+  "source": "Wikipedia: Japan–British Exhibition",
+  "year": 1910,
+  "topic": "invention",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-irish-village-1908",
+  "kind": "modern",
+  "score": 6,
+  "place": "Franco-British Exhibition, White City",
+  "points": [
+   [
+    51.5114,
+    -0.2315,
+    500
+   ]
+  ],
+  "line": "Did you know, 150 Irish girls lived in a mock village at White City's 1908 exhibition?",
+  "fact": "White City's 1908 Franco-British Exhibition had a mock Irish village, Ballymaclinton, where 150 Irish girls showed visitors their home crafts.",
+  "source": "Wikipedia: Franco-British Exhibition",
+  "year": 1908,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-white-city-right-hand",
+  "kind": "modern",
+  "score": 8,
+  "place": "White City station, Wood Lane, White City",
+  "points": [
+   [
+    51.51194,
+    -0.22417,
+    300
+   ]
+  ],
+  "line": "Did you know, White City station was built for Central line trains to run on the right?",
+  "fact": "Central line trains at White City station, opened in 1947, ran on the right, not the left: a leftover from a loop at the old Wood Lane station.",
+  "source": "Wikipedia: White City tube station",
+  "year": 1947,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-helios-fountain",
+  "kind": "modern",
+  "score": 6,
+  "place": "Television Centre, Wood Lane, White City",
+  "points": [
+   [
+    51.5099,
+    -0.2263,
+    300
+   ]
+  ],
+  "line": "Did you know, the golden Helios statue at BBC Television Centre began as a fountain?",
+  "fact": "The gilded Helios statue at BBC Television Centre began as a fountain. It was too noisy for the offices around it and leaked into the videotape area.",
+  "source": "Wikipedia: Television Centre, London",
+  "year": 1960,
+  "topic": "design",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-section-28-news",
+  "kind": "modern",
+  "score": 8,
+  "place": "Television Centre, Wood Lane, White City",
+  "points": [
+   [
+    51.5099,
+    -0.2263,
+    300
+   ]
+  ],
+  "line": "Did you know, protesters got into the live Six O'Clock News studio at Television Centre in 1988?",
+  "fact": "In 1988 lesbian campaigners against a new law, Section 28, got into the live Six O'Clock News at Television Centre, where a newsreader tackled them.",
+  "source": "Wikipedia: Television Centre, London",
+  "year": 1988,
+  "topic": "politics",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-scrubs-airship",
+  "kind": "modern",
+  "score": 7,
+  "place": "Linford Christie Stadium, Wormwood Scrubs",
+  "points": [
+   [
+    51.51944,
+    -0.23528,
+    400
+   ]
+  ],
+  "line": "Did you know, an early airship took off from Wormwood Scrubs in 1910?",
+  "fact": "In 1910 an early airship flew from Wormwood Scrubs. Its Daily Mail Airship Garage stood where the Linford Christie Stadium was later built.",
+  "source": "Wikipedia: Wormwood Scrubs",
+  "year": 1910,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-scrubs-rifle-butt",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Linford Christie Stadium, Wormwood Scrubs",
+  "points": [
+   [
+    51.51944,
+    -0.23528,
+    300
+   ]
+  ],
+  "line": "Did you know, an old army shooting wall is hidden inside the Linford Christie Stadium?",
+  "fact": "An 1879 law let the army build only rifle butts, for shooting practice, on Wormwood Scrubs. One became a wall of the Linford Christie Stadium.",
+  "source": "Wikipedia: Wormwood Scrubs",
+  "year": 1879,
+  "topic": "law",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-hospital-soldiers-shops",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hammersmith Hospital, Du Cane Road, White City",
+  "points": [
+   [
+    51.5163,
+    -0.2369,
+    350
+   ]
+  ],
+  "line": "Did you know, wounded soldiers at a White City hospital were sent to work in local shops?",
+  "fact": "In the First World War, wounded soldiers at Hammersmith Hospital, White City, were put to work in local shops to recover, not all of them gladly.",
+  "source": "Wikipedia: Hammersmith Hospital",
+  "year": 1916,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-ainsworth-dinners",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Kensal Lodge, Harrow Road, College Park",
+  "points": [
+   [
+    51.531,
+    -0.23468,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Charles Dickens came to dinner at a novelist's house in College Park?",
+  "fact": "From 1835 the novelist William Harrison Ainsworth hosted lavish dinners in College Park. Charles Dickens and Benjamin Disraeli came to dine.",
+  "source": "Wikipedia: College Park, London",
+  "year": 1835,
+  "topic": "books",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-st-marys-famine-graves",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Mary's Catholic Cemetery, Kensal Green",
+  "points": [
+   [
+    51.528,
+    -0.234,
+    400
+   ]
+  ],
+  "line": "Did you know, many Irish famine migrants lie in St Mary's Catholic Cemetery, Kensal Green?",
+  "fact": "Some 12,500 people were buried at St Mary's Catholic Cemetery in its first 8 years from 1858, many of them Irish migrants of the Great Famine years.",
+  "source": "Wikipedia: College Park, London",
+  "year": 1858,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-bush-hall-soup-kitchen",
+  "kind": "modern",
+  "score": 5,
+  "place": "Bush Hall, Uxbridge Road, Shepherd's Bush",
+  "points": [
+   [
+    51.5065,
+    -0.23161,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1904 Shepherd's Bush dance hall served as a soup kitchen in the war?",
+  "fact": "Bush Hall, a Shepherd's Bush music venue, was built as a dance hall in 1904. During World War II it was used as a soup kitchen.",
+  "source": "Wikipedia: Bush Hall",
+  "year": 1940,
+  "topic": "everyday",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-bush-sulgrave-road-railway",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sulgrave Road, Shepherd's Bush",
+  "points": [
+   [
+    51.5023,
+    -0.2237,
+    400
+   ]
+  ],
+  "line": "Did you know, the curve of Sulgrave Road follows a railway that closed in 1916?",
+  "fact": "The curve of Sulgrave Road and Minford Gardens, Shepherd's Bush, traces a lost railway, whose station by Shepherd's Bush Road closed in 1916.",
+  "source": "Wikipedia: Shepherd's Bush railway station (1874–1916)",
+  "year": 1916,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-bush"
+ },
+ {
+  "id": "hf2-hw-furnivall-girls",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Furnivall Sculling Club, Hammersmith",
+  "points": [
+   [
+    51.4899,
+    -0.23172,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hammersmith rowing club began in 1896 for women only?",
+  "fact": "Furnivall Sculling Club in Hammersmith began in 1896 as a rowing club for girls. Men joined in 1901, but only women could be captain until 1946.",
+  "source": "Wikipedia: Furnivall Sculling Club",
+  "year": 1896,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-yeats-godolphin",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Godolphin and Latymer School, Iffley Road, Hammersmith",
+  "points": [
+   [
+    51.4953,
+    -0.2301,
+    300
+   ]
+  ],
+  "line": "Did you know, the poet W. B. Yeats went to school on Iffley Road in Hammersmith?",
+  "fact": "From 1877 to 1881 the poet W. B. Yeats was a pupil at the Godolphin School on Iffley Road, Hammersmith, long before it became a school for girls.",
+  "source": "Wikipedia: Godolphin and Latymer School",
+  "year": 1877,
+  "topic": "books",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-lyric-piece-by-piece",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lyric Theatre, King Street, Hammersmith",
+  "points": [
+   [
+    51.4931,
+    -0.22639,
+    300
+   ]
+  ],
+  "line": "Did you know, the Lyric theatre in Hammersmith was taken apart and rebuilt piece by piece nearby?",
+  "fact": "In 1966 the Lyric, an 1895 Hammersmith theatre, faced demolition. Its auditorium was saved, taken apart and rebuilt piece by piece in a new building.",
+  "source": "Wikipedia: Lyric Theatre (Hammersmith)",
+  "year": 1979,
+  "topic": "buildings",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-king-street-bishop",
+  "kind": "stuart",
+  "score": 7,
+  "place": "King Street, Hammersmith",
+  "points": [
+   [
+    51.49293,
+    -0.23524,
+    400
+   ]
+  ],
+  "line": "Did you know, King Street in Hammersmith is named after a bishop, not a king?",
+  "fact": "King Street in Hammersmith isn't named after a king. Its name comes from John King, a Bishop of London who gave land to Fulham's poor in 1620.",
+  "source": "Wikipedia: King Street, Hammersmith",
+  "year": 1620,
+  "topic": "names",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-town-hall-father-thames",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Town Hall, King Street, Hammersmith",
+  "points": [
+   [
+    51.49153,
+    -0.23411,
+    300
+   ]
+  ],
+  "line": "Did you know, Hammersmith Town Hall was built over a buried creek?",
+  "fact": "Hammersmith Town Hall sits over Hammersmith Creek, a Thames inlet buried in 1936. Two giant heads of Father Thames on it are a nod to the lost creek.",
+  "source": "Wikipedia: Hammersmith Creek",
+  "year": 1938,
+  "topic": "buildings",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-posk-exiles",
+  "kind": "modern",
+  "score": 6,
+  "place": "POSK, King Street, Hammersmith",
+  "points": [
+   [
+    51.4933,
+    -0.2375,
+    300
+   ]
+  ],
+  "line": "Did you know, Polish exiles in the Cold War paid for their own centre on King Street, Hammersmith?",
+  "fact": "POSK, the Polish centre on King Street, Hammersmith, was paid for by public subscription in 1967 by Polish exiles opposed to Communist rule at home.",
+  "source": "Wikipedia: Polish Social and Cultural Centre",
+  "year": 1967,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-corona-oliver",
+  "kind": "modern",
+  "score": 7,
+  "place": "Corona Academy, Ravenscourt Avenue, Hammersmith",
+  "points": [
+   [
+    51.4939,
+    -0.23769,
+    300
+   ]
+  ],
+  "line": "Did you know, the children in the musical Oliver came from a stage school on Ravenscourt Avenue?",
+  "fact": "The Corona Academy, a stage school at 16 Ravenscourt Avenue, Hammersmith, from 1955, supplied the child cast for Oliver, the musical by Lionel Bart.",
+  "source": "Wikipedia: Corona Stage Academy",
+  "year": 1960,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-blue-anchor-holst",
+  "kind": "modern",
+  "score": 7,
+  "place": "Blue Anchor, Lower Mall, Hammersmith",
+  "points": [
+   [
+    51.4895,
+    -0.2308,
+    300
+   ]
+  ],
+  "line": "Did you know, the composer Gustav Holst wrote a piece of music in a Hammersmith pub?",
+  "fact": "The composer Gustav Holst was a regular at the Blue Anchor, a riverside pub on Lower Mall, Hammersmith, and wrote his Hammersmith Suite there.",
+  "source": "Wikipedia: Blue Anchor, Hammersmith",
+  "year": 1930,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-riverside-doctor-who",
+  "kind": "modern",
+  "score": 8,
+  "place": "Riverside Studios, Crisp Road, Hammersmith",
+  "points": [
+   [
+    51.48831,
+    -0.22808,
+    300
+   ]
+  ],
+  "line": "Did you know, a Doctor Who regeneration scene was filmed at Riverside Studios in Hammersmith?",
+  "fact": "In the series Doctor Who, the scene where William Hartnell's Doctor regenerates was filmed in Studio 1 at Riverside Studios, Hammersmith.",
+  "source": "Wikipedia: Riverside Studios",
+  "year": 1966,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-riverside-beckett",
+  "kind": "modern",
+  "score": 7,
+  "place": "Riverside Studios, Crisp Road, Hammersmith",
+  "points": [
+   [
+    51.48831,
+    -0.22808,
+    300
+   ]
+  ],
+  "line": "Did you know, the playwright Samuel Beckett directed his own play Endgame at a Hammersmith studio in 1980?",
+  "fact": "In 1980 the playwright Samuel Beckett directed rehearsals of his own play Endgame at Riverside Studios, Hammersmith.",
+  "source": "Wikipedia: Riverside Studios",
+  "year": 1980,
+  "topic": "art",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-crispe-heart",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Paul's Church, Queen Caroline Street, Hammersmith",
+  "points": [
+   [
+    51.4915,
+    -0.22538,
+    300
+   ]
+  ],
+  "line": "Did you know, a merchant's heart was buried in an urn at St Paul's Church, Hammersmith?",
+  "fact": "Sir Nicholas Crispe, the merchant who mainly funded St Paul's Church, Hammersmith, had his heart buried there in an urn, below a bust of Charles I.",
+  "source": "Wikipedia: St Paul's, Hammersmith",
+  "year": 1665,
+  "topic": "religion",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-st-pauls-muddy-way",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Paul's Church, Queen Caroline Street, Hammersmith",
+  "points": [
+   [
+    51.4915,
+    -0.22538,
+    300
+   ]
+  ],
+  "line": "Did you know, Hammersmith got its own church because the way to Fulham's church crossed ploughed fields?",
+  "fact": "In 1629 Hammersmith villagers asked for a chapel of their own, as the way to church in Fulham crossed ploughed fields. It became St Paul's Church.",
+  "source": "Wikipedia: St Paul's, Hammersmith",
+  "year": 1629,
+  "topic": "everyday",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-perrers-ravenscourt",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ravenscourt Park, Hammersmith",
+  "points": [
+   [
+    51.497,
+    -0.2385,
+    500
+   ]
+  ],
+  "line": "Did you know, King Edward III's mistress Alice Perrers lived on the land that became Ravenscourt Park?",
+  "fact": "Alice Perrers, mistress of King Edward III, lived in the 1300s in a moated manor house on the land that later became Ravenscourt Park.",
+  "source": "Wikipedia: Ravenscourt Park",
+  "year": 1370,
+  "topic": "royals",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-ravenscourt-moat-lake",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Ravenscourt Park, Hammersmith",
+  "points": [
+   [
+    51.497,
+    -0.2385,
+    500
+   ]
+  ],
+  "line": "Did you know, the lake in Ravenscourt Park began as a medieval moat?",
+  "fact": "The lake in Ravenscourt Park is all that's left of a moat, fed by the Stamford Brook, that ringed a manor house on the site by the 1200s.",
+  "source": "Wikipedia: Ravenscourt Park",
+  "year": 1250,
+  "topic": "nature",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-grove-road-bananas",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Grove, Hammersmith",
+  "points": [
+   [
+    51.4944,
+    -0.22583,
+    300
+   ]
+  ],
+  "line": "Did you know, a closed Hammersmith railway station was used to store bananas until 1954?",
+  "fact": "Hammersmith Grove Road, a railway station that closed in 1916, was used to store bananas until 1954, shortly before it was knocked down.",
+  "source": "Wikipedia: Hammersmith (Grove Road) railway station",
+  "year": 1954,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-goldhawk-tube",
+  "kind": "modern",
+  "score": 6,
+  "place": "Paddenswick Road, Goldhawk Road",
+  "points": [
+   [
+    51.4999,
+    -0.23773,
+    400
+   ]
+  ],
+  "line": "Did you know, a tube line under Goldhawk Road was approved in 1913 but never built?",
+  "fact": "In 1913 a tube line was approved under Goldhawk Road, with a station at Paddenswick Road. War halted it, and it was never built.",
+  "source": "Wikipedia: Paddenswick Road tube station",
+  "year": 1913,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-sweeney-st-peters",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Peter's Square, Hammersmith",
+  "points": [
+   [
+    51.4919,
+    -0.244,
+    300
+   ]
+  ],
+  "line": "Did you know, the 1970s police series The Sweeney was often filmed in a Hammersmith garden square?",
+  "fact": "Many episodes of The Sweeney, the 1970s police series, were filmed in St Peter's Square, a Hammersmith garden square laid out in the 1820s.",
+  "source": "Wikipedia: St Peter's Square, London",
+  "year": 1975,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-murphy-bailiffs-porch",
+  "kind": "georgian",
+  "score": 7,
+  "place": "16 Hammersmith Terrace, Hammersmith",
+  "points": [
+   [
+    51.4898,
+    -0.24251,
+    300
+   ]
+  ],
+  "line": "Did you know, a porch on Hammersmith Terrace is said to have been built to watch for bailiffs?",
+  "fact": "16 Hammersmith Terrace was built in 1775 for Arthur Murphy, a playwright later bankrupted. Its porch is said to have been built to watch for bailiffs.",
+  "source": "Wikipedia: Hammersmith Terrace",
+  "year": 1775,
+  "topic": "everyday",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-bridge-boat-race-crowd",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hammersmith Bridge, Hammersmith",
+  "points": [
+   [
+    51.4889,
+    -0.22974,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1870 up to 12,000 people crammed onto Hammersmith Bridge to watch the Boat Race?",
+  "fact": "In 1870 up to 12,000 Boat Race fans crowded onto the old Hammersmith Bridge, alarming its owners: it was already too weak for heavy traffic.",
+  "source": "Wikipedia: Hammersmith Bridge",
+  "year": 1870,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-town-house-drums",
+  "kind": "modern",
+  "score": 7,
+  "place": "Town House studios, Goldhawk Road",
+  "points": [
+   [
+    51.5017,
+    -0.23182,
+    300
+   ]
+  ],
+  "line": "Did you know, 1980s drummers sought out a stone room at a Goldhawk Road recording studio?",
+  "fact": "Phil Collins's drums on In the Air Tonight made the Stone Room at the Town House, a Goldhawk Road recording studio, a 1980s favourite for drummers.",
+  "source": "Wikipedia: Townhouse Studios",
+  "year": 1981,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-hw-kelmscott-macdonald",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Kelmscott House, Upper Mall, Hammersmith",
+  "points": [
+   [
+    51.4905,
+    -0.2354,
+    300
+   ]
+  ],
+  "line": "Did you know, The Princess and the Goblin, a children's book, was written on Upper Mall in Hammersmith?",
+  "fact": "In 1873 the novelist George MacDonald wrote the children's book The Princess and the Goblin at Kelmscott House, a mansion on Upper Mall, Hammersmith.",
+  "source": "Wikipedia: Kelmscott House",
+  "year": 1873,
+  "topic": "books",
+  "area": "london-hf-area43",
+  "patch": "hf-hw"
+ },
+ {
+  "id": "hf2-he-vineyard-nursery-fuchsia",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Vineyard Nursery, Hammersmith",
+  "points": [
+   [
+    51.4928,
+    -0.2229,
+    600
+   ]
+  ],
+  "line": "Did you know, a Hammersmith plant nursery brought the fuchsia to England?",
+  "fact": "In 1745 two Scots, James Lee and Lewis Kennedy, opened the Vineyard Nursery in Hammersmith. It brought new plants to England, the fuchsia among them.",
+  "source": "Wikipedia: Hammersmith",
+  "year": 1745,
+  "topic": "nature",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-waring-gillow-aircraft",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cambridge Grove, Hammersmith",
+  "points": [
+   [
+    51.4928,
+    -0.2229,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Hammersmith furniture factory built aircraft in both world wars?",
+  "fact": "In both world wars Waring & Gillow's furniture factory on Cambridge Grove, Hammersmith, was turned over to building aircraft.",
+  "source": "Wikipedia: Hammersmith",
+  "year": 1915,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-gaumont-holly-gum",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hammersmith Apollo, Hammersmith",
+  "points": [
+   [
+    51.4907,
+    -0.22446,
+    300
+   ]
+  ],
+  "line": "Did you know, Buddy Holly once played a Hammersmith show with chewing gum for teeth?",
+  "fact": "In 1958 the singer Buddy Holly lost two tooth caps in a scuffle at Hammersmith's Gaumont Palace and patched them with chewing gum for his next show.",
+  "source": "Wikipedia: Hammersmith Apollo",
+  "year": 1958,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-odeon-rap-ban",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Apollo, Hammersmith",
+  "points": [
+   [
+    51.4907,
+    -0.22446,
+    300
+   ]
+  ],
+  "line": "Did you know, the Hammersmith Odeon banned rap groups for years after one 1987 gig?",
+  "fact": "After trouble at a 1987 gig by the rap group Public Enemy, the Hammersmith Odeon, a concert hall, refused to host any rap groups for several years.",
+  "source": "Wikipedia: Hammersmith Apollo",
+  "year": 1987,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-palais-costello-father",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Palais, Shepherd's Bush Road, Hammersmith",
+  "points": [
+   [
+    51.49406,
+    -0.22414,
+    300
+   ]
+  ],
+  "line": "Did you know, Elvis Costello's father sang in the house band at the Hammersmith Palais?",
+  "fact": "As a boy, the singer Elvis Costello watched from the Hammersmith Palais balcony as his father, Ross MacManus, sang with the dance hall's house band.",
+  "source": "Wikipedia: Hammersmith Palais",
+  "year": 1959,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-palais-ice-rink",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hammersmith Palais, Shepherd's Bush Road, Hammersmith",
+  "points": [
+   [
+    51.49406,
+    -0.22414,
+    300
+   ]
+  ],
+  "line": "Did you know, the Hammersmith Palais dance hall was turned into an ice rink in 1929?",
+  "fact": "In the Great Depression the Hammersmith Palais dance hall became an ice rink, as skating was in fashion. It went back to dancing by 1934.",
+  "source": "Wikipedia: Hammersmith Palais",
+  "year": 1929,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-olympia-station-cold-war",
+  "kind": "modern",
+  "score": 9,
+  "place": "Kensington (Olympia) station, Olympia",
+  "points": [
+   [
+    51.49861,
+    -0.21083,
+    300
+   ]
+  ],
+  "line": "Did you know, Kensington Olympia station was picked to evacuate civil servants before a nuclear war?",
+  "fact": "Under 1960s Cold War plans, civil servants would have taken trains from Kensington Olympia station to a secret Wiltshire bunker before a nuclear war.",
+  "source": "Wikipedia: Kensington (Olympia) station",
+  "year": 1960,
+  "topic": "secrets",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-olympia-station-eisenhower",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kensington (Olympia) station, Olympia",
+  "points": [
+   [
+    51.49861,
+    -0.21083,
+    300
+   ]
+  ],
+  "line": "Did you know, General Eisenhower set off from Kensington Olympia station to visit his troops before Normandy?",
+  "fact": "In 1944 General Eisenhower chose Addison Road, later Kensington Olympia station, for quiet trips to troops in Wales before the Normandy landings.",
+  "source": "Wikipedia: Kensington (Olympia) station",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-olympia-mosley-rally",
+  "kind": "modern",
+  "score": 7,
+  "place": "Olympia, Hammersmith Road, Olympia",
+  "points": [
+   [
+    51.49639,
+    -0.20972,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1934 fascist rally at Olympia ended in clashes with its opponents?",
+  "fact": "In June 1934 a mass meeting at Olympia, the exhibition hall, by Sir Oswald Mosley's British Union of Fascists, ended in clashes with its opponents.",
+  "source": "Wikipedia: Olympia London",
+  "year": 1934,
+  "topic": "politics",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-radiolympia-tv-test",
+  "kind": "modern",
+  "score": 7,
+  "place": "Olympia, Hammersmith Road, Olympia",
+  "points": [
+   [
+    51.49639,
+    -0.20972,
+    300
+   ]
+  ],
+  "line": "Did you know, crowds at Olympia watched a BBC television test in 1936?",
+  "fact": "In 1936 visitors to Radiolympia, a radio show at Olympia, watched a BBC test of high-definition television sent from Alexandra Palace.",
+  "source": "Wikipedia: Radiolympia",
+  "year": 1936,
+  "topic": "invention",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-blythe-glazed-bricks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Blythe House, Blythe Road, West Kensington",
+  "points": [
+   [
+    51.4964,
+    -0.2135,
+    300
+   ]
+  ],
+  "line": "Did you know, a plasterers' strike gave Blythe House its glazed brick walls?",
+  "fact": "Blythe House, the Post Office Savings Bank's West Kensington headquarters, got glazed brick walls, not plaster, because the plasterers were on strike.",
+  "source": "Wikipedia: Blythe House",
+  "year": 1902,
+  "topic": "buildings",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-whiteleys-colonies-store",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Avonmore Road, West Kensington",
+  "points": [
+   [
+    51.4907,
+    -0.2065,
+    550
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a West Kensington warehouse kept grand pianos for shoppers living in the colonies?",
+  "fact": "Whiteleys, a Westbourne Grove department store, stored grand pianos and wardrobes on Avonmore Road, West Kensington, for customers in the colonies.",
+  "source": "Wikipedia: West Kensington",
+  "year": 1890,
+  "topic": "shops",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-trainspotting-flat",
+  "kind": "modern",
+  "score": 7,
+  "place": "North End Road, West Kensington",
+  "points": [
+   [
+    51.49083,
+    -0.20639,
+    300
+   ]
+  ],
+  "line": "Did you know, a flat in the film Trainspotting was on North End Road, West Kensington?",
+  "fact": "In the film Trainspotting, the flat its hero shows a young couple round while working as an estate agent was 78A North End Road, West Kensington.",
+  "source": "Wikipedia: West Kensington",
+  "year": 1996,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-nashville-rooms-punk",
+  "kind": "modern",
+  "score": 7,
+  "place": "Nashville Rooms, North End Road, West Kensington",
+  "points": [
+   [
+    51.4907,
+    -0.2065,
+    550
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Sex Pistols played regularly at the Nashville Rooms in West Kensington?",
+  "fact": "The bands Joy Division, the Sex Pistols and the Police were all regulars at the Nashville Rooms, a West Kensington rock and punk venue of the 1970s.",
+  "source": "Wikipedia: West Kensington",
+  "year": 1977,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-edith-road-daughter",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Edith Road, West Kensington",
+  "points": [
+   [
+    51.49031,
+    -0.2134,
+    550
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, two West Kensington streets remember a landowner's daughter who died young?",
+  "fact": "Edith Road and Edith Villas in West Kensington were named by the landowner Sir Robert Gunter for his daughter, who died of scarlet fever aged eight.",
+  "source": "Wikipedia: Barons Court",
+  "year": 1880,
+  "topic": "names",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-st-pauls-school-normandy",
+  "kind": "modern",
+  "score": 9,
+  "place": "St Paul's Gardens, Hammersmith Road, Hammersmith",
+  "points": [
+   [
+    51.49315,
+    -0.21552,
+    300
+   ]
+  ],
+  "line": "Did you know, the final decision to invade Normandy was taken in a Hammersmith school?",
+  "fact": "The final decision to invade Normandy was taken on 15 May 1944 at St Paul's School, Hammersmith, where Field Marshal Montgomery had his wartime base.",
+  "source": "Wikipedia: St Paul's Gardens",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-garvey-park-car-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Marcus Garvey Park, Olympia",
+  "points": [
+   [
+    51.49454,
+    -0.20948,
+    300
+   ]
+  ],
+  "line": "Did you know, Marcus Garvey Park near Olympia was a car park until 1987?",
+  "fact": "Marcus Garvey Park, near Olympia, was a car park until 1987, then greened for the centenary of Marcus Garvey, a Jamaican activist who lived nearby.",
+  "source": "Wikipedia: Marcus Garvey Park (London)",
+  "year": 1987,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-sacred-heart-smuggled-organ",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sacred Heart High School, Hammersmith",
+  "points": [
+   [
+    51.4933,
+    -0.2231,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hammersmith school's chapel organ was smuggled out of Paris in 1904?",
+  "fact": "The chapel organ of Sacred Heart, a Hammersmith girls' school, was smuggled from Paris in 1904, as France threatened to seize the nuns' headquarters.",
+  "source": "Wikipedia: Sacred Heart High School, Hammersmith",
+  "year": 1904,
+  "topic": "religion",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-cadby-hall-pianos",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Cadby Hall, Hammersmith Road, Brook Green",
+  "points": [
+   [
+    51.495,
+    -0.2125,
+    300
+   ]
+  ],
+  "line": "Did you know, Cadby Hall, the Lyons food factory, began as a piano works?",
+  "fact": "Cadby Hall, the Lyons food factory on Hammersmith Road, took its name from Charles Cadby, a piano maker who built a factory there in 1874.",
+  "source": "Wikipedia: Cadby Hall",
+  "year": 1874,
+  "topic": "work",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-clarendon-madness-temple",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clarendon Hotel, Hammersmith Broadway",
+  "points": [
+   [
+    51.49282,
+    -0.22343,
+    300
+   ]
+  ],
+  "line": "Did you know, the band Madness filmed a video in a Masonic temple on Hammersmith Broadway?",
+  "fact": "The band Madness filmed its video for Bed and Breakfast Man in 1979 inside a Masonic temple in the Clarendon, a hotel on Hammersmith Broadway.",
+  "source": "Wikipedia: Clarendon Hotel, Hammersmith",
+  "year": 1979,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-he-st-augustine-irish-friars",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Augustine's Church, Fulham Palace Road, Hammersmith",
+  "points": [
+   [
+    51.49058,
+    -0.22307,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hammersmith church was founded in 1903 for the area's Irish immigrants?",
+  "fact": "St Augustine's Church on Fulham Palace Road began in 1903, when Augustinian friars from Hoxton came to serve Hammersmith's Irish Catholic immigrants.",
+  "source": "Wikipedia: St Augustine's Church, Hammersmith",
+  "year": 1903,
+  "topic": "religion",
+  "area": "london-hf-area43",
+  "patch": "hf-he"
+ },
+ {
+  "id": "hf2-ful-palace-plymouth-manuscript",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Fulham Palace, Fulham",
+  "points": [
+   [
+    51.47044,
+    -0.21605,
+    300
+   ]
+  ],
+  "line": "Did you know, a lost founding text of the United States turned up in Fulham Palace's library in 1855?",
+  "fact": "The handwritten history Of Plymouth Plantation, a lost founding text of the United States, turned up in Fulham Palace's library in 1855.",
+  "source": "Wikipedia: Fulham Palace",
+  "year": 1855,
+  "topic": "books",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-palace-henry-vi-cleanup",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Fulham Palace, Fulham",
+  "points": [
+   [
+    51.47044,
+    -0.21605,
+    300
+   ]
+  ],
+  "line": "Did you know, cleaning up after a royal visit to Fulham Palace once took four days?",
+  "fact": "When Henry VI and his followers visited Fulham Palace in 1439 or 1440, it took four days after they left to clean its rooms and halls.",
+  "source": "Wikipedia: Fulham Palace",
+  "year": 1440,
+  "topic": "royals",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-all-saints-omen",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints Church, Putney Bridge",
+  "points": [
+   [
+    51.4686,
+    -0.2117,
+    300
+   ]
+  ],
+  "line": "Did you know, a death scene in the film The Omen was shot at a Fulham church?",
+  "fact": "In the film The Omen, a priest dies when lightning knocks a lightning conductor off the tower of All Saints Church, Fulham, beside Putney Bridge.",
+  "source": "Wikipedia: All Saints Church, Fulham",
+  "year": 1976,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-golden-lion-led-zeppelin",
+  "kind": "modern",
+  "score": 7,
+  "place": "Golden Lion, Fulham High Street",
+  "points": [
+   [
+    51.47,
+    -0.21028,
+    250
+   ]
+  ],
+  "line": "Did you know, the band Led Zeppelin used to meet up at a pub on Fulham High Street?",
+  "fact": "In the 1970s the Golden Lion, a Fulham High Street pub, was where the band Led Zeppelin met up while recording at Manticore, a studio nearby.",
+  "source": "Wikipedia: Golden Lion, Fulham",
+  "year": 1975,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-temperance-billiard-hall",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Temperance, Fulham High Street",
+  "points": [
+   [
+    51.4694,
+    -0.21054,
+    250
+   ]
+  ],
+  "line": "Did you know, a pub on Fulham High Street began as a billiard hall for the anti-drink movement?",
+  "fact": "The Temperance, a Fulham High Street pub, was built in 1910 as a billiard hall for Temperance Billiard Halls, a firm named for the anti-drink cause.",
+  "source": "Wikipedia: Temperance Billiard Hall, Fulham",
+  "year": 1910,
+  "topic": "everyday",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-putney-bridge-pillbox",
+  "kind": "modern",
+  "score": 7,
+  "place": "Putney Bridge tube station, Fulham",
+  "points": [
+   [
+    51.46828,
+    -0.20875,
+    300
+   ]
+  ],
+  "line": "Did you know, a wartime gun post was built on a Fulham tube platform in 1940?",
+  "fact": "In 1940 a concrete pillbox, a small gun post, was built at the end of a platform at Putney Bridge tube station in case German troops invaded London.",
+  "source": "Wikipedia: Putney Bridge tube station",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-boat-race-harvard-1869",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Championship Course, Putney Bridge",
+  "points": [
+   [
+    51.46778,
+    -0.215,
+    500
+   ]
+  ],
+  "line": "Did you know, news of an 1869 boat race from Putney Bridge reached America's papers within 23 minutes?",
+  "fact": "In 1869 Harvard raced Oxford on the Boat Race course from Putney Bridge. The new Atlantic cable got reports to America's papers within 23 minutes.",
+  "source": "Wikipedia: The Championship Course",
+  "year": 1869,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-craven-cottage-arsenal-merger",
+  "kind": "modern",
+  "score": 8,
+  "place": "Craven Cottage, Fulham",
+  "points": [
+   [
+    51.475,
+    -0.22167,
+    350
+   ]
+  ],
+  "line": "Did you know, Arsenal was once taken over in a plan to merge it with Fulham at Craven Cottage?",
+  "fact": "In the early 1910s a Fulham director took over Arsenal, planning to merge the two football clubs into a London superclub at Craven Cottage. It failed.",
+  "source": "Wikipedia: Craven Cottage",
+  "year": 1910,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-stamford-bridge-fulham-refused",
+  "kind": "modern",
+  "score": 8,
+  "place": "Stamford Bridge, Fulham Broadway",
+  "points": [
+   [
+    51.48167,
+    -0.19111,
+    350
+   ]
+  ],
+  "line": "Did you know, Chelsea football club exists because Fulham turned down Stamford Bridge?",
+  "fact": "Fulham, the football club, turned down Stamford Bridge for lack of money, so in 1905 the ground's owner, Gus Mears, founded Chelsea to play there.",
+  "source": "Wikipedia: Stamford Bridge (stadium)",
+  "year": 1905,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-stamford-bridge-electric-fence",
+  "kind": "modern",
+  "score": 7,
+  "place": "Stamford Bridge, Fulham Broadway",
+  "points": [
+   [
+    51.48167,
+    -0.19111,
+    350
+   ]
+  ],
+  "line": "Did you know, Chelsea once put up an electric cattle fence round its pitch that was never switched on?",
+  "fact": "In 1984–85 Chelsea's chairman Ken Bates put an electric cattle fence round the Stamford Bridge pitch. The GLC, London's council, never let it be used.",
+  "source": "Wikipedia: Stamford Bridge (stadium)",
+  "year": 1985,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-lillie-bridge-riot",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Lillie Bridge Grounds, West Brompton",
+  "points": [
+   [
+    51.4854,
+    -0.1943,
+    350
+   ]
+  ],
+  "line": "Did you know, a cancelled race meeting in 1888 sparked a riot that wrecked a West Brompton sports ground?",
+  "fact": "In 1888 up to 7,000 paying, betting fans rioted at Lillie Bridge Grounds, West Brompton, when an athletics meeting was cancelled, wrecking the ground.",
+  "source": "Wikipedia: Lillie Bridge Grounds",
+  "year": 1888,
+  "topic": "sport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-kops-alcohol-free-brewery",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kops Brewery, Townmead Road, Sands End",
+  "points": [
+   [
+    51.4673,
+    -0.1878,
+    300
+   ]
+  ],
+  "line": "Did you know, a Sands End brewery made beer with no alcohol in it from 1890?",
+  "fact": "Henry Lowenfeld, a Polish-born businessman, opened the Kops Brewery in Sands End in 1890 as the temperance movement grew. Its beer had no alcohol.",
+  "source": "Wikipedia: Sands End",
+  "year": 1890,
+  "topic": "work",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-power-station-sulphur",
+  "kind": "modern",
+  "score": 7,
+  "place": "Fulham Power Station, Townmead Road, Sands End",
+  "points": [
+   [
+    51.47,
+    -0.183,
+    400
+   ]
+  ],
+  "line": "Did you know, a Fulham power station washed the sulphur out of its smoke and dumped the sludge at sea?",
+  "fact": "Fulham Power Station on Townmead Road was one of the first to scrub sulphur from its smoke, with chalk slurry. The sludge was dumped at sea.",
+  "source": "Wikipedia: Fulham Power Station",
+  "year": 1936,
+  "topic": "science",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-kensington-canal-punch",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Kensington Canal, Sands End",
+  "points": [
+   [
+    51.4772,
+    -0.1844,
+    500
+   ]
+  ],
+  "line": "Did you know, a canal on Fulham's border was such a flop that Punch magazine kept mocking it?",
+  "fact": "The Kensington Canal, opened in 1828 between Chelsea and Fulham, carried so little traffic that Punch, the humour magazine, mocked it again and again.",
+  "source": "Wikipedia: Kensington Canal",
+  "year": 1828,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-wandsworth-bridge-blue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Bridge, Sands End",
+  "points": [
+   [
+    51.465,
+    -0.18806,
+    400
+   ]
+  ],
+  "line": "Did you know, Wandsworth Bridge was painted blue as camouflage against wartime air raids?",
+  "fact": "Wandsworth Bridge, between Sands End and Battersea, opened in 1940 painted in shades of blue to hide it from German and Italian bombers.",
+  "source": "Wikipedia: Wandsworth Bridge",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-our-lady-rubbish-tip",
+  "kind": "modern",
+  "score": 8,
+  "place": "Our Lady of Perpetual Help, Stephendale Road, Sands End",
+  "points": [
+   [
+    51.4726,
+    -0.1866,
+    300
+   ]
+  ],
+  "line": "Did you know, a grieving mother built a Fulham church on the local rubbish tip in memory of her son?",
+  "fact": "In 1922 a Fulham woman whose son died in the First World War bought a rubbish tip and built a Catholic church on it, Our Lady of Perpetual Help.",
+  "source": "Wikipedia: Our Lady of Perpetual Help Catholic Church, London",
+  "year": 1922,
+  "topic": "religion",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-glass-house-lowndes",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Glass House, Lettice Street, Fulham",
+  "points": [
+   [
+    51.4742,
+    -0.2044,
+    250
+   ]
+  ],
+  "line": "Did you know, a Fulham studio built in 1906 trained many women stained-glass artists?",
+  "fact": "In 1906 the stained-glass artist Mary Lowndes had the Glass House studio built on Lettice Street, Fulham. She trained many women glass artists there.",
+  "source": "Wikipedia: The Glass House, Fulham",
+  "year": 1906,
+  "topic": "art",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-field-cottage-orphanage",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Field Cottage, Hurlingham Park, Fulham",
+  "points": [
+   [
+    51.4686,
+    -0.20167,
+    400
+   ]
+  ],
+  "line": "Did you know, a stone lodge in Hurlingham Park was once an orphanage for girls?",
+  "fact": "In the 1860s Field Cottage, a stone lodge in Hurlingham Park, was an orphanage and home for girls, run by Elizabeth Palmer, a local benefactor.",
+  "source": "Wikipedia: Hurlingham Park",
+  "year": 1865,
+  "topic": "people",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-hurlingham-polo-housing",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hurlingham Club, Fulham",
+  "points": [
+   [
+    51.46694,
+    -0.20083,
+    400
+   ]
+  ],
+  "line": "Did you know, Fulham's council took the polo fields of the headquarters of British polo for housing?",
+  "fact": "Before the Second World War the Hurlingham Club was British polo's base. After the war the council forced it to sell its polo fields for housing.",
+  "source": "Wikipedia: The Hurlingham Club",
+  "year": 1950,
+  "topic": "politics",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-eel-brook-bunker",
+  "kind": "modern",
+  "score": 7,
+  "place": "Eel Brook Common, Fulham",
+  "points": [
+   [
+    51.4769,
+    -0.19528,
+    400
+   ]
+  ],
+  "line": "Did you know, Eel Brook Common is so flat because of a wartime bunker underneath it?",
+  "fact": "Eel Brook Common, near Fulham Broadway, is unusually flat because a bunker was built under it in World War II to shelter locals from bombing.",
+  "source": "Wikipedia: Eel Brook Common",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-lillie-bridge-depot-steam",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lillie Bridge Depot, West Brompton",
+  "points": [
+   [
+    51.4878,
+    -0.1982,
+    400
+   ]
+  ],
+  "line": "Did you know, the London Underground kept using steam engines until 1971, out of a West Brompton depot?",
+  "fact": "London Underground kept steam locomotives working until 1971, moving heavy loads between Lillie Bridge Depot in West Brompton and Acton.",
+  "source": "Wikipedia: Lillie Bridge Depot",
+  "year": 1971,
+  "topic": "transport",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-charing-cross-lifts",
+  "kind": "modern",
+  "score": 7,
+  "place": "Charing Cross Hospital, Fulham Palace Road",
+  "points": [
+   [
+    51.4871,
+    -0.2195,
+    350
+   ]
+  ],
+  "line": "Did you know, porters at a new 1973 hospital in Fulham could wait up to 2 hours for a lift?",
+  "fact": "Charing Cross Hospital on Fulham Palace Road opened in 1973 with too few bed lifts. Porters waited up to 2 hours to get patients to X-ray and back.",
+  "source": "Wikipedia: Charing Cross Hospital",
+  "year": 1973,
+  "topic": "buildings",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-greyhound-road-grange-hill",
+  "kind": "modern",
+  "score": 7,
+  "place": "Greyhound Road, Hammersmith",
+  "points": [
+   [
+    51.4865,
+    -0.2097,
+    350
+   ]
+  ],
+  "line": "Did you know, the children's television drama Grange Hill was filmed on Greyhound Road in the early 1980s?",
+  "fact": "From 1981 to 1985 the children's television drama Grange Hill was filmed in school buildings on Greyhound Road, Hammersmith.",
+  "source": "Wikipedia: Fulham School",
+  "year": 1981,
+  "topic": "film",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-hans-zimmer-lillie-langtry",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lillie Langtry, Lillie Road, Fulham",
+  "points": [
+   [
+    51.4873,
+    -0.1961,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the film composer Hans Zimmer got his start in a studio behind a Fulham pub?",
+  "fact": "The film composer Hans Zimmer started his career in the 1970s in a studio behind the Lillie Langtry, a pub on Lillie Road, Fulham.",
+  "source": "Wikipedia: Fulham",
+  "year": 1975,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-lurkers-fulham-fallout",
+  "kind": "modern",
+  "score": 7,
+  "place": "Beggars Banquet record shop, Fulham",
+  "points": [
+   [
+    51.4767,
+    -0.2138,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a punk band rehearsed under a Fulham record shop and named its first album after Fulham?",
+  "fact": "The punk band the Lurkers rehearsed in the basement of Beggars Banquet, a Fulham record shop, and called their 1978 debut album Fulham Fallout.",
+  "source": "Wikipedia: Fulham",
+  "year": 1978,
+  "topic": "music",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ },
+ {
+  "id": "hf2-ful-art-bronze-foundry",
+  "kind": "modern",
+  "score": 8,
+  "place": "Art Bronze Foundry, Michael Road, Fulham",
+  "points": [
+   [
+    51.4769,
+    -0.19528,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, sculptures by Henry Moore and Barbara Hepworth were cast in a Fulham side street?",
+  "fact": "From 1922 to 2017 the Art Bronze Foundry on Michael Road, Fulham, cast works by the sculptors Henry Moore, Barbara Hepworth and Jacob Epstein.",
+  "source": "Wikipedia: Fulham",
+  "year": 1922,
+  "topic": "art",
+  "area": "london-hf-area43",
+  "patch": "hf-ful"
+ }
+]

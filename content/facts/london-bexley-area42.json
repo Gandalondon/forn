@@ -1,0 +1,1120 @@
+[
+ {
+  "id": "bx2-n-erith-river-wall-1864",
+  "kind": "victorian",
+  "score": 7,
+  "place": "River wall, Erith",
+  "points": [
+   [
+    51.4763,
+    0.1681,
+    600
+   ]
+  ],
+  "line": "Did you know, an 1864 gunpowder blast at Erith nearly flooded large parts of South London?",
+  "fact": "In 1864 a gunpowder blast at Erith tore open the Thames river wall, risking a flood in South London. It was plugged just before high tide.",
+  "source": "Wikipedia: Erith",
+  "year": 1864,
+  "topic": "work",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-erith-thatcher-atlas",
+  "kind": "modern",
+  "score": 6,
+  "place": "Atlas Preservatives, Erith",
+  "points": [
+   [
+    51.4763,
+    0.1681,
+    600
+   ]
+  ],
+  "line": "Did you know, Margaret Thatcher's husband Denis ran a family firm based in Erith?",
+  "fact": "Denis Thatcher, husband of the Prime Minister Margaret Thatcher, headed Atlas Preservatives, his family's firm based in Erith, until 1965.",
+  "source": "Wikipedia: Erith",
+  "year": 1965,
+  "topic": "work",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-erith-great-harry-cut-down",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Erith Dockyard, Erith",
+  "points": [
+   [
+    51.4825,
+    0.18167,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Henry VIII's top-heavy flagship was cut down to size at Erith in 1539?",
+  "fact": "Henry VIII's flagship, the Henry Grace à Dieu, rolled badly because it was top heavy. In 1539 it was rebuilt at Erith with a lower hull.",
+  "source": "Wikipedia: Henri Grace à Dieu",
+  "year": 1539,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-erith-loop-start",
+  "kind": "modern",
+  "score": 6,
+  "place": "Riverside, Erith",
+  "points": [
+   [
+    51.48314,
+    0.17797,
+    300
+   ]
+  ],
+  "line": "Did you know, the London LOOP walk starts at Erith and ends just across the Thames?",
+  "fact": "The London LOOP, a 150-mile walk around outer London, starts by the Thames at Erith and ends at Purfleet, almost opposite, with no way across.",
+  "source": "Wikipedia: London Outer Orbital Path",
+  "year": 1996,
+  "topic": "transport",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-belvedere-callenders-band",
+  "kind": "modern",
+  "score": 6,
+  "place": "Callender's Cable Works, Belvedere",
+  "points": [
+   [
+    51.4856,
+    0.1541,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a brass band of Belvedere cable workers had played on BBC Radio 80 times by 1932?",
+  "fact": "Callender's Cableworks Band, a brass band of workers at a Belvedere cable factory, had broadcast on BBC Radio 80 times by the end of 1932.",
+  "source": "Wikipedia: Callender's Cableworks Band",
+  "year": 1932,
+  "topic": "music",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-belvedere-alexander-telegram",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hern Villa, Belvedere",
+  "points": [
+   [
+    51.4856,
+    0.1541,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a flight pioneer from Belvedere missed the Wright brothers' first flights over a lost telegram?",
+  "fact": "Patrick Alexander, a flight pioneer born in Belvedere, missed the Wright brothers' first flights in 1903 because a telegram never reached him.",
+  "source": "Wikipedia: Patrick Young Alexander",
+  "year": 1903,
+  "topic": "invention",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-lesnes-peasants-revolt",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Lesnes Abbey, Abbey Wood",
+  "points": [
+   [
+    51.48849,
+    0.12921,
+    400
+   ]
+  ],
+  "line": "Did you know, Peasants' Revolt rebels stormed Lesnes Abbey in 1381 and made its abbot take their side?",
+  "fact": "In 1381 rebels from Erith, led by Abel Ker, forced their way into Lesnes Abbey and made the abbot swear to support the Peasants' Revolt.",
+  "source": "Wikipedia: Lesnes Abbey",
+  "year": 1381,
+  "topic": "politics",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-lesnes-wolsey-closure",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Lesnes Abbey, Abbey Wood",
+  "points": [
+   [
+    51.48849,
+    0.12921,
+    400
+   ]
+  ],
+  "line": "Did you know, Lesnes Abbey was shut down in 1525 for being too small?",
+  "fact": "Lesnes Abbey never grew large. In 1525 Cardinal Wolsey closed it, using a licence to shut monasteries with fewer than seven people living in them.",
+  "source": "Wikipedia: Lesnes Abbey",
+  "year": 1525,
+  "topic": "religion",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-crossness-opening-dinner",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Crossness Pumping Station, Crossness",
+  "points": [
+   [
+    51.5091,
+    0.13833,
+    300
+   ]
+  ],
+  "line": "Did you know, 500 guests dined inside a sewage pumping station on the day it opened in 1865?",
+  "fact": "When Crossness Pumping Station, a sewage works, opened in 1865, the Prince of Wales started its engines. Then 500 guests sat down to dinner inside.",
+  "source": "Wikipedia: Great Stink",
+  "year": 1865,
+  "topic": "everyday",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-crossness-shrill-carder-bee",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crossness Nature Reserve, Crossness",
+  "points": [
+   [
+    51.501,
+    0.148,
+    500
+   ]
+  ],
+  "line": "Did you know, one of the UK's rarest bumblebees turned up beside the Crossness sewage works?",
+  "fact": "Crossness Nature Reserve, made beside a sewage works in 1994, was found to hold the shrill carder bee, one of the UK's rarest wild bumblebees.",
+  "source": "Wikipedia: Crossness Nature Reserve",
+  "year": 1994,
+  "topic": "nature",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-belvedere-power-manhole-rescue",
+  "kind": "modern",
+  "score": 5,
+  "place": "Belvedere Power Station, Belvedere",
+  "points": [
+   [
+    51.5044,
+    0.15935,
+    400
+   ]
+  ],
+  "line": "Did you know, Kent firemen won medals for a 1955 manhole rescue at Belvedere Power Station?",
+  "fact": "At Belvedere Power Station in 1955, 4 men passed out from fumes down a 40 ft manhole. The Kent firemen who saved them won the British Empire Medal.",
+  "source": "Wikipedia: Belvedere Power Station",
+  "year": 1955,
+  "topic": "work",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-thamesmead-homes-upstairs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Thamesmead South, Thamesmead",
+  "points": [
+   [
+    51.504,
+    0.1261,
+    600
+   ]
+  ],
+  "line": "Did you know, the first homes in Thamesmead left their ground floors to garages in case of floods?",
+  "fact": "Thamesmead's marshes were underwater in the Flood of 1953, so its first homes, from 1968, had living space upstairs and garages on the ground floor.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1968,
+  "topic": "buildings",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-thamesmead-walkways-shunned",
+  "kind": "modern",
+  "score": 6,
+  "place": "Thamesmead South, Thamesmead",
+  "points": [
+   [
+    51.504,
+    0.1261,
+    600
+   ]
+  ],
+  "line": "Did you know, Thamesmead residents shunned its raised walkways and cut across the grass?",
+  "fact": "Thamesmead was built with raised walkways linking its homes, but many residents avoided them and walked across the grass instead.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1970,
+  "topic": "everyday",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-thamesmead-optimists-film",
+  "kind": "modern",
+  "score": 6,
+  "place": "Thamesmead South, Thamesmead",
+  "points": [
+   [
+    51.504,
+    0.1261,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1973 Peter Sellers film showed Thamesmead as the dream escape from old Battersea flats?",
+  "fact": "In The Optimists of Nine Elms, a 1973 film with Peter Sellers, children in run-down Battersea flats see Thamesmead as a better life.",
+  "source": "Wikipedia: Thamesmead",
+  "year": 1973,
+  "topic": "film",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-thamesmead-gun-range-badge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bayliss Avenue, Thamesmead",
+  "points": [
+   [
+    51.505,
+    0.12972,
+    400
+   ]
+  ],
+  "line": "Did you know, Thamesmead's marshes were once a range for test-firing heavy guns?",
+  "fact": "Thamesmead Town, a football club, put two cannons on its badge: before the estate was built, its marshes were a range for testing Woolwich guns.",
+  "source": "Wikipedia: Thamesmead Town F.C.",
+  "year": 1969,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-slade-green-cabbage-island",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Moat Lane, Slade Green",
+  "points": [
+   [
+    51.4668,
+    0.1964,
+    500
+   ]
+  ],
+  "line": "Did you know, Slade Green was once nicknamed Cabbage Island?",
+  "fact": "Slade Green was once known as Cabbage Island, after the market gardens that lay between Moat Lane and Slade Green Road.",
+  "source": "Wikipedia: Slade Green",
+  "year": 1870,
+  "topic": "names",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-slade-green-1941-fires",
+  "kind": "modern",
+  "score": 6,
+  "place": "Slade Green",
+  "points": [
+   [
+    51.4668,
+    0.1964,
+    600
+   ]
+  ],
+  "line": "Did you know, Slade Green residents won a George Medal for tackling a 1941 air raid?",
+  "fact": "On 16 April 1941 firebombs set blazes across Slade Green, but local people contained them, winning three British Empire Medals and a George Medal.",
+  "source": "Wikipedia: Slade Green",
+  "year": 1941,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-slade-green-railway-village",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Slade Green Depot, Slade Green",
+  "points": [
+   [
+    51.4645,
+    0.194,
+    400
+   ]
+  ],
+  "line": "Did you know, Slade Green grew up around an engine shed for 100 steam locomotives?",
+  "fact": "Slade Green began as a railway village: 158 houses were built by 1899 for workers at a new engine shed that could service 100 steam locomotives.",
+  "source": "Wikipedia: Slade Green Depot",
+  "year": 1899,
+  "topic": "transport",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-welling-greyhound-track",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wickham Street, Welling",
+  "points": [
+   [
+    51.47156,
+    0.10378,
+    300
+   ]
+  ],
+  "line": "Did you know, Welling had its own greyhound track until 1937?",
+  "fact": "From 1932 Welling had a greyhound track behind East Wickham House, which served as its bar. A council closure order shut it in 1937.",
+  "source": "Wikipedia: Welling Stadium",
+  "year": 1932,
+  "topic": "sport",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-east-wickham-greek-church",
+  "kind": "modern",
+  "score": 6,
+  "place": "Upper Wickham Lane, East Wickham",
+  "points": [
+   [
+    51.469,
+    0.096,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 12th-century church in East Wickham passed to a Greek Orthodox congregation?",
+  "fact": "St Michael's, a 12th-century church in East Wickham, was declared redundant in 1973. The next year a Greek Orthodox congregation took it over.",
+  "source": "Wikipedia: Welling Cannon",
+  "year": 1973,
+  "topic": "religion",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-east-wickham-roman-name",
+  "kind": "roman",
+  "score": 5,
+  "place": "East Wickham",
+  "points": [
+   [
+    51.469,
+    0.096,
+    600
+   ]
+  ],
+  "line": "Did you know, the name East Wickham may go back to a Roman settlement?",
+  "fact": "The name East Wickham is thought to come from vicus, a Latin word pointing to a Roman settlement on Watling Street, the old Roman road.",
+  "source": "Wikipedia: East Wickham",
+  "year": 100,
+  "topic": "names",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-crayford-harman-beggars",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Crayford",
+  "points": [
+   [
+    51.4491,
+    0.1812,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Crayford magistrate wrote a 1566 book on vagrants and their slang?",
+  "fact": "Thomas Harman, a Crayford magistrate, quizzed the beggars who came to his door and put their slang into a book on vagrants in 1566.",
+  "source": "Wikipedia: Thomas Harman (writer)",
+  "year": 1566,
+  "topic": "books",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-crayford-maxim-gun",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Crayford",
+  "points": [
+   [
+    51.4491,
+    0.1812,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Hiram Maxim set up a company in Crayford to make his machine gun?",
+  "fact": "The Maxim gun, a machine gun used by both sides in World War I, was made by an arms company its inventor Hiram Maxim set up in Crayford.",
+  "source": "Wikipedia: Hiram Stevens Maxim",
+  "year": 1885,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-n-crayford-focuser",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crayford Manor House, Crayford",
+  "points": [
+   [
+    51.4491,
+    0.1812,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a telescope part invented in Crayford was never patented, so anyone could make it?",
+  "fact": "The Crayford focuser, a telescope part popular with amateur stargazers, was invented by John Wall at Crayford Manor House. He chose not to patent it.",
+  "source": "Wikipedia: Crayford focuser",
+  "year": 1971,
+  "topic": "invention",
+  "area": "london-bexley-area42",
+  "patch": "bx-n"
+ },
+ {
+  "id": "bx2-s-sidcup-art-stones-dance",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sidcup Art College, Grassington Road, Sidcup",
+  "points": [
+   [
+    51.4249,
+    0.1026,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones played a Christmas dance at Sidcup Art College in 1962?",
+  "fact": "In December 1962 an early line-up of the band the Rolling Stones played the Christmas dance at Sidcup Art College, where Keith Richards was a student.",
+  "source": "Wikipedia: Sidcup Art College",
+  "year": 1962,
+  "topic": "music",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-sidcup-art-pretty-things",
+  "kind": "modern",
+  "score": 6,
+  "place": "Sidcup Art College, Grassington Road, Sidcup",
+  "points": [
+   [
+    51.4249,
+    0.1026,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Pretty Things was formed at Sidcup Art College in 1963?",
+  "fact": "The Pretty Things, one of Britain's early rhythm and blues bands, was formed by students at Sidcup Art College in September 1963.",
+  "source": "Wikipedia: Sidcup Art College",
+  "year": 1963,
+  "topic": "music",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-magill-breathing-tube",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queen's Hospital, Frognal Avenue, Sidcup",
+  "points": [
+   [
+    51.41889,
+    0.10139,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Sidcup hospital for wounded faces led to a new way of giving anaesthetics?",
+  "fact": "At Queen's Hospital, Sidcup, surgeons rebuilt soldiers' faces. As masks got in the way, the anaesthetist Ivan Magill gave anaesthetic down a tube.",
+  "source": "Wikipedia: Ivan Magill",
+  "year": 1919,
+  "topic": "science",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-bird-living-room",
+  "kind": "modern",
+  "score": 7,
+  "place": "BIRD Conservatoire, Alma Road, Sidcup",
+  "points": [
+   [
+    51.4285,
+    0.10566,
+    300
+   ]
+  ],
+  "line": "Did you know, a Sidcup dance college began in 1946 in a front room with the carpet rolled up?",
+  "fact": "Doreen Bird started her Sidcup dance school in 1946 in her parents' front room, with the carpet rolled up. It grew into Bird College.",
+  "source": "Wikipedia: BIRD Conservatoire",
+  "year": 1946,
+  "topic": "people",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-rose-bruford-five-pounds",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lamorbey House, Lamorbey",
+  "points": [
+   [
+    51.43909,
+    0.10677,
+    300
+   ]
+  ],
+  "line": "Did you know, a new drama school was offered Lamorbey House, an 18th-century mansion, for £5 a year?",
+  "fact": "When Rose Bruford set up her drama school in 1950, Kent's education committee let her have Lamorbey House, an 18th-century mansion, for £5 a year.",
+  "source": "Wikipedia: Rose Bruford College",
+  "year": 1950,
+  "topic": "buildings",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-theatre-of-black-women",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rose Bruford College, Lamorbey",
+  "points": [
+   [
+    51.43909,
+    0.10677,
+    300
+   ]
+  ],
+  "line": "Did you know, the writer Bernardine Evaristo started a theatre company with friends from a Lamorbey drama school?",
+  "fact": "At Rose Bruford College, a Lamorbey drama school, Bernardine Evaristo, later a Booker Prize winner, co-founded a theatre company of black women.",
+  "source": "Wikipedia: Rose Bruford College",
+  "year": 1982,
+  "topic": "art",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-nevil-shute-hatherley-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hatherley Road, Sidcup",
+  "points": [
+   [
+    51.4338,
+    0.104,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the novelist Nevil Shute once lived in Sidcup and worked as an aircraft engineer?",
+  "fact": "The novelist Nevil Shute lived on Hatherley Road in Sidcup from 1924 to 1930, while he worked as an aircraft engineer at Vickers in Crayford.",
+  "source": "Wikipedia: Sidcup",
+  "year": 1924,
+  "topic": "books",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-sidcup-overtook-foots-cray",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sidcup railway station, Sidcup",
+  "points": [
+   [
+    51.4338,
+    0.104,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Sidcup was once the small neighbour of Foots Cray?",
+  "fact": "Sidcup was once a hilltop hamlet in the shadow of Foots Cray. A railway to London made it boom, and in 1921 the Foots Cray council took Sidcup's name.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1921,
+  "topic": "names",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-tupper-retirement",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bexleyheath",
+  "points": [
+   [
+    51.4589,
+    0.1384,
+    500
+   ]
+  ],
+  "line": "Did you know, Canada's sixth prime minister spent his retirement in Bexleyheath?",
+  "fact": "Charles Tupper, Canada's sixth prime minister, spent his retirement years in Bexleyheath, then part of Kent.",
+  "source": "Wikipedia: Bexleyheath",
+  "year": 1901,
+  "topic": "politics",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-bexley-council-trams",
+  "kind": "modern",
+  "score": 6,
+  "place": "Broadway, Bexleyheath",
+  "points": [
+   [
+    51.4589,
+    0.1384,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bexley's council once ran its own trams?",
+  "fact": "Bexley's council ran its own trams until 1933, when they passed to London's new transport board.",
+  "source": "Wikipedia: Municipal Borough of Bexley",
+  "year": 1933,
+  "topic": "transport",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-mary-kingsley-crook-log",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Main Road, Crook Log",
+  "points": [
+   [
+    51.4595,
+    0.126,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the explorer Mary Kingsley lived as a young woman in Crook Log?",
+  "fact": "Before she became an explorer, Mary Kingsley lived with her mother and brother in a house on Main Road in Crook Log.",
+  "source": "Wikipedia: Bexleyheath",
+  "year": 1880,
+  "topic": "people",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-danson-oxford-history",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Danson House, Welling",
+  "points": [
+   [
+    51.4565,
+    0.11833,
+    300
+   ]
+  ],
+  "line": "Did you know, the lands round Danson House once paid for a history professor at Oxford?",
+  "fact": "In 1622 the scholar William Camden bought the manor of Bexley, Danson's lands among it, and gave it to Oxford University to pay a history professor.",
+  "source": "Wikipedia: Danson House",
+  "year": 1622,
+  "topic": "people",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-danson-bean-railway",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Danson House, Welling",
+  "points": [
+   [
+    51.4565,
+    0.11833,
+    300
+   ]
+  ],
+  "line": "Did you know, an owner of Danson House backed a railway so houses could spread round his park?",
+  "fact": "In the 1880s Alfred Bean, a railway engineer who owned Danson House, championed the Bexleyheath Line to help housing estates grow round Danson Park.",
+  "source": "Wikipedia: Bexleyheath",
+  "year": 1885,
+  "topic": "transport",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-danson-charter-oak",
+  "kind": "modern",
+  "score": 6,
+  "place": "Charter Oak, Danson Park, Welling",
+  "points": [
+   [
+    51.4566,
+    0.11729,
+    400
+   ]
+  ],
+  "line": "Did you know, Bexley became a borough in a ceremony under an oak tree in Danson Park?",
+  "fact": "Bexley's charter as a borough was handed over in 1937 under a large oak in Danson Park. The Charter Oak went on the borough's coat of arms.",
+  "source": "Wikipedia: Danson Park",
+  "year": 1937,
+  "topic": "traditions",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-falconwood-postcode",
+  "kind": "modern",
+  "score": 6,
+  "place": "Falconwood",
+  "points": [
+   [
+    51.4596,
+    0.0953,
+    500
+   ]
+  ],
+  "line": "Did you know, Royal Mail refused to give some Bexley roads in Falconwood a Bexley postcode?",
+  "fact": "Some Falconwood roads moved into the borough of Bexley in 1994, but Royal Mail refused many attempts to change their SE9 postcode to Bexley's DA16.",
+  "source": "Wikipedia: Falconwood",
+  "year": 1994,
+  "topic": "everyday",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-albany-park-made-up-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Albany Park station, Albany Park",
+  "points": [
+   [
+    51.4354,
+    0.1257,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the name Albany Park was made up by a 1930s housebuilder?",
+  "fact": "Albany Park is a made-up name. The developer New Ideal Homesteads invented it for the housing estate it built on farmland there in the 1930s.",
+  "source": "Wikipedia: Albany Park, Bexley",
+  "year": 1935,
+  "topic": "names",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-albany-park-room-over-shops",
+  "kind": "modern",
+  "score": 5,
+  "place": "Lewis Road, Albany Park",
+  "points": [
+   [
+    51.4354,
+    0.1257,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Albany Park's first church services were held in a room over the shops?",
+  "fact": "Albany Park's 1930s estates were two miles from the nearest Anglican church, so from 1944 services were held in a room over the shops in Lewis Road.",
+  "source": "Wikipedia: Albany Park, Bexley",
+  "year": 1944,
+  "topic": "religion",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-bexley-ohio",
+  "kind": "modern",
+  "score": 6,
+  "place": "High Street, Bexley",
+  "points": [
+   [
+    51.441,
+    0.149,
+    500
+   ]
+  ],
+  "line": "Did you know, a suburb in Ohio is named after the village of Bexley?",
+  "fact": "Bexley, a suburb of Columbus in Ohio, was named after Bexley in England by James Kilbourne, an early resident whose family came from there.",
+  "source": "Wikipedia: London Borough of Bexley",
+  "year": 1900,
+  "topic": "names",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-loring-hall-gallipoli",
+  "kind": "modern",
+  "score": 6,
+  "place": "Loring Hall, North Cray",
+  "points": [
+   [
+    51.4308,
+    0.13944,
+    300
+   ]
+  ],
+  "line": "Did you know, Loring Hall in North Cray is named after a college warden killed at Gallipoli?",
+  "fact": "Goldsmiths College bought a North Cray house for students in 1939 and renamed it Loring Hall, after the college's first warden, killed at Gallipoli.",
+  "source": "Wikipedia: Loring Hall",
+  "year": 1939,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-ruxley-gravel-lakes",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ruxley Gravel Pits, Ruxley",
+  "points": [
+   [
+    51.4131,
+    0.1364,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the lakes at Ruxley are old gravel pits?",
+  "fact": "Ruxley's lakes are old gravel pits, dug from 1929 to 1951. After digging stopped, wildlife moved in, and 169 bird species have been recorded there.",
+  "source": "Wikipedia: Ruxley",
+  "year": 1951,
+  "topic": "nature",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-joydens-hurricanes",
+  "kind": "modern",
+  "score": 6,
+  "place": "Joyden's Wood",
+  "points": [
+   [
+    51.42,
+    0.14,
+    600
+   ]
+  ],
+  "line": "Did you know, two RAF fighters crashed in Joyden's Wood in the Second World War?",
+  "fact": "During the Second World War two RAF Hurricane fighter planes crashed in Joyden's Wood, an ancient woodland on the edge of Bexley.",
+  "source": "Wikipedia: Joyden's Wood",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-crayford-town-hall-canteen",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crayford Town Hall, Crayford",
+  "points": [
+   [
+    51.45017,
+    0.18056,
+    300
+   ]
+  ],
+  "line": "Did you know, Crayford Town Hall started life as an arms factory canteen?",
+  "fact": "Crayford Town Hall was built in 1915 as a canteen for workers at the Vickers arms factory. The council took it over in 1929, once war work dried up.",
+  "source": "Wikipedia: Crayford Town Hall",
+  "year": 1915,
+  "topic": "work",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-crayford-thatcher-1951",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crayford Town Hall, Crayford",
+  "points": [
+   [
+    51.45017,
+    0.18056,
+    300
+   ]
+  ],
+  "line": "Did you know, Margaret Thatcher made a campaign speech at Crayford Town Hall in 1951?",
+  "fact": "In 1951, long before she was prime minister, Margaret Thatcher stood for election in Dartford and gave a speech on peace at Crayford Town Hall.",
+  "source": "Wikipedia: Crayford Town Hall",
+  "year": 1951,
+  "topic": "politics",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-walsingham-foots-cray",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Foots Cray",
+  "points": [
+   [
+    51.416,
+    0.115,
+    600
+   ]
+  ],
+  "line": "Did you know, Queen Elizabeth I's spymaster was the son of a Foots Cray man?",
+  "fact": "William Walsingham of Foots Cray, who died in 1534, was the father of Sir Francis Walsingham, Elizabeth I's spymaster.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1532,
+  "topic": "secrets",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-foots-cray-place-fire",
+  "kind": "modern",
+  "score": 5,
+  "place": "Foots Cray Meadows, Foots Cray",
+  "points": [
+   [
+    51.4258,
+    0.1271,
+    500
+   ]
+  ],
+  "line": "Did you know, Foots Cray Meadows became a park after a mansion there burned down in 1949?",
+  "fact": "Foots Cray Meadows, a 97-hectare park, were the grounds of Foots Cray Place, a mansion that caught fire and was destroyed on 18 October 1949.",
+  "source": "Wikipedia: Foots Cray Meadows",
+  "year": 1949,
+  "topic": "buildings",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-foots-cray-registers-river",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints Church, Rectory Lane, Foots Cray",
+  "points": [
+   [
+    51.4258,
+    0.1271,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, vandals once threw a Foots Cray church's old records into the River Cray?",
+  "fact": "In 1948 vandals broke into All Saints Church in Foots Cray and threw its parish records, dating back to 1559, into the River Cray.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1948,
+  "topic": "crime",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-foots-cray-1957-newspaper",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints Church, Rectory Lane, Foots Cray",
+  "points": [
+   [
+    51.4258,
+    0.1271,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 1957 newspaper signed by workmen turned up inside a Foots Cray church in 1996?",
+  "fact": "In 1996 workers at All Saints Church, Foots Cray, found a 1957 Daily Express tucked above the walls in an envelope signed by the boiler fitters.",
+  "source": "Wikipedia: Foots Cray",
+  "year": 1957,
+  "topic": "everyday",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-lamorbey-hotel-bathing",
+  "kind": "modern",
+  "score": 5,
+  "place": "Lamorbey Park, Lamorbey",
+  "points": [
+   [
+    51.43828,
+    0.1076,
+    400
+   ]
+  ],
+  "line": "Did you know, hotel guests were once encouraged to bathe in the lakes of Lamorbey Park?",
+  "fact": "In the 1920s Lamorbey House was a hotel, and its grounds were laid out as pleasure gardens where guests were encouraged to bathe in the lakes.",
+  "source": "Wikipedia: Lamorbey Park",
+  "year": 1926,
+  "topic": "everyday",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-civic-offices-pagoda",
+  "kind": "modern",
+  "score": 5,
+  "place": "Civic Offices, Watling Street, Bexleyheath",
+  "points": [
+   [
+    51.4556,
+    0.1537,
+    300
+   ]
+  ],
+  "line": "Did you know, Bexley's council offices began as a building society's pagoda-style headquarters?",
+  "fact": "Bexley council's Watling Street offices in Bexleyheath were built in 1989 as the Woolwich Building Society's head office, in the style of a pagoda.",
+  "source": "Wikipedia: Bexley Civic Offices",
+  "year": 1989,
+  "topic": "buildings",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-black-prince-heath",
+  "kind": "modern",
+  "score": 5,
+  "place": "Black Prince, Bexley",
+  "points": [
+   [
+    51.44639,
+    0.15444,
+    300
+   ]
+  ],
+  "line": "Did you know, Edward Heath stayed at a Bexley roadhouse pub while campaigning to become its MP?",
+  "fact": "Edward Heath stayed at the Black Prince, then a roadhouse pub by the A2 in Bexley, while campaigning to become MP for Bexley in 1950.",
+  "source": "Wikipedia: Black Prince, Bexley",
+  "year": 1950,
+  "topic": "politics",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ },
+ {
+  "id": "bx2-s-blackfen-steel-church",
+  "kind": "modern",
+  "score": 5,
+  "place": "Days Lane, Blackfen",
+  "points": [
+   [
+    51.4508,
+    0.09255,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Blackfen church of 1933 was built entirely of steel and concrete?",
+  "fact": "The Church of the Holy Redeemer on Days Lane in Blackfen, dedicated in 1933, was built entirely of steel and concrete.",
+  "source": "Wikipedia: Blackfen",
+  "year": 1933,
+  "topic": "buildings",
+  "area": "london-bexley-area42",
+  "patch": "bx-s"
+ }
+]
