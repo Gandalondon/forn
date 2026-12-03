@@ -83,3 +83,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 3 Dec 2026, midday: extra area run 10 (no answers to log)
 - No spot-check pages open (batches 21 and 22 answered this morning). Nothing pulled.
 - Ealing (98) and Hounslow plus Hillingdon (121) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 28 of 224 (12.5%): people and things left unexplained (Hogarth, the Katyn massacre, Sarah Churchill, the Winchester Club), jargon (Calvary, landplanes, work-in), garbled cards (Pitzhanger's architect sons, the Hanwell brewery law, Ickenham's lost T) and stray second details. 23 fixed, 5 dropped before shipping.
+
+## 3 Dec 2026, afternoon: quality pass over the 629 cards shipped before 2 Dec (no answers to log)
+- Blind read by six fresh agents flagged 152 of 629 (24%); with 11 script flags, 134 changed and 20 dropped. Main patterns: one-source firsts (39), kinds and people not named (32), cards leaning on the line (25), garbled (25), second facts (18), present-tense pubs and customs (13). Drops were mostly guidebook headlines and dull cards, plus Markov's 1978 murder.
+- Spot check batch 23 published (12 changes with old text, 8 drops with reasons); not blocking. Rejected changes go back to their old text.
