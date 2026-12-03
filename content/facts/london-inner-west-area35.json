@@ -1,0 +1,2372 @@
+[
+ {
+  "id": "hf-mi5-scrubs-cells",
+  "kind": "modern",
+  "score": 9,
+  "place": "HM Prison Wormwood Scrubs, White City",
+  "points": [
+   [
+    51.51667,
+    -0.24028,
+    300
+   ]
+  ],
+  "line": "Did you know, MI5 once worked out of the cells of Wormwood Scrubs prison?",
+  "fact": "In 1939, just before war began, MI5, the security service, moved into Wormwood Scrubs prison. Officers got a cell each; secretaries shared in pairs.",
+  "source": "Wikipedia: HM Prison Wormwood Scrubs",
+  "year": 1939,
+  "topic": "secrets",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-scrubs-built-by-prisoners",
+  "kind": "victorian",
+  "score": 7,
+  "place": "HM Prison Wormwood Scrubs, White City",
+  "points": [
+   [
+    51.51667,
+    -0.24028,
+    300
+   ]
+  ],
+  "line": "Did you know, Wormwood Scrubs prison was built by prisoners, from bricks they made on the spot?",
+  "fact": "Wormwood Scrubs prison was built by prisoners: from 1874 they put up a small iron prison, then made bricks on site for the real one, finished in 1891.",
+  "source": "Wikipedia: HM Prison Wormwood Scrubs",
+  "year": 1874,
+  "topic": "buildings",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-wormholt-snake-wood",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Wormholt Park, White City",
+  "points": [
+   [
+    51.5102,
+    -0.2376,
+    500
+   ]
+  ],
+  "line": "Did you know, the name Wormholt, near White City, means snake-infested wood?",
+  "fact": "Wormholt, around Wormholt Park near White City, takes its name from Old English for snake-infested wood. It was first written down in 1189.",
+  "source": "Wikipedia: Wormholt Park",
+  "year": 1189,
+  "topic": "names",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-white-city-plaster",
+  "kind": "modern",
+  "score": 6,
+  "place": "White City",
+  "points": [
+   [
+    51.5126,
+    -0.2245,
+    600
+   ]
+  ],
+  "line": "Did you know, White City is named after exhibition halls of plaster made to look like white marble?",
+  "fact": "White City is named after its 1908 exhibition halls, made of plaster that looked like white marble, so the site was called the Great White City.",
+  "source": "Wikipedia: White City, London",
+  "year": 1908,
+  "topic": "names",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-white-city-rodeo",
+  "kind": "modern",
+  "score": 7,
+  "place": "White City Stadium, White City",
+  "points": [
+   [
+    51.51362,
+    -0.2274,
+    400
+   ]
+  ],
+  "line": "Did you know, an American rodeo with cowboys and cowgirls ran for a month at White City Stadium in 1934?",
+  "fact": "In 1934 a month-long rodeo filled White City Stadium, with cowboys and cowgirls from Canada and the United States and a famous bucking horse.",
+  "source": "Wikipedia: White City, London",
+  "year": 1934,
+  "topic": "sport",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-hammersmith-park-japanese-garden",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Park, Shepherd's Bush",
+  "points": [
+   [
+    51.51,
+    -0.228,
+    400
+   ]
+  ],
+  "line": "Did you know, Hammersmith Park in Shepherd's Bush grew out of a Japanese garden from a 1910 exhibition?",
+  "fact": "Hammersmith Park, in Shepherd's Bush despite its name, was laid out on what was left of a Japanese garden from the Japan–British Exhibition of 1910.",
+  "source": "Wikipedia: Hammersmith Park",
+  "year": 1910,
+  "topic": "nature",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-tvc-question-mark",
+  "kind": "modern",
+  "score": 7,
+  "place": "BBC Television Centre, White City",
+  "points": [
+   [
+    51.5099,
+    -0.2263,
+    300
+   ]
+  ],
+  "line": "Did you know, BBC Television Centre began as a question mark drawn on an envelope?",
+  "fact": "BBC Television Centre in White City was planned as a question mark. Its architect, Graham Dawbarn, drew one on an envelope and saw it fit the site.",
+  "source": "Wikipedia: Television Centre, London",
+  "year": 1960,
+  "topic": "design",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-dimco-acme-factory",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dimco Buildings, White City",
+  "points": [
+   [
+    51.50866,
+    -0.2232,
+    300
+   ]
+  ],
+  "line": "Did you know, an 1898 railway power station in White City played the Acme Factory in Who Framed Roger Rabbit?",
+  "fact": "The Dimco Buildings in White City, built in 1898 to power an Underground railway, played the Acme Factory in Who Framed Roger Rabbit, a 1988 film.",
+  "source": "Wikipedia: Dimco Buildings",
+  "year": 1988,
+  "topic": "film",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-loftus-plastic-pitch",
+  "kind": "modern",
+  "score": 7,
+  "place": "Loftus Road, Shepherd's Bush",
+  "points": [
+   [
+    51.50917,
+    -0.23222,
+    350
+   ]
+  ],
+  "line": "Did you know, QPR played on a plastic pitch at Loftus Road for most of the 1980s?",
+  "fact": "From 1981 to 1988 QPR, the Shepherd's Bush football club, played on a plastic pitch at Loftus Road, which critics said gave them an edge.",
+  "source": "Wikipedia: Loftus Road",
+  "year": 1981,
+  "topic": "sport",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-urania-cottage-dickens",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Urania Cottage, Lime Grove, Shepherd's Bush",
+  "points": [
+   [
+    51.5037,
+    -0.22745,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles Dickens ran a home for homeless women in Shepherd's Bush?",
+  "fact": "From 1847 the novelist Charles Dickens ran Urania Cottage, a Shepherd's Bush home for homeless women, many of whom went on to new lives in Australia.",
+  "source": "Wikipedia: Urania Cottage",
+  "year": 1847,
+  "topic": "people",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-lime-grove-baths-quadrophenia",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lime Grove Baths, Shepherd's Bush",
+  "points": [
+   [
+    51.5035,
+    -0.2285,
+    300
+   ]
+  ],
+  "line": "Did you know, the baths scene in the film Quadrophenia was shot at old public baths in Shepherd's Bush?",
+  "fact": "The baths scene in the 1979 film Quadrophenia was shot at Lime Grove Baths, a Shepherd's Bush public pool and wash house that closed around 1980.",
+  "source": "Wikipedia: Lime Grove Baths",
+  "year": 1979,
+  "topic": "film",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-pavilion-cinema-lights",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shepherd's Bush Pavilion, Shepherd's Bush Green",
+  "points": [
+   [
+    51.50405,
+    -0.22475,
+    250
+   ]
+  ],
+  "line": "Did you know, a 1923 Shepherd's Bush cinema lit its films with blue light for rain and red for fire?",
+  "fact": "The Pavilion, a cinema of 1923 in Shepherd's Bush, showed films with its own orchestra and coloured lights: blue for rain scenes, red for fire.",
+  "source": "Wikipedia: Shepherd's Bush Pavilion",
+  "year": 1923,
+  "topic": "film",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-palladium-power-cut",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shepherd's Bush Palladium, Shepherd's Bush Green",
+  "points": [
+   [
+    51.5037,
+    -0.22462,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1921 a Shepherd's Bush cinema had to close at 6.15pm for lack of electricity?",
+  "fact": "In 1921 the Cinematograph Theatre, a cinema in Shepherd's Bush, had to close at 6.15pm: the council supplied too little power to show films.",
+  "source": "Wikipedia: Shepherd's Bush Palladium",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-market-soldiers-stalls",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shepherd's Bush Market, Shepherd's Bush",
+  "points": [
+   [
+    51.504,
+    -0.2266,
+    300
+   ]
+  ],
+  "line": "Did you know, Shepherd's Bush Market gave stalls to soldiers home from the Western Front in 1918?",
+  "fact": "Shepherd's Bush Market, by the railway viaduct, began around 1914. In 1918 soldiers back from the Western Front got stalls to restart their lives.",
+  "source": "Wikipedia: Shepherd's Bush Market",
+  "year": 1918,
+  "topic": "work",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-princess-victoria-sussudio",
+  "kind": "modern",
+  "score": 7,
+  "place": "Princess Victoria, Uxbridge Road, Shepherd's Bush",
+  "points": [
+   [
+    51.5063,
+    -0.2409,
+    250
+   ]
+  ],
+  "line": "Did you know, Phil Collins filmed his video for Sussudio in a Shepherd's Bush pub?",
+  "fact": "In the 1980s the singer Phil Collins filmed his video for Sussudio at the Princess Victoria, an 1829 gin palace on Uxbridge Road, Shepherd's Bush.",
+  "source": "Wikipedia: Princess Victoria, Shepherd's Bush",
+  "year": 1985,
+  "topic": "music",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-bobola-siberia",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Andrew Bobola Church, Leysfield Road, Shepherd's Bush",
+  "points": [
+   [
+    51.50088,
+    -0.23786,
+    250
+   ]
+  ],
+  "line": "Did you know, many in the first congregation of a Shepherd's Bush Polish church had survived Siberia?",
+  "fact": "St Andrew Bobola, a Polish church near Ravenscourt Park, opened in 1961. Many of its first worshippers had survived deportation to Siberia in the war.",
+  "source": "Wikipedia: St Andrew Bobola Church, Hammersmith",
+  "year": 1961,
+  "topic": "religion",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-holst-planets-brook-green",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Paul's Girls' School, Brook Green",
+  "points": [
+   [
+    51.4964,
+    -0.2205,
+    500
+   ]
+  ],
+  "line": "Did you know, Gustav Holst wrote The Planets while teaching music at a girls' school on Brook Green?",
+  "fact": "The composer Gustav Holst wrote many of his best-known works, The Planets among them, while teaching music at St Paul's Girls' School on Brook Green.",
+  "source": "Wikipedia: Hammersmith",
+  "year": 1916,
+  "topic": "music",
+  "area": "Hammersmith and Fulham",
+  "rough": true
+ },
+ {
+  "id": "hf-cadby-hall-leo",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cadby Hall, Hammersmith Road, Brook Green",
+  "points": [
+   [
+    51.495,
+    -0.2125,
+    300
+   ]
+  ],
+  "line": "Did you know, the catering firm Lyons built its own office computer at its Hammersmith Road factory?",
+  "fact": "The catering firm Lyons built its own computer, LEO, at Cadby Hall, its Hammersmith Road factory, from 1949 to 1951 to do its office paperwork.",
+  "source": "Wikipedia: Cadby Hall",
+  "year": 1951,
+  "topic": "invention",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-cadby-hall-thatcher",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cadby Hall, Hammersmith Road, Brook Green",
+  "points": [
+   [
+    51.495,
+    -0.2125,
+    300
+   ]
+  ],
+  "line": "Did you know, Margaret Thatcher once worked on ice cream at a food factory on Hammersmith Road?",
+  "fact": "In 1951 Margaret Thatcher worked as a research chemist at Cadby Hall, the Lyons food factory on Hammersmith Road, on making ice cream.",
+  "source": "Wikipedia: Cadby Hall",
+  "year": 1951,
+  "topic": "people",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-blythe-house-women",
+  "kind": "modern",
+  "score": 7,
+  "place": "Blythe House, Blythe Road, West Kensington",
+  "points": [
+   [
+    51.4964,
+    -0.2135,
+    300
+   ]
+  ],
+  "line": "Did you know, women at a Post Office bank headquarters in Blythe Road were kept in their own block?",
+  "fact": "Blythe House, the Post Office Savings Bank's 1903 headquarters, had about 1,000 women staff, kept apart from the men in a block of their own.",
+  "source": "Wikipedia: Blythe House",
+  "year": 1903,
+  "topic": "work",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-palais-dixieland-jazz",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hammersmith Palais, Shepherd's Bush Road, Hammersmith",
+  "points": [
+   [
+    51.49406,
+    -0.22414,
+    250
+   ]
+  ],
+  "line": "Did you know, the Hammersmith Palais opened in 1919 with an American jazz band playing from the first night?",
+  "fact": "When the Hammersmith Palais dance hall opened in 1919, the Original Dixieland Jazz Band, on tour from America, played there from the first night.",
+  "source": "Wikipedia: Hammersmith Palais",
+  "year": 1919,
+  "topic": "music",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-flyover-heated-road",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hammersmith flyover, Hammersmith",
+  "points": [
+   [
+    51.49111,
+    -0.2275,
+    300
+   ]
+  ],
+  "line": "Did you know, the Hammersmith flyover was built with heating cables to keep ice off the road?",
+  "fact": "The Hammersmith flyover of 1961 had heating cables to stop ice. After a £4800 bill for the 1962–63 winter, the shocked council cut off the power.",
+  "source": "Wikipedia: Hammersmith flyover",
+  "year": 1961,
+  "topic": "transport",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-clarendon-country-music",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clarendon Hotel, Hammersmith Broadway",
+  "points": [
+   [
+    51.49282,
+    -0.22343,
+    250
+   ]
+  ],
+  "line": "Did you know, Hammersmith Broadway was once the home of London's country music scene?",
+  "fact": "From the 1950s to the 1970s the Clarendon, a hotel on Hammersmith Broadway, was the base of London's country music scene.",
+  "source": "Wikipedia: Clarendon Hotel, Hammersmith",
+  "year": 1955,
+  "topic": "music",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-bridge-suitcase-bomb",
+  "kind": "modern",
+  "score": 9,
+  "place": "Hammersmith Bridge, Hammersmith",
+  "points": [
+   [
+    51.4889,
+    -0.22973,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1939 a passing hairdresser threw an IRA bomb off Hammersmith Bridge into the Thames?",
+  "fact": "At one in the morning in 1939, Maurice Childs, a hairdresser crossing Hammersmith Bridge, found a smoking suitcase bomb and threw it in the Thames.",
+  "source": "Wikipedia: Hammersmith Bridge",
+  "year": 1939,
+  "topic": "war",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-bridge-airman-rescue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hammersmith Bridge, Hammersmith",
+  "points": [
+   [
+    51.4889,
+    -0.22973,
+    300
+   ]
+  ],
+  "line": "Did you know, a South African airman dived off Hammersmith Bridge in 1919 to save a drowning woman?",
+  "fact": "In 1919 Charles Campbell Wood, a South African airman, dived off Hammersmith Bridge and saved a drowning woman. He later died of tetanus from it.",
+  "source": "Wikipedia: Hammersmith Bridge",
+  "year": 1919,
+  "topic": "people",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-riverside-sex-pistols",
+  "kind": "modern",
+  "score": 8,
+  "place": "Riverside Studios, Crisp Road, Hammersmith",
+  "points": [
+   [
+    51.48831,
+    -0.22808,
+    300
+   ]
+  ],
+  "line": "Did you know, the Sex Pistols rehearsed at Riverside Studios in Hammersmith under another name?",
+  "fact": "In 1976 Riverside Studios in Hammersmith let an amateur west London group called the Strand rehearse there. They went on to become the Sex Pistols.",
+  "source": "Wikipedia: Riverside Studios",
+  "year": 1976,
+  "topic": "music",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-kelmscott-telegraph",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Kelmscott House, Upper Mall, Hammersmith",
+  "points": [
+   [
+    51.4905,
+    -0.2354,
+    250
+   ]
+  ],
+  "line": "Did you know, an electric telegraph was built in a Hammersmith riverside garden in 1816?",
+  "fact": "In 1816 the inventor Francis Ronalds built an electric telegraph in the garden of what became Kelmscott House, on Upper Mall in Hammersmith.",
+  "source": "Wikipedia: Kelmscott House",
+  "year": 1816,
+  "topic": "invention",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-creek-donkeys",
+  "kind": "modern",
+  "score": 8,
+  "place": "Furnivall Gardens, Lower Mall, Hammersmith",
+  "points": [
+   [
+    51.49056,
+    -0.23278,
+    300
+   ]
+  ],
+  "line": "Did you know, street traders by old Hammersmith Creek led their donkeys through their houses?",
+  "fact": "In 1913 the slum by Hammersmith Creek, later Furnivall Gardens, was so cramped that street traders led their donkeys in through the front door.",
+  "source": "Wikipedia: Hammersmith Creek",
+  "year": 1913,
+  "topic": "everyday",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-island-exodus",
+  "kind": "modern",
+  "score": 8,
+  "place": "22 St Peter's Square, Hammersmith",
+  "points": [
+   [
+    51.4917,
+    -0.24476,
+    250
+   ]
+  ],
+  "line": "Did you know, Bob Marley recorded part of the album Exodus in an old Hammersmith laundry?",
+  "fact": "In the 1970s Island Records had a basement studio in an old laundry behind 22 St Peter's Square. Bob Marley recorded parts of his album Exodus there.",
+  "source": "Wikipedia: 22 St Peter's Square",
+  "year": 1977,
+  "topic": "music",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-emery-walker-house",
+  "kind": "modern",
+  "score": 7,
+  "place": "7 Hammersmith Terrace, Hammersmith",
+  "points": [
+   [
+    51.4898,
+    -0.24243,
+    250
+   ]
+  ],
+  "line": "Did you know, a house on Hammersmith Terrace was kept just as its owner left it in 1933?",
+  "fact": "The printer Emery Walker's home at 7 Hammersmith Terrace was kept as he left it in 1933 by his daughter Dorothy, then by her nurse, Elizabeth de Hass.",
+  "source": "Wikipedia: 7 Hammersmith Terrace",
+  "year": 1933,
+  "topic": "people",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-ravenscourt-tenants",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Ravenscourt Park, Hammersmith",
+  "points": [
+   [
+    51.497,
+    -0.2385,
+    500
+   ]
+  ],
+  "line": "Did you know, two residents stopped Ravenscourt Park being covered in houses in 1887?",
+  "fact": "In 1887 two residents stopped housing being built on Ravenscourt Park by each demanding £1000 to give way. It became a public park instead.",
+  "source": "Wikipedia: Ravenscourt Park",
+  "year": 1887,
+  "topic": "nature",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-west-kensington-name",
+  "kind": "victorian",
+  "score": 8,
+  "place": "North End, West Kensington",
+  "points": [
+   [
+    51.49083,
+    -0.20694,
+    500
+   ]
+  ],
+  "line": "Did you know, West Kensington got its name from builders who couldn't sell their houses?",
+  "fact": "West Kensington was North End until the 1880s, when builders put up 1,200 houses and, struggling to sell them, renamed it after richer Kensington.",
+  "source": "Wikipedia: Fulham",
+  "year": 1885,
+  "topic": "names",
+  "area": "Hammersmith and Fulham",
+  "rough": true
+ },
+ {
+  "id": "hf-margravine-munitions",
+  "kind": "modern",
+  "score": 7,
+  "place": "Margravine Cemetery, Barons Court",
+  "points": [
+   [
+    51.48889,
+    -0.21536,
+    400
+   ]
+  ],
+  "line": "Did you know, 11 women died in a 1918 blast at a munitions factory on Wood Lane?",
+  "fact": "In 1920 a memorial went up in Margravine Cemetery to 13 people, 11 of them women, killed by a 1918 blast at Blake's munitions factory, Wood Lane.",
+  "source": "Wikipedia: Margravine Cemetery",
+  "year": 1918,
+  "topic": "war",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-de-havilland-first-plane",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bothwell Street, Fulham",
+  "points": [
+   [
+    51.48278,
+    -0.21778,
+    500
+   ]
+  ],
+  "line": "Did you know, Geoffrey de Havilland built his first aeroplane in a Fulham workshop?",
+  "fact": "The aviation pioneer Geoffrey de Havilland built his first aeroplane in 1909, in his workshop on Bothwell Street, Fulham.",
+  "source": "Wikipedia: Fulham",
+  "year": 1909,
+  "topic": "invention",
+  "area": "Hammersmith and Fulham",
+  "rough": true
+ },
+ {
+  "id": "hf-tw-studios-stranglers",
+  "kind": "modern",
+  "score": 7,
+  "place": "TW Studios, Fulham Palace Road, Fulham",
+  "points": [
+   [
+    51.4871,
+    -0.2195,
+    500
+   ]
+  ],
+  "line": "Did you know, the Stranglers made their first album in a studio on Fulham Palace Road?",
+  "fact": "The new wave band the Stranglers recorded their first album, Rattus Norvegicus, in the 1970s at TW Studios, 211 Fulham Palace Road.",
+  "source": "Wikipedia: Fulham",
+  "year": 1977,
+  "topic": "music",
+  "area": "Hammersmith and Fulham",
+  "rough": true
+ },
+ {
+  "id": "hf-fulham-baths-alice-davies",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fulham Baths, North End Road, Fulham",
+  "points": [
+   [
+    51.48116,
+    -0.19945,
+    250
+   ]
+  ],
+  "line": "Did you know, a 74-year-old widow moved into Fulham Baths to stop them closing?",
+  "fact": "When Fulham Baths on North End Road closed in 1979, Alice Davies, a 74-year-old widow, moved in to save them. She held out until November 1980.",
+  "source": "Wikipedia: Fulham Baths",
+  "year": 1979,
+  "topic": "people",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-town-hall-mulberry",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Fulham Town Hall, Fulham Road, Fulham Broadway",
+  "points": [
+   [
+    51.4798,
+    -0.1947,
+    250
+   ]
+  ],
+  "line": "Did you know, a mulberry tree linked to Nell Gwyn was made into walking sticks for Fulham Town Hall?",
+  "fact": "To build Fulham Town Hall in 1888, a mulberry tree planted by the royal mistress Nell Gwyn or her lover was cut down and made into walking sticks.",
+  "source": "Wikipedia: Fulham Town Hall",
+  "year": 1888,
+  "topic": "nature",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-pottery-lydia-figure",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Fulham Pottery, New King's Road, Fulham",
+  "points": [
+   [
+    51.46982,
+    -0.20884,
+    250
+   ]
+  ],
+  "line": "Did you know, a Fulham pottery made a figure of its founder's daughter, who died aged 6?",
+  "fact": "Fulham Pottery, founded by John Dwight in 1672, made a memorial figure of his daughter Lydia, who died aged 6 in 1674, dressed for her burial.",
+  "source": "Wikipedia: Fulham Pottery",
+  "year": 1674,
+  "topic": "art",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-refuge-womens-prison",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Fulham Refuge, Burlington Road, Fulham",
+  "points": [
+   [
+    51.47076,
+    -0.20906,
+    250
+   ]
+  ],
+  "line": "Did you know, a Fulham women's prison was called a refuge so its inmates could find work afterwards?",
+  "fact": "Fulham Refuge, a women's prison from 1856 to 1888, was called a refuge, not a prison, so employers might be readier to hire the women afterwards.",
+  "source": "Wikipedia: Fulham Refuge",
+  "year": 1856,
+  "topic": "law",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-power-station-colliers",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fulham Power Station, Townmead Road, Sands End",
+  "points": [
+   [
+    51.47,
+    -0.183,
+    400
+   ]
+  ],
+  "line": "Did you know, Fulham's council power station had its own fleet of coal ships, all named Fulham?",
+  "fact": "Fulham's council power station had its own fleet of sea-going coal ships from 1935, named SS Fulham, then Fulham II and on up to Fulham IX.",
+  "source": "Wikipedia: Fulham Power Station",
+  "year": 1935,
+  "topic": "work",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-hurlingham-pigeons",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hurlingham Club, Fulham",
+  "points": [
+   [
+    51.46694,
+    -0.20083,
+    400
+   ]
+  ],
+  "line": "Did you know, the Hurlingham Club in Fulham was founded for shooting live pigeons?",
+  "fact": "The Hurlingham Club in Fulham was set up in 1869 for shooting live pigeons. Until 1905, clouds of them were let out of an enclosure there each summer.",
+  "source": "Wikipedia: The Hurlingham Club",
+  "year": 1869,
+  "topic": "animals",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-hurlingham-park-twit",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hurlingham Park, Fulham",
+  "points": [
+   [
+    51.4686,
+    -0.20167,
+    400
+   ]
+  ],
+  "line": "Did you know, Monty Python filmed Upper Class Twit of the Year in a Fulham park?",
+  "fact": "The comedy team Monty Python filmed their sketch The 127th Upper Class Twit of the Year in Hurlingham Park, Fulham, in 1969.",
+  "source": "Wikipedia: Hurlingham Park",
+  "year": 1969,
+  "topic": "comedy",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-great-wheel",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Great Wheel, Earls Court",
+  "points": [
+   [
+    51.4883,
+    -0.19889,
+    400
+   ]
+  ],
+  "line": "Did you know, a giant wheel at Earls Court carried over 2.5 million passengers between 1895 and 1906?",
+  "fact": "From 1895 to 1906 the Great Wheel, a giant wheel at the Earls Court exhibition grounds, carried over 2.5 million riders in its 40 cars.",
+  "source": "Wikipedia: Great Wheel",
+  "year": 1895,
+  "topic": "everyday",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "hf-danish-winter-879",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Fulham",
+  "points": [
+   [
+    51.4767,
+    -0.2138,
+    600
+   ]
+  ],
+  "line": "Did you know, Danish invaders spent the winter of 879 at Fulham?",
+  "fact": "Danish invaders sailed up the Thames in 879 and spent that winter at Fulham and Hammersmith.",
+  "source": "Wikipedia: Fulham",
+  "year": 879,
+  "topic": "war",
+  "area": "Hammersmith and Fulham"
+ },
+ {
+  "id": "kc-n-hippodrome-racecourse",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hippodrome Place, Notting Hill",
+  "points": [
+   [
+    51.508,
+    -0.212,
+    400
+   ]
+  ],
+  "line": "Did you know, Notting Hill's curving crescents were built over a racecourse that failed in 1842?",
+  "fact": "Notting Hill's crescents follow the Hippodrome, a racecourse that shut in 1842 after just 13 meetings, as jockeys found its clay too dangerous.",
+  "source": "Wikipedia: Kensington Hippodrome",
+  "year": 1837,
+  "topic": "sport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-avondale-ocean",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Avondale Park, Notting Hill",
+  "points": [
+   [
+    51.5102,
+    -0.2125,
+    350
+   ]
+  ],
+  "line": "Did you know, Avondale Park was a pool of pig slurry called the Ocean until 1892?",
+  "fact": "Avondale Park, off Walmer Road, was a stinking pool of pig slurry known as the Ocean until it was filled in and opened as a park in 1892.",
+  "source": "Wikipedia: Avondale Park",
+  "year": 1892,
+  "topic": "nature",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-frestonia-bramley",
+  "kind": "modern",
+  "score": 9,
+  "place": "Freston Road, North Kensington",
+  "points": [
+   [
+    51.5104,
+    -0.21731,
+    350
+   ]
+  ],
+  "line": "Did you know, the squatters of Freston Road declared their street an independent state in 1977?",
+  "fact": "Freston Road's 120 squatters all took the surname Bramley to be rehoused together. In 1977 they declared the street independent: Frestonia.",
+  "source": "Wikipedia: Frestonia",
+  "year": 1977,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-frestonia-combat-rock",
+  "kind": "modern",
+  "score": 7,
+  "place": "Freston Road, North Kensington",
+  "points": [
+   [
+    51.5104,
+    -0.21731,
+    350
+   ]
+  ],
+  "line": "Did you know, the Clash recorded Combat Rock inside a squatters' republic on Freston Road?",
+  "fact": "In 1982 the band the Clash recorded their album Combat Rock in the People's Hall on Freston Road, inside the squatters' republic of Frestonia.",
+  "source": "Wikipedia: Frestonia",
+  "year": 1982,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-westway-acklam-road",
+  "kind": "modern",
+  "score": 8,
+  "place": "Acklam Road, North Kensington",
+  "points": [
+   [
+    51.5197,
+    -0.2058,
+    500
+   ]
+  ],
+  "line": "Did you know, families on Acklam Road hung a banner begging to escape the new Westway motorway?",
+  "fact": "When the Westway opened in 1970, families on Acklam Road beside it hung a banner begging to be rehoused. In 1971 all 41 homes were condemned.",
+  "source": "Wikipedia: Westway (London)",
+  "year": 1970,
+  "topic": "transport",
+  "area": "Kensington and Chelsea",
+  "rough": true
+ },
+ {
+  "id": "kc-n-powis-square-lemmy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Powis Square, Notting Hill",
+  "points": [
+   [
+    51.5162,
+    -0.2012,
+    300
+   ]
+  ],
+  "line": "Did you know, Lemmy first played bass for Hawkwind at a free concert in Powis Square?",
+  "fact": "The rocker Lemmy Kilmister first played bass for the band Hawkwind at a free open-air concert in Powis Square, Notting Hill, in August 1971.",
+  "source": "Wikipedia: Powis Square, London",
+  "year": 1971,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-all-saints-pink-floyd",
+  "kind": "modern",
+  "score": 8,
+  "place": "All Saints church hall, Talbot Road, Notting Hill",
+  "points": [
+   [
+    51.5165,
+    -0.2029,
+    300
+   ]
+  ],
+  "line": "Did you know, Pink Floyd played a church hall on Talbot Road at an early forerunner of the Carnival?",
+  "fact": "In October 1966 the band Pink Floyd played All Saints church hall on Talbot Road, at an event that was a forerunner of Notting Hill Carnival.",
+  "source": "Wikipedia: All Saints Notting Hill",
+  "year": 1966,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-carnival-street-party",
+  "kind": "modern",
+  "score": 9,
+  "place": "Notting Hill",
+  "points": [
+   [
+    51.5132,
+    -0.2043,
+    600
+   ]
+  ],
+  "line": "Did you know, Notting Hill Carnival began in 1966 as a children's street party?",
+  "fact": "Notting Hill Carnival grew from a 1966 children's street party run by a local woman, Rhaune Laslett. A steel band's walkabout made it a procession.",
+  "source": "Wikipedia: Notting Hill Carnival",
+  "year": 1966,
+  "topic": "traditions",
+  "area": "Kensington and Chelsea",
+  "rough": true
+ },
+ {
+  "id": "kc-n-duke-vin-stowaway",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ladbroke Grove, North Kensington",
+  "points": [
+   [
+    51.5171,
+    -0.2098,
+    600
+   ]
+  ],
+  "line": "Did you know, a Ladbroke Grove sound system legend arrived from Jamaica in 1955 as a stowaway?",
+  "fact": "Duke Vin, a Ladbroke Grove DJ, came from Jamaica as a stowaway in 1955, bringing one of Britain's first sound systems: a giant mobile disco.",
+  "source": "Wikipedia: Notting Hill Carnival",
+  "year": 1955,
+  "topic": "music",
+  "area": "Kensington and Chelsea",
+  "rough": true
+ },
+ {
+  "id": "kc-n-carnival-white-riot",
+  "kind": "modern",
+  "score": 8,
+  "place": "Notting Hill",
+  "points": [
+   [
+    51.5132,
+    -0.2043,
+    600
+   ]
+  ],
+  "line": "Did you know, the Clash's song White Riot came out of the 1976 Notting Hill Carnival?",
+  "fact": "Joe Strummer and Paul Simonon, later of the punk band the Clash, joined the 1976 Notting Hill Carnival riot. It inspired their song White Riot.",
+  "source": "Wikipedia: Notting Hill",
+  "year": 1976,
+  "topic": "music",
+  "area": "Kensington and Chelsea",
+  "rough": true
+ },
+ {
+  "id": "kc-n-electric-cinema-zeppelin",
+  "kind": "modern",
+  "score": 8,
+  "place": "Electric Cinema, Portobello Road",
+  "points": [
+   [
+    51.5155,
+    -0.205,
+    300
+   ]
+  ],
+  "line": "Did you know, a mob attacked a Portobello Road cinema in World War I over a Zeppelin raid?",
+  "fact": "In World War I a mob attacked the Electric Cinema on Portobello Road, believing its German-born manager was signalling to Zeppelins from the roof.",
+  "source": "Wikipedia: Electric Cinema, Notting Hill",
+  "year": 1915,
+  "topic": "war",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-kitchener-valet",
+  "kind": "modern",
+  "score": 8,
+  "place": "293 Portobello Road, Notting Hill",
+  "points": [
+   [
+    51.51906,
+    -0.20769,
+    300
+   ]
+  ],
+  "line": "Did you know, a Portobello Road boutique sold old army uniforms to Mick Jagger and Jimi Hendrix?",
+  "fact": "I Was Lord Kitchener's Valet, a Portobello Road boutique of 1965, sold old army tunics as fashion. Mick Jagger and Jimi Hendrix were customers.",
+  "source": "Wikipedia: I Was Lord Kitchener's Valet",
+  "year": 1965,
+  "topic": "shops",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-portobello-panama",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Portobello Road, Notting Hill",
+  "points": [
+   [
+    51.51425,
+    -0.20389,
+    600
+   ]
+  ],
+  "line": "Did you know, Portobello Road is named after a town in Panama?",
+  "fact": "Portobello Road took its name from Portobello Farm, built in 1740 and named after the capture of Puerto Bello, a Spanish-ruled town in Panama.",
+  "source": "Wikipedia: Portobello Road",
+  "year": 1740,
+  "topic": "names",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-southam-street-crowding",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southam Street, Kensal Town",
+  "points": [
+   [
+    51.5216,
+    -0.20881,
+    500
+   ]
+  ],
+  "line": "Did you know, 2,400 people lived in just 140 houses on Southam Street in 1923?",
+  "fact": "In 1923, 2,400 people were crammed into just 140 nine-roomed houses on Southam Street in Kensal Green.",
+  "source": "Wikipedia: Notting Hill",
+  "year": 1923,
+  "topic": "everyday",
+  "area": "Kensington and Chelsea",
+  "rough": true
+ },
+ {
+  "id": "kc-n-kensal-house-gas",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kensal House, Ladbroke Grove",
+  "points": [
+   [
+    51.525,
+    -0.21524,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1937 block of flats on Ladbroke Grove had no electricity, even for the irons?",
+  "fact": "Kensal House, 1937 flats for working families on Ladbroke Grove, was built by a gas company and had no electricity: even the irons ran on gas.",
+  "source": "Wikipedia: Kensal House",
+  "year": 1937,
+  "topic": "design",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-meanwhile-gardens-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Meanwhile Gardens, Kensal Town",
+  "points": [
+   [
+    51.52457,
+    -0.20524,
+    400
+   ]
+  ],
+  "line": "Did you know, Meanwhile Gardens is named after a council permit meant to stop it?",
+  "fact": "Meanwhile Gardens, a canalside park made by volunteers in 1976, was named in defiance of a council Meanwhile Permit banning any use of the site.",
+  "source": "Wikipedia: Meanwhile Gardens",
+  "year": 1976,
+  "topic": "nature",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-latimer-road-moved",
+  "kind": "modern",
+  "score": 7,
+  "place": "Latimer Road station, North Kensington",
+  "points": [
+   [
+    51.51389,
+    -0.21722,
+    350
+   ]
+  ],
+  "line": "Did you know, Latimer Road station sits about 500 metres from Latimer Road?",
+  "fact": "The Westway cut Latimer Road in two, and the stretch by Latimer Road station was renamed Freston Road, leaving the station 500 metres from its road.",
+  "source": "Wikipedia: Latimer Road tube station",
+  "year": 1970,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-elgin-evans-christie",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Elgin, Ladbroke Grove",
+  "points": [
+   [
+    51.51629,
+    -0.20888,
+    300
+   ]
+  ],
+  "line": "Did you know, the murderer John Christie and the man executed for his crimes shared a Ladbroke Grove pub?",
+  "fact": "Timothy Evans and the murderer John Christie both drank at the Elgin, a Ladbroke Grove pub. Evans was executed for murders later put down to Christie.",
+  "source": "Wikipedia: The Elgin, Ladbroke Grove",
+  "year": 1944,
+  "topic": "crime",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-blenheim-totobags",
+  "kind": "modern",
+  "score": 7,
+  "place": "9 Blenheim Crescent, Notting Hill",
+  "points": [
+   [
+    51.51508,
+    -0.20866,
+    300
+   ]
+  ],
+  "line": "Did you know, 9 Blenheim Crescent was a Caribbean cafe and gambling den in the 1950s?",
+  "fact": "In the late 1950s 9 Blenheim Crescent was Totobag's, a Caribbean cafe that doubled as a gambling den and meeting place for London's black population.",
+  "source": "Wikipedia: Blenheim Crescent",
+  "year": 1958,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-colville-redonda-king",
+  "kind": "modern",
+  "score": 8,
+  "place": "Colville Gardens, Notting Hill",
+  "points": [
+   [
+    51.5158,
+    -0.20306,
+    300
+   ]
+  ],
+  "line": "Did you know, a writer who grew up in Colville Gardens was crowned king of a Caribbean island?",
+  "fact": "John Gawsworth, a poet who grew up in Colville Gardens, was crowned king of Redonda, a tiny Caribbean island, in 1947, as King Juan I.",
+  "source": "Wikipedia: Colville Gardens",
+  "year": 1947,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-westbourne-park-suffragette-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Westbourne Park station, Notting Hill",
+  "points": [
+   [
+    51.52111,
+    -0.20111,
+    300
+   ]
+  ],
+  "line": "Did you know, a suffragette bomb was found at Westbourne Park station in 1913?",
+  "fact": "On 16 May 1913 a bomb planted by suffragettes, who were campaigning for women's votes, was found at Westbourne Park station.",
+  "source": "Wikipedia: Westbourne Park tube station",
+  "year": 1913,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-spanish-school-fruit",
+  "kind": "modern",
+  "score": 7,
+  "place": "Spanish school, Portobello Road, North Kensington",
+  "points": [
+   [
+    51.5205,
+    -0.2092,
+    300
+   ]
+  ],
+  "line": "Did you know, the Spanish school on Portobello Road was the idea of a fruit and vegetable importer?",
+  "fact": "The Spanish school on Portobello Road was the idea of Vicente Cañada Blanch, a Valencia-born fruit and vegetable importer keen to help migrants.",
+  "source": "Wikipedia: Instituto Español Vicente Cañada Blanch",
+  "year": 1982,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-london-cage-uniforms",
+  "kind": "modern",
+  "score": 9,
+  "place": "Kensington Palace Gardens, Kensington",
+  "points": [
+   [
+    51.5087,
+    -0.1914,
+    350
+   ]
+  ],
+  "line": "Did you know, interrogators in Kensington wore Soviet uniforms to unnerve German prisoners?",
+  "fact": "At the London Cage, a wartime interrogation centre on Kensington Palace Gardens, some questioners wore Soviet uniforms, as Germans feared Russians.",
+  "source": "Wikipedia: London Cage",
+  "year": 1940,
+  "topic": "war",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-gravel-pits-mendelssohn",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Notting Hill Gate",
+  "points": [
+   [
+    51.509,
+    -0.197,
+    400
+   ]
+  ],
+  "line": "Did you know, Notting Hill Gate was once a village called Kensington Gravel Pits?",
+  "fact": "Notting Hill Gate was once a village, Kensington Gravel Pits. In the 1830s Felix Mendelssohn often stayed there with fellow composer William Horsley.",
+  "source": "Wikipedia: Kensington Gravel Pits",
+  "year": 1833,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-elfin-oak-milligan",
+  "kind": "modern",
+  "score": 8,
+  "place": "Elfin Oak, Kensington Gardens",
+  "points": [
+   [
+    51.5087,
+    -0.18794,
+    300
+   ]
+  ],
+  "line": "Did you know, Spike Milligan paid to restore the Elfin Oak and repainted it himself?",
+  "fact": "In 1996 the comedian Spike Milligan paid to restore the Elfin Oak, a carved tree stump in Kensington Gardens, and repainted much of it himself.",
+  "source": "Wikipedia: Elfin Oak",
+  "year": 1996,
+  "topic": "comedy",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-kensington-market-queen",
+  "kind": "modern",
+  "score": 9,
+  "place": "Kensington Market, Kensington High Street",
+  "points": [
+   [
+    51.502,
+    -0.1895,
+    300
+   ]
+  ],
+  "line": "Did you know, before Queen formed, Freddie Mercury worked on a market stall on Kensington High Street?",
+  "fact": "In 1969, before the band Queen formed, its drummer Roger Taylor ran a stall at Kensington Market on the High Street, with Freddie Mercury helping.",
+  "source": "Wikipedia: Kensington Market, London",
+  "year": 1969,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-holland-street-jimmy-page",
+  "kind": "modern",
+  "score": 8,
+  "place": "Holland Street, Kensington",
+  "points": [
+   [
+    51.50298,
+    -0.19329,
+    300
+   ]
+  ],
+  "line": "Did you know, Jimmy Page of Led Zeppelin ran an occult bookshop on Holland Street?",
+  "fact": "In the early 1970s Jimmy Page, the Led Zeppelin guitarist, ran an occult bookshop on Holland Street, Kensington, until the band's success took over.",
+  "source": "Wikipedia: Holland Street, Kensington",
+  "year": 1972,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-kensington-square-fa",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Kensington Square, Kensington",
+  "points": [
+   [
+    51.5006,
+    -0.19,
+    300
+   ]
+  ],
+  "line": "Did you know, a school on Kensington Square helped found the Football Association?",
+  "fact": "Kensington School, on Kensington Square from 1831 to 1896, was one of the clubs that founded the Football Association in 1863.",
+  "source": "Wikipedia: Kensington Square",
+  "year": 1863,
+  "topic": "sport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-aubrey-house-petition",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Aubrey House, Campden Hill",
+  "points": [
+   [
+    51.5058,
+    -0.20259,
+    300
+   ]
+  ],
+  "line": "Did you know, the 1866 petition for women's votes was put together at a house on Campden Hill?",
+  "fact": "The 1499 signatures on the 1866 petition for women's votes, presented by John Stuart Mill, were gathered at Aubrey House, a Campden Hill mansion.",
+  "source": "Wikipedia: Aubrey House",
+  "year": 1866,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-cosmic-house-jacuzzi",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cosmic House, Lansdowne Walk, Holland Park",
+  "points": [
+   [
+    51.50863,
+    -0.20744,
+    300
+   ]
+  ],
+  "line": "Did you know, a Holland Park house has an upside-down dome for a jacuzzi?",
+  "fact": "Cosmic House, a postmodern family home on Lansdowne Walk, Holland Park, was finished in 1983 with an upside-down dome serving as its jacuzzi.",
+  "source": "Wikipedia: Cosmic House",
+  "year": 1983,
+  "topic": "design",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-st-francis-bentley-font",
+  "kind": "victorian",
+  "score": 8,
+  "place": "St Francis of Assisi, Pottery Lane, Notting Hill",
+  "points": [
+   [
+    51.5098,
+    -0.21081,
+    300
+   ]
+  ],
+  "line": "Did you know, the architect of Westminster Cathedral was baptised in a font he designed on Pottery Lane?",
+  "fact": "In 1862 John Bentley, later architect of Westminster Cathedral, was baptised in a font he had designed for St Francis of Assisi church, Pottery Lane.",
+  "source": "Wikipedia: St Francis of Assisi Church, Notting Hill",
+  "year": 1862,
+  "topic": "religion",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-brompton-road-passing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Brompton Road station, Knightsbridge",
+  "points": [
+   [
+    51.4971,
+    -0.1689,
+    300
+   ]
+  ],
+  "line": "Did you know, a Piccadilly line station was so quiet that trains often passed straight through?",
+  "fact": "Brompton Road, a Piccadilly line station, had so few passengers that some trains ran straight through. A 1928 play was called Passing Brompton Road.",
+  "source": "Wikipedia: Brompton Road tube station",
+  "year": 1928,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-victoria-statue-louise",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Queen Victoria statue, Kensington Palace",
+  "points": [
+   [
+    51.50539,
+    -0.18605,
+    300
+   ]
+  ],
+  "line": "Did you know, the Queen Victoria statue at Kensington Palace was carved by her own daughter?",
+  "fact": "The marble Queen Victoria by Kensington Palace was sculpted by her daughter Princess Louise, who entered the competition anonymously and won.",
+  "source": "Wikipedia: Statue of Queen Victoria, Kensington Palace",
+  "year": 1893,
+  "topic": "royals",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-william-iii-emperor",
+  "kind": "modern",
+  "score": 8,
+  "place": "William III statue, Kensington Palace",
+  "points": [
+   [
+    51.5046,
+    -0.1874,
+    300
+   ]
+  ],
+  "line": "Did you know, the statue of William III at Kensington Palace was a present from the German Emperor?",
+  "fact": "The bronze William III at Kensington Palace was cast in Berlin, a 1907 present to King Edward VII from his nephew, the German Emperor Wilhelm II.",
+  "source": "Wikipedia: Statue of William III, Kensington Palace",
+  "year": 1907,
+  "topic": "royals",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-nottingham-cottage-crawfie",
+  "kind": "modern",
+  "score": 9,
+  "place": "Nottingham Cottage, Kensington Palace",
+  "points": [
+   [
+    51.50582,
+    -0.18871,
+    300
+   ]
+  ],
+  "line": "Did you know, the royal governess given a Kensington Palace cottage for life left after selling stories?",
+  "fact": "In 1948 the royal governess Marion Crawford got Nottingham Cottage, Kensington Palace, for life. She left in 1950 after selling royal stories.",
+  "source": "Wikipedia: Nottingham Cottage",
+  "year": 1948,
+  "topic": "royals",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-goat-poor-pub",
+  "kind": "stuart",
+  "score": 8,
+  "place": "The Goat, Kensington High Street",
+  "points": [
+   [
+    51.5022,
+    -0.1877,
+    300
+   ]
+  ],
+  "line": "Did you know, Kensington's parish once owned the Goat pub and spent its profits on the poor?",
+  "fact": "In 1707 Kensington's parish bought the Goat, a High Street alehouse, with money two women had left, and spent its takings on the poor and a school.",
+  "source": "Wikipedia: The Goat, Kensington",
+  "year": 1707,
+  "topic": "work",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-old-town-hall-dawn",
+  "kind": "modern",
+  "score": 9,
+  "place": "Old Town Hall site, Kensington High Street",
+  "points": [
+   [
+    51.5016,
+    -0.1923,
+    300
+   ]
+  ],
+  "line": "Did you know, Kensington's old town hall was torn down overnight in 1982, just before it could be protected?",
+  "fact": "Kensington's old town hall on the High Street was torn down from the early hours of a Saturday in 1982, just before a conservation area could save it.",
+  "source": "Wikipedia: Old Town Hall, Kensington",
+  "year": 1982,
+  "topic": "buildings",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-hans-place-irish-treaty",
+  "kind": "modern",
+  "score": 8,
+  "place": "22 Hans Place, Knightsbridge",
+  "points": [
+   [
+    51.4978,
+    -0.16139,
+    300
+   ]
+  ],
+  "line": "Did you know, the Irish team that agreed the 1921 Anglo-Irish Treaty was based in Hans Place?",
+  "fact": "The Irish team that agreed the Anglo-Irish Treaty in December 1921, Michael Collins among them, was based at 22 Hans Place in Knightsbridge.",
+  "source": "Wikipedia: Hans Place",
+  "year": 1921,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-holland-house-dahlias",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Holland House, Holland Park",
+  "points": [
+   [
+    51.5025,
+    -0.2025,
+    400
+   ]
+  ],
+  "line": "Did you know, Holland House raised one of England's earliest dahlias, from seeds sent from Madrid?",
+  "fact": "Holland House, in Holland Park, raised one of England's earliest successful dahlias in 1804, from seeds or roots Lady Holland sent home from Madrid.",
+  "source": "Wikipedia: Holland House",
+  "year": 1804,
+  "topic": "nature",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-kensal-green-barges",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Kensal Green Cemetery, Kensal Green",
+  "points": [
+   [
+    51.5286,
+    -0.2241,
+    600
+   ]
+  ],
+  "line": "Did you know, Kensal Green Cemetery had canal gates where barges unloaded coffins?",
+  "fact": "Kensal Green Cemetery, opened in 1833, had gates in its canal wall where barges carried away earth dug from graves and sometimes unloaded coffins.",
+  "source": "Wikipedia: Kensal Green Cemetery",
+  "year": 1833,
+  "topic": "everyday",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-mercury-rambert",
+  "kind": "modern",
+  "score": 7,
+  "place": "2 Ladbroke Road, Notting Hill Gate",
+  "points": [
+   [
+    51.51,
+    -0.199,
+    300
+   ]
+  ],
+  "line": "Did you know, Marie Rambert's ballet company was based in an old Sunday school on Ladbroke Road?",
+  "fact": "The Mercury, a 150-seat theatre on Ladbroke Road made from an 1851 Sunday school, was home to Marie Rambert's ballet company from 1933.",
+  "source": "Wikipedia: Mercury Theatre, Notting Hill Gate",
+  "year": 1933,
+  "topic": "art",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-n-kensal-town-chelsea",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kensal Town",
+  "points": [
+   [
+    51.5241,
+    -0.2097,
+    600
+   ]
+  ],
+  "line": "Did you know, Kensal Town belonged to Chelsea until 1900?",
+  "fact": "For centuries until 1900, Kensal Town in North Kensington was part of Chelsea, though cut off from the rest of the parish.",
+  "source": "Wikipedia: Kensal Town",
+  "year": 1900,
+  "topic": "names",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-gamgee-ice-rink",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Glaciarium, Kings Road, Chelsea",
+  "points": [
+   [
+    51.4837,
+    -0.1767,
+    300
+   ]
+  ],
+  "line": "Did you know, a King's Road ice rink of 1876 grew out of a plan to freeze imported meat?",
+  "fact": "In 1876 John Gamgee opened an ice rink on Kings Road, Chelsea, chilled by pipes of chemicals. He found the method trying to freeze meat for import.",
+  "source": "Wikipedia: Glaciarium",
+  "year": 1876,
+  "topic": "invention",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-gateways-sister-george",
+  "kind": "modern",
+  "score": 8,
+  "place": "Gateways club, 239 King's Road, Chelsea",
+  "points": [
+   [
+    51.4863,
+    -0.1714,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1968 film was shot inside a King's Road lesbian club, with its real regulars?",
+  "fact": "The 1968 film The Killing of Sister George spent seven days filming in the Gateways, a lesbian club on King's Road, with its regulars on screen.",
+  "source": "Wikipedia: Gateways club",
+  "year": 1968,
+  "topic": "film",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-sex-lydon-jukebox",
+  "kind": "modern",
+  "score": 9,
+  "place": "SEX, 430 King's Road, World's End",
+  "points": [
+   [
+    51.4834,
+    -0.1774,
+    300
+   ]
+  ],
+  "line": "Did you know, the Sex Pistols' singer auditioned by singing to a jukebox in a King's Road shop?",
+  "fact": "In 1975 John Lydon, later the Sex Pistols' singer, auditioned for the punk band at SEX, a King's Road boutique, by singing along to its jukebox.",
+  "source": "Wikipedia: Sex (boutique)",
+  "year": 1975,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-granny-dodge-car",
+  "kind": "modern",
+  "score": 7,
+  "place": "Granny Takes a Trip, 488 King's Road, World's End",
+  "points": [
+   [
+    51.48179,
+    -0.181,
+    300
+   ]
+  ],
+  "line": "Did you know, a King's Road boutique once had a real car crashing out of its window?",
+  "fact": "Granny Takes a Trip, a 1960s boutique at 488 King's Road, once had a real 1948 Dodge car on its front, as if crashing out of the shop window.",
+  "source": "Wikipedia: Granny Takes a Trip",
+  "year": 1968,
+  "topic": "shops",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-pheasantry-queen",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Pheasantry, 152 King's Road, Chelsea",
+  "points": [
+   [
+    51.48911,
+    -0.16549,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen's 1972 showcase at a King's Road club sent the crowd straight to the bar?",
+  "fact": "In 1972 the band Queen played a showcase at the Pheasantry, a King's Road club. When the disco stopped and they came on, the crowd went to the bar.",
+  "source": "Wikipedia: The Pheasantry",
+  "year": 1972,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-pheasantry-fonteyn",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Pheasantry, 152 King's Road, Chelsea",
+  "points": [
+   [
+    51.48911,
+    -0.16549,
+    300
+   ]
+  ],
+  "line": "Did you know, Margot Fonteyn learned ballet in a King's Road building run by Tolstoy's great-niece?",
+  "fact": "From 1916 the Pheasantry on King's Road, Chelsea, housed a ballet school where the ballerina Margot Fonteyn trained.",
+  "source": "Wikipedia: The Pheasantry",
+  "year": 1916,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-silk-mulberries",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Chelsea Park, Park Walk, Chelsea",
+  "points": [
+   [
+    51.4847,
+    -0.1785,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Chelsea once had 2000 mulberry trees grown to feed silkworms?",
+  "fact": "In 1718 a silk company planted 2000 mulberry trees for silkworms in Chelsea Park, off Fulham Road. By 1723 it made satin for the Princess of Wales.",
+  "source": "Wikipedia: Little Chelsea",
+  "year": 1718,
+  "topic": "work",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-cremorne-tightrope",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Cremorne Gardens, Chelsea",
+  "points": [
+   [
+    51.48,
+    -0.17833,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1861 a woman walked a wire across the Thames into a Chelsea pleasure garden?",
+  "fact": "In 1861 Pauline Violante, a tightrope walker, crossed the Thames on a wire from Battersea Bridge to Cremorne Gardens, a Chelsea pleasure garden.",
+  "source": "Wikipedia: Cremorne Gardens, London",
+  "year": 1861,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-hospital-cheeses",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Royal Hospital Chelsea, Chelsea",
+  "points": [
+   [
+    51.48639,
+    -0.15778,
+    400
+   ]
+  ],
+  "line": "Did you know, the Royal Hospital Chelsea's Christmas cheese custom goes back to 1692?",
+  "fact": "The Royal Hospital Chelsea's yearly Christmas cheese ceremony began in 1692, when it asked a cheesemonger to see its old soldiers through Christmas.",
+  "source": "Wikipedia: Royal Hospital Chelsea",
+  "year": 1692,
+  "topic": "traditions",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-don-saltero",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Don Saltero's, Cheyne Walk, Chelsea",
+  "points": [
+   [
+    51.4839,
+    -0.1661,
+    300
+   ]
+  ],
+  "line": "Did you know, a Chelsea coffee house of 1695 showed off stuffed crocodiles and rattlesnakes?",
+  "fact": "Don Saltero's, a 1695 Chelsea coffee house, began as a barber's. The collector Hans Sloane gave its owner stuffed crocodiles and rattlesnakes to show.",
+  "source": "Wikipedia: Don Saltero's",
+  "year": 1695,
+  "topic": "shops",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-moravian-burial",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Moravian Burial Ground, Milman's Street, Chelsea",
+  "points": [
+   [
+    51.48337,
+    -0.17569,
+    250
+   ]
+  ],
+  "line": "Did you know, a Chelsea burial ground kept married and unmarried men and women in separate plots?",
+  "fact": "The Moravians, a Protestant church, opened a burial ground off Milman's Street, Chelsea, in 1751, in four plots: married and unmarried men and women.",
+  "source": "Wikipedia: Moravian Burial Ground",
+  "year": 1751,
+  "topic": "religion",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-sound-techniques",
+  "kind": "modern",
+  "score": 7,
+  "place": "46a Old Church Street, Chelsea",
+  "points": [
+   [
+    51.4878,
+    -0.17434,
+    300
+   ]
+  ],
+  "line": "Did you know, Pink Floyd and the Who recorded at a studio on Chelsea's Old Church Street?",
+  "fact": "From 1964 to 1972 Sound Techniques, a studio at 46a Old Church Street, Chelsea, recorded Pink Floyd, the Who and the singer Nick Drake's first album.",
+  "source": "Wikipedia: Old Church Street",
+  "year": 1964,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-chenil-ellington",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chenil Gallery, 183 King's Road, Chelsea",
+  "points": [
+   [
+    51.4873,
+    -0.1688,
+    300
+   ]
+  ],
+  "line": "Did you know, Duke Ellington's orchestra once made records in a King's Road art gallery?",
+  "fact": "In July 1933 the jazz bandleader Duke Ellington and his orchestra made records at the Chenil Gallery, an art gallery on King's Road, Chelsea.",
+  "source": "Wikipedia: Chenil Gallery",
+  "year": 1933,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-sloane-square-platform-pub",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Sloane Square station, Sloane Square",
+  "points": [
+   [
+    51.4925,
+    -0.1566,
+    300
+   ]
+  ],
+  "line": "Did you know, Sloane Square station had a pub on one of its platforms until 1985?",
+  "fact": "Sloane Square tube station had its own pub on the eastbound platform. The Hole in the Wall served travellers there from 1868 until 1985.",
+  "source": "Wikipedia: Sloane Square tube station",
+  "year": 1868,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-sloane-square-westbourne-pipe",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Sloane Square station, Sloane Square",
+  "points": [
+   [
+    51.4925,
+    -0.1566,
+    300
+   ]
+  ],
+  "line": "Did you know, a lost London river crosses over the platforms at Sloane Square station in a pipe?",
+  "fact": "At Sloane Square tube station the River Westbourne, a hidden London river, crosses above the platforms in a big iron pipe hung from girders.",
+  "source": "Wikipedia: Sloane Square tube station",
+  "year": 1868,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-royal-court-club",
+  "kind": "modern",
+  "score": 7,
+  "place": "Royal Court Theatre, Sloane Square",
+  "points": [
+   [
+    51.49261,
+    -0.1565,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1965 a Sloane Square theatre became a private club to dodge the censor?",
+  "fact": "In 1965 the Royal Court Theatre on Sloane Square became a private club to get two new plays past the censor. The row helped end stage censorship.",
+  "source": "Wikipedia: Royal Court Theatre",
+  "year": 1965,
+  "topic": "law",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-michelin-windows",
+  "kind": "modern",
+  "score": 7,
+  "place": "Michelin House, Fulham Road",
+  "points": [
+   [
+    51.49326,
+    -0.16878,
+    300
+   ]
+  ],
+  "line": "Did you know, Michelin House's stained-glass windows went into storage in 1940 and were lost?",
+  "fact": "Michelin's 1911 tyre depot on Fulham Road had three stained-glass windows of Bibendum, its tyre man. In 1940 they went into storage, and were lost.",
+  "source": "Wikipedia: Michelin House",
+  "year": 1940,
+  "topic": "design",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-lots-road-radio",
+  "kind": "modern",
+  "score": 8,
+  "place": "Lots Road Power Station, Chelsea",
+  "points": [
+   [
+    51.47791,
+    -0.18131,
+    400
+   ]
+  ],
+  "line": "Did you know, LBC and Capital Radio first broadcast from a wire strung between Chelsea chimneys?",
+  "fact": "When LBC and Capital Radio went on air in 1973, the radio stations' aerial was a wire strung between the chimneys of Lots Road Power Station, Chelsea.",
+  "source": "Wikipedia: Lots Road Power Station",
+  "year": 1973,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-christian-lion",
+  "kind": "modern",
+  "score": 8,
+  "place": "Sophisticat, King's Road, World's End",
+  "points": [
+   [
+    51.4819,
+    -0.18028,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a lion cub once lived in a furniture shop at World's End on King's Road?",
+  "fact": "In the late 1960s Sophisticat, a pine furniture shop at World's End on King's Road, was home to Christian, a lion cub.",
+  "source": "Wikipedia: World's End, Kensington and Chelsea",
+  "year": 1969,
+  "topic": "animals",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-oakley-street-census",
+  "kind": "modern",
+  "score": 7,
+  "place": "93 Oakley Street, Chelsea",
+  "points": [
+   [
+    51.48354,
+    -0.16731,
+    300
+   ]
+  ],
+  "line": "Did you know, suffragettes on Chelsea's Oakley Street refused the 1911 census?",
+  "fact": "In 1911 suffragettes at 93 Oakley Street, Chelsea, refused to fill in the census: no vote, no census. The census taker asked the neighbours instead.",
+  "source": "Wikipedia: Oakley Street, Chelsea",
+  "year": 1911,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-pet-shop-boys",
+  "kind": "modern",
+  "score": 8,
+  "place": "King's Road, Chelsea",
+  "points": [
+   [
+    51.48737,
+    -0.16887,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Pet Shop Boys first met in a King's Road electronics shop?",
+  "fact": "The pop duo Pet Shop Boys first met in an electronics shop on King's Road, Chelsea, in August 1981.",
+  "source": "Wikipedia: King's Road",
+  "year": 1981,
+  "topic": "music",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-polish-corridor",
+  "kind": "modern",
+  "score": 7,
+  "place": "Earl's Court Road, Earl's Court",
+  "points": [
+   [
+    51.49062,
+    -0.19585,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Earl's Court Road was once called the Polish Corridor?",
+  "fact": "After the Second World War, Polish officers unable to return under Soviet rule settled in Earl's Court. Earl's Court Road became the Polish Corridor.",
+  "source": "Wikipedia: Earl's Court",
+  "year": 1946,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-lord-ranelagh-drag",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Brompton Road, Earl's Court",
+  "points": [
+   [
+    51.48844,
+    -0.19262,
+    300
+   ]
+  ],
+  "line": "Did you know, an Earl's Court pub's drag contest packed it out every Saturday until police stepped in?",
+  "fact": "From 1964 the Lord Ranelagh, a pub on Old Brompton Road, Earl's Court, was packed every Saturday for a drag contest. The police shut it down in 1965.",
+  "source": "Wikipedia: Earl's Court",
+  "year": 1964,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-belgian-refugees-camp",
+  "kind": "modern",
+  "score": 8,
+  "place": "Earls Court Exhibition Centre site, Earl's Court",
+  "points": [
+   [
+    51.48889,
+    -0.19778,
+    400
+   ]
+  ],
+  "line": "Did you know, over 100,000 Belgian refugees stayed in a camp at Earls Court in the First World War?",
+  "fact": "From 1914 to 1919 the Earls Court exhibition grounds were a government refugee camp. Over 100,000 Belgians fleeing the war stayed there.",
+  "source": "Wikipedia: Earls Court Exhibition Centre",
+  "year": 1914,
+  "topic": "war",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-earls-court-pool",
+  "kind": "modern",
+  "score": 7,
+  "place": "Earls Court Exhibition Centre site, Earl's Court",
+  "points": [
+   [
+    51.48889,
+    -0.19778,
+    400
+   ]
+  ],
+  "line": "Did you know, the Earls Court exhibition hall hid a pool under its floor?",
+  "fact": "Under the floor of the Earls Court exhibition hall lay a pool 60m long. It took four days and 2 million gallons to fill, and only at night.",
+  "source": "Wikipedia: Earls Court Exhibition Centre",
+  "year": 1937,
+  "topic": "buildings",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-long-wolf",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Brompton Cemetery, West Brompton",
+  "points": [
+   [
+    51.48488,
+    -0.1908,
+    500
+   ]
+  ],
+  "line": "Did you know, a Sioux chief from Buffalo Bill's show lay in Brompton Cemetery for 105 years?",
+  "fact": "Long Wolf, a Sioux chief in Buffalo Bill's show, was buried in Brompton Cemetery in 1892. In 1997 a British woman got him reburied in South Dakota.",
+  "source": "Wikipedia: Brompton Cemetery",
+  "year": 1892,
+  "topic": "people",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-potter-tombstone-names",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Brompton Cemetery, West Brompton",
+  "points": [
+   [
+    51.48488,
+    -0.1908,
+    500
+   ]
+  ],
+  "line": "Did you know, Brompton Cemetery's tombstones may have named Beatrix Potter's characters?",
+  "fact": "The children's writer Beatrix Potter may have taken names from Brompton Cemetery's tombstones: a Mr Nutkins, a Mr Tod, even a Peter Rabbett.",
+  "source": "Wikipedia: Brompton Cemetery",
+  "year": 1900,
+  "topic": "books",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-museum-subway-toll",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Exhibition Road subway, South Kensington",
+  "points": [
+   [
+    51.4941,
+    -0.1738,
+    300
+   ]
+  ],
+  "line": "Did you know, the tunnel from South Kensington station to the museums once charged a penny?",
+  "fact": "The tunnel from South Kensington station to the museums opened in 1885 with a toll of 1 penny. It soon shut, and only became free to walk in 1908.",
+  "source": "Wikipedia: South Kensington tube station",
+  "year": 1885,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-tube-tunnel-art-store",
+  "kind": "modern",
+  "score": 8,
+  "place": "South Kensington station, South Kensington",
+  "points": [
+   [
+    51.4941,
+    -0.1738,
+    300
+   ]
+  ],
+  "line": "Did you know, V&A art and palace china sat out World War I in a South Kensington tube tunnel?",
+  "fact": "During World War I an unused tunnel at South Kensington tube station stored Buckingham Palace china and art from the Victoria & Albert Museum.",
+  "source": "Wikipedia: South Kensington tube station",
+  "year": 1915,
+  "topic": "war",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-thurloe-baton-charge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Thurloe Square, South Kensington",
+  "points": [
+   [
+    51.4947,
+    -0.17194,
+    300
+   ]
+  ],
+  "line": "Did you know, mounted police charged an anti-fascist protest in Thurloe Square in 1936?",
+  "fact": "In March 1936 a few thousand people held an anti-fascist protest in Thurloe Square, South Kensington. It was broken up by police charging on horses.",
+  "source": "Wikipedia: Thurloe Square",
+  "year": 1936,
+  "topic": "politics",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-medium-cheesecloth",
+  "kind": "modern",
+  "score": 8,
+  "place": "13 Roland Gardens, South Kensington",
+  "points": [
+   [
+    51.4901,
+    -0.18073,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a lab on Roland Gardens proved a medium's spirit ectoplasm was cheesecloth?",
+  "fact": "In 1931 a psychic research lab at 13 Roland Gardens paid the medium Helen Duncan £50 for tests. Her spirit ectoplasm proved to be cheesecloth.",
+  "source": "Wikipedia: National Laboratory of Psychical Research",
+  "year": 1931,
+  "topic": "secrets",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-va-gaslight-evenings",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Victoria and Albert Museum, South Kensington",
+  "points": [
+   [
+    51.49685,
+    -0.17162,
+    300
+   ]
+  ],
+  "line": "Did you know, the V&A first opened at night in 1858 to test which hours suited working people?",
+  "fact": "In 1858 gas lighting let the South Kensington museum that became the V&A open late at night, to find out which hours suited working-class visitors.",
+  "source": "Wikipedia: Victoria and Albert Museum",
+  "year": 1858,
+  "topic": "everyday",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-va-gibraltar-school",
+  "kind": "modern",
+  "score": 8,
+  "place": "Victoria and Albert Museum, South Kensington",
+  "points": [
+   [
+    51.49685,
+    -0.17162,
+    300
+   ]
+  ],
+  "line": "Did you know, evacuee children from Gibraltar went to school inside the V&A during the war?",
+  "fact": "Between 1941 and 1944 the Victoria and Albert Museum turned some of its galleries into a school for children evacuated from Gibraltar.",
+  "source": "Wikipedia: Victoria and Albert Museum",
+  "year": 1941,
+  "topic": "war",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-nhm-living-extinct-wings",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Natural History Museum, South Kensington",
+  "points": [
+   [
+    51.49611,
+    -0.17611,
+    300
+   ]
+  ],
+  "line": "Did you know, the Natural History Museum's terracotta keeps living and extinct animals on separate wings?",
+  "fact": "The Natural History Museum's terracotta tiles put living species on the west wing and extinct ones on the east, a split read as a rebuff to Darwin.",
+  "source": "Wikipedia: Natural History Museum, London",
+  "year": 1881,
+  "topic": "science",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-west-london-air-terminal",
+  "kind": "modern",
+  "score": 7,
+  "place": "West London Air Terminal, Cromwell Road",
+  "points": [
+   [
+    51.4952,
+    -0.1873,
+    300
+   ]
+  ],
+  "line": "Did you know, Heathrow flyers once checked in their bags on Cromwell Road?",
+  "fact": "From 1957 to 1974 air travellers checked in their bags at the West London Air Terminal on Cromwell Road, then took a coach to Heathrow.",
+  "source": "Wikipedia: West London Air Terminal",
+  "year": 1957,
+  "topic": "transport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-princes-cricket-ground",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Cadogan Square, Chelsea",
+  "points": [
+   [
+    51.4957,
+    -0.162,
+    400
+   ]
+  ],
+  "line": "Did you know, Middlesex played cricket where Cadogan Square stands?",
+  "fact": "Middlesex, the county cricket club, played from 1872 at Prince's Cricket Ground, Chelsea. From 1883 it was built over, where Cadogan Square stands.",
+  "source": "Wikipedia: Prince's Cricket Ground",
+  "year": 1872,
+  "topic": "sport",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-brompton-tb-hospital",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Royal Brompton Hospital, Chelsea",
+  "points": [
+   [
+    51.4894,
+    -0.1707,
+    300
+   ]
+  ],
+  "line": "Did you know, the Royal Brompton began for tuberculosis patients other hospitals turned away?",
+  "fact": "The Royal Brompton Hospital began in the 1840s for people with consumption, or tuberculosis, whom other hospitals turned away as there was no cure.",
+  "source": "Wikipedia: Royal Brompton Hospital",
+  "year": 1841,
+  "topic": "science",
+  "area": "Kensington and Chelsea"
+ },
+ {
+  "id": "kc-s-brompton-gorse-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Brompton",
+  "points": [
+   [
+    51.495,
+    -0.164,
+    600
+   ]
+  ],
+  "line": "Did you know, Brompton is named after a gorse farm?",
+  "fact": "Brompton, the old village around South Kensington station, is named from broom tun, a gorse farm. In medieval times it was known for its gorse fields.",
+  "source": "Wikipedia: Brompton, London",
+  "year": 1292,
+  "topic": "names",
+  "area": "Kensington and Chelsea"
+ }
+]

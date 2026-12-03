@@ -1,0 +1,2476 @@
+[
+ {
+  "id": "wm-e-archer-street-jazz",
+  "kind": "modern",
+  "score": 7,
+  "place": "Archer Street, Soho",
+  "points": [
+   [
+    51.51161,
+    -0.1339,
+    250
+   ]
+  ],
+  "line": "Did you know, jazz musicians once crowded Archer Street in Soho every Monday to find work?",
+  "fact": "From the 1920s to the 1950s, jazz and dance band players gathered on Archer Street in Soho, especially on Mondays, to find gigs and collect their pay.",
+  "source": "Wikipedia: Archer Street",
+  "year": 1920,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-maison-bertaux-rebel",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Maison Bertaux, Greek Street, Soho",
+  "points": [
+   [
+    51.51332,
+    -0.13025,
+    250
+   ]
+  ],
+  "line": "Did you know, a rebel from Paris opened Maison Bertaux, a Soho cake shop, in 1871?",
+  "fact": "Maison Bertaux, a French cake shop on Greek Street, Soho, was opened in 1871 by Bertaux, a rebel from that year's Paris uprising.",
+  "source": "Wikipedia: Maison Bertaux",
+  "year": 1871,
+  "topic": "shops",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-mozart-corset-maker",
+  "kind": "georgian",
+  "score": 8,
+  "place": "20 Frith Street, Soho",
+  "points": [
+   [
+    51.51361,
+    -0.13136,
+    250
+   ]
+  ],
+  "line": "Did you know, the boy Mozart lodged with a corset maker on Frith Street in Soho?",
+  "fact": "In 1764 the eight-year-old Mozart lodged with a corset maker on Frith Street, Soho, and gave public recitals every afternoon.",
+  "source": "Wikipedia: 20 Frith Street",
+  "year": 1764,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-gargoyle-matisse",
+  "kind": "modern",
+  "score": 9,
+  "place": "Gargoyle Club, 69 Dean Street, Soho",
+  "points": [
+   [
+    51.5133,
+    -0.13255,
+    250
+   ]
+  ],
+  "line": "Did you know, a Matisse painting hung in a Soho club bar, and the Tate turned it down for £400?",
+  "fact": "The painter Matisse's The Red Studio hung in the bar of the Gargoyle, a Soho private club on Dean Street, till 1941, when the Tate refused it at £400.",
+  "source": "Wikipedia: Gargoyle Club",
+  "year": 1941,
+  "topic": "art",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-2is-wrestlers",
+  "kind": "modern",
+  "score": 8,
+  "place": "2i's Coffee Bar, Old Compton Street, Soho",
+  "points": [
+   [
+    51.5125,
+    -0.13278,
+    250
+   ]
+  ],
+  "line": "Did you know, the Soho coffee bar where Cliff Richard was discovered was opened by two wrestlers?",
+  "fact": "The 2i's, the Old Compton Street coffee bar where Cliff Richard was found, was opened in 1956 by two wrestlers, partly to lodge wrestlers upstairs.",
+  "source": "Wikipedia: The 2i's Coffee Bar",
+  "year": 1956,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-les-cousins-folk",
+  "kind": "modern",
+  "score": 7,
+  "place": "Les Cousins, 49 Greek Street, Soho",
+  "points": [
+   [
+    51.5141,
+    -0.1311,
+    250
+   ]
+  ],
+  "line": "Did you know, Paul Simon and Bob Dylan played an all-night folk club under a Greek Street restaurant?",
+  "fact": "In the 1960s Paul Simon, Joni Mitchell and Bob Dylan played Les Cousins, an all-night folk club in the basement of a Greek Street restaurant in Soho.",
+  "source": "Wikipedia: Les Cousins (music club)",
+  "year": 1965,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-french-house-claret",
+  "kind": "modern",
+  "score": 8,
+  "place": "The French House, Dean Street, Soho",
+  "points": [
+   [
+    51.513,
+    -0.132,
+    250
+   ]
+  ],
+  "line": "Did you know, York Minster cathedral once got the claret meant for a Soho pub of the same name?",
+  "fact": "In 1984 gifts for York Minster's fire repairs went to the York Minster, a Soho pub. Passing them on, its landlord found York got his claret.",
+  "source": "Wikipedia: The French House, Soho",
+  "year": 1984,
+  "topic": "everyday",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-st-anne-king-theodore",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Anne's Church, Dean Street, Soho",
+  "points": [
+   [
+    51.5124,
+    -0.1323,
+    250
+   ]
+  ],
+  "line": "Did you know, a bankrupt king is buried in a Soho churchyard?",
+  "fact": "A bankrupt king, Theodore of Corsica, is buried in the churchyard of St Anne's Church on Dean Street, Soho.",
+  "source": "Wikipedia: Dean Street",
+  "year": 1756,
+  "topic": "royals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-berwick-tomatoes",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Berwick Street Market, Soho",
+  "points": [
+   [
+    51.51292,
+    -0.13437,
+    250
+   ]
+  ],
+  "line": "Did you know, a Soho market trader claimed he was the first in England to sell tomatoes?",
+  "fact": "Jack Smith, a fruit seller at Berwick Street Market in Soho, claimed he was the first in England to sell tomatoes, in 1880, and grapefruit, in 1890.",
+  "source": "Wikipedia: Berwick Street Market",
+  "year": 1880,
+  "topic": "shops",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-little-compton-sign",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Charing Cross Road, Soho",
+  "points": [
+   [
+    51.51326,
+    -0.13128,
+    500
+   ]
+  ],
+  "line": "Did you know, a sign for a vanished Soho street survived in a tunnel under Charing Cross Road?",
+  "fact": "An old sign for Little Compton Street, a lost Soho street, survived on a tunnel wall under Charing Cross Road, seen through a street grate.",
+  "source": "Wikipedia: Old Compton Street",
+  "year": 1896,
+  "topic": "secrets",
+  "area": "Westminster",
+  "rough": true
+ },
+ {
+  "id": "wm-e-zeppelin-gerrard",
+  "kind": "modern",
+  "score": 8,
+  "place": "Gerrard Street, Chinatown",
+  "points": [
+   [
+    51.5117,
+    -0.1311,
+    250
+   ]
+  ],
+  "line": "Did you know, Led Zeppelin's first rehearsal was in a Gerrard Street basement in 1968?",
+  "fact": "The band Led Zeppelin held its first rehearsal in a basement on Gerrard Street, in Chinatown, in August 1968.",
+  "source": "Wikipedia: Gerrard Street, London",
+  "year": 1968,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-kate-meyrick-43",
+  "kind": "modern",
+  "score": 8,
+  "place": "43 Club, Gerrard Street, Soho",
+  "points": [
+   [
+    51.5119,
+    -0.13028,
+    250
+   ]
+  ],
+  "line": "Did you know, the woman behind a 1920s Soho nightclub was jailed five times?",
+  "fact": "Kate Meyrick, who ran the 43 Club, a wild 1920s nightclub on Gerrard Street in Soho, was jailed five times before the club finally closed.",
+  "source": "Wikipedia: 43 Club",
+  "year": 1925,
+  "topic": "crime",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-trident-hey-jude",
+  "kind": "modern",
+  "score": 9,
+  "place": "Trident Studios, St Anne's Court, Soho",
+  "points": [
+   [
+    51.51439,
+    -0.13419,
+    250
+   ]
+  ],
+  "line": "Did you know, the Beatles recorded Hey Jude in a Soho side street, not at Abbey Road?",
+  "fact": "The Beatles recorded the song Hey Jude in 1968 at Trident, a studio in St Anne's Court, Soho. It had eight-track tape, while Abbey Road had only four.",
+  "source": "Wikipedia: Trident Studios",
+  "year": 1968,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-lamb-flag-fights",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Lamb and Flag, Rose Street, Covent Garden",
+  "points": [
+   [
+    51.51173,
+    -0.12569,
+    250
+   ]
+  ],
+  "line": "Did you know, a Covent Garden pub was nicknamed the Bucket of Blood?",
+  "fact": "The Lamb and Flag, a Covent Garden pub on Rose Street, held bare-knuckle prize fights upstairs and was nicknamed the Bucket of Blood.",
+  "source": "Wikipedia: Lamb and Flag, Covent Garden",
+  "year": 1772,
+  "topic": "sport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-exeter-change-lions",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Exeter Exchange site, Strand",
+  "points": [
+   [
+    51.511,
+    -0.121,
+    250
+   ]
+  ],
+  "line": "Did you know, lions and tigers once lived upstairs in a building on the Strand?",
+  "fact": "From 1773 to 1829 lions and tigers were caged upstairs at the Exeter Exchange, an arcade building on the Strand. Their roars scared passing horses.",
+  "source": "Wikipedia: Exeter Exchange",
+  "year": 1773,
+  "topic": "animals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-carting-lane-sewer-lamp",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Carting Lane, Strand",
+  "points": [
+   [
+    51.50983,
+    -0.12074,
+    250
+   ]
+  ],
+  "line": "Did you know, a street lamp off the Strand was built to burn gas from the sewers?",
+  "fact": "A lamp on Carting Lane, off the Strand, was an 1895 design made to burn gas from the sewers, believed to be the last of its kind in London.",
+  "source": "Wikipedia: Carting Lane",
+  "year": 1895,
+  "topic": "invention",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-enon-chapel-vault",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Enon Chapel site, Clement's Lane, Aldwych",
+  "points": [
+   [
+    51.51444,
+    -0.11722,
+    300
+   ]
+  ],
+  "line": "Did you know, worshippers at a chapel off the Strand prayed right above a vault of the dead?",
+  "fact": "Enon Chapel, built around 1823 off Aldwych, held services upstairs while the dead were buried in a vault below, with only a board floor between them.",
+  "source": "Wikipedia: Enon Chapel",
+  "year": 1823,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-flicker-alley",
+  "kind": "modern",
+  "score": 8,
+  "place": "Cecil Court, Covent Garden",
+  "points": [
+   [
+    51.51056,
+    -0.1275,
+    250
+   ]
+  ],
+  "line": "Did you know, a lane of bookshops off Charing Cross Road was once nicknamed Flicker Alley?",
+  "fact": "Cecil Court, a lane between Charing Cross Road and St Martin's Lane, was nicknamed Flicker Alley in cinema's early days for its many film companies.",
+  "source": "Wikipedia: Cecil Court",
+  "year": 1910,
+  "topic": "film",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-holywell-street-books",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Holywell Street site, Strand",
+  "points": [
+   [
+    51.51296,
+    -0.11534,
+    250
+   ]
+  ],
+  "line": "Did you know, a lost lane beside the Strand was the centre of Victorian London's porn trade?",
+  "fact": "Holywell Street, a lane beside the Strand swallowed when the road was widened in 1900, was the centre of Victorian London's trade in pornography.",
+  "source": "Wikipedia: Holywell Street, London",
+  "year": 1850,
+  "topic": "books",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-franklin-house-bones",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Benjamin Franklin House, Craven Street, Charing Cross",
+  "points": [
+   [
+    51.5076,
+    -0.1249,
+    250
+   ]
+  ],
+  "line": "Did you know, the bones of 10 people were found under Benjamin Franklin's London home?",
+  "fact": "In 1998 the bones of 10 people were found in Benjamin Franklin's old Craven Street house, from dissections by his friend William Hewson, an anatomist.",
+  "source": "Wikipedia: Benjamin Franklin House",
+  "year": 1772,
+  "topic": "science",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-buckingham-of-alley",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Buckingham Street, Embankment",
+  "points": [
+   [
+    51.5084,
+    -0.1235,
+    300
+   ]
+  ],
+  "line": "Did you know, streets near Embankment Gardens spell out the full title of a 1600s duke?",
+  "fact": "In the 1670s, streets on the site of York House, the Duke of Buckingham's London home, were named George, Villiers, Duke, Of and Buckingham.",
+  "source": "Wikipedia: Buckingham Street, London",
+  "year": 1673,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-savoy-debtors",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Savoy, Strand",
+  "points": [
+   [
+    51.5097,
+    -0.12,
+    400
+   ]
+  ],
+  "line": "Did you know, people chased for debts could hide from arrest in the Savoy, beside the Strand?",
+  "fact": "The Savoy, an old district by the Strand, had its own laws under the Duchy of Lancaster, so debtors could live there safe from arrest.",
+  "source": "Wikipedia: Liberty of the Savoy",
+  "year": 1351,
+  "topic": "law",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-wylds-globe",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Leicester Square",
+  "points": [
+   [
+    51.5105,
+    -0.1301,
+    300
+   ]
+  ],
+  "line": "Did you know, a giant hollow globe stood in Leicester Square, and visitors climbed around inside it?",
+  "fact": "From 1851 to 1862 a giant hollow globe stood in Leicester Square. The public climbed stairs inside it to see Earth's mountains and rivers.",
+  "source": "Wikipedia: Wyld's Great Globe",
+  "year": 1851,
+  "topic": "science",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-northumberland-letter-s",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Northumberland House site, Charing Cross",
+  "points": [
+   [
+    51.5075,
+    -0.12667,
+    250
+   ]
+  ],
+  "line": "Did you know, in 1619 a stone letter fell from a mansion at Charing Cross onto a funeral crowd?",
+  "fact": "In 1619 a stone letter S from Northumberland House, a Charing Cross mansion, fell on a funeral crowd and killed a man. A woman had pushed it.",
+  "source": "Wikipedia: Northumberland House",
+  "year": 1619,
+  "topic": "everyday",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-strand-lane-bath",
+  "kind": "stuart",
+  "score": 9,
+  "place": "Roman Bath, Strand Lane, Strand",
+  "points": [
+   [
+    51.51178,
+    -0.11578,
+    250
+   ]
+  ],
+  "line": "Did you know, the Roman Bath on Strand Lane isn't Roman at all?",
+  "fact": "The Roman Bath on Strand Lane isn't Roman: it's part of a 1612 water tank for a Somerset House fountain. The Roman story probably began as an advert.",
+  "source": "Wikipedia: Roman Baths, Strand Lane",
+  "year": 1612,
+  "topic": "secrets",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-buttons-lion-letterbox",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Button's Coffee House site, Russell Street, Covent Garden",
+  "points": [
+   [
+    51.51298,
+    -0.12072,
+    250
+   ]
+  ],
+  "line": "Did you know, a Covent Garden coffee house had a lion's head that swallowed readers' letters?",
+  "fact": "In 1713 Button's, a Covent Garden coffee house, put up a lion's head whose mouth took letters for The Guardian, an 18th-century journal.",
+  "source": "Wikipedia: Russell Street, Covent Garden",
+  "year": 1713,
+  "topic": "books",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-twining-tea-coffee-shop",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Twinings, Strand",
+  "points": [
+   [
+    51.51326,
+    -0.11285,
+    250
+   ]
+  ],
+  "line": "Did you know, the tea firm Twinings began in a coffee shop off the Strand?",
+  "fact": "Thomas Twining started the tea firm Twinings in 1706 by selling tea, then a costly luxury, at Tom's Coffee Shop in Devereux Court, off the Strand.",
+  "source": "Wikipedia: Twinings Museum",
+  "year": 1706,
+  "topic": "shops",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-kingsway-tram-station",
+  "kind": "modern",
+  "score": 8,
+  "place": "Aldwych tram station site, Kingsway",
+  "points": [
+   [
+    51.5138,
+    -0.11794,
+    300
+   ]
+  ],
+  "line": "Did you know, there was a tram station underneath Kingsway until 1952?",
+  "fact": "From 1906 to 1952 trams ran in a tunnel under Kingsway to an underground tram stop at Aldwych. No sign of the station shows on the street.",
+  "source": "Wikipedia: Aldwych tramway station",
+  "year": 1906,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-milford-lane-phipps",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Milford Lane, Strand",
+  "points": [
+   [
+    51.5124,
+    -0.1133,
+    250
+   ]
+  ],
+  "line": "Did you know, a black cook-shop owner off the Strand had a 1722 funeral with dozens of black mourners?",
+  "fact": "When Phipps, a black man who ran a cook's shop on Milford Lane, died in 1722, six black pall-bearers bore him and dozens of black mourners followed.",
+  "source": "Wikipedia: Milford Lane",
+  "year": 1722,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-punch-judy-st-pauls",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Paul's Church, Covent Garden",
+  "points": [
+   [
+    51.5114,
+    -0.12417,
+    250
+   ]
+  ],
+  "line": "Did you know, one of the first recorded Punch and Judy shows was under a Covent Garden church portico?",
+  "fact": "In 1662 the diarist Pepys saw an Italian puppet play under St Paul's Church portico, Covent Garden: one of the first recorded Punch and Judy shows.",
+  "source": "Wikipedia: St Paul's, Covent Garden",
+  "year": 1662,
+  "topic": "traditions",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-opera-house-furniture",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Opera House, Covent Garden",
+  "points": [
+   [
+    51.51306,
+    -0.12278,
+    250
+   ]
+  ],
+  "line": "Did you know, the Royal Opera House was a furniture store in the First World War?",
+  "fact": "During the First World War the Royal Opera House in Covent Garden was taken over by the Ministry of Works and used to store furniture.",
+  "source": "Wikipedia: Royal Opera House",
+  "year": 1915,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-lyceum-tussaud",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Lyceum Theatre, Wellington Street, Strand",
+  "points": [
+   [
+    51.5116,
+    -0.11975,
+    250
+   ]
+  ],
+  "line": "Did you know, Madame Tussaud's waxworks had their first London show at the Lyceum Theatre?",
+  "fact": "Madame Tussaud's first London show of waxworks was held at the Lyceum, a theatre on Wellington Street off the Strand, sometime between 1794 and 1809.",
+  "source": "Wikipedia: Lyceum Theatre, London",
+  "year": 1802,
+  "topic": "art",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-aldwych-elgin-marbles",
+  "kind": "modern",
+  "score": 9,
+  "place": "Aldwych station, Strand",
+  "points": [
+   [
+    51.51215,
+    -0.11595,
+    300
+   ]
+  ],
+  "line": "Did you know, the Elgin Marbles sat out the Blitz in tube tunnels under Aldwych?",
+  "fact": "In the Blitz, the closed tube tunnels between Aldwych and Holborn were used to store treasures from the British Museum, including the Elgin Marbles.",
+  "source": "Wikipedia: Aldwych tube station",
+  "year": 1940,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-berners-street-hoax",
+  "kind": "georgian",
+  "score": 9,
+  "place": "54 Berners Street, Fitzrovia",
+  "points": [
+   [
+    51.5176,
+    -0.1372,
+    250
+   ]
+  ],
+  "line": "Did you know, a prankster sent sweeps, bakers and a coffin to one Berners Street house in a single day?",
+  "fact": "In 1810 the writer Theodore Hook sent over a thousand letters ordering goods to 54 Berners Street. Chimney sweeps, cakes, organs and a coffin arrived.",
+  "source": "Wikipedia: Berners Street hoax",
+  "year": 1810,
+  "topic": "crime",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-eastcastle-robbery",
+  "kind": "modern",
+  "score": 8,
+  "place": "Eastcastle Street, Fitzrovia",
+  "points": [
+   [
+    51.5165,
+    -0.1383,
+    250
+   ]
+  ],
+  "line": "Did you know, a 1952 mail van robbery off Oxford Street was never solved?",
+  "fact": "In May 1952 seven masked men took £287,000 from a Post Office van on Eastcastle Street, off Oxford Street. Over 1,000 police failed to catch them.",
+  "source": "Wikipedia: Eastcastle Street robbery",
+  "year": 1952,
+  "topic": "crime",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-tcr-tube-chiller",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tottenham Court Road station",
+  "points": [
+   [
+    51.5162,
+    -0.1309,
+    300
+   ]
+  ],
+  "line": "Did you know, Tottenham Court Road tube station tried out a giant fridge in 1938?",
+  "fact": "From 1938 to 1949 Tottenham Court Road tube station tried a refrigeration plant to cool the Underground. A fan did as well on an eighth of the power.",
+  "source": "Wikipedia: Tottenham Court Road chiller",
+  "year": 1938,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-newman-arms-orwell",
+  "kind": "modern",
+  "score": 7,
+  "place": "Newman Arms, Rathbone Street, Fitzrovia",
+  "points": [
+   [
+    51.5181,
+    -0.13533,
+    250
+   ]
+  ],
+  "line": "Did you know, a Fitzrovia pub was the model for the workers' pub in Nineteen Eighty-Four?",
+  "fact": "The Newman Arms, a Rathbone Street pub in Fitzrovia, was the model for the workers' pub in George Orwell's novel Nineteen Eighty-Four.",
+  "source": "Wikipedia: Newman Arms",
+  "year": 1949,
+  "topic": "books",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-notre-dame-panorama",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Notre Dame de France, Leicester Place, Leicester Square",
+  "points": [
+   [
+    51.51131,
+    -0.13006,
+    250
+   ]
+  ],
+  "line": "Did you know, the French church off Leicester Square is round because it was once a panorama show?",
+  "fact": "Notre Dame de France, a church off Leicester Square, is round because in 1865 it took over Burford's Panorama, a round hall of giant painted views.",
+  "source": "Wikipedia: Notre Dame de France",
+  "year": 1865,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-alhambra-leotard",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Alhambra Theatre site, Leicester Square",
+  "points": [
+   [
+    51.51049,
+    -0.1293,
+    250
+   ]
+  ],
+  "line": "Did you know, the acrobat Léotard swung above diners' heads at a Leicester Square music hall in 1861?",
+  "fact": "In 1861 Jules Léotard, the acrobat the leotard is named after, made his debut at the Alhambra, a Leicester Square music hall, above diners' heads.",
+  "source": "Wikipedia: Alhambra Theatre",
+  "year": 1861,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-leicester-fields-commoners",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Leicester Square",
+  "points": [
+   [
+    51.51081,
+    -0.13028,
+    300
+   ]
+  ],
+  "line": "Did you know, Leicester Square was kept open after local commoners took on an earl?",
+  "fact": "When the Earl of Leicester fenced common land for his 1630s house, commoners appealed to the king. The rest stayed open: Leicester Square.",
+  "source": "Wikipedia: Leicester House, Westminster",
+  "year": 1635,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-hanff-charing-cross-road",
+  "kind": "modern",
+  "score": 7,
+  "place": "Marks & Co., 84 Charing Cross Road",
+  "points": [
+   [
+    51.51167,
+    -0.1275,
+    300
+   ]
+  ],
+  "line": "Did you know, years of letters to a Charing Cross Road bookshop became a 1970 book?",
+  "fact": "The New York writer Helene Hanff's long exchange of letters with Marks & Co., a bookshop, inspired her 1970 book 84, Charing Cross Road.",
+  "source": "Wikipedia: Charing Cross Road",
+  "year": 1970,
+  "topic": "books",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-colony-room-belcher",
+  "kind": "modern",
+  "score": 8,
+  "place": "Colony Room Club, 41 Dean Street, Soho",
+  "points": [
+   [
+    51.5133,
+    -0.1322,
+    250
+   ]
+  ],
+  "line": "Did you know, a Soho club owner paid the painter Francis Bacon £10 a week to bring in friends?",
+  "fact": "Muriel Belcher, owner of the Colony Room, a Soho drinking club, paid the painter Francis Bacon £10 a week and his drinks to bring in rich customers.",
+  "source": "Wikipedia: The Colony Room Club",
+  "year": 1948,
+  "topic": "art",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-comedy-store-strip-club",
+  "kind": "modern",
+  "score": 8,
+  "place": "69 Dean Street, Soho",
+  "points": [
+   [
+    51.5133,
+    -0.13255,
+    250
+   ]
+  ],
+  "line": "Did you know, the Comedy Store began in 1979 in a Soho room reached through a strip club?",
+  "fact": "The Comedy Store, a comedy club, opened in May 1979 in a Soho topless bar, the Gargoyle on Dean Street, reached through the Nell Gwynne strip club.",
+  "source": "Wikipedia: The Comedy Store (London)",
+  "year": 1979,
+  "topic": "comedy",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-heaven-charing-cross",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heaven, Villiers Street, Charing Cross",
+  "points": [
+   [
+    51.5079,
+    -0.1245,
+    250
+   ]
+  ],
+  "line": "Did you know, a club under Charing Cross station brought gay clubbing into the mainstream in 1979?",
+  "fact": "Heaven, a gay club opened under Charing Cross station in 1979, took gay clubbing mainstream. Before it, most gay clubs were hidden cellar bars.",
+  "source": "Wikipedia: Heaven (nightclub)",
+  "year": 1979,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-drury-lane-hailstorm",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Theatre Royal, Drury Lane, Covent Garden",
+  "points": [
+   [
+    51.51306,
+    -0.12028,
+    250
+   ]
+  ],
+  "line": "Did you know, the diarist Pepys was once driven out of a Drury Lane play by a hailstorm?",
+  "fact": "The 1660s Drury Lane theatre had a roofless main floor to let in daylight. Its glass dome failed to stop a hailstorm driving out the diarist Pepys.",
+  "source": "Wikipedia: Theatre Royal, Drury Lane",
+  "year": 1663,
+  "topic": "everyday",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-e-chinatown-post-office",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chinatown, Soho",
+  "points": [
+   [
+    51.51111,
+    -0.13139,
+    300
+   ]
+  ],
+  "line": "Did you know, London's Chinatown only grew up around Gerrard Street from the 1970s?",
+  "fact": "London's Chinatown only took shape around Gerrard Street by the 1970s. Before, it was a run-down Soho street dominated by a Post Office.",
+  "source": "Wikipedia: Chinatown, London",
+  "year": 1970,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-strangers-bar-kremlin",
+  "kind": "modern",
+  "score": 7,
+  "place": "Strangers' Bar, Palace of Westminster, Westminster",
+  "points": [
+   [
+    51.4997,
+    -0.12417,
+    300
+   ]
+  ],
+  "line": "Did you know, Labour MPs nicknamed one of the bars inside Parliament the Kremlin?",
+  "fact": "The Strangers' Bar, an MPs' bar in Parliament, was nicknamed the Kremlin. Labour MPs liked it because it was most like a northern working men's club.",
+  "source": "Wikipedia: Strangers' Bar",
+  "year": 1970,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-devils-acre-victoria-street",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Devil's Acre, Victoria Street",
+  "points": [
+   [
+    51.497,
+    -0.132,
+    350
+   ]
+  ],
+  "line": "Did you know, Victoria Street was cut through a slum called the Devil's Acre?",
+  "fact": "Victoria Street is said to have been routed on purpose through the middle of the Devil's Acre, a Victorian slum within sight of Westminster Abbey.",
+  "source": "Wikipedia: Devil's Acre",
+  "year": 1851,
+  "topic": "everyday",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-cathedral-prison-foundations",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Westminster Cathedral, Victoria",
+  "points": [
+   [
+    51.4961,
+    -0.13972,
+    300
+   ]
+  ],
+  "line": "Did you know, Westminster Cathedral was built on the foundations of a prison?",
+  "fact": "Westminster Cathedral was built on the foundations of a prison. Tothill Fields Bridewell, a round jail for 900 inmates, stood on the site until 1885.",
+  "source": "Wikipedia: Tothill Fields Bridewell",
+  "year": 1895,
+  "topic": "buildings",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-westminster-pit-lick",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Westminster Pit, St Matthew Street",
+  "points": [
+   [
+    51.4971,
+    -0.1333,
+    300
+   ]
+  ],
+  "line": "Did you know, owners at a Westminster dog-fighting arena could lick the rival dog before a fight?",
+  "fact": "At the Westminster Pit, an 1820s dog-fighting arena, owners could lick the rival dog before a fight, to check it wasn't coated in pepper or acid.",
+  "source": "Wikipedia: Westminster Pit",
+  "year": 1825,
+  "topic": "animals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-grosvenor-canal-rubbish",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grosvenor Canal, Pimlico",
+  "points": [
+   [
+    51.4864,
+    -0.14917,
+    400
+   ]
+  ],
+  "line": "Did you know, a Pimlico canal carried barges full of rubbish until 1995?",
+  "fact": "Until 1995, barges on the Grosvenor Canal in Pimlico carried the city's rubbish away. At the peak, 8,000 tons a week were loaded onto them.",
+  "source": "Wikipedia: Grosvenor Canal",
+  "year": 1928,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-victoria-station-canal-basin",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Victoria station, Victoria",
+  "points": [
+   [
+    51.495,
+    -0.14358,
+    350
+   ]
+  ],
+  "line": "Did you know, Victoria station was built on top of a canal basin?",
+  "fact": "Victoria station was built around 1858 on the Grosvenor Basin, the inland end of a canal from the Thames opened in 1824.",
+  "source": "Wikipedia: Grosvenor Canal",
+  "year": 1858,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-white-horse-cellar-mail",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Old White Horse Cellar, Piccadilly",
+  "points": [
+   [
+    51.50722,
+    -0.14167,
+    300
+   ]
+  ],
+  "line": "Did you know, the night mail coaches to Bath set off from a Piccadilly coaching inn?",
+  "fact": "From the White Horse Cellar, a Piccadilly coaching inn first recorded in 1720, the mail coaches for Bath and Bristol set off every night.",
+  "source": "Wikipedia: Old White Horse Cellar",
+  "year": 1780,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-running-footman",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Only Running Footman, Charles Street, Mayfair",
+  "points": [
+   [
+    51.5085,
+    -0.14615,
+    300
+   ]
+  ],
+  "line": "Did you know, a Mayfair pub was named after servants who ran ahead of carriages?",
+  "fact": "The Only Running Footman, a Mayfair pub, was named after servants who ran ahead of carriages to clear the way. One duke's was said to manage 8 mph.",
+  "source": "Wikipedia: The Only Running Footman",
+  "year": 1749,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-hyde-park-pet-cemetery",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Victoria Gate, Hyde Park",
+  "points": [
+   [
+    51.5118,
+    -0.1726,
+    300
+   ]
+  ],
+  "line": "Did you know, Hyde Park has a hidden cemetery of about 1,000 pets?",
+  "fact": "Hyde Park hides a pet cemetery of about 1,000 graves. It began in 1881 when a park keeper buried Cherry, a family's Maltese dog, in his lodge garden.",
+  "source": "Wikipedia: Hyde Park pet cemetery",
+  "year": 1881,
+  "topic": "animals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-royal-aquarium-no-fish",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Royal Aquarium, Tothill Street",
+  "points": [
+   [
+    51.5,
+    -0.13,
+    300
+   ]
+  ],
+  "line": "Did you know, Westminster's Royal Aquarium had no fish in its tanks?",
+  "fact": "The Royal Aquarium, an 1876 pleasure palace where Methodist Central Hall stands, had thirteen big tanks for sea creatures. They never held any fish.",
+  "source": "Wikipedia: Royal Aquarium",
+  "year": 1876,
+  "topic": "animals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-rotten-row-lamps",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Rotten Row, Hyde Park",
+  "points": [
+   [
+    51.50368,
+    -0.16639,
+    500
+   ]
+  ],
+  "line": "Did you know, Rotten Row in Hyde Park was lit with 300 oil lamps against highwaymen?",
+  "fact": "In 1690 William III lit Rotten Row, his road across Hyde Park, with 300 oil lamps. The aim was to keep off highwaymen who lurked in the park.",
+  "source": "Wikipedia: Rotten Row",
+  "year": 1690,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-cockpit-green-room",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Cockpit-in-Court, Whitehall",
+  "points": [
+   [
+    51.5039,
+    -0.12639,
+    300
+   ]
+  ],
+  "line": "Did you know, the theatre term green room may come from a Whitehall dressing room?",
+  "fact": "In 1662 the Cockpit, a royal theatre at Whitehall Palace, added a dressing room for actresses. Its green baize walls may explain the term green room.",
+  "source": "Wikipedia: Cockpit-in-Court",
+  "year": 1662,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-japanese-village",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Humphreys' Hall, Knightsbridge",
+  "points": [
+   [
+    51.5015,
+    -0.1639,
+    300
+   ]
+  ],
+  "line": "Did you know, a hall in Knightsbridge held a whole Japanese village in the 1880s?",
+  "fact": "From 1885 to 1887 about 100 Japanese men and women worked in a mock Japanese village inside a Knightsbridge hall. Over a million people came.",
+  "source": "Wikipedia: Japanese Village, Knightsbridge",
+  "year": 1885,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-vangelis-school",
+  "kind": "modern",
+  "score": 8,
+  "place": "Nemo Studios, Marble Arch",
+  "points": [
+   [
+    51.5149,
+    -0.1617,
+    300
+   ]
+  ],
+  "line": "Did you know, the Chariots of Fire music was composed in an old school near Marble Arch?",
+  "fact": "The composer Vangelis wrote his music for the film Chariots of Fire at Nemo, his own studio in an old primary school building near Marble Arch.",
+  "source": "Wikipedia: Nemo Studios",
+  "year": 1981,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-eve-spy-hostess",
+  "kind": "modern",
+  "score": 8,
+  "place": "Eve, Regent Street",
+  "points": [
+   [
+    51.51197,
+    -0.14031,
+    300
+   ]
+  ],
+  "line": "Did you know, the hostess of a Regent Street nightclub was also an MI5 spy?",
+  "fact": "Helen O'Brien, the Romanian-born hostess of Eve, a Regent Street nightclub opened in 1953, also worked as a spy for Britain's MI5.",
+  "source": "Wikipedia: Eve (nightclub)",
+  "year": 1953,
+  "topic": "secrets",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-oswulf-stone",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Oswulf's Stone, Marble Arch",
+  "points": [
+   [
+    51.51306,
+    -0.15889,
+    300
+   ]
+  ],
+  "line": "Did you know, an ancient marker stone at Marble Arch was stolen in 1869?",
+  "fact": "Oswulf's Stone, an ancient marker where two Roman roads met by Marble Arch, was propped against the arch. It was stolen in 1869 and never seen again.",
+  "source": "Wikipedia: Tyburn",
+  "year": 1869,
+  "topic": "ancient",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-tyburn-convent",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tyburn Convent, Bayswater Road",
+  "points": [
+   [
+    51.51301,
+    -0.16366,
+    300
+   ]
+  ],
+  "line": "Did you know, nuns from France set up a convent near Marble Arch to be close to the Tyburn gallows?",
+  "fact": "In 1903 nuns forced out of France set up Tyburn Convent on Bayswater Road, picked for being near the gallows where 105 Catholics were executed.",
+  "source": "Wikipedia: Tyburn Nuns",
+  "year": 1903,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-serpentine-barrie-cup",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Serpentine, Hyde Park",
+  "points": [
+   [
+    51.50528,
+    -0.16944,
+    500
+   ]
+  ],
+  "line": "Did you know, the author of Peter Pan gave a cup for a Christmas swim in the Serpentine?",
+  "fact": "In 1913 J. M. Barrie, author of Peter Pan, gave a cup for the Christmas morning swim in the Serpentine, Hyde Park's lake. The race began in 1864.",
+  "source": "Wikipedia: The Serpentine",
+  "year": 1913,
+  "topic": "sport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-green-park-lepers",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Green Park",
+  "points": [
+   [
+    51.50417,
+    -0.14361,
+    500
+   ]
+  ],
+  "line": "Did you know, Green Park is said to have been a burial ground for lepers?",
+  "fact": "Green Park is said to have been a swampy burial ground in medieval times, for lepers from a leper hospital at St James's on its north side.",
+  "source": "Wikipedia: Green Park",
+  "year": 1300,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-sunday-trading-riots",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Speakers' Corner, Hyde Park",
+  "points": [
+   [
+    51.51171,
+    -0.15978,
+    400
+   ]
+  ],
+  "line": "Did you know, Hyde Park saw riots in 1855 over a plan to ban Sunday trading?",
+  "fact": "In 1855 riots broke out in Hyde Park against the Sunday Trading Bill. It banned buying and selling on Sundays, the only day off working people had.",
+  "source": "Wikipedia: Speakers' Corner",
+  "year": 1855,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-morpeth-arms-warders",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Morpeth Arms, Millbank",
+  "points": [
+   [
+    51.48938,
+    -0.12875,
+    300
+   ]
+  ],
+  "line": "Did you know, a Millbank pub was built to refresh prison warders?",
+  "fact": "The Morpeth Arms, a pub on Millbank, was built in 1845 to serve drinks to the warders of the Millbank Penitentiary, a prison nearby.",
+  "source": "Wikipedia: Morpeth Arms",
+  "year": 1845,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-red-lion-division-bell",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Red Lion, Parliament Street, Westminster",
+  "points": [
+   [
+    51.5021,
+    -0.12568,
+    300
+   ]
+  ],
+  "line": "Did you know, pubs near Parliament had bells to warn drinking MPs of a vote?",
+  "fact": "The Red Lion, a Parliament Street pub, was one of several Westminster pubs with a division bell, which warned MPs inside that a vote was coming.",
+  "source": "Wikipedia: Red Lion, Westminster",
+  "year": 1890,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-millbank-prison-windows",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Millbank Prison, Millbank",
+  "points": [
+   [
+    51.4914,
+    -0.12889,
+    350
+   ]
+  ],
+  "line": "Did you know, windows shattered by themselves when Millbank Prison opened?",
+  "fact": "Millbank Prison stood on marshy ground. When its first prisoners arrived in 1816, the building creaked and several windows shattered by themselves.",
+  "source": "Wikipedia: Millbank Prison",
+  "year": 1816,
+  "topic": "buildings",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-lord-north-street-grander",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lord North Street, Westminster",
+  "points": [
+   [
+    51.4965,
+    -0.1271,
+    250
+   ]
+  ],
+  "line": "Did you know, Lord North Street was renamed in 1936 just to sound grander?",
+  "fact": "Lord North Street in Westminster was plain North Street until 1936. A resident, the Churchill ally Brendan Bracken, had it renamed to sound grander.",
+  "source": "Wikipedia: Lord North Street",
+  "year": 1936,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-pearsall-a-to-z",
+  "kind": "modern",
+  "score": 8,
+  "place": "Horseferry Road, Westminster",
+  "points": [
+   [
+    51.4949,
+    -0.1313,
+    350
+   ]
+  ],
+  "line": "Did you know, the London A to Z street map was created in a Westminster bedsit?",
+  "fact": "Phyllis Pearsall came up with the London A to Z street map, and created it, while living in a bedsit on Horseferry Road in Westminster.",
+  "source": "Wikipedia: Horseferry Road",
+  "year": 1936,
+  "topic": "books",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-vincent-square-plough",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Vincent Square, Westminster",
+  "points": [
+   [
+    51.4932,
+    -0.1351,
+    350
+   ]
+  ],
+  "line": "Did you know, a headmaster claimed Vincent Square with a plough, a horse and a ditch?",
+  "fact": "Vincent Square, Westminster School's playing fields, was claimed by a headmaster who paid a man with a plough and horse to dig a ditch round it.",
+  "source": "Wikipedia: Vincent Square",
+  "year": 1790,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-vincent-square-scots",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Vincent Square, Westminster",
+  "points": [
+   [
+    51.4932,
+    -0.1351,
+    350
+   ]
+  ],
+  "line": "Did you know, 1,200 Scottish prisoners starved to death where Vincent Square was laid out?",
+  "fact": "In 1651, 1,200 Scottish prisoners taken at the Battle of Worcester were starved to death on Tothill Fields, the open land that became Vincent Square.",
+  "source": "Wikipedia: Vincent Square",
+  "year": 1651,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-queen-annes-mansions-view",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Queen Anne's Mansions, Petty France",
+  "points": [
+   [
+    51.4996,
+    -0.1343,
+    300
+   ]
+  ],
+  "line": "Did you know, a block of flats once blocked Queen Victoria's view of Parliament?",
+  "fact": "Queen Anne's Mansions, tall flats by St James's Park, blocked Queen Victoria's view of Parliament from her palace. A height limit followed in 1894.",
+  "source": "Wikipedia: Queen Anne's Mansions",
+  "year": 1877,
+  "topic": "buildings",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-jewel-tower-weights",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Jewel Tower, Westminster",
+  "points": [
+   [
+    51.4984,
+    -0.12647,
+    250
+   ]
+  ],
+  "line": "Did you know, the nation's official weights were once tested in a medieval tower at Westminster?",
+  "fact": "From 1869 to 1938 the Jewel Tower, Edward III's treasure house, was where official weights and measures were tested, till traffic made it unsuitable.",
+  "source": "Wikipedia: Jewel Tower",
+  "year": 1869,
+  "topic": "science",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-keiths-chapel-weddings",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Keith's Chapel, Curzon Street, Mayfair",
+  "points": [
+   [
+    51.50668,
+    -0.14731,
+    300
+   ]
+  ],
+  "line": "Did you know, a Mayfair chapel held thousands of weddings a year with no questions asked?",
+  "fact": "Until 1754 Keith's Chapel, Curzon Street, married couples with no public notice or licence: at its height, some six thousand a year.",
+  "source": "Wikipedia: Keith's Chapel",
+  "year": 1745,
+  "topic": "traditions",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-browns-hotel-servants",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Brown's Hotel, Albemarle Street, Mayfair",
+  "points": [
+   [
+    51.50908,
+    -0.14222,
+    300
+   ]
+  ],
+  "line": "Did you know, Brown's Hotel in Mayfair was started by two former servants?",
+  "fact": "Brown's Hotel in Mayfair was founded in 1832 by James and Sarah Brown, two former domestic servants, in a house at 23 Dover Street.",
+  "source": "Wikipedia: Brown's Hotel, London",
+  "year": 1832,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-pimlico-battersea-heat",
+  "kind": "modern",
+  "score": 9,
+  "place": "Churchill Gardens, Pimlico",
+  "points": [
+   [
+    51.4859,
+    -0.14029,
+    400
+   ]
+  ],
+  "line": "Did you know, Pimlico homes were heated by Battersea Power Station across the river?",
+  "fact": "From 1950, 1,600 Pimlico council homes were heated with waste heat from Battersea Power Station, pumped under the Thames through an old water tunnel.",
+  "source": "Wikipedia: Pimlico District Heating Undertaking",
+  "year": 1950,
+  "topic": "invention",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-wellington-statue-aldershot",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Wellington Arch, Hyde Park Corner",
+  "points": [
+   [
+    51.5025,
+    -0.15083,
+    300
+   ]
+  ],
+  "line": "Did you know, Wellington Arch's giant statue of the duke was sent away to Aldershot?",
+  "fact": "The giant Duke of Wellington statue on Wellington Arch wasn't put back when the arch was moved in 1883. It went to Aldershot, an army town, in 1885.",
+  "source": "Wikipedia: Wellington Arch",
+  "year": 1883,
+  "topic": "art",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-ebury-street-embroidery",
+  "kind": "modern",
+  "score": 7,
+  "place": "42 Ebury Street, Belgravia",
+  "points": [
+   [
+    51.4944,
+    -0.1489,
+    350
+   ]
+  ],
+  "line": "Did you know, bags sewn by disabled World War I veterans were sold from Ebury Street?",
+  "fact": "After World War I, 42 Ebury Street was the base of the Soldiers' Embroidery Industry, selling bags and workboxes sewn by disabled ex-soldiers.",
+  "source": "Wikipedia: Ebury Street",
+  "year": 1919,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-hyde-park-sold",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Hyde Park",
+  "points": [
+   [
+    51.50861,
+    -0.16361,
+    600
+   ]
+  ],
+  "line": "Did you know, Parliament sold off Hyde Park in 1652, deer and all?",
+  "fact": "In 1652 Parliament sold Hyde Park for cash. It raised £17,000, plus another £765 for the deer living in it.",
+  "source": "Wikipedia: Hyde Park, London",
+  "year": 1652,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-hyde-park-duels",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Hyde Park",
+  "points": [
+   [
+    51.50861,
+    -0.16361,
+    600
+   ]
+  ],
+  "line": "Did you know, 172 duels were fought in Hyde Park in the 18th century?",
+  "fact": "Hyde Park was a favourite place for duels in the 18th century. 172 were fought there, causing 63 deaths.",
+  "source": "Wikipedia: Hyde Park, London",
+  "year": 1750,
+  "topic": "crime",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-five-fields-bloody-bridge",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Belgravia",
+  "points": [
+   [
+    51.49795,
+    -0.15453,
+    600
+   ]
+  ],
+  "line": "Did you know, Belgravia was once the Five Fields, too dangerous to cross at night?",
+  "fact": "Before Belgravia was built, its Five Fields were unsafe at night. Bloody Bridge, over the Westbourne river, was probably named for its robbers.",
+  "source": "Wikipedia: Belgravia",
+  "year": 1749,
+  "topic": "crime",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-stones-butterflies",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hyde Park",
+  "points": [
+   [
+    51.50639,
+    -0.16889,
+    500
+   ]
+  ],
+  "line": "Did you know, hundreds of butterflies were released at the Rolling Stones' 1969 Hyde Park concert?",
+  "fact": "In 1969 the band the Rolling Stones played Hyde Park two days after former member Brian Jones died, and hundreds of white butterflies were released.",
+  "source": "Wikipedia: The Stones in the Park",
+  "year": 1969,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-queen-hyde-park-encore",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hyde Park",
+  "points": [
+   [
+    51.5083,
+    -0.159,
+    500
+   ]
+  ],
+  "line": "Did you know, police threatened to arrest the band Queen if they played encores in Hyde Park?",
+  "fact": "In 1976 the band Queen played free in Hyde Park to over 150,000. The police threatened to arrest them if they came back on for encores after curfew.",
+  "source": "Wikipedia: Queen Hyde Park 1976",
+  "year": 1976,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-young-england-flop-hit",
+  "kind": "modern",
+  "score": 8,
+  "place": "Victoria Palace Theatre, Victoria Street",
+  "points": [
+   [
+    51.49694,
+    -0.1425,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1934 play at Victoria became a hit because its reviews were so bad?",
+  "fact": "In 1934 the Victoria Palace Theatre staged Young England, a patriotic play by an 83-year-old clergyman. Its awful reviews turned it into a cult hit.",
+  "source": "Wikipedia: Victoria Palace Theatre",
+  "year": 1934,
+  "topic": "art",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-derby-on-big-screen",
+  "kind": "modern",
+  "score": 8,
+  "place": "Apollo Victoria Theatre, Victoria",
+  "points": [
+   [
+    51.4956,
+    -0.1427,
+    300
+   ]
+  ],
+  "line": "Did you know, a Victoria cinema showed the 1939 Derby horse race live on its big screen?",
+  "fact": "In June 1939 the New Victoria, a cinema facing Victoria station, showed the Epsom Derby horse race live on screen using Baird's television kit.",
+  "source": "Wikipedia: Apollo Victoria Theatre",
+  "year": 1939,
+  "topic": "invention",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-st-ermins-spies",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Ermin's Hotel, St James's Park",
+  "points": [
+   [
+    51.49902,
+    -0.13445,
+    300
+   ]
+  ],
+  "line": "Did you know, Soviet spies met their handlers in a hotel by St James's Park station?",
+  "fact": "St Ermin's Hotel by St James's Park station was where the double agents Philby and MacLean of the Cambridge Five spy ring met their Soviet handlers.",
+  "source": "Wikipedia: St. Ermin's Hotel",
+  "year": 1940,
+  "topic": "secrets",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-royal-mews-black-stallions",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Royal Mews, Buckingham Palace",
+  "points": [
+   [
+    51.49873,
+    -0.14363,
+    300
+   ]
+  ],
+  "line": "Did you know, George III swapped his cream carriage horses for black ones in protest at the French?",
+  "fact": "The Royal Mews' cream carriage horses came from Hanover. In the Napoleonic wars George III used black ones, in protest at France occupying Hanover.",
+  "source": "Wikipedia: Royal Mews",
+  "year": 1805,
+  "topic": "royals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-watiers-chef",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Watier's, Piccadilly",
+  "points": [
+   [
+    51.50653,
+    -0.14348,
+    300
+   ]
+  ],
+  "line": "Did you know, a Piccadilly gambling club was set up around the Prince of Wales's chef?",
+  "fact": "Watier's, a Piccadilly gambling club opened in 1807, was the Prince of Wales's idea. It was built around his new chef, Jean-Baptiste Watier.",
+  "source": "Wikipedia: Watier's",
+  "year": 1807,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-banqueting-house-1619-fire",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Banqueting House, Whitehall",
+  "points": [
+   [
+    51.5046,
+    -0.1259,
+    300
+   ]
+  ],
+  "line": "Did you know, Whitehall's old banqueting house burned down after a New Year clean-up?",
+  "fact": "In January 1619 Whitehall's banqueting house burned down after workmen, clearing up from New Year's festivities, chose to burn the rubbish inside it.",
+  "source": "Wikipedia: Banqueting House",
+  "year": 1619,
+  "topic": "buildings",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-napoleons-horse-skeleton",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Banqueting House, Whitehall",
+  "points": [
+   [
+    51.5046,
+    -0.1259,
+    300
+   ]
+  ],
+  "line": "Did you know, the skeleton of Napoleon's horse was once on show on Whitehall?",
+  "fact": "From 1893 the Banqueting House on Whitehall held a military museum. Its exhibits included the skeleton of Napoleon's horse.",
+  "source": "Wikipedia: Banqueting House",
+  "year": 1893,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-devonshire-house-cellar",
+  "kind": "modern",
+  "score": 8,
+  "place": "Green Park station, Piccadilly",
+  "points": [
+   [
+    51.50694,
+    -0.14299,
+    300
+   ]
+  ],
+  "line": "Did you know, Green Park station's ticket office was once a duke's wine cellar?",
+  "fact": "The ticket office of Green Park tube station was the wine cellar of Devonshire House, a duke's mansion on Piccadilly knocked down in 1924.",
+  "source": "Wikipedia: Devonshire House",
+  "year": 1924,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-s-grosvenor-square-eisenhower",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grosvenor Square, Mayfair",
+  "points": [
+   [
+    51.51139,
+    -0.15139,
+    350
+   ]
+  ],
+  "line": "Did you know, Grosvenor Square was nicknamed Eisenhower Platz in the Second World War?",
+  "fact": "In the Second World War, Grosvenor Square in Mayfair was nicknamed Eisenhower Platz, after the American general set up his headquarters at number 20.",
+  "source": "Wikipedia: Grosvenor Square",
+  "year": 1942,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-marylebone-gallows-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Marylebone Lane, Marylebone",
+  "points": [
+   [
+    51.5177,
+    -0.147,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Marylebone was renamed to put distance between it and the Tyburn gallows?",
+  "fact": "Marylebone's villagers were so keen to escape the nearby Tyburn gallows that they renamed their hamlet St Mary-burne, after their new church.",
+  "source": "Wikipedia: Marylebone",
+  "year": 1400,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-montagu-square-sweep",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Montagu Square, Marylebone",
+  "points": [
+   [
+    51.5181,
+    -0.15917,
+    300
+   ]
+  ],
+  "line": "Did you know, Montagu Square's builder had once been a chimney sweep?",
+  "fact": "Montagu Square's builder, David Porter, had been a chimney sweep. He named it after Elizabeth Montagu, the woman he once worked for.",
+  "source": "Wikipedia: Montagu Square",
+  "year": 1810,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-wind-cries-mary",
+  "kind": "modern",
+  "score": 9,
+  "place": "34 Montagu Square, Marylebone",
+  "points": [
+   [
+    51.5186,
+    -0.16004,
+    250
+   ]
+  ],
+  "line": "Did you know, Jimi Hendrix wrote The Wind Cries Mary after a row about cooking on Montagu Square?",
+  "fact": "Jimi Hendrix wrote the song The Wind Cries Mary in a flat on Montagu Square, after a row with his girlfriend Kathy Etchingham about her cooking.",
+  "source": "Wikipedia: 34 Montagu Square, Marylebone",
+  "year": 1966,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-barley-mow-pawnbroking",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Barley Mow, Dorset Street, Marylebone",
+  "points": [
+   [
+    51.5197,
+    -0.1556,
+    250
+   ]
+  ],
+  "line": "Did you know, a Marylebone pub's early landlord ran a pawnbroking trade from booths at the bar?",
+  "fact": "An early landlord of the Barley Mow, a 1791 pub on Dorset Street, ran a pawnbroking trade from two small boxes at the bar, lending cash on goods.",
+  "source": "Wikipedia: The Barley Mow, Marylebone",
+  "year": 1800,
+  "topic": "shops",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-wigmore-hall-bechstein",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wigmore Hall, Wigmore Street, Marylebone",
+  "points": [
+   [
+    51.5165,
+    -0.14929,
+    250
+   ]
+  ],
+  "line": "Did you know, Wigmore Hall was seized from its German owners in 1916?",
+  "fact": "Wigmore Hall opened in 1901 as the Bechstein Hall, built by a German piano maker. In 1916 it was seized as enemy property and sold at auction.",
+  "source": "Wikipedia: Wigmore Hall",
+  "year": 1916,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-chiltern-court-telemark",
+  "kind": "modern",
+  "score": 9,
+  "place": "Chiltern Court, Baker Street",
+  "points": [
+   [
+    51.5227,
+    -0.1564,
+    250
+   ]
+  ],
+  "line": "Did you know, raids on Nazi nuclear plans in Norway were run from flats on Baker Street?",
+  "fact": "In World War II, agents in three flats at Chiltern Court on Baker Street planned raids on Norway's heavy water plant, key to Nazi nuclear weapons.",
+  "source": "Wikipedia: Chiltern Court",
+  "year": 1942,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-marylebone-gardens-women-boxers",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Marylebone Gardens, Marylebone High Street",
+  "points": [
+   [
+    51.5215,
+    -0.15,
+    300
+   ]
+  ],
+  "line": "Did you know, an old Marylebone pleasure garden held boxing matches between women?",
+  "fact": "Marylebone Gardens, a pleasure garden off Marylebone High Street until 1778, put on boxing matches with women fighters as well as men.",
+  "source": "Wikipedia: Marylebone Gardens",
+  "year": 1750,
+  "topic": "sport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-queens-hall-mouse",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Queen's Hall, Langham Place",
+  "points": [
+   [
+    51.51806,
+    -0.1425,
+    250
+   ]
+  ],
+  "line": "Did you know, a lost Langham Place concert hall was painted to match a mouse's belly?",
+  "fact": "The Queen's Hall, a Langham Place concert hall, was painted \"the belly of a London mouse\" grey: its architect is said to have kept dead mice to match.",
+  "source": "Wikipedia: Queen's Hall",
+  "year": 1893,
+  "topic": "design",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-egton-house-tunnel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Egton House, Langham Street",
+  "points": [
+   [
+    51.5186,
+    -0.1431,
+    250
+   ]
+  ],
+  "line": "Did you know, a BBC tunnel off Langham Street hid pop stars like the Osmonds from fans?",
+  "fact": "Egton House, a BBC building on Langham Street, had a tunnel to Broadcasting House. It was used to smuggle the Osmonds and other celebrities past fans.",
+  "source": "Wikipedia: Egton House",
+  "year": 1975,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-freshwater-place-octavia-hill",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Freshwater Place, Homer Street, Marylebone",
+  "points": [
+   [
+    51.5194,
+    -0.1647,
+    250
+   ]
+  ],
+  "line": "Did you know, Octavia Hill turned a yard of cowsheds off Homer Street into a playground?",
+  "fact": "In 1866 the art critic John Ruskin bought houses off Homer Street for the housing reformer Octavia Hill. She made their yard of cowsheds a playground.",
+  "source": "Wikipedia: Homer Street",
+  "year": 1866,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-yorkshire-stingo-may",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Yorkshire Stingo, Marylebone Road",
+  "points": [
+   [
+    51.5207,
+    -0.1649,
+    300
+   ]
+  ],
+  "line": "Did you know, over 20,000 people came to a Yorkshire gathering at a Marylebone pub in 1808?",
+  "fact": "Every May, Yorkshiremen in London met at the Yorkshire Stingo, a Marylebone Road pub. In 1808 over 20,000 came to drink strong ale and play football.",
+  "source": "Wikipedia: Yorkshire Stingo",
+  "year": 1808,
+  "topic": "traditions",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-yorkshire-stingo-black-poor",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Yorkshire Stingo, Marylebone Road",
+  "points": [
+   [
+    51.5207,
+    -0.1649,
+    300
+   ]
+  ],
+  "line": "Did you know, a Marylebone pub was a handout point for London's Black poor in 1786?",
+  "fact": "In 1786 a charity for poor Black people in London, the Committee for the Relief of the Black Poor, gave out help at the Yorkshire Stingo pub.",
+  "source": "Wikipedia: Yorkshire Stingo",
+  "year": 1786,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-clash-labour-exchange",
+  "kind": "modern",
+  "score": 8,
+  "place": "Labour Exchange, Lisson Grove",
+  "points": [
+   [
+    51.5254,
+    -0.16969,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, members of the Clash first met at a Lisson Grove job centre?",
+  "fact": "The punk band the Clash first came together at the Labour Exchange, a job centre on Lisson Grove in Marylebone.",
+  "source": "Wikipedia: Lisson Grove",
+  "year": 1976,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-marylebone-station-evictions",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Marylebone station, Marylebone",
+  "points": [
+   [
+    51.52222,
+    -0.16306,
+    300
+   ]
+  ],
+  "line": "Did you know, the roads to Marylebone station cost over 4,000 people their homes?",
+  "fact": "Over 4,000 working-class people lost their homes to make approach roads for Marylebone station, which opened in 1899.",
+  "source": "Wikipedia: Marylebone station",
+  "year": 1896,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-paddington-frisk",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Paddington",
+  "points": [
+   [
+    51.5172,
+    -0.173,
+    600
+   ]
+  ],
+  "line": "Did you know, dancing the Paddington frisk once meant being hanged?",
+  "fact": "In 18th-century slang, to dance the Paddington frisk meant to be hanged, because the Tyburn gallows stood in or near the parish of Paddington.",
+  "source": "Wikipedia: Paddington",
+  "year": 1750,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-gwr-memorial-roll",
+  "kind": "modern",
+  "score": 8,
+  "place": "Platform 1, Paddington station",
+  "points": [
+   [
+    51.51647,
+    -0.17756,
+    250
+   ]
+  ],
+  "line": "Did you know, a list of 2,524 railway dead was buried under Paddington's platform 1?",
+  "fact": "The names of 2,524 Great Western Railway workers killed in the First World War were buried on a roll under their memorial on Paddington's platform 1.",
+  "source": "Wikipedia: Great Western Railway War Memorial",
+  "year": 1922,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-great-western-hotel-new-york",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Great Western Royal Hotel, Praed Street, Paddington",
+  "points": [
+   [
+    51.5158,
+    -0.17592,
+    250
+   ]
+  ],
+  "line": "Did you know, Brunel planned Paddington's station hotel as the start of a journey to New York?",
+  "fact": "Isambard Kingdom Brunel meant the Great Western Royal Hotel at Paddington to be the first stop on a trip from London to New York, by train and ship.",
+  "source": "Wikipedia: Hilton London Paddington",
+  "year": 1854,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-prideaux-childrens-hospital",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Paddington Green Children's Hospital, Paddington",
+  "points": [
+   [
+    51.52092,
+    -0.17364,
+    250
+   ]
+  ],
+  "line": "Did you know, a Paddington hospital gave a woman a surgeon's job over male rivals in 1885?",
+  "fact": "In 1885 Frances Prideaux beat men to a surgeon's job at Paddington Green Children's Hospital. She caught diphtheria and died a month later.",
+  "source": "Wikipedia: Paddington Green Children's Hospital",
+  "year": 1885,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-paddington-green-flyover-graves",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary on Paddington Green, Paddington",
+  "points": [
+   [
+    51.5204,
+    -0.1753,
+    250
+   ]
+  ],
+  "line": "Did you know, graves on Paddington Green were dug up to make way for a flyover?",
+  "fact": "In 1968 part of the churchyard of St Mary on Paddington Green was dug up for the Marylebone Flyover. The dead were reburied in Mill Hill Cemetery.",
+  "source": "Wikipedia: St Mary on Paddington Green Church",
+  "year": 1968,
+  "topic": "transport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-st-mary-angels-irish",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary of the Angels, Moorhouse Road, Bayswater",
+  "points": [
+   [
+    51.51584,
+    -0.19744,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bayswater church was built for the Irish workers who built Paddington Station?",
+  "fact": "St Mary of the Angels, a Catholic church in Bayswater, was begun in 1851 because the men building Paddington Station were mostly Irish Catholics.",
+  "source": "Wikipedia: St Mary of the Angels, Bayswater",
+  "year": 1851,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-porchester-hall-creosote",
+  "kind": "modern",
+  "score": 7,
+  "place": "Porchester Hall, Bayswater",
+  "points": [
+   [
+    51.51718,
+    -0.18921,
+    250
+   ]
+  ],
+  "line": "Did you know, Monty Python's Mr Creosote sketch was filmed in a Bayswater hall?",
+  "fact": "The comedy team Monty Python filmed their Mr Creosote sketch for the film The Meaning of Life at Porchester Hall in Bayswater, in summer 1982.",
+  "source": "Wikipedia: Porchester Hall",
+  "year": 1982,
+  "topic": "comedy",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-maida-vale-pub-name",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Edgware Road, Maida Vale",
+  "points": [
+   [
+    51.5274,
+    -0.1899,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Maida Vale is named after a pub celebrating an Italian battle?",
+  "fact": "Maida Vale is named after a pub, the Hero of Maida on Edgware Road, honouring General Sir John Stuart's 1806 win at Maida, a town in Calabria.",
+  "source": "Wikipedia: Maida Vale",
+  "year": 1827,
+  "topic": "names",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-maida-vale-new-jerusalem",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Maida Vale",
+  "points": [
+   [
+    51.5274,
+    -0.1899,
+    600
+   ]
+  ],
+  "line": "Did you know, Maida Vale was once commonly called New Jerusalem?",
+  "fact": "Maida Vale had such a big Sephardic Jewish community, of Spanish and Portuguese roots, that in 1878 it was commonly called New Jerusalem.",
+  "source": "Wikipedia: Maida Vale",
+  "year": 1878,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-maida-vale-studios-skating",
+  "kind": "modern",
+  "score": 8,
+  "place": "Maida Vale Studios, Delaware Road, Maida Vale",
+  "points": [
+   [
+    51.5258,
+    -0.1904,
+    250
+   ]
+  ],
+  "line": "Did you know, the BBC's Maida Vale Studios began as a roller skating rink?",
+  "fact": "The BBC's Maida Vale Studios on Delaware Road were built in 1909 as the Maida Vale American Skating Palace, a roller skating rink.",
+  "source": "Wikipedia: Maida Vale Studios",
+  "year": 1909,
+  "topic": "buildings",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-paddington-rec-slump-jobs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Paddington Recreation Ground, Maida Vale",
+  "points": [
+   [
+    51.5302,
+    -0.19139,
+    500
+   ]
+  ],
+  "line": "Did you know, a Maida Vale park was made in 1888 to give men work during a slump?",
+  "fact": "Paddington Recreation Ground was made to give work in a slump: hundreds of men spent ten weeks draining and fencing it before it opened in 1888.",
+  "source": "Wikipedia: Paddington Recreation Ground",
+  "year": 1888,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-elgin-avenue-squat",
+  "kind": "modern",
+  "score": 7,
+  "place": "Elgin Avenue, Maida Vale",
+  "points": [
+   [
+    51.52757,
+    -0.19112,
+    400
+   ]
+  ],
+  "line": "Did you know, up to a thousand squatters lived on Elgin Avenue in Maida Vale in the 1970s?",
+  "fact": "From 1972 perhaps a thousand people squatted on Elgin Avenue, Maida Vale. In 1975 the last 200, behind barricades, were offered rehousing.",
+  "source": "Wikipedia: Elgin Avenue",
+  "year": 1975,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-lena-ford-warrington-crescent",
+  "kind": "modern",
+  "score": 7,
+  "place": "Warrington Crescent, Maida Vale",
+  "points": [
+   [
+    51.52549,
+    -0.18418,
+    300
+   ]
+  ],
+  "line": "Did you know, the writer of Keep the Home Fires Burning was killed in a raid on Maida Vale?",
+  "fact": "Lena Ford, the American who wrote the words to the wartime song Keep the Home Fires Burning, was killed when a bomb hit Warrington Crescent in 1918.",
+  "source": "Wikipedia: Warrington Crescent",
+  "year": 1918,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-warwick-avenue-bird-society",
+  "kind": "victorian",
+  "score": 7,
+  "place": "29 Warwick Avenue, Little Venice",
+  "points": [
+   [
+    51.52276,
+    -0.18303,
+    300
+   ]
+  ],
+  "line": "Did you know, the Royal Society for the Protection of Birds began in a Little Venice house?",
+  "fact": "The Royal Society for the Protection of Birds was first based at 29 Warwick Avenue, the home of its founding secretary, Hannah Poland, in 1891.",
+  "source": "Wikipedia: Warwick Avenue, London",
+  "year": 1891,
+  "topic": "animals",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-warwick-castle-branson-barge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Warwick Castle, Warwick Place, Maida Vale",
+  "points": [
+   [
+    51.52211,
+    -0.18371,
+    250
+   ]
+  ],
+  "line": "Did you know, Richard Branson once ran his business from a canal barge in Maida Vale?",
+  "fact": "In the 1970s, early in his career, the music businessman Richard Branson had his office on a barge on the canal by the Warwick Castle, his local pub.",
+  "source": "Wikipedia: Warwick Castle, Maida Vale",
+  "year": 1975,
+  "topic": "work",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-windsor-castle-protex-blue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Windsor Castle, Harrow Road, Maida Vale",
+  "points": [
+   [
+    51.52337,
+    -0.19784,
+    250
+   ]
+  ],
+  "line": "Did you know, a Clash song was inspired by a pub's condom machine on Harrow Road?",
+  "fact": "The Clash song Protex Blue was inspired by a condom machine in the toilets of the Windsor Castle, a Harrow Road pub and rock venue in Maida Vale.",
+  "source": "Wikipedia: Windsor Castle, Maida Vale",
+  "year": 1977,
+  "topic": "music",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-lords-turf",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Lord's, St John's Wood",
+  "points": [
+   [
+    51.52944,
+    -0.17278,
+    400
+   ]
+  ],
+  "line": "Did you know, Lord's cricket ground took its turf with it when it moved?",
+  "fact": "Thomas Lord moved his cricket ground twice before settling at Lord's. Each time he dug up the turf and relaid it at the new site.",
+  "source": "Wikipedia: Lord's",
+  "year": 1814,
+  "topic": "sport",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-lords-hay-nets",
+  "kind": "modern",
+  "score": 8,
+  "place": "Long Room, Lord's, St John's Wood",
+  "points": [
+   [
+    51.5289,
+    -0.17389,
+    300
+   ]
+  ],
+  "line": "Did you know, the Long Room at Lord's made hay nets for war horses?",
+  "fact": "In the First World War, the Lord's Pavilion and its Long Room were used to make hay nets for army horses on the Western Front.",
+  "source": "Wikipedia: Lord's",
+  "year": 1915,
+  "topic": "war",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-grace-gates-toffs-toughs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Grace Gates, Lord's, St John's Wood",
+  "points": [
+   [
+    51.5283,
+    -0.17316,
+    250
+   ]
+  ],
+  "line": "Did you know, the 1937 Toffs and Toughs photo was taken outside Lord's cricket ground?",
+  "fact": "The 1937 Toffs and Toughs photo, two Harrow School boys beside three working-class boys in plain clothes, was taken outside the Grace Gates at Lord's.",
+  "source": "Wikipedia: Grace Gates",
+  "year": 1937,
+  "topic": "people",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-abbey-road-maundy-gregory",
+  "kind": "modern",
+  "score": 7,
+  "place": "Abbey Road Studios, St John's Wood",
+  "points": [
+   [
+    51.53194,
+    -0.17833,
+    250
+   ]
+  ],
+  "line": "Did you know, Abbey Road Studios was once flats home to a man who sold honours?",
+  "fact": "Before Abbey Road Studios, 3 Abbey Road was a Georgian house split into flats. Its best-known tenant was Maundy Gregory, infamous for selling honours.",
+  "source": "Wikipedia: Abbey Road Studios",
+  "year": 1925,
+  "topic": "politics",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-new-london-synagogue-front-company",
+  "kind": "modern",
+  "score": 7,
+  "place": "New London Synagogue, Abbey Road, St John's Wood",
+  "points": [
+   [
+    51.53467,
+    -0.18091,
+    250
+   ]
+  ],
+  "line": "Did you know, an Abbey Road synagogue was bought through a secret front company?",
+  "fact": "When the United Synagogue, a group of Orthodox synagogues, barred Rabbi Louis Jacobs, his backers secretly bought its empty Abbey Road one in 1964.",
+  "source": "Wikipedia: New London Synagogue",
+  "year": 1964,
+  "topic": "religion",
+  "area": "Westminster"
+ },
+ {
+  "id": "wm-n-winfield-house-one-dollar",
+  "kind": "modern",
+  "score": 9,
+  "place": "Winfield House, Regent's Park",
+  "points": [
+   [
+    51.5308,
+    -0.1644,
+    300
+   ]
+  ],
+  "line": "Did you know, an heiress sold her Regent's Park mansion to the American government for one dollar?",
+  "fact": "The heiress Barbara Woolworth Hutton built Winfield House, a Regent's Park townhouse, in 1936. After the war she sold it to America for one dollar.",
+  "source": "Wikipedia: Winfield House",
+  "year": 1946,
+  "topic": "politics",
+  "area": "Westminster"
+ }
+]

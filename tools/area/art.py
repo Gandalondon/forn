@@ -44,6 +44,12 @@ def inpatch(x):
     if PATCH == "nlon-bs": return x.get("boro") == "barnet" and la < 51.605
     if PATCH == "nlon-bn": return x.get("boro") == "barnet" and la >= 51.605
     if PATCH == "nlon-en": return x.get("boro") == "enfield"
+    if PATCH == "wm-e": return x.get("boro") == "westminster" and ln >= -0.140 and la >= 51.505
+    if PATCH == "wm-s": return x.get("boro") == "westminster" and la < 51.515 and not (ln >= -0.140 and la >= 51.505)
+    if PATCH == "wm-n": return x.get("boro") == "westminster" and la >= 51.515 and ln < -0.140
+    if PATCH == "inw-hf": return x.get("boro") == "hf"
+    if PATCH == "inw-kn": return x.get("boro") == "kc" and la >= 51.497
+    if PATCH == "inw-ks": return x.get("boro") == "kc" and la < 51.497
 arts = {t: m for t, m in meta.items() if t in raw and inpatch(m)}
 def clean(t):
     t = re.sub(r"\[\[Category:[^\]]*\]\]", "", t)
