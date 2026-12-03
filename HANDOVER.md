@@ -22,6 +22,11 @@ After launch
 
 
 
+### 3 Dec 16:25: aim for Play closed testing on Fri 4 Dec (Tony)
+- Content is past target (2,914 facts, go bar met). The last five extra runs are re-aimed at the thinnest boroughs: 3 Dec 19:47 does Merton (Tony's SW20) in two halves; 22:41, 4 Dec 04:17 and 07:43 take the next thinnest; 4 Dec 11:13 is the final one and must push by 13:30 so the store build has the final set.
+- Friday afternoon (needs Tony's Mac and Chrome on): add the upload key secrets, run the Play build, set availability to UK only, upload the signed .aab to a closed testing track, add the testers (friends' Google account emails, as a list), fill Data safety and the location declaration (video needed), then send for review. Google's review of a first closed test can take from hours to a few days.
+- Open issue: the .long size step-down is still in the card CSS; check no card triggers it before the store build, then remove it (two font sizes fewer).
+
 ### 1 Dec 23:55: extra runs until 4 Dec (Tony's plan gets smaller on 4 Dec)
 - 13 one-off scheduled tasks, "Forn extra area run 1" to "13": 2 and 3 Dec at 04:17, 07:43, 11:13, 19:47 and 22:41; 4 Dec at 04:17, 07:43 and 11:13 (London). Each ships two areas on the automatic gate with up to six writer agents, lists them under "Spot-check backlog" (below) and makes no review page. The 01:46 nightly run makes one spot-check page a day from the backlog, and from 5 Dec writes one area of 50 to 100 facts a night.
 - Quality pass (Tony said yes, 1 Dec): one run on 3 Dec at 13:37, "Forn quality pass", re-checks the 629 cards shipped before 2 Dec against rules 1 to 23 with fresh blind readers, fixes or drops, and makes one review page of the changes (not blocking). **Done 3 Dec afternoon: 134 changed, 20 dropped; review page batch 23.**
