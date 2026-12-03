@@ -44689,5 +44689,4199 @@
   "source": "Wikipedia: Brompton, London",
   "year": 1292,
   "topic": "names"
+ },
+ {
+  "id": "ww-civil-war-barge-bridge",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Putney Bridge, Putney",
+  "points": [
+   [
+    51.46656,
+    -0.21339,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1642 Parliament's army crossed the Thames at Putney on a bridge made of barges?",
+  "fact": "In 1642, in the Civil War, Parliamentary forces crossed the Thames at Putney on a bridge of barges, with forts to guard each end.",
+  "source": "Wikipedia: Putney Bridge",
+  "year": 1642,
+  "topic": "war"
+ },
+ {
+  "id": "ww-walpole-drinking-ferrymen",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Putney Bridge, Putney",
+  "points": [
+   [
+    51.46656,
+    -0.21339,
+    300
+   ]
+  ],
+  "line": "Did you know, Putney Bridge may owe its start to ferrymen who were drinking when Robert Walpole needed to cross?",
+  "fact": "In 1720 Putney's ferrymen were drinking in the Swan Inn when the politician Robert Walpole needed to cross. It seems to have made him back a bridge.",
+  "source": "Wikipedia: Putney Bridge",
+  "year": 1720,
+  "topic": "transport"
+ },
+ {
+  "id": "ww-putney-debates-soldiers",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Putney",
+  "points": [
+   [
+    51.46565,
+    -0.21382,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1647 ordinary soldiers argued for yearly elections inside a Putney church?",
+  "fact": "In 1647 private soldiers of the Roundheads' New Model Army argued with their officers in St Mary's Church, Putney, for yearly elections.",
+  "source": "Wikipedia: Putney",
+  "year": 1647,
+  "topic": "politics"
+ },
+ {
+  "id": "ww-pepys-hat-pulpit",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Putney",
+  "points": [
+   [
+    51.46565,
+    -0.21382,
+    300
+   ]
+  ],
+  "line": "Did you know, Samuel Pepys lost his hat down a hole under the pulpit of a Putney church?",
+  "fact": "In 1667 the diarist Samuel Pepys's hat fell through a hole under the pulpit of St Mary's Church, Putney. He got it back with a stick.",
+  "source": "Wikipedia: Putney",
+  "year": 1667,
+  "topic": "religion"
+ },
+ {
+  "id": "ww-pitt-duel-heath",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Green Man, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    350
+   ]
+  ],
+  "line": "Did you know, a serving prime minister fought a duel on Putney Heath in 1798?",
+  "fact": "In May 1798 the prime minister William Pitt fought a duel on Putney Heath with the MP George Tierney. Each fired twice and every shot missed.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1798,
+  "topic": "politics"
+ },
+ {
+  "id": "ww-green-man-highway-robbers",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Green Man, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    350
+   ]
+  ],
+  "line": "Did you know, two highwaymen robbed drunk drinkers on their way home from a Putney Heath pub?",
+  "fact": "The highwaymen Joseph Witlock and William Brown robbed drinkers walking home drunk from the Green Man, a Putney Heath pub. Both were hanged in 1773.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1773,
+  "topic": "crime"
+ },
+ {
+  "id": "ww-tibbets-corner-gibbet",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Tibbet's Corner, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    400
+   ]
+  ],
+  "line": "Did you know, Tibbet's Corner may be named after a gibbet where a highwayman's body hung?",
+  "fact": "Tibbet's Corner on Putney Heath may be named after the gibbet, a kind of gallows, where the highwayman Jerry Abershawe's corpse was shown in 1795.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1795,
+  "topic": "names"
+ },
+ {
+  "id": "ww-anderson-henson-workshop",
+  "kind": "modern",
+  "score": 9,
+  "place": "Rotherwood Road, Putney",
+  "points": [
+   [
+    51.4649,
+    -0.2211,
+    600
+   ]
+  ],
+  "line": "Did you know, the puppeteers Gerry Anderson and Jim Henson both rented the same Putney workshop?",
+  "fact": "The television puppeteers Gerry Anderson and Jim Henson rented the same workshop on Rotherwood Road, Putney, at different times.",
+  "source": "Wikipedia: Putney",
+  "year": 1975,
+  "topic": "film"
+ },
+ {
+  "id": "ww-benes-exile",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gwendolen Avenue, Putney",
+  "points": [
+   [
+    51.4649,
+    -0.2211,
+    600
+   ]
+  ],
+  "line": "Did you know, Czechoslovakia's president lived on a Putney street through World War II?",
+  "fact": "Edvard Beneš, Czechoslovakia's president, spent his London exile on Gwendolen Avenue, Putney, from October 1938 until World War II ended.",
+  "source": "Wikipedia: Putney",
+  "year": 1938,
+  "topic": "war"
+ },
+ {
+  "id": "ww-mr-benn-festing-road",
+  "kind": "modern",
+  "score": 9,
+  "place": "Festing Road, Putney",
+  "points": [
+   [
+    51.46814,
+    -0.22298,
+    500
+   ]
+  ],
+  "line": "Did you know, Mr Benn's creator lived at 54 Festing Road, Putney, and gave his hero 52 Festive Road?",
+  "fact": "Mr Benn, the children's character who lived at 52 Festive Road, was created by David McKee, who lived at 54 Festing Road, Putney.",
+  "source": "Wikipedia: Putney",
+  "year": 1971,
+  "topic": "books"
+ },
+ {
+  "id": "ww-zinovieff-synthesizer",
+  "kind": "modern",
+  "score": 8,
+  "place": "Deodar Road, Putney",
+  "points": [
+   [
+    51.46401,
+    -0.20977,
+    300
+   ]
+  ],
+  "line": "Did you know, a synthesizer played by early prog rock bands came from a house on Deodar Road, Putney?",
+  "fact": "In the late 1960s the company of Peter Zinovieff, of 49 Deodar Road, Putney, made the VCS3, a synthesizer many early prog rock bands used.",
+  "source": "Wikipedia: Deodar Road",
+  "year": 1969,
+  "topic": "music"
+ },
+ {
+  "id": "ww-deodar-glass-women",
+  "kind": "modern",
+  "score": 6,
+  "place": "Deodar Road, Putney",
+  "points": [
+   [
+    51.46401,
+    -0.20977,
+    300
+   ]
+  ],
+  "line": "Did you know, Deodar Road in Putney was full of women stained-glass artists?",
+  "fact": "Deodar Road in Putney was home to several women stained-glass artists. Joan Howson and Caroline Townshend turned number 61 into a studio and workshop.",
+  "source": "Wikipedia: Deodar Road",
+  "year": 1926,
+  "topic": "art"
+ },
+ {
+  "id": "ww-thornhill-house-salvage",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Thornhill House, Deodar Road, Putney",
+  "points": [
+   [
+    51.46346,
+    -0.20854,
+    250
+   ]
+  ],
+  "line": "Did you know, a house on Deodar Road, Putney, was fitted out with panelling from a demolished manor?",
+  "fact": "Thornhill House, 78 Deodar Road, Putney, was built around 1890 with panelling, stairs and wall paintings from Wandsworth Manor, a demolished house.",
+  "source": "Wikipedia: Thornhill House, Putney",
+  "year": 1890,
+  "topic": "buildings"
+ },
+ {
+  "id": "ww-costello-sandwiches",
+  "kind": "modern",
+  "score": 9,
+  "place": "The Half Moon, Putney",
+  "points": [
+   [
+    51.4672,
+    -0.22028,
+    300
+   ]
+  ],
+  "line": "Did you know, Elvis Costello played a Putney pub for 50 pence and a plate of sandwiches?",
+  "fact": "In the mid-1970s the singer Elvis Costello played the Half Moon, a Putney pub, a couple of times a month for 50 pence and a plate of sandwiches.",
+  "source": "Wikipedia: The Half Moon, Putney",
+  "year": 1975,
+  "topic": "music"
+ },
+ {
+  "id": "ww-half-moon-folksville",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Half Moon, Putney",
+  "points": [
+   [
+    51.4672,
+    -0.22028,
+    300
+   ]
+  ],
+  "line": "Did you know, American bluesmen played folk and blues nights at a Putney pub from 1963?",
+  "fact": "From 1963 the Half Moon, a Putney pub, ran Folksville, folk and blues nights where American bluesmen such as Sonny Terry and Brownie McGhee played.",
+  "source": "Wikipedia: The Half Moon, Putney",
+  "year": 1963,
+  "topic": "music"
+ },
+ {
+  "id": "ww-wyman-first-stones-gig",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hotham Hall, Putney",
+  "points": [
+   [
+    51.4648,
+    -0.222,
+    300
+   ]
+  ],
+  "line": "Did you know, Bill Wyman played his first Rolling Stones gig in a Putney church hall?",
+  "fact": "Bill Wyman's first gig with the band the Rolling Stones was on 15 December 1962, at St Mary's Hall, a church hall on Hotham Road in Putney.",
+  "source": "Wikipedia: Hotham Hall, Putney",
+  "year": 1962,
+  "topic": "music"
+ },
+ {
+  "id": "ww-police-railway-gig",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Railway, Putney",
+  "points": [
+   [
+    51.46118,
+    -0.21945,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Police headlined their first gig at a Putney pub in 1977?",
+  "fact": "In 1977 the band the Police played their first gig as headliners at the Railway, a pub in Putney.",
+  "source": "Wikipedia: The Railway, Putney",
+  "year": 1977,
+  "topic": "music"
+ },
+ {
+  "id": "ww-fuchs-spotted-horse",
+  "kind": "modern",
+  "score": 9,
+  "place": "Spotted Horse, Putney",
+  "points": [
+   [
+    51.46265,
+    -0.21858,
+    300
+   ]
+  ],
+  "line": "Did you know, a spy met his Soviet handler in secret at a Putney pub in 1949?",
+  "fact": "The spy Klaus Fuchs met his Soviet handler, Aleksandr Feklisov, in secret at the Spotted Horse, a Putney pub, in 1949.",
+  "source": "Wikipedia: Spotted Horse, Putney",
+  "year": 1949,
+  "topic": "secrets"
+ },
+ {
+  "id": "ww-bricklayers-watermans",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bricklayer's Arms, Putney",
+  "points": [
+   [
+    51.4661,
+    -0.21675,
+    300
+   ]
+  ],
+  "line": "Did you know, the Bricklayer's Arms in Putney was named for the builders of the District line?",
+  "fact": "The Bricklayer's Arms in Putney opened in 1826 as the Waterman's Arms, a boatmen's pub. It was renamed when the District line brought builders.",
+  "source": "Wikipedia: Bricklayer's Arms, Putney",
+  "year": 1826,
+  "topic": "work"
+ },
+ {
+  "id": "ww-fazl-mosque-women",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fazl Mosque, Southfields",
+  "points": [
+   [
+    51.4511,
+    -0.2075,
+    300
+   ]
+  ],
+  "line": "Did you know, Muslim women in Punjab paid for a mosque in Southfields in the 1920s?",
+  "fact": "The Fazl Mosque in Southfields, opened in 1926, was paid for by donations from Ahmadi Muslim women in Qadian, Punjab, in British India.",
+  "source": "Wikipedia: Fazl Mosque, London",
+  "year": 1926,
+  "topic": "religion"
+ },
+ {
+  "id": "ww-fazl-mosque-caliphs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Fazl Mosque, Southfields",
+  "points": [
+   [
+    51.4511,
+    -0.2075,
+    300
+   ]
+  ],
+  "line": "Did you know, the world leaders of the Ahmadi Muslims lived at a Southfields mosque from 1984 to 2019?",
+  "fact": "From 1984 to 2019 the Ahmadi Muslims' leaders lived at the Fazl Mosque, Southfields, after Pakistan banned Ahmadis from openly practising Islam.",
+  "source": "Wikipedia: Fazl Mosque, London",
+  "year": 1984,
+  "topic": "religion"
+ },
+ {
+  "id": "ww-klg-spark-plugs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Putney Vale",
+  "points": [
+   [
+    51.4348,
+    -0.2506,
+    600
+   ]
+  ],
+  "line": "Did you know, spark plugs for cars and planes were made in an old inn at Putney Vale?",
+  "fact": "In 1912 the racer Kenelm Lee Guinness started making spark plugs in an old Putney Vale inn. By 1917 his KLG works had over 1,200 staff, mostly women.",
+  "source": "Wikipedia: Putney Vale",
+  "year": 1912,
+  "topic": "work"
+ },
+ {
+  "id": "ww-queen-marys-limbs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queen Mary's Hospital, Roehampton",
+  "points": [
+   [
+    51.4553,
+    -0.2422,
+    350
+   ]
+  ],
+  "line": "Did you know, a Roehampton hospital made artificial limbs for soldiers in its basement from 1915?",
+  "fact": "In 1915 Mary Eleanor Gwynne-Holford set up Queen Mary's Hospital, Roehampton, for amputee soldiers. Their artificial limbs were made in its basement.",
+  "source": "Wikipedia: Queen Mary's Hospital, Roehampton",
+  "year": 1915,
+  "topic": "war"
+ },
+ {
+  "id": "ww-lyne-stephens-lover",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Lyne-Stephens Mausoleum, Roehampton",
+  "points": [
+   [
+    51.45495,
+    -0.24366,
+    250
+   ]
+  ],
+  "line": "Did you know, a ballerina's secret lover and his wife share a grave outside her Roehampton mausoleum?",
+  "fact": "Colonel Edward Claremont, secret lover of the ballerina Yolande Lyne-Stephens, is buried with his wife in front of her mausoleum in Roehampton.",
+  "source": "Wikipedia: Lyne-Stephens Mausoleum",
+  "year": 1890,
+  "topic": "people"
+ },
+ {
+  "id": "ww-manresa-jesuits-towers",
+  "kind": "modern",
+  "score": 6,
+  "place": "Parkstead House, Roehampton",
+  "points": [
+   [
+    51.44861,
+    -0.24372,
+    300
+   ]
+  ],
+  "line": "Did you know, Jesuits left their Roehampton house when tower blocks were planned next door?",
+  "fact": "Jesuits trained new members at Manresa House, Roehampton, from 1861. In 1962 they chose to leave, as high-rise flats were planned next door.",
+  "source": "Wikipedia: Parkstead House",
+  "year": 1962,
+  "topic": "religion"
+ },
+ {
+  "id": "ww-alton-fahrenheit-451",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alton Estate, Roehampton",
+  "points": [
+   [
+    51.45,
+    -0.245,
+    600
+   ]
+  ],
+  "line": "Did you know, the 1966 film Fahrenheit 451 used a Roehampton council estate for its bleak future?",
+  "fact": "The 1966 film Fahrenheit 451 used parts of the Alton Estate, a Roehampton council estate, as the backdrop for its bleak future society.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1966,
+  "topic": "film"
+ },
+ {
+  "id": "ww-sweeney-2-danebury",
+  "kind": "modern",
+  "score": 6,
+  "place": "Danebury Avenue, Roehampton",
+  "points": [
+   [
+    51.4521,
+    -0.24795,
+    500
+   ]
+  ],
+  "line": "Did you know, the 1978 film Sweeney 2 opened with scenes shot on a Roehampton council estate?",
+  "fact": "The opening scenes of the 1978 film Sweeney 2 were shot on Danebury Avenue, on the Alton Estate in Roehampton.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1978,
+  "topic": "film"
+ },
+ {
+  "id": "ww-dover-house-hedges",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dover House Estate, Roehampton",
+  "points": [
+   [
+    51.4607,
+    -0.2397,
+    500
+   ]
+  ],
+  "line": "Did you know, the council trimmed every front hedge on a Roehampton estate to the same height?",
+  "fact": "Council workers cut every front hedge on the Dover House Estate, Roehampton's 1920s council cottages, to one height each summer.",
+  "source": "Wikipedia: Dover House Estate",
+  "year": 1921,
+  "topic": "everyday"
+ },
+ {
+  "id": "ww-wells-flying-stage",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Roehampton",
+  "points": [
+   [
+    51.4561,
+    -0.2359,
+    600
+   ]
+  ],
+  "line": "Did you know, H. G. Wells put a future airport in Roehampton and staged a battle there?",
+  "fact": "In H. G. Wells's novel The Sleeper Awakes, Roehampton is one of London's Flying Stages, simple future airports, and the scene of a major battle.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1899,
+  "topic": "books"
+ },
+ {
+  "id": "ww-scio-house-chios",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Scio House, Putney Heath",
+  "points": [
+   [
+    51.4472,
+    -0.2322,
+    350
+   ]
+  ],
+  "line": "Did you know, a Putney mansion was named after a Greek island by the merchant who built it?",
+  "fact": "Scio House in Putney was built by Eustratios Ralli, of a family of Greek merchants, and named after their birthplace, the island of Chios.",
+  "source": "Wikipedia: Scio House Hospital",
+  "year": 1860,
+  "topic": "people"
+ },
+ {
+  "id": "ww-nuns-on-the-run-hospital",
+  "kind": "modern",
+  "score": 6,
+  "place": "Putney Hospital, Putney",
+  "points": [
+   [
+    51.46901,
+    -0.2286,
+    300
+   ]
+  ],
+  "line": "Did you know, the 1990 film Nuns on the Run was partly filmed at Putney Hospital?",
+  "fact": "Putney Hospital, which closed in 2002, was used for outdoor scenes in Nuns on the Run, a 1990 film with Eric Idle and Robbie Coltrane.",
+  "source": "Wikipedia: Putney Hospital",
+  "year": 1990,
+  "topic": "film"
+ },
+ {
+  "id": "ww-hawkins-dinosaur-grave",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Putney Lower Common Cemetery, Putney",
+  "points": [
+   [
+    51.4695,
+    -0.2323,
+    300
+   ]
+  ],
+  "line": "Did you know, the sculptor of Crystal Palace's dinosaurs is buried in a small Putney cemetery?",
+  "fact": "Benjamin Waterhouse Hawkins, the sculptor who designed and made the dinosaurs in Crystal Palace Park, is buried in Putney Lower Common Cemetery.",
+  "source": "Wikipedia: Putney Lower Common Cemetery",
+  "year": 1894,
+  "topic": "art"
+ },
+ {
+  "id": "ww-all-saints-calcutta",
+  "kind": "victorian",
+  "score": 6,
+  "place": "All Saints' Church, Putney Common",
+  "points": [
+   [
+    51.46714,
+    -0.22874,
+    300
+   ]
+  ],
+  "line": "Did you know, seven windows in a Putney church use designs first drawn for a church in Calcutta?",
+  "fact": "Seven windows by the design firm Morris & Co. in All Saints Church, Putney Common, reuse designs drawn in 1874 for a church in Calcutta.",
+  "source": "Wikipedia: All Saints' Church, Putney Common",
+  "year": 1874,
+  "topic": "art"
+ },
+ {
+  "id": "ww-polish-church-lease",
+  "kind": "modern",
+  "score": 6,
+  "place": "St John the Evangelist, Putney",
+  "points": [
+   [
+    51.4599,
+    -0.21937,
+    300
+   ]
+  ],
+  "line": "Did you know, Polish Catholics' rent on one Putney church helped rebuild another after a fire?",
+  "fact": "Polish Catholics paid £80,000 to lease St John's, a closed Putney church, in 1977. The money rebuilt St Mary's, Putney, after a fire.",
+  "source": "Wikipedia: Polish Church of St John the Evangelist, Putney",
+  "year": 1977,
+  "topic": "religion"
+ },
+ {
+  "id": "ww-east-putney-one-pound",
+  "kind": "modern",
+  "score": 7,
+  "place": "East Putney station, Putney",
+  "points": [
+   [
+    51.4587,
+    -0.2113,
+    300
+   ]
+  ],
+  "line": "Did you know, the railway line through East Putney station was sold to the Underground for £1?",
+  "fact": "In 1994 British Rail sold the line through East Putney station to London Underground for £1.",
+  "source": "Wikipedia: East Putney tube station",
+  "year": 1994,
+  "topic": "transport"
+ },
+ {
+  "id": "ww-carol-kenilworth-court",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kenilworth Court, Putney",
+  "points": [
+   [
+    51.4661,
+    -0.21579,
+    300
+   ]
+  ],
+  "line": "Did you know, a future King of Romania lived in a Putney flat with his staff next door?",
+  "fact": "Before he became King of Romania in 1930, Crown Prince Carol lived in Flat 113 of Kenilworth Court, Putney, with his staff in Flat 112.",
+  "source": "Wikipedia: Kenilworth Court",
+  "year": 1925,
+  "topic": "royals"
+ },
+ {
+  "id": "ww-wolsey-putney-hill-ring",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Putney Hill, Putney",
+  "points": [
+   [
+    51.46018,
+    -0.21699,
+    500
+   ]
+  ],
+  "line": "Did you know, Cardinal Wolsey knelt in joy on Putney Hill when Henry VIII sent him a ring?",
+  "fact": "In 1529 Cardinal Wolsey, out of Henry VIII's favour, was riding up Putney Hill when the king sent him a ring. He leapt off his mule and knelt for joy.",
+  "source": "Wikipedia: Putney",
+  "year": 1529,
+  "topic": "royals"
+ },
+ {
+  "id": "ww-booth-pleasure-seeking",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Putney Hill, Putney",
+  "points": [
+   [
+    51.46018,
+    -0.21699,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1900 a social researcher found Putney's well-off hardly went to church?",
+  "fact": "In 1900 the social researcher Charles Booth found the well-off of Putney Hill hardly went to church. He called it pleasure-seeking Putney.",
+  "source": "Wikipedia: Putney",
+  "year": 1900,
+  "topic": "everyday"
+ },
+ {
+  "id": "wm9-garrat-mock-elections",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Leather Bottle, Garratt Lane, Earlsfield",
+  "points": [
+   [
+    51.43685,
+    -0.18727,
+    300
+   ]
+  ],
+  "line": "Did you know, Earlsfield's joke elections for a Mayor of Garratt began over dinner at a pub?",
+  "fact": "The mock Garrat Elections, a joke vote for a Mayor of Garratt, were begun by Wandsworth boatmen dining at the Leather Bottle, an Earlsfield pub.",
+  "source": "Wikipedia: Leather Bottle, Earlsfield",
+  "year": 1781,
+  "topic": "traditions"
+ },
+ {
+  "id": "wm9-garratt-lane-name-swap",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Garratt Lane, Tooting",
+  "points": [
+   [
+    51.4276,
+    -0.168,
+    500
+   ]
+  ],
+  "line": "Did you know, two streets near Tooting Broadway swapped names because people kept mixing them up?",
+  "fact": "The south end of Garratt Lane, by Tooting Broadway, was once Garratt Terrace. Many people called it Garratt Lane, so the two streets swapped names.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1900,
+  "topic": "names"
+ },
+ {
+  "id": "wm9-corruganza-strike",
+  "kind": "modern",
+  "score": 7,
+  "place": "582 Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4392,
+    -0.1868,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1908 strike by Garratt Lane boxmakers was a key moment for women's rights at work?",
+  "fact": "In 1908 boxmakers at the Corruganza box works on Garratt Lane, Summerstown, went on strike, a key moment in the fight for women's rights at work.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1908,
+  "topic": "work"
+ },
+ {
+  "id": "wm9-bolan-summerstown",
+  "kind": "modern",
+  "score": 7,
+  "place": "Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "line": "Did you know, the singer Marc Bolan washed dishes at a Tooting Wimpy bar as a teenager?",
+  "fact": "From 1961 the teenage Marc Feld, later the singer Marc Bolan, lived in Summerstown. He washed dishes at a Tooting Wimpy bar and busked outside a pub.",
+  "source": "Wikipedia: Summerstown, London",
+  "year": 1961,
+  "topic": "music"
+ },
+ {
+  "id": "wm9-copenhagen-running-grounds",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Copenhagen Running Grounds, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "line": "Did you know, from 1853 Summerstown had a major venue for foot races?",
+  "fact": "From 1853 to 1864 Summerstown, south of Earlsfield, had the Copenhagen Running Grounds, a major venue for pedestrianism, or racing on foot.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1853,
+  "topic": "sport"
+ },
+ {
+  "id": "wm9-airfix-haldane-place",
+  "kind": "modern",
+  "score": 7,
+  "place": "Haldane Place, Earlsfield",
+  "points": [
+   [
+    51.4439,
+    -0.1854,
+    500
+   ]
+  ],
+  "line": "Did you know, Airfix model kits were made in Earlsfield from 1939 to 1981?",
+  "fact": "From 1939 to 1981 Airfix, the model kit maker, had its main factory at Haldane Place in Earlsfield, near the River Wandle.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1939,
+  "topic": "work"
+ },
+ {
+  "id": "wm9-frame-foods-factory",
+  "kind": "modern",
+  "score": 6,
+  "place": "Standen Road, Southfields",
+  "points": [
+   [
+    51.4465,
+    -0.1931,
+    600
+   ]
+  ],
+  "line": "Did you know, a Southfields street had a baby food factory with its slogan in green tiles?",
+  "fact": "In 1904 Frame Foods, a baby food company, opened a factory on Standen Road in Southfields, with green tiles and the slogan Nourish and Flourish.",
+  "source": "Wikipedia: Southfields",
+  "year": 1904,
+  "topic": "work"
+ },
+ {
+  "id": "wm9-southfields-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Southfields",
+  "points": [
+   [
+    51.4465,
+    -0.1931,
+    600
+   ]
+  ],
+  "line": "Did you know, Southfields is named after the south field of a medieval estate?",
+  "fact": "Southfields was the South Field of Dunsford, a medieval estate. Its North Field, by West Hill, lives on in a short road named Northfields.",
+  "source": "Wikipedia: Southfields",
+  "year": 1247,
+  "topic": "names"
+ },
+ {
+  "id": "wm9-kgp-soviet-spy",
+  "kind": "modern",
+  "score": 8,
+  "place": "King George's Park, Wandsworth",
+  "points": [
+   [
+    51.4489,
+    -0.19417,
+    600
+   ]
+  ],
+  "line": "Did you know, a Soviet spy was arrested in a Wandsworth park in 1952?",
+  "fact": "In June 1952 Special Branch police arrested William Martin Marshall, a Soviet agent, in King George's Park, Wandsworth.",
+  "source": "Wikipedia: King George's Park",
+  "year": 1952,
+  "topic": "secrets"
+ },
+ {
+  "id": "wm9-kgp-prefabs",
+  "kind": "modern",
+  "score": 7,
+  "place": "King George's Park, Wandsworth",
+  "points": [
+   [
+    51.4489,
+    -0.19417,
+    600
+   ]
+  ],
+  "line": "Did you know, about 400 people once lived in prefab houses in the middle of a Wandsworth park?",
+  "fact": "After World War II nearly 100 prefab houses filled the middle of King George's Park, Wandsworth, home to about 400 people for 18 years.",
+  "source": "Wikipedia: King George's Park",
+  "year": 1946,
+  "topic": "everyday"
+ },
+ {
+  "id": "wm9-quaker-joan-stringer",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Quaker Meeting House, Wandsworth",
+  "points": [
+   [
+    51.45651,
+    -0.1918,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth's Quakers first met in sheds rented from a woman called Joan Stringer?",
+  "fact": "In 1673 Wandsworth's Quakers began meeting in sheds and a small house rented from Joan Stringer. A 1697 stone named her the giver of the ground.",
+  "source": "Wikipedia: Wandsworth Quaker Meeting House",
+  "year": 1673,
+  "topic": "religion"
+ },
+ {
+  "id": "wm9-quaker-penn",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Quaker Meeting House, Wandsworth",
+  "points": [
+   [
+    51.45651,
+    -0.1918,
+    300
+   ]
+  ],
+  "line": "Did you know, William Penn, who founded Pennsylvania, was one of Wandsworth's early Quakers?",
+  "fact": "William Penn, later the founder of Pennsylvania, was one of the early Quakers meeting in Wandsworth, on the site of its 1778 Quaker meeting house.",
+  "source": "Wikipedia: Wandsworth Quaker Meeting House",
+  "year": 1673,
+  "topic": "religion"
+ },
+ {
+  "id": "wm9-mount-nod-huguenots",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Mount Nod, East Hill, Wandsworth",
+  "points": [
+   [
+    51.45815,
+    -0.18343,
+    300
+   ]
+  ],
+  "line": "Did you know, a burial ground on East Hill was for refugees who made Wandsworth famous for hats?",
+  "fact": "Mount Nod, a burial ground on East Hill, Wandsworth, opened in 1687 for Huguenots, Protestant refugees from France who made the town famous for hats.",
+  "source": "Wikipedia: Huguenot Burial Site",
+  "year": 1687,
+  "topic": "people"
+ },
+ {
+  "id": "wm9-coat-of-arms-tears",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town Hall, Wandsworth",
+  "points": [
+   [
+    51.45741,
+    -0.19105,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth's coat of arms has blue drops for the tears of refugees?",
+  "fact": "Wandsworth's coat of arms, on the front of its town hall, has blue drops for the tears of French Huguenot refugees, who arrived in 1685.",
+  "source": "Wikipedia: Metropolitan Borough of Wandsworth",
+  "year": 1901,
+  "topic": "design"
+ },
+ {
+  "id": "wm9-villers-plouich",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town Hall, Wandsworth",
+  "points": [
+   [
+    51.45741,
+    -0.19105,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth adopted a village in France after World War I?",
+  "fact": "After World War I, Wandsworth adopted Villers-Plouich, a village in northern France freed by the Wandsworth Battalion, and gave money to rebuild it.",
+  "source": "Wikipedia: London Borough of Wandsworth",
+  "year": 1918,
+  "topic": "war"
+ },
+ {
+  "id": "wm9-all-saints-italy",
+  "kind": "medieval",
+  "score": 6,
+  "place": "All Saints Church, Wandsworth",
+  "points": [
+   [
+    51.4576,
+    -0.19539,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1234 the man holding Wandsworth's parish church held one in Italy too?",
+  "fact": "In 1234 John de Panormo was given special leave to hold All Saints, Wandsworth's parish church, and a church in Italy at the same time.",
+  "source": "Wikipedia: All Saints Church, Wandsworth",
+  "year": 1234,
+  "topic": "religion"
+ },
+ {
+  "id": "wm9-black-sea-windmill",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wandsworth Common Windmill, Wandsworth Common",
+  "points": [
+   [
+    51.45497,
+    -0.17634,
+    400
+   ]
+  ],
+  "line": "Did you know, Wandsworth Common's windmill was built to drain a railway cutting?",
+  "fact": "Wandsworth Common's windmill was built in 1837 to drain a railway cutting. It pumped the water into a lake on the common called the Black Sea.",
+  "source": "Wikipedia: Wandsworth Common Windmill",
+  "year": 1837,
+  "topic": "transport"
+ },
+ {
+  "id": "wm9-newfoundland-graves",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wandsworth Cemetery, Earlsfield",
+  "points": [
+   [
+    51.44491,
+    -0.18314,
+    400
+   ]
+  ],
+  "line": "Did you know, an Earlsfield cemetery holds a large group of First World War soldiers from Newfoundland?",
+  "fact": "Wandsworth Cemetery, Earlsfield, holds nearly 600 war graves, with a large group of Royal Newfoundland Regiment soldiers of the First World War.",
+  "source": "Wikipedia: Wandsworth Cemetery",
+  "year": 1918,
+  "topic": "war"
+ },
+ {
+  "id": "wm9-earlsfield-name",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Earlsfield station, Earlsfield",
+  "points": [
+   [
+    51.4424,
+    -0.1877,
+    400
+   ]
+  ],
+  "line": "Did you know, Earlsfield is named after a house, thanks to a deal over its railway station?",
+  "fact": "Earlsfield is named after a house. The Davis family sold land for the station on condition it took their house's name, and it opened in 1884.",
+  "source": "Wikipedia: Earlsfield railway station",
+  "year": 1884,
+  "topic": "names"
+ },
+ {
+  "id": "wm9-corelli-earlsfield",
+  "kind": "modern",
+  "score": 6,
+  "place": "Earlsfield",
+  "points": [
+   [
+    51.4439,
+    -0.1854,
+    600
+   ]
+  ],
+  "line": "Did you know, Captain Corelli's Mandolin was written in Earlsfield?",
+  "fact": "The novelist Louis de Bernières wrote his book Captain Corelli's Mandolin while living in Earlsfield, south London.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1994,
+  "topic": "books"
+ },
+ {
+  "id": "wm9-southside-greyhound",
+  "kind": "modern",
+  "score": 6,
+  "place": "Southside, Wandsworth",
+  "points": [
+   [
+    51.4547,
+    -0.19361,
+    350
+   ]
+  ],
+  "line": "Did you know, Wandsworth's shopping centre was built on a greyhound stadium?",
+  "fact": "Southside, Wandsworth's shopping centre, opened in 1971 as the Arndale Centre on the site of the Wandsworth Greyhound Stadium, which seated 20,000.",
+  "source": "Wikipedia: Southside Wandsworth",
+  "year": 1971,
+  "topic": "sport"
+ },
+ {
+  "id": "wm9-arndale-dark-walkways",
+  "kind": "modern",
+  "score": 6,
+  "place": "Southside, Wandsworth",
+  "points": [
+   [
+    51.4547,
+    -0.19361,
+    350
+   ]
+  ],
+  "line": "Did you know, the Wandsworth Arndale Centre kept its walkways dark on purpose?",
+  "fact": "The Wandsworth Arndale Centre, later Southside, kept its walkways dark on purpose, so the lights of its shops would shine out.",
+  "source": "Wikipedia: Southside Wandsworth",
+  "year": 1971,
+  "topic": "shops"
+ },
+ {
+  "id": "wm9-wandle-water-wheels",
+  "kind": "georgian",
+  "score": 7,
+  "place": "River Wandle, Wandsworth",
+  "points": [
+   [
+    51.45938,
+    -0.19357,
+    600
+   ]
+  ],
+  "line": "Did you know, the River Wandle once turned 68 water wheels?",
+  "fact": "The River Wandle, which reaches the Thames at Wandsworth, once powered 68 water wheels, for mills making mostly tobacco and textiles.",
+  "source": "Wikipedia: River Wandle",
+  "year": 1800,
+  "topic": "work"
+ },
+ {
+  "id": "wm9-dutch-kettles",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "line": "Did you know, Dutchmen were making kettles and frying pans in Summerstown by 1631?",
+  "fact": "By 1631 Dutchmen were making kettles and frying pans in Summerstown, where mills lined the River Wandle.",
+  "source": "Wikipedia: Summerstown, London",
+  "year": 1631,
+  "topic": "work"
+ },
+ {
+  "id": "wm9-sidney-lewis",
+  "kind": "modern",
+  "score": 8,
+  "place": "934 Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "line": "Did you know, a Garratt Lane boy born in 1903 was a soldier in the First World War?",
+  "fact": "Sidney Lewis of 934 Garratt Lane, Summerstown, was born in 1903 and became one of the youngest British soldiers of the First World War.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1916,
+  "topic": "war"
+ },
+ {
+  "id": "wm9-springfield-asylum",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Springfield Hospital, Tooting",
+  "points": [
+   [
+    51.4385,
+    -0.1766,
+    400
+   ]
+  ],
+  "line": "Did you know, Springfield Hospital opened in 1840 as an asylum for poor people?",
+  "fact": "Springfield Hospital in Tooting opened in 1840 as the Surrey County Pauper Lunatic Asylum, for the poor. At its peak it held 2,000 patients.",
+  "source": "Wikipedia: Springfield University Hospital",
+  "year": 1840,
+  "topic": "everyday"
+ },
+ {
+  "id": "wm9-wandsworth-town-gelignite",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town station, Wandsworth",
+  "points": [
+   [
+    51.4609,
+    -0.1879,
+    300
+   ]
+  ],
+  "line": "Did you know, burglars blew open the safe at Wandsworth Town station in 1958 and found just £10?",
+  "fact": "In 1958 burglars used gelignite, an explosive, to blow open the safe at Wandsworth Town station. It held just £10.",
+  "source": "Wikipedia: Wandsworth Town railway station",
+  "year": 1958,
+  "topic": "crime"
+ },
+ {
+  "id": "wm9-battersea-bridge-toll-murder",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, a toll collector watched a murder on Battersea Bridge and did nothing?",
+  "fact": "In 1844 a woman was murdered on the old wooden Battersea Bridge in view of a toll collector. He didn't step in, as both people had paid to cross.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1844,
+  "topic": "crime"
+ },
+ {
+  "id": "wm9-whistler-which-bridge",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, a judge asked the painter Whistler which part of his Battersea Bridge picture was the bridge?",
+  "fact": "At the painter James McNeill Whistler's 1878 libel case, the judge looked at his painting of old Battersea Bridge and asked which part was the bridge.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1878,
+  "topic": "art"
+ },
+ {
+  "id": "wm9-battersea-bridge-tram-tracks",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1950 only its tram tracks held Battersea Bridge together after a ship hit it?",
+  "fact": "In 1950 a coal ship hit Battersea Bridge so hard that only the tram tracks held it together. The bridge was shut until January 1951.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1950,
+  "topic": "transport"
+ },
+ {
+  "id": "wm9-grove-vitamin-a",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grove Hospital, Tooting",
+  "points": [
+   [
+    51.4278,
+    -0.1684,
+    400
+   ]
+  ],
+  "line": "Did you know, work at a Tooting fever hospital showed vitamin A saves children from measles?",
+  "fact": "In 1932 Joseph Bramhall Ellison, working at the Grove, a Tooting fever hospital, found that vitamin A greatly cuts children's deaths from measles.",
+  "source": "Wikipedia: Grove Hospital",
+  "year": 1932,
+  "topic": "science"
+ },
+ {
+  "id": "wm9-cohen-tooting-market",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Market, Tooting",
+  "points": [
+   [
+    51.42901,
+    -0.16596,
+    300
+   ]
+  ],
+  "line": "Did you know, the founder of Tesco traded in Tooting Market?",
+  "fact": "In the early 1930s Jack Cohen, who went on to found the supermarket chain Tesco, traded at Tooting Market as Bargain Centres.",
+  "source": "Wikipedia: Tooting Market",
+  "year": 1930,
+  "topic": "shops"
+ },
+ {
+  "id": "wm9-watkins-wem",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Market, Tooting",
+  "points": [
+   [
+    51.42901,
+    -0.16596,
+    300
+   ]
+  ],
+  "line": "Did you know, a Tooting Market record stall led to the speaker stacks of 1960s music?",
+  "fact": "Charlie Watkins opened a record stall in Tooting Market in 1949. He went on to found WEM, maker of the PA systems and speaker stacks of 1960s music.",
+  "source": "Wikipedia: Tooting Market",
+  "year": 1949,
+  "topic": "music"
+ },
+ {
+  "id": "wm9-falcon-robert-death",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Falcon, St John's Hill, Battersea",
+  "points": [
+   [
+    51.4639,
+    -0.16823,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea inn once had a landlord called Robert Death?",
+  "fact": "Robert Death was landlord of the Falcon, an inn at the foot of St John's Hill, Battersea. A comic poem of 1785 and a later cartoon played on his name.",
+  "source": "Wikipedia: The Falcon, Battersea",
+  "year": 1785,
+  "topic": "people"
+ },
+ {
+  "id": "wm9-sacred-heart-penzance",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Sacred Heart Church, Battersea",
+  "points": [
+   [
+    51.47401,
+    -0.17292,
+    300
+   ]
+  ],
+  "line": "Did you know, Battersea's first Sacred Heart church was made of iron and ended up in Penzance?",
+  "fact": "Sacred Heart, a Catholic church in Battersea, began as an iron church. When the brick church opened in 1893, the iron one was moved to Penzance.",
+  "source": "Wikipedia: Sacred Heart Church, Battersea",
+  "year": 1893,
+  "topic": "religion"
+ },
+ {
+  "id": "wm9-saklatvala-mp",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea",
+  "points": [
+   [
+    51.46377,
+    -0.16771,
+    600
+   ]
+  ],
+  "line": "Did you know, Battersea elected a Communist MP born in Bombay in 1922?",
+  "fact": "In 1922 Battersea elected Shapurji Saklatvala, a Communist born in Bombay, as its MP. He was one of only 2 Communist members of Parliament.",
+  "source": "Wikipedia: Battersea",
+  "year": 1922,
+  "topic": "politics"
+ },
+ {
+  "id": "wm9-cathy-come-home",
+  "kind": "modern",
+  "score": 7,
+  "place": "Winstanley Estate, Battersea",
+  "points": [
+   [
+    51.4653,
+    -0.1763,
+    400
+   ]
+  ],
+  "line": "Did you know, Ken Loach filmed much of Cathy Come Home around a Battersea estate?",
+  "fact": "The director Ken Loach shot much of his 1966 drama Cathy Come Home on and around the Winstanley Estate, next to Clapham Junction station.",
+  "source": "Wikipedia: Winstanley and York Road Estate",
+  "year": 1966,
+  "topic": "film"
+ },
+ {
+  "id": "wm9-arding-human-league",
+  "kind": "modern",
+  "score": 7,
+  "place": "Arding & Hobbs, Battersea",
+  "points": [
+   [
+    51.46348,
+    -0.16738,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Human League made a Battersea department store home to the last man alive?",
+  "fact": "In a music video by the band the Human League, the singer is the last person alive in London, living in Arding & Hobbs, a Battersea department store.",
+  "source": "Wikipedia: Arding & Hobbs",
+  "year": 1984,
+  "topic": "music"
+ },
+ {
+  "id": "we-power-bbc2-fire",
+  "kind": "modern",
+  "score": 9,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, a fire at Battersea Power Station held up the launch of BBC2 in 1964?",
+  "fact": "On 20 April 1964 a fire at Battersea Power Station cut power across London. BBC2, a new television channel due to start that night, began next day.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1964,
+  "topic": "secrets"
+ },
+ {
+  "id": "we-power-flat-irons",
+  "kind": "modern",
+  "score": 7,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, Battersea Power Station's coal came on ships whose funnels folded down to pass under bridges?",
+  "fact": "Battersea Power Station's coal came by sea on ships called flat-irons. Their funnels and masts folded down to slip under the Thames bridges.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1935,
+  "topic": "transport"
+ },
+ {
+  "id": "we-power-theme-park",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, Alton Towers once bought Battersea Power Station to build an indoor theme park?",
+  "fact": "In 1987 Alton Towers bought Battersea Power Station for an indoor theme park. The roof was ripped off, then money ran out and work stopped in 1989.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1987,
+  "topic": "buildings"
+ },
+ {
+  "id": "we-24th-memorial-free",
+  "kind": "modern",
+  "score": 6,
+  "place": "24th Division War Memorial, Battersea Park",
+  "points": [
+   [
+    51.4805,
+    -0.1538,
+    300
+   ]
+  ],
+  "line": "Did you know, the artist behind a Battersea Park war memorial worked for free and bought its stone himself?",
+  "fact": "Eric Kennington, a soldier turned war artist, made the 24th Division war memorial in Battersea Park for free, and paid £300 for its stone himself.",
+  "source": "Wikipedia: 24th Division War Memorial",
+  "year": 1924,
+  "topic": "war"
+ },
+ {
+  "id": "we-all-saints-pavarotti",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints Church, Tooting",
+  "points": [
+   [
+    51.43037,
+    -0.1574,
+    300
+   ]
+  ],
+  "line": "Did you know, Pavarotti made recordings in a Tooting parish church?",
+  "fact": "In the 1980s and 1990s the opera singers Luciano Pavarotti, Kiri te Kanawa and Plácido Domingo all made recordings at All Saints Church in Tooting.",
+  "source": "Wikipedia: All Saints Church, Tooting",
+  "year": 1990,
+  "topic": "music"
+ },
+ {
+  "id": "we-antiviv-hospital",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Battersea General Hospital, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.4751,
+    -0.164,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea hospital refused to hire any doctor who backed animal experiments?",
+  "fact": "The National Anti-Vivisection Hospital in Battersea, founded in 1896, banned animal experiments and wouldn't hire any doctor who approved of them.",
+  "source": "Wikipedia: Battersea General Hospital",
+  "year": 1896,
+  "topic": "science"
+ },
+ {
+  "id": "we-brown-dog-guard",
+  "kind": "modern",
+  "score": 9,
+  "place": "Latchmere Recreation Ground, Battersea",
+  "points": [
+   [
+    51.472,
+    -0.162,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea statue of a dog needed police guarding day and night?",
+  "fact": "A 1906 statue of a dog used in experiments, in Latchmere Recreation Ground, Battersea, was attacked so often it needed a 24-hour police guard.",
+  "source": "Wikipedia: Brown Dog affair",
+  "year": 1906,
+  "topic": "science"
+ },
+ {
+  "id": "we-latchmere-street-names",
+  "kind": "modern",
+  "score": 6,
+  "place": "Latchmere Estate, Battersea",
+  "points": [
+   [
+    51.4716,
+    -0.16162,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea council estate named its streets Freedom and Reform?",
+  "fact": "The Latchmere Estate, Battersea council homes of 1903, got streets named Freedom and Reform, after the radical politics of the council behind it.",
+  "source": "Wikipedia: Latchmere Estate",
+  "year": 1903,
+  "topic": "politics"
+ },
+ {
+  "id": "we-shaftesbury-no-pub",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Shaftesbury Park Estate, Battersea",
+  "points": [
+   [
+    51.469,
+    -0.155,
+    400
+   ]
+  ],
+  "line": "Did you know, a Battersea estate of 1,200 homes was planned with no pub on purpose?",
+  "fact": "The Shaftesbury Park Estate in Battersea, about 1,200 homes for working people built in the 1870s, was planned with no pub, to keep cheap drink away.",
+  "source": "Wikipedia: Shaftesbury Park Estate",
+  "year": 1873,
+  "topic": "everyday"
+ },
+ {
+  "id": "we-albert-palace-free-park",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Albert Palace, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.476,
+    -0.15309,
+    300
+   ]
+  ],
+  "line": "Did you know, a giant glass palace by Battersea Park failed because the park opposite was free?",
+  "fact": "The Albert Palace, a glass hall from a Dublin exhibition, reopened by Battersea Park in 1885. It shut by 1888: it charged entry; the park was free.",
+  "source": "Wikipedia: The Albert Palace",
+  "year": 1885,
+  "topic": "buildings"
+ },
+ {
+  "id": "we-york-mansions-maids",
+  "kind": "victorian",
+  "score": 6,
+  "place": "York Mansions, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.476,
+    -0.15317,
+    300
+   ]
+  ],
+  "line": "Did you know, maids in a smart Battersea block had to use a toilet out on the balcony?",
+  "fact": "York Mansions, flats by Battersea Park begun in 1897, gave each maid her own toilet, but outside on the kitchen balcony, and no bathroom.",
+  "source": "Wikipedia: York Mansions",
+  "year": 1897,
+  "topic": "work"
+ },
+ {
+  "id": "we-marco-polo-mints",
+  "kind": "modern",
+  "score": 7,
+  "place": "Marco Polo House, Queenstown Road, Battersea",
+  "points": [
+   [
+    51.4801,
+    -0.1485,
+    300
+   ]
+  ],
+  "line": "Did you know, a satellite television company announced its Battersea move with Polo mints?",
+  "fact": "In 1990 BSB, a satellite television company, sent contacts Polo mints, not change-of-address cards, to mark its move to Marco Polo House, Battersea.",
+  "source": "Wikipedia: Marco Polo House",
+  "year": 1990,
+  "topic": "shops"
+ },
+ {
+  "id": "we-penge-in-battersea",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Lavender Hill, Battersea",
+  "points": [
+   [
+    51.4648,
+    -0.1607,
+    600
+   ]
+  ],
+  "line": "Did you know, Penge was once part of Battersea, though miles away from it?",
+  "fact": "Until 1866 Penge, a hamlet miles from Battersea, was a detached part of the old parish of Battersea.",
+  "source": "Wikipedia: Metropolitan Borough of Battersea",
+  "year": 1866,
+  "topic": "names"
+ },
+ {
+  "id": "we-electric-house-showroom",
+  "kind": "modern",
+  "score": 6,
+  "place": "Electric House, Lavender Hill, Battersea",
+  "points": [
+   [
+    51.46428,
+    -0.16487,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea showroom of 1927 had eight model rooms to sell people on electricity?",
+  "fact": "Electric House, a Battersea council showroom of 1927 on Lavender Hill, had eight model rooms, bathroom to kitchen, to sell people on electricity.",
+  "source": "Wikipedia: Electric House, Battersea",
+  "year": 1927,
+  "topic": "invention"
+ },
+ {
+  "id": "we-devas-matterhorn",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Devas Club, Stormont Road, Battersea",
+  "points": [
+   [
+    51.46492,
+    -0.15648,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea youth club began above a coffee shop in 1884?",
+  "fact": "The Devas Club, a Battersea youth club, began in 1884 above a coffee shop. When its founder died on the Matterhorn, his father paid to keep it going.",
+  "source": "Wikipedia: Devas Club",
+  "year": 1884,
+  "topic": "people"
+ },
+ {
+  "id": "we-ascension-no-tower",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Ascension, Lavender Hill, Battersea",
+  "points": [
+   [
+    51.4655,
+    -0.1574,
+    300
+   ]
+  ],
+  "line": "Did you know, a Lavender Hill church lost its tower because the architect overspent on the foundations?",
+  "fact": "The Ascension, a church on Lavender Hill, never got its planned tower. Its architect, James Brooks, spent too much on foundations and was dismissed.",
+  "source": "Wikipedia: The Ascension, Lavender Hill",
+  "year": 1874,
+  "topic": "buildings"
+ },
+ {
+  "id": "we-pimlico-station-battersea",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Chelsea Bridge, Battersea",
+  "points": [
+   [
+    51.4823,
+    -0.1486,
+    300
+   ]
+  ],
+  "line": "Did you know, Pimlico station, opened in 1858, was not in Pimlico at all?",
+  "fact": "Pimlico station, opened in 1858, wasn't in Pimlico. It was across the river in Battersea, so Pimlico people had to cross Chelsea Bridge to reach it.",
+  "source": "Wikipedia: Pimlico railway station",
+  "year": 1858,
+  "topic": "transport"
+ },
+ {
+  "id": "we-vauxhall-motors-nine-elms",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wandsworth Road, Nine Elms",
+  "points": [
+   [
+    51.4818,
+    -0.14437,
+    600
+   ]
+  ],
+  "line": "Did you know, Vauxhall Motors started out in Nine Elms in 1857?",
+  "fact": "Vauxhall Motors began in Nine Elms in 1857 as Alex Wilson and Company, started by a Scottish engineer. It stayed until it moved to Luton in 1907.",
+  "source": "Wikipedia: Nine Elms",
+  "year": 1857,
+  "topic": "invention"
+ },
+ {
+  "id": "we-nine-elms-terminus",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Nine Elms station site, Nine Elms",
+  "points": [
+   [
+    51.4846,
+    -0.1278,
+    300
+   ]
+  ],
+  "line": "Did you know, trains from Southampton once stopped at Nine Elms, and passengers went on by boat?",
+  "fact": "From 1838 to 1848 the railway from Southampton ended at Nine Elms, so passengers finished the trip into central London by road or by steam boat.",
+  "source": "Wikipedia: Nine Elms railway station",
+  "year": 1838,
+  "topic": "transport"
+ },
+ {
+  "id": "we-seax-beagnoth",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Thames foreshore, Battersea",
+  "points": [
+   [
+    51.4842,
+    -0.14387,
+    400
+   ]
+  ],
+  "line": "Did you know, a labourer found an Anglo-Saxon knife carved with a whole runic alphabet in the Thames at Battersea?",
+  "fact": "In 1857 a labourer found a 10th-century Anglo-Saxon knife in the Thames near Battersea. Its blade is inlaid with the whole Anglo-Saxon runic alphabet.",
+  "source": "Wikipedia: Seax of Beagnoth",
+  "year": 950,
+  "topic": "ancient"
+ },
+ {
+  "id": "we-bedford-clash-u2",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Bedford, Bedford Hill, Balham",
+  "points": [
+   [
+    51.44268,
+    -0.14928,
+    300
+   ]
+  ],
+  "line": "Did you know, the Clash and U2 played early gigs at a Balham pub?",
+  "fact": "The bands the Clash and U2 both played early gigs at the Bedford, a pub on Bedford Hill in Balham.",
+  "source": "Wikipedia: The Bedford, Balham",
+  "year": 1980,
+  "topic": "music"
+ },
+ {
+  "id": "we-bedford-bravo-inquest",
+  "kind": "victorian",
+  "score": 7,
+  "place": "The Bedford, Bedford Hill, Balham",
+  "points": [
+   [
+    51.44268,
+    -0.14928,
+    300
+   ]
+  ],
+  "line": "Did you know, a Balham pub hosted the inquest into a poisoning that was never solved?",
+  "fact": "In 1876 the Bedford, a Balham pub, held the inquest into the death of the lawyer Charles Bravo, poisoned at home. His murder was never solved.",
+  "source": "Wikipedia: The Bedford, Balham",
+  "year": 1876,
+  "topic": "crime"
+ },
+ {
+  "id": "we-balham-gateway-monkee",
+  "kind": "modern",
+  "score": 7,
+  "place": "Balham",
+  "points": [
+   [
+    51.4434,
+    -0.1525,
+    600
+   ]
+  ],
+  "line": "Did you know, one of the Monkees directed a film of a comedy sketch mocking Balham?",
+  "fact": "In 1979 Micky Dolenz of the band the Monkees filmed Balham, Gateway to the South, an old comedy sketch spoofing travel films with Balham's sights.",
+  "source": "Wikipedia: Balham",
+  "year": 1979,
+  "topic": "comedy"
+ },
+ {
+  "id": "we-balham-bus-crater",
+  "kind": "modern",
+  "score": 7,
+  "place": "Balham station, Balham High Road, Balham",
+  "points": [
+   [
+    51.44342,
+    -0.15318,
+    300
+   ]
+  ],
+  "line": "Did you know, a bus fell into a bomb crater on Balham High Road in 1940?",
+  "fact": "In October 1940 a bomb blew a crater in Balham High Road and a number 88 bus fell in. All on board got off first. It took two weeks to haul it out.",
+  "source": "Wikipedia: Balham",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "we-du-cane-court-rumour",
+  "kind": "modern",
+  "score": 7,
+  "place": "Du Cane Court, Balham High Road, Balham",
+  "points": [
+   [
+    51.4415,
+    -0.15681,
+    300
+   ]
+  ],
+  "line": "Did you know, people said German bombers spared a Balham block of flats on purpose?",
+  "fact": "In the Second World War some thought Du Cane Court, a vast Balham block of flats, escaped bombs as it was meant for officers after a German invasion.",
+  "source": "Wikipedia: Du Cane Court",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "we-mcc-sistova-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Sistova Road, Balham",
+  "points": [
+   [
+    51.4438,
+    -0.14724,
+    400
+   ]
+  ],
+  "line": "Did you know, a 1970s church mainly for gay and lesbian worshippers made its home in Balham?",
+  "fact": "MCC London, a church founded in 1972 mainly for gay, lesbian and transgender worshippers, made its home on Sistova Road in Balham.",
+  "source": "Wikipedia: Metropolitan Community Church London",
+  "year": 1972,
+  "topic": "religion"
+ },
+ {
+  "id": "we-lido-unemployed-men",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Bec Lido, Tooting Bec Common",
+  "points": [
+   [
+    51.4317,
+    -0.13917,
+    400
+   ]
+  ],
+  "line": "Did you know, Tooting Bec Lido was dug to give jobless men work?",
+  "fact": "Tooting Bec Lido, an open-air pool on Tooting Bec Common, was dug to give unemployed local men work, an idea of Tooting's rector. It opened in 1906.",
+  "source": "Wikipedia: Tooting Bec Lido",
+  "year": 1906,
+  "topic": "work"
+ },
+ {
+  "id": "we-lido-women-one-morning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Bec Lido, Tooting Bec Common",
+  "points": [
+   [
+    51.4317,
+    -0.13917,
+    400
+   ]
+  ],
+  "line": "Did you know, women could swim at Tooting Bec Lido only one morning a week?",
+  "fact": "When Tooting Bec Lido opened in 1906, women and girls could swim there only one morning a week. Mixed bathing didn't start until 1931.",
+  "source": "Wikipedia: Tooting Bec Lido",
+  "year": 1906,
+  "topic": "everyday"
+ },
+ {
+  "id": "we-citizen-smith-tooting",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting",
+  "points": [
+   [
+    51.428,
+    -0.165,
+    600
+   ]
+  ],
+  "line": "Did you know, a BBC comedy made Freedom for Tooting a catchphrase?",
+  "fact": "Citizen Smith, a BBC comedy that began in 1977, made Freedom for Tooting a catchphrase. Its hero, Wolfie Smith, led the made-up Tooting Popular Front.",
+  "source": "Wikipedia: Tooting",
+  "year": 1977,
+  "topic": "comedy"
+ },
+ {
+  "id": "we-tooting-common-elizabeth-oaks",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Tooting Bec Common",
+  "points": [
+   [
+    51.4333,
+    -0.14472,
+    600
+   ]
+  ],
+  "line": "Did you know, Tooting Bec Common's first recorded avenue was planted for a visit by Elizabeth I?",
+  "fact": "The first recorded avenue of trees on Tooting Bec Common was a line of oaks planted to mark a visit by Elizabeth I in 1600.",
+  "source": "Wikipedia: Tooting Commons",
+  "year": 1600,
+  "topic": "royals"
+ },
+ {
+  "id": "we-doctor-johnson-avenue",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Doctor Johnson Avenue, Tooting Bec Common",
+  "points": [
+   [
+    51.4333,
+    -0.14472,
+    600
+   ]
+  ],
+  "line": "Did you know, Doctor Johnson is reputed to have walked a Tooting Bec Common path to visit Hester Thrale?",
+  "fact": "Doctor Johnson Avenue on Tooting Bec Common was a path the dictionary maker Doctor Johnson is reputed to have walked to see his friend Hester Thrale.",
+  "source": "Wikipedia: Tooting Commons",
+  "year": 1770,
+  "topic": "books"
+ },
+ {
+  "id": "we-streatham-park-peace",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Streatham Park, Furzedown",
+  "points": [
+   [
+    51.428,
+    -0.142,
+    500
+   ]
+  ],
+  "line": "Did you know, peace with France was negotiated at a mansion in Furzedown in 1783?",
+  "fact": "Streatham Park, a Georgian mansion in Furzedown, was leased by the prime minister Lord Shelburne. In 1783 it hosted the talks for peace with France.",
+  "source": "Wikipedia: Streatham Park",
+  "year": 1783,
+  "topic": "politics"
+ },
+ {
+  "id": "we-st-benedicts-sit-in",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Benedict's Hospital, Church Lane, Tooting",
+  "points": [
+   [
+    51.4258,
+    -0.1567,
+    300
+   ]
+  ],
+  "line": "Did you know, staff occupied a Tooting hospital for months to stop it closing?",
+  "fact": "At St Benedict's Hospital in Tooting, the staff occupied the building from November 1979 to September 1980 to fight its closure. It shut in 1981.",
+  "source": "Wikipedia: St Benedict's Hospital",
+  "year": 1979,
+  "topic": "work"
+ },
+ {
+  "id": "we-moore-shelter-figures",
+  "kind": "modern",
+  "score": 7,
+  "place": "Three Standing Figures, Battersea Park",
+  "points": [
+   [
+    51.4781,
+    -0.1569,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry Moore's stone women in Battersea Park came from his drawings of bomb shelters?",
+  "fact": "Three Standing Figures, Henry Moore's stone women in Battersea Park, grew out of his drawings of people in underground bomb shelters in the war.",
+  "source": "Wikipedia: Three Standing Figures 1947",
+  "year": 1948,
+  "topic": "art"
+ },
+ {
+  "id": "we-greene-north-side-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clapham Common North Side, Clapham Common",
+  "points": [
+   [
+    51.4612,
+    -0.1519,
+    400
+   ]
+  ],
+  "line": "Did you know, Graham Greene's house on Clapham Common was bombed in 1940?",
+  "fact": "In 1940 a bomb destroyed the novelist Graham Greene's house on Clapham Common North Side. He put such scenes in his Blitz novel The Ministry of Fear.",
+  "source": "Wikipedia: Clapham Common Northside",
+  "year": 1940,
+  "topic": "books"
+ },
+ {
+  "id": "re-barn-elms-handel",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Barn Elms, Barnes",
+  "points": [
+   [
+    51.4736,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, Handel stayed at Barn Elms in Barnes when he first came to England?",
+  "fact": "In 1711, new to England, the composer Handel stayed with the opera manager John James Heidegger at his house at Barn Elms, by the Thames in Barnes.",
+  "source": "Wikipedia: Barn Elms",
+  "year": 1711,
+  "topic": "music"
+ },
+ {
+  "id": "re-barn-elms-judge-in-lake",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Barn Elms, Barnes",
+  "points": [
+   [
+    51.4736,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, a judge at Barn Elms once issued a court order up to his neck in the lake?",
+  "fact": "Sir Lancelot Shadwell, a senior judge who lived in the house at Barn Elms, Barnes, in the 1800s, once issued a court order up to his neck in its lake.",
+  "source": "Wikipedia: Barn Elms",
+  "year": 1840,
+  "topic": "law"
+ },
+ {
+  "id": "re-barnes-cemetery-sirrie",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Barnes Cemetery, Barnes",
+  "points": [
+   [
+    51.47101,
+    -0.23448,
+    350
+   ]
+  ],
+  "line": "Did you know, a Syrian-born servant buried in Barnes inherited his employer's estate?",
+  "fact": "Youssef Sirrie, a Syrian-born servant buried in Barnes Cemetery, inherited the estate of his employer, the property developer Henry Scarth.",
+  "source": "Wikipedia: Barnes Cemetery",
+  "year": 1880,
+  "topic": "people"
+ },
+ {
+  "id": "re-st-marys-barnes-langton",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Mary's Church, Barnes",
+  "points": [
+   [
+    51.4751,
+    -0.24123,
+    300
+   ]
+  ],
+  "line": "Did you know, straight after Magna Carta the Archbishop of Canterbury went to Barnes to bless its church?",
+  "fact": "In 1215, just after Magna Carta was sealed, Archbishop Stephen Langton stopped at Barnes by river to dedicate St Mary's, its village church.",
+  "source": "Wikipedia: Barnes, London",
+  "year": 1215,
+  "topic": "religion"
+ },
+ {
+  "id": "re-white-hart-football-balls",
+  "kind": "victorian",
+  "score": 7,
+  "place": "White Hart, The Terrace, Barnes",
+  "points": [
+   [
+    51.471,
+    -0.25575,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnes Football Club had to keep its balls at a riverside pub?",
+  "fact": "In 1862 the rules of Barnes Football Club said its balls had to be kept at the White Hart, a pub on the Barnes riverside, for any four members to use.",
+  "source": "Wikipedia: White Hart, Barnes",
+  "year": 1862,
+  "topic": "sport"
+ },
+ {
+  "id": "re-terrace-dantraigues-murder",
+  "kind": "georgian",
+  "score": 8,
+  "place": "27 The Terrace, Barnes",
+  "points": [
+   [
+    51.47278,
+    -0.25239,
+    300
+   ]
+  ],
+  "line": "Did you know, a spy and his opera singer wife were murdered at 27 The Terrace, Barnes?",
+  "fact": "In 1812 the spy comte d'Antraigues and his wife, the opera singer Madame Saint-Huberty, were killed by a sacked servant at 27 The Terrace, Barnes.",
+  "source": "Wikipedia: The Terrace, Barnes",
+  "year": 1812,
+  "topic": "crime"
+ },
+ {
+  "id": "re-olympic-tapes-in-skips",
+  "kind": "modern",
+  "score": 8,
+  "place": "Olympic Studios, Church Road, Barnes",
+  "points": [
+   [
+    51.4752,
+    -0.2407,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barnes recording studio once threw its old master tapes into skips?",
+  "fact": "When Virgin Music bought Olympic Studios, a Barnes recording studio, in 1987, its master tapes sat in skips outside for days. Some became bootlegs.",
+  "source": "Wikipedia: Olympic Studios",
+  "year": 1987,
+  "topic": "music"
+ },
+ {
+  "id": "re-olympic-whiter-shade",
+  "kind": "modern",
+  "score": 7,
+  "place": "Olympic Studios, Church Road, Barnes",
+  "points": [
+   [
+    51.4752,
+    -0.2407,
+    300
+   ]
+  ],
+  "line": "Did you know, the song A Whiter Shade of Pale was recorded in Barnes?",
+  "fact": "The band Procol Harum recorded their whole first album, including the single A Whiter Shade of Pale, at Olympic Studios in Barnes in 1967.",
+  "source": "Wikipedia: Olympic Studios",
+  "year": 1967,
+  "topic": "music"
+ },
+ {
+  "id": "re-st-anns-ground-australians",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Ann's Ground, Barnes",
+  "points": [
+   [
+    51.4744,
+    -0.24939,
+    350
+   ]
+  ],
+  "line": "Did you know, the touring Australians lost a cricket match on a vanished ground in Barnes?",
+  "fact": "In 1890 a side called the Lyric Club beat the touring Australians at cricket by 96 runs at St Ann's Ground in Barnes.",
+  "source": "Wikipedia: St Ann's Ground",
+  "year": 1890,
+  "topic": "sport"
+ },
+ {
+  "id": "re-mortlake-colston",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Cromwell House, Mortlake",
+  "points": [
+   [
+    51.4655,
+    -0.2643,
+    500
+   ]
+  ],
+  "line": "Did you know, the Bristol slave trader Edward Colston lived and died in Mortlake?",
+  "fact": "Edward Colston, the Bristol merchant who was involved in the Atlantic slave trade, lived in Mortlake from about 1689 until his death in 1721.",
+  "source": "Wikipedia: Mortlake",
+  "year": 1689,
+  "topic": "people"
+ },
+ {
+  "id": "re-mortlake-dee-tapestry-works",
+  "kind": "stuart",
+  "score": 7,
+  "place": "John Dee's house, Mortlake",
+  "points": [
+   [
+    51.4655,
+    -0.2643,
+    500
+   ]
+  ],
+  "line": "Did you know, John Dee's house in Mortlake became a tapestry works?",
+  "fact": "The Mortlake home of John Dee, astrologer and adviser to Elizabeth I, later became the Mortlake Tapestry Works, and then a girls' school.",
+  "source": "Wikipedia: Mortlake",
+  "year": 1617,
+  "topic": "work"
+ },
+ {
+  "id": "re-mortlake-station-victoria",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mortlake station, Mortlake",
+  "points": [
+   [
+    51.4682,
+    -0.2672,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Victoria had her own waiting room at Mortlake station?",
+  "fact": "Mortlake station had its own waiting room for Queen Victoria and Prince Albert, built for their visits to family at White Lodge in Richmond Park.",
+  "source": "Wikipedia: Mortlake railway station",
+  "year": 1860,
+  "topic": "royals"
+ },
+ {
+  "id": "re-burton-tent-tomb",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Burton Mausoleum, Mortlake",
+  "points": [
+   [
+    51.4682,
+    -0.26142,
+    250
+   ]
+  ],
+  "line": "Did you know, the explorer Richard Burton is buried in a stone tent in Mortlake?",
+  "fact": "The explorer Sir Richard Burton's tomb in Mortlake is shaped like the tent he and his wife Isabel used in the Syrian desert. She designed it.",
+  "source": "Wikipedia: Mausoleum of Sir Richard and Lady Burton",
+  "year": 1891,
+  "topic": "buildings"
+ },
+ {
+  "id": "re-michael-field-poets",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary Magdalen's Church, Mortlake",
+  "points": [
+   [
+    51.4683,
+    -0.2618,
+    300
+   ]
+  ],
+  "line": "Did you know, the poet Michael Field was really an aunt and her niece?",
+  "fact": "Michael Field was the pen name of two poets, Katharine Bradley and her niece Edith Cooper. Both are buried together at St Mary Magdalen's in Mortlake.",
+  "source": "Wikipedia: St Mary Magdalen Roman Catholic Church, Mortlake",
+  "year": 1913,
+  "topic": "books"
+ },
+ {
+  "id": "re-east-sheen-lodge-proposal",
+  "kind": "victorian",
+  "score": 8,
+  "place": "East Sheen Lodge, Sheen Lane, East Sheen",
+  "points": [
+   [
+    51.46,
+    -0.2693,
+    350
+   ]
+  ],
+  "line": "Did you know, the future George V proposed to Queen Mary beside a garden pond in East Sheen?",
+  "fact": "The future King George V proposed to Queen Mary by the garden pond of East Sheen Lodge, the home of his sister Louise.",
+  "source": "Wikipedia: East Sheen Lodge",
+  "year": 1893,
+  "topic": "royals"
+ },
+ {
+  "id": "re-christ-church-thomas-hardy",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Christ Church, East Sheen",
+  "points": [
+   [
+    51.46031,
+    -0.27507,
+    300
+   ]
+  ],
+  "line": "Did you know, the novelist Thomas Hardy worked on a church in East Sheen?",
+  "fact": "The novelist Thomas Hardy, also an architect, assisted the architect Arthur Blomfield on Christ Church in East Sheen, built between 1862 and 1864.",
+  "source": "Wikipedia: Christ Church, East Sheen",
+  "year": 1862,
+  "topic": "books"
+ },
+ {
+  "id": "re-pembroke-lodge-molecatcher",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Pembroke Lodge, Richmond Park",
+  "points": [
+   [
+    51.4425,
+    -0.29444,
+    350
+   ]
+  ],
+  "line": "Did you know, Pembroke Lodge in Richmond Park began as a molecatcher's cottage?",
+  "fact": "Pembroke Lodge, a Richmond Park mansion, began in 1754 as a one-room cottage for a molecatcher, paid to clear molehills that spoiled deer hunting.",
+  "source": "Wikipedia: Pembroke Lodge, Richmond Park",
+  "year": 1754,
+  "topic": "work"
+ },
+ {
+  "id": "re-richmond-park-brewer-lewis",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Sheen Gate, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, a Richmond brewer won Richmond Park back for the public in court?",
+  "fact": "After the king's daughter Princess Amelia shut Richmond Park, John Lewis, a Richmond brewer, sued its gatekeeper in 1758 and won the public back in.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1758,
+  "topic": "law"
+ },
+ {
+  "id": "re-richmond-park-sun-radio",
+  "kind": "modern",
+  "score": 9,
+  "place": "Sheen Cross, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, a wartime army scientist in Richmond Park found that the Sun gives off radio waves?",
+  "fact": "In World War II, at an army radar research site in Richmond Park, the scientist Stanley Hey found that the Sun gives off radio waves.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1942,
+  "topic": "science"
+ },
+ {
+  "id": "re-richmond-park-pen-ponds-drained",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pen Ponds, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, Richmond Park's Pen Ponds were drained in the war so the enemy couldn't use them?",
+  "fact": "In World War II the Pen Ponds in Richmond Park were drained, so that the enemy couldn't use them as a landmark.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "re-richmond-park-golf-working-men",
+  "kind": "modern",
+  "score": 7,
+  "place": "Richmond Park Golf Course, Richmond Park",
+  "points": [
+   [
+    51.4519,
+    -0.2547,
+    500
+   ]
+  ],
+  "line": "Did you know, George V had a golf course laid out in Richmond Park for working men?",
+  "fact": "The public golf course in Richmond Park, opened in 1923, was ordered by George V for local working men who couldn't afford to join private golf clubs.",
+  "source": "Wikipedia: Richmond Park Golf Course",
+  "year": 1923,
+  "topic": "sport"
+ },
+ {
+  "id": "re-ancaster-house-kings-stick",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ancaster House, Richmond Hill",
+  "points": [
+   [
+    51.45043,
+    -0.29616,
+    300
+   ]
+  ],
+  "line": "Did you know, George III gave away a piece of Richmond Park by marking it out with a stick?",
+  "fact": "Sir Lionel Darrell of Ancaster House, a Richmond mansion, wanted Richmond Park land for greenhouses. His friend George III marked a plot with a stick.",
+  "source": "Wikipedia: Ancaster House, Richmond",
+  "year": 1790,
+  "topic": "royals"
+ },
+ {
+  "id": "re-doughty-house-claflin",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Doughty House, Richmond Hill",
+  "points": [
+   [
+    51.45209,
+    -0.29808,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman who opened a Wall Street brokerage firm became lady of a Richmond Hill mansion?",
+  "fact": "Tennessee Claflin, a suffragist who opened a Wall Street brokerage with her sister in 1870, was mistress of Doughty House, a Richmond Hill mansion.",
+  "source": "Wikipedia: Doughty House",
+  "year": 1885,
+  "topic": "people"
+ },
+ {
+  "id": "re-the-wick-only-rock-n-roll",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Wick, Richmond Hill",
+  "points": [
+   [
+    51.45162,
+    -0.29815,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones song It's Only Rock 'n' Roll was written on Richmond Hill?",
+  "fact": "The Rolling Stones song It's Only Rock 'n' Roll, released in 1974, grew out of a jam at The Wick, Ronnie Wood's house on Richmond Hill.",
+  "source": "Wikipedia: The Wick",
+  "year": 1974,
+  "topic": "music"
+ },
+ {
+  "id": "re-star-and-garter-paralympics",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Star and Garter Home, Richmond Hill",
+  "points": [
+   [
+    51.4502,
+    -0.2974,
+    300
+   ]
+  ],
+  "line": "Did you know, injured servicemen from Richmond Hill took part in a forerunner of the Paralympics?",
+  "fact": "In 1948 residents of the Star and Garter Home on Richmond Hill, a home for injured servicemen, took part in a forerunner of the Paralympic Games.",
+  "source": "Wikipedia: Royal Star and Garter Home, Richmond",
+  "year": 1948,
+  "topic": "sport"
+ },
+ {
+  "id": "re-richmond-cemetery-wall-torn-down",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Richmond Cemetery, Richmond",
+  "points": [
+   [
+    51.45532,
+    -0.28842,
+    400
+   ]
+  ],
+  "line": "Did you know, a vicar's wall splitting Richmond Cemetery was found torn down one morning?",
+  "fact": "In 1873 the vicar built a wall in Richmond Cemetery to keep Church of England graves apart from the rest. One morning it was found torn down.",
+  "source": "Wikipedia: Richmond Cemetery",
+  "year": 1873,
+  "topic": "religion"
+ },
+ {
+  "id": "re-richmond-cemetery-elizabeth-evans",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Richmond Cemetery, Richmond",
+  "points": [
+   [
+    51.45532,
+    -0.28842,
+    400
+   ]
+  ],
+  "line": "Did you know, a woman buried in Richmond saw the front lines of the Crimean War?",
+  "fact": "Elizabeth Evans, buried in Richmond Cemetery, went with her husband to the Crimean War and left a rare woman's eyewitness account of its front lines.",
+  "source": "Wikipedia: Richmond Cemetery",
+  "year": 1854,
+  "topic": "war"
+ },
+ {
+  "id": "re-kew-mortuary-surrey-paid-more",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Kew Mortuary, Kew Green, Kew",
+  "points": [
+   [
+    51.4856,
+    -0.28709,
+    300
+   ]
+  ],
+  "line": "Did you know, bodies found in the Thames were landed at Kew because Surrey paid more for them?",
+  "fact": "Bodies found in the Thames at Kew were mostly landed on the Surrey bank, at Kew Mortuary: Surrey paid finders 5 shillings each, Middlesex only half.",
+  "source": "Wikipedia: Kew Mortuary",
+  "year": 1886,
+  "topic": "work"
+ },
+ {
+  "id": "re-kew-constabulary-parliament-square",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Gardens, Kew",
+  "points": [
+   [
+    51.475,
+    -0.29167,
+    500
+   ]
+  ],
+  "line": "Did you know, Kew Gardens' own little police force once had powers in Parliament Square?",
+  "fact": "The Kew Constabulary, the small police force of Kew Gardens, in theory had police powers in Parliament Square until 1999.",
+  "source": "Wikipedia: Kew Constabulary",
+  "year": 1999,
+  "topic": "law"
+ },
+ {
+  "id": "re-kew-green-womens-world-cup",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Green, Kew",
+  "points": [
+   [
+    51.48458,
+    -0.28846,
+    400
+   ]
+  ],
+  "line": "Did you know, Kew Green was meant to host a match in the first Women's Cricket World Cup?",
+  "fact": "In 1973 Kew Green was due to host New Zealand against Jamaica in the first Women's Cricket World Cup, but the match was called off before the toss.",
+  "source": "Wikipedia: Kew Green",
+  "year": 1973,
+  "topic": "sport"
+ },
+ {
+  "id": "re-kew-bridge-toll-gates-parade",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kew Bridge, Kew",
+  "points": [
+   [
+    51.48694,
+    -0.2875,
+    350
+   ]
+  ],
+  "line": "Did you know, Kew Bridge's old toll gates were paraded round Kew Green on a brewer's cart?",
+  "fact": "When Kew Bridge's tolls were scrapped in 1873, its toll gates were taken off and paraded on a brewer's cart through Brentford and round Kew Green.",
+  "source": "Wikipedia: Kew Bridge",
+  "year": 1873,
+  "topic": "traditions"
+ },
+ {
+  "id": "re-kew-palace-double-wedding",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Kew Palace, Kew Gardens",
+  "points": [
+   [
+    51.4838,
+    -0.29506,
+    300
+   ]
+  ],
+  "line": "Did you know, two royal princes had a double wedding in Kew Palace's drawing room?",
+  "fact": "In 1818 Queen Charlotte fell ill at Kew Palace on her way to Windsor, so her sons William and Edward held their double wedding in its drawing room.",
+  "source": "Wikipedia: Kew Palace",
+  "year": 1818,
+  "topic": "royals"
+ },
+ {
+  "id": "re-kew-gardens-chalk-warships",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Kew Gardens wall, Kew",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, a disabled sailor once chalked the whole Royal Navy on the Kew Gardens wall?",
+  "fact": "An 1815 almanac told of a disabled sailor who chalked every Royal Navy warship along the Kew Gardens wall, and came back each year to touch them up.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1815,
+  "topic": "people"
+ },
+ {
+  "id": "re-kew-gardens-suffragette-arson",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Gardens, Kew",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, two suffragettes burned down the Kew Gardens tea house in 1913?",
+  "fact": "In 1913 the suffragettes Olive Wharry and Lilian Lenton burned down the Tea House in Kew Gardens, in a run of arson attacks across London.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1913,
+  "topic": "politics"
+ },
+ {
+  "id": "re-kew-pagoda-bomb-tests",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great Pagoda, Kew Gardens",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, model bombs were dropped down the inside of the Great Pagoda at Kew in the war?",
+  "fact": "In the Second World War holes were cut through every floor of the Great Pagoda in Kew Gardens, so that model bombs could be dropped down it in tests.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "re-palm-house-coal-railway",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Palm House, Kew Gardens",
+  "points": [
+   [
+    51.47917,
+    -0.29278,
+    300
+   ]
+  ],
+  "line": "Did you know, coal for Kew's Palm House came through a tunnel on wagons pushed by hand?",
+  "fact": "Coal for the boilers of the Palm House in Kew Gardens came in on a little railway running in a tunnel, its wagons pushed by hand.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1848,
+  "topic": "transport"
+ },
+ {
+  "id": "re-kew-herbarium-tutankhamun",
+  "kind": "prehistory",
+  "score": 8,
+  "place": "Kew Herbarium, Kew Green, Kew",
+  "points": [
+   [
+    51.485,
+    -0.29111,
+    300
+   ]
+  ],
+  "line": "Did you know, the Kew Herbarium keeps an olive branch from Tutankhamun's tomb?",
+  "fact": "The Kew Herbarium, a huge store of pressed plants by Kew Green, holds a 4,000-year-old olive branch from Tutankhamun's tomb.",
+  "source": "Wikipedia: Kew Herbarium",
+  "year": -1323,
+  "topic": "ancient"
+ },
+ {
+  "id": "re-kew-gardens-station-footbridge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kew Gardens station, Kew",
+  "points": [
+   [
+    51.47714,
+    -0.28498,
+    300
+   ]
+  ],
+  "line": "Did you know, the Kew Gardens station footbridge was walled high to keep train smoke off people's clothes?",
+  "fact": "The 1912 footbridge by Kew Gardens station has very high walls, built to keep smoke from the steam trains below off the clothes of people crossing.",
+  "source": "Wikipedia: Kew Gardens station (London)",
+  "year": 1912,
+  "topic": "transport"
+ },
+ {
+  "id": "re-kew-railway-bridge-tardis",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kew Railway Bridge, Kew",
+  "points": [
+   [
+    51.48389,
+    -0.27944,
+    350
+   ]
+  ],
+  "line": "Did you know, the TARDIS from Doctor Who was trapped under Kew Railway Bridge in 1964?",
+  "fact": "In The Dalek Invasion of Earth, a 1964 Doctor Who story on the BBC, the TARDIS lands under Kew Railway Bridge and is trapped when the bridge falls.",
+  "source": "Wikipedia: Kew Railway Bridge",
+  "year": 1964,
+  "topic": "film"
+ },
+ {
+  "id": "re-barn-church-numbered-beams",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Barn Church, Kew",
+  "points": [
+   [
+    51.4721,
+    -0.28221,
+    300
+   ]
+  ],
+  "line": "Did you know, a Kew church is an old Surrey barn, moved there beam by numbered beam?",
+  "fact": "The Barn Church in Kew is a 17th-century barn from Oxted in Surrey. In 1928 it was taken down, every beam numbered, and put back up in Kew.",
+  "source": "Wikipedia: The Barn Church, Kew",
+  "year": 1928,
+  "topic": "religion"
+ },
+ {
+  "id": "re-north-sheen-war-of-the-worlds",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Sheen, North Sheen",
+  "points": [
+   [
+    51.47478,
+    -0.27842,
+    600
+   ]
+  ],
+  "line": "Did you know, the Martians of The War of the Worlds laid waste to Sheen?",
+  "fact": "A large part of H. G. Wells' novel The War of the Worlds is set in Sheen, and Wells shows the Martian invaders' destruction of it in close detail.",
+  "source": "Wikipedia: North Sheen",
+  "year": 1898,
+  "topic": "books"
+ },
+ {
+  "id": "re-north-sheen-cemetery-chimney-sweep",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Sheen Cemetery, Kew",
+  "points": [
+   [
+    51.4711,
+    -0.2782,
+    350
+   ]
+  ],
+  "line": "Did you know, a chimney sweep who won the George Cross lay in an unmarked grave in North Sheen Cemetery?",
+  "fact": "Tony Smith, a chimney sweep given the George Cross for a 1944 rescue in a bombed London building, lay unmarked in North Sheen Cemetery until 1999.",
+  "source": "Wikipedia: North Sheen Cemetery",
+  "year": 1944,
+  "topic": "war"
+ },
+ {
+  "id": "rm-crawdaddy-snowed-in",
+  "kind": "modern",
+  "score": 9,
+  "place": "Crawdaddy Club, Station Hotel, Richmond",
+  "points": [
+   [
+    51.4636,
+    -0.30194,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones got their Richmond club night because the booked band was snowed in?",
+  "fact": "In February 1963 the band the Rolling Stones stood in at the Crawdaddy Club, a Richmond blues night, because the booked band was snowed in.",
+  "source": "Wikipedia: Crawdaddy Club",
+  "year": 1963,
+  "topic": "music"
+ },
+ {
+  "id": "rm-pelabon-canary-girls",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pelabon munitions works, East Twickenham",
+  "points": [
+   [
+    51.4545,
+    -0.3048,
+    400
+   ]
+  ],
+  "line": "Did you know, a Belgian refugee ran a munitions works in East Twickenham during the First World War?",
+  "fact": "Belgian refugee Charles Pelabon ran a First World War munitions works in East Twickenham. Its women were called canary girls, for their yellow skin.",
+  "source": "Wikipedia: Belgian Village on the Thames",
+  "year": 1915,
+  "topic": "work"
+ },
+ {
+  "id": "rm-ribbentrop-ice-rink",
+  "kind": "modern",
+  "score": 7,
+  "place": "Richmond Ice Rink, East Twickenham",
+  "points": [
+   [
+    51.455,
+    -0.3,
+    400
+   ]
+  ],
+  "line": "Did you know, the German ambassador of the 1930s lived next door to an ice rink in East Twickenham?",
+  "fact": "Joachim von Ribbentrop, German ambassador to Britain from 1936, bought a house by Richmond Ice Rink and reputedly spent his evenings skating there.",
+  "source": "Wikipedia: Richmond Ice Rink",
+  "year": 1936,
+  "topic": "people"
+ },
+ {
+  "id": "rm-bulbous-betty-swimsuit",
+  "kind": "modern",
+  "score": 7,
+  "place": "Terrace Gardens, Richmond Hill",
+  "points": [
+   [
+    51.45408,
+    -0.3001,
+    300
+   ]
+  ],
+  "line": "Did you know, a nude statue in Terrace Gardens on Richmond Hill was once painted wearing a swimsuit?",
+  "fact": "A nude stone statue of the goddess Aphrodite in Terrace Gardens, Richmond Hill, known locally as Bulbous Betty, was once painted with a swimsuit.",
+  "source": "Wikipedia: Bulbous Betty",
+  "year": 1952,
+  "topic": "art"
+ },
+ {
+  "id": "rm-cardigan-house-dorothea-jordan",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Cardigan House site, Richmond Hill",
+  "points": [
+   [
+    51.4554,
+    -0.3021,
+    300
+   ]
+  ],
+  "line": "Did you know, a future king lived on Richmond Hill with an Irish actress and their children?",
+  "fact": "From 1794 to 1797 the Irish actress Dorothea Jordan lived at Cardigan House, Richmond Hill, with her lover, the future William IV, and their children.",
+  "source": "Wikipedia: Cardigan House",
+  "year": 1794,
+  "topic": "royals"
+ },
+ {
+  "id": "rm-de-la-mare-blackout",
+  "kind": "modern",
+  "score": 7,
+  "place": "Montpelier Row, Twickenham",
+  "points": [
+   [
+    51.4506,
+    -0.3174,
+    300
+   ]
+  ],
+  "line": "Did you know, police once rowed across the river to tell a Twickenham poet his lit windows could guide bombers?",
+  "fact": "In World War II police rowed over the river to tell the poet Walter de la Mare, of Montpelier Row, Twickenham, his lit windows could guide bombers.",
+  "source": "Wikipedia: Chapel House, Twickenham",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "rm-townshend-boat-commute",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Boathouse, Ranelagh Drive, St Margarets",
+  "points": [
+   [
+    51.4623,
+    -0.3192,
+    300
+   ]
+  ],
+  "line": "Did you know, Pete Townshend of the Who went to his Twickenham studio by boat?",
+  "fact": "Pete Townshend of the band the Who had a recording studio in a boathouse by Twickenham Bridge. He had lost his driving licence, so he went by boat.",
+  "source": "Wikipedia: Eel Pie Studios",
+  "year": 1981,
+  "topic": "music"
+ },
+ {
+  "id": "rm-corporation-island-beatles",
+  "kind": "modern",
+  "score": 8,
+  "place": "Corporation Island, Richmond",
+  "points": [
+   [
+    51.45806,
+    -0.30889,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the last photos of the Beatles together shows them on a Richmond island?",
+  "fact": "In 1969 the band the Beatles were photographed on Corporation Island, a wooded Thames island at Richmond. It was one of their last photos together.",
+  "source": "Wikipedia: Corporation Island",
+  "year": 1969,
+  "topic": "music"
+ },
+ {
+  "id": "rm-all-hallows-wren-tower",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Hallows, Chertsey Road, Twickenham",
+  "points": [
+   [
+    51.4542,
+    -0.33381,
+    300
+   ]
+  ],
+  "line": "Did you know, a Twickenham church has a tower Christopher Wren built in the City of London?",
+  "fact": "All Hallows, a church on Chertsey Road, Twickenham, has a tower Christopher Wren built in the City. It moved when its City church came down in 1937.",
+  "source": "Wikipedia: All Hallows, Twickenham",
+  "year": 1937,
+  "topic": "religion"
+ },
+ {
+  "id": "rm-glover-island-pears",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Glover's Island, Petersham",
+  "points": [
+   [
+    51.45,
+    -0.30556,
+    400
+   ]
+  ],
+  "line": "Did you know, a Thames island below Richmond Hill was nearly sold for a giant soap advert?",
+  "fact": "In 1898 Joseph Glover, a Richmond boatman, threatened to sell his small Thames island below Richmond Hill to Pears soap, for a giant advert.",
+  "source": "Wikipedia: Glover's Island",
+  "year": 1898,
+  "topic": "shops"
+ },
+ {
+  "id": "rm-hammerton-ferry-lords",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hammerton's Ferry, Marble Hill, Twickenham",
+  "points": [
+   [
+    51.4467,
+    -0.31401,
+    300
+   ]
+  ],
+  "line": "Did you know, a Twickenham rowing ferry fought for its life all the way to the House of Lords?",
+  "fact": "A rival ferry sued to shut Walter Hammerton's rowing ferry at Twickenham. The public paid for his appeal, and in 1915 the House of Lords backed him.",
+  "source": "Wikipedia: Hammerton's Ferry",
+  "year": 1915,
+  "topic": "law"
+ },
+ {
+  "id": "rm-kilmorey-mausoleum-moved",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Kilmorey Mausoleum, St Margarets",
+  "points": [
+   [
+    51.46113,
+    -0.32286,
+    300
+   ]
+  ],
+  "line": "Did you know, an earl's Egyptian-style tomb in St Margarets was moved twice before it settled there?",
+  "fact": "The Kilmorey Mausoleum in St Margarets, an earl's Egyptian-style tomb shared with his mistress, began in Brompton Cemetery and was moved twice.",
+  "source": "Wikipedia: Kilmorey Mausoleum",
+  "year": 1868,
+  "topic": "people"
+ },
+ {
+  "id": "rm-kings-observatory-magnets",
+  "kind": "modern",
+  "score": 7,
+  "place": "King's Observatory, Old Deer Park, Richmond",
+  "points": [
+   [
+    51.4689,
+    -0.3147,
+    350
+   ]
+  ],
+  "line": "Did you know, electric power in London drove a Richmond observatory's magnet instruments to Scotland?",
+  "fact": "London's electric supply upset the magnetic instruments at the King's Observatory in Richmond's Old Deer Park. In 1908 they moved to Scotland.",
+  "source": "Wikipedia: King's Observatory",
+  "year": 1908,
+  "topic": "science"
+ },
+ {
+  "id": "rm-blair-vineyard-discos",
+  "kind": "modern",
+  "score": 8,
+  "place": "Vineyard Chapel, The Vineyard, Richmond",
+  "points": [
+   [
+    51.4575,
+    -0.30361,
+    300
+   ]
+  ],
+  "line": "Did you know, the young Tony Blair ran discos in a Richmond church basement?",
+  "fact": "In 1971 and 1972 the future Prime Minister Tony Blair and a friend held weekly discos in the basement of the Vineyard Chapel, a church in Richmond.",
+  "source": "Wikipedia: Life Church, Richmond",
+  "year": 1971,
+  "topic": "politics"
+ },
+ {
+  "id": "rm-van-gogh-preached",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Methodist chapels, Richmond and Ham",
+  "points": [
+   [
+    51.4575,
+    -0.30361,
+    600
+   ]
+  ],
+  "line": "Did you know, Vincent van Gogh once preached in Richmond and Ham?",
+  "fact": "In autumn 1876 the painter Vincent van Gogh, then teaching at a boarding school in Isleworth, preached at Methodist chapels in Richmond and Ham.",
+  "source": "Wikipedia: Life Church, Richmond",
+  "year": 1876,
+  "topic": "religion"
+ },
+ {
+  "id": "rm-marble-hill-vampire",
+  "kind": "modern",
+  "score": 6,
+  "place": "Marble Hill House, Twickenham",
+  "points": [
+   [
+    51.44944,
+    -0.31333,
+    350
+   ]
+  ],
+  "line": "Did you know, Marble Hill House in Twickenham played a plantation house in Interview with the Vampire?",
+  "fact": "Marble Hill House, a 1720s Twickenham villa built for a royal mistress, played a plantation house in Interview with the Vampire, a 1994 film.",
+  "source": "Wikipedia: Marble Hill House",
+  "year": 1994,
+  "topic": "film"
+ },
+ {
+  "id": "rm-scout-jamboree-1920",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Deer Park, Richmond",
+  "points": [
+   [
+    51.4692,
+    -0.31068,
+    500
+   ]
+  ],
+  "line": "Did you know, 5000 Scouts camped in Richmond's Old Deer Park in 1920?",
+  "fact": "In 1920, 5000 Scouts from the first World Scout Jamboree camped in the Old Deer Park in Richmond. The whole gathering had 8000.",
+  "source": "Wikipedia: Old Deer Park",
+  "year": 1920,
+  "topic": "traditions"
+ },
+ {
+  "id": "rm-james-iv-sheen-priory",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Sheen Priory site, Old Deer Park, Richmond",
+  "points": [
+   [
+    51.46769,
+    -0.3162,
+    400
+   ]
+  ],
+  "line": "Did you know, the body of a king of Scotland killed in battle was sent to a Richmond monastery?",
+  "fact": "James IV of Scotland died at the Battle of Flodden in 1513. His body went in a lead coffin to Sheen Priory, a Richmond monastery, and was lost.",
+  "source": "Wikipedia: Sheen Priory",
+  "year": 1513,
+  "topic": "royals"
+ },
+ {
+  "id": "rm-orleans-house-nellie-ionides",
+  "kind": "modern",
+  "score": 6,
+  "place": "Orleans House Gallery, Twickenham",
+  "points": [
+   [
+    51.4473,
+    -0.31902,
+    300
+   ]
+  ],
+  "line": "Did you know, one local woman saved what was left of Orleans House in Twickenham?",
+  "fact": "When Orleans House in Twickenham was pulled down in 1926, a local woman, Nellie Ionides, saved its octagon room and left it to the borough.",
+  "source": "Wikipedia: Orleans House",
+  "year": 1926,
+  "topic": "buildings"
+ },
+ {
+  "id": "rm-petersham-hole-party",
+  "kind": "modern",
+  "score": 8,
+  "place": "Petersham Road, Petersham",
+  "points": [
+   [
+    51.4457,
+    -0.30315,
+    350
+   ]
+  ],
+  "line": "Did you know, Petersham threw a party for the first birthday of a hole in its main road?",
+  "fact": "In 1979 a sewer collapse shut the main road through Petersham. The repairs dragged on so long that a party marked the Petersham Hole's first birthday.",
+  "source": "Wikipedia: Petersham Hole",
+  "year": 1980,
+  "topic": "everyday"
+ },
+ {
+  "id": "rm-dickens-nickleby-petersham",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Elm Cottage, Petersham",
+  "points": [
+   [
+    51.44636,
+    -0.30333,
+    600
+   ]
+  ],
+  "line": "Did you know, Charles Dickens wrote Nicholas Nickleby in a rented cottage in Petersham?",
+  "fact": "In 1839 Charles Dickens rented Elm Cottage in Petersham, a village by the Thames south of Richmond, and wrote his novel Nicholas Nickleby there.",
+  "source": "Wikipedia: Petersham, London",
+  "year": 1839,
+  "topic": "books"
+ },
+ {
+  "id": "rm-queen-charlotte-kangaroos",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Queen Charlotte's Cottage, Kew Gardens",
+  "points": [
+   [
+    51.4729,
+    -0.30375,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Charlotte kept kangaroos at Kew?",
+  "fact": "From 1792 Queen Charlotte, wife of George III, kept kangaroos in the paddock behind her thatched cottage in what became Kew Gardens.",
+  "source": "Wikipedia: Queen Charlotte's Cottage",
+  "year": 1792,
+  "topic": "animals"
+ },
+ {
+  "id": "rm-richmond-bridge-tontine",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Richmond Bridge, Richmond",
+  "points": [
+   [
+    51.45725,
+    -0.30732,
+    300
+   ]
+  ],
+  "line": "Did you know, Richmond Bridge charged tolls until the last of its investors died?",
+  "fact": "Richmond Bridge was paid for by investors who shared its tolls, a bigger share as each one died. When the last died, in 1859, the tolls ended.",
+  "source": "Wikipedia: Richmond Bridge, London",
+  "year": 1859,
+  "topic": "transport"
+ },
+ {
+  "id": "rm-richmond-green-cricket-riot",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Richmond Green, Richmond",
+  "points": [
+   [
+    51.4615,
+    -0.3067,
+    350
+   ]
+  ],
+  "line": "Did you know, a cricket match on Richmond Green in 1731 ended in a riot?",
+  "fact": "A 1731 cricket match on Richmond Green ended in a riot. The Duke of Richmond had come late and held up the start, but play stopped on time anyway.",
+  "source": "Wikipedia: Richmond Green cricket ground",
+  "year": 1731,
+  "topic": "sport"
+ },
+ {
+  "id": "rm-richmond-lock-sightseer-toll",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Richmond Lock footbridge, Richmond",
+  "points": [
+   [
+    51.46222,
+    -0.31722,
+    300
+   ]
+  ],
+  "line": "Did you know, sightseers paid double to walk onto Richmond Lock's footbridge and back?",
+  "fact": "At Richmond Lock the footbridge cost a penny to cross, and sightseers who walked on and came back off the same side paid twice that.",
+  "source": "Wikipedia: Richmond Lock and Footbridge",
+  "year": 1894,
+  "topic": "transport"
+ },
+ {
+  "id": "rm-thomson-rule-britannia",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Richmond Royal Hospital, Kew Foot Road, Richmond",
+  "points": [
+   [
+    51.46678,
+    -0.30047,
+    300
+   ]
+  ],
+  "line": "Did you know, Rule, Britannia was written in a Richmond house that became a hospital?",
+  "fact": "The poet James Thomson wrote Rule, Britannia in 1740 at his home on Kew Foot Road, Richmond, a house that later became Richmond Royal Hospital.",
+  "source": "Wikipedia: Richmond Royal Hospital",
+  "year": 1740,
+  "topic": "music"
+ },
+ {
+  "id": "rm-sandycombe-lodge-uniforms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sandycombe Lodge, St Margarets",
+  "points": [
+   [
+    51.4538,
+    -0.3163,
+    300
+   ]
+  ],
+  "line": "Did you know, the house J. M. W. Turner designed made airmen's uniforms in World War II?",
+  "fact": "In World War II Sandycombe Lodge, the Twickenham house designed by the painter J. M. W. Turner for himself, was a factory making airmen's uniforms.",
+  "source": "Wikipedia: Sandycombe Lodge",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "rm-st-elizabeth-crypt-gigs",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Elizabeth of Portugal Church, The Vineyard, Richmond",
+  "points": [
+   [
+    51.4576,
+    -0.3034,
+    300
+   ]
+  ],
+  "line": "Did you know, Elvis Costello played gigs in the crypt of a Richmond church?",
+  "fact": "From the late 1960s into the 1970s the crypt of St Elizabeth of Portugal, a Catholic church in Richmond, hosted gigs by singers like Elvis Costello.",
+  "source": "Wikipedia: St Elizabeth of Portugal Church",
+  "year": 1970,
+  "topic": "music"
+ },
+ {
+  "id": "rm-bowes-lyon-wedding",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Peter's Church, Petersham",
+  "points": [
+   [
+    51.4467,
+    -0.3013,
+    300
+   ]
+  ],
+  "line": "Did you know, the parents of Queen Elizabeth, wife of George VI, married in Petersham?",
+  "fact": "In 1881 Claude Bowes-Lyon and Cecilia Cavendish-Bentinck married at St Peter's Church, Petersham. Their daughter Elizabeth became queen to George VI.",
+  "source": "Wikipedia: St Peter's Church, Petersham",
+  "year": 1881,
+  "topic": "royals"
+ },
+ {
+  "id": "rm-richmond-palace-flush",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Richmond Palace site, Richmond",
+  "points": [
+   [
+    51.46039,
+    -0.31022,
+    350
+   ]
+  ],
+  "line": "Did you know, Richmond Palace had a flushing lavatory in Elizabeth I's time?",
+  "fact": "Richmond Palace was one of the first buildings with a flushing lavatory. Its inventor was Sir John Harington, godson of Elizabeth I.",
+  "source": "Wikipedia: Richmond Palace",
+  "year": 1596,
+  "topic": "invention"
+ },
+ {
+  "id": "rm-sheen-palace-fire-1497",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Richmond Palace site, Richmond",
+  "points": [
+   [
+    51.46039,
+    -0.31022,
+    350
+   ]
+  ],
+  "line": "Did you know, six-year-old Henry VIII was carried from a burning palace at Sheen, later Richmond?",
+  "fact": "At Christmas 1497 fire swept the royal palace at Sheen, later rebuilt as Richmond Palace. A six-year-old Henry VIII was carried out by his nursemaid.",
+  "source": "Wikipedia: Richmond Palace",
+  "year": 1497,
+  "topic": "royals"
+ },
+ {
+  "id": "rm-naked-ladies-blackout",
+  "kind": "modern",
+  "score": 8,
+  "place": "York House gardens, Twickenham",
+  "points": [
+   [
+    51.44675,
+    -0.32419,
+    300
+   ]
+  ],
+  "line": "Did you know, Twickenham's marble Naked Ladies were smeared grey in the Blitz?",
+  "fact": "In the Blitz the white marble Naked Ladies statues in York House gardens, Twickenham, were smeared grey so moonlight on them couldn't guide bombers.",
+  "source": "Wikipedia: The Naked Ladies",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "rm-york-house-ratan-tata",
+  "kind": "modern",
+  "score": 6,
+  "place": "York House, Twickenham",
+  "points": [
+   [
+    51.4478,
+    -0.32444,
+    300
+   ]
+  ],
+  "line": "Did you know, an industrialist from India held garden parties at York House in Twickenham?",
+  "fact": "Sir Ratan Tata, an industrialist from India, bought York House in Twickenham in 1906 and threw garden parties there until 1914.",
+  "source": "Wikipedia: York House, Twickenham",
+  "year": 1906,
+  "topic": "people"
+ },
+ {
+  "id": "rm-pope-villa-tourists",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Pope's villa site, Twickenham",
+  "points": [
+   [
+    51.4486,
+    -0.3369,
+    600
+   ]
+  ],
+  "line": "Did you know, Alexander Pope's Twickenham villa was knocked down because of its tourists?",
+  "fact": "The poet Alexander Pope's Twickenham villa was knocked down in 1808 on the orders of Lady Howe, who was fed up with all the tourists coming to see it.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1808,
+  "topic": "books"
+ },
+ {
+  "id": "rm-huntsville-was-twickenham",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Twickenham",
+  "points": [
+   [
+    51.4486,
+    -0.3369,
+    600
+   ]
+  ],
+  "line": "Did you know, Huntsville in Alabama was first called Twickenham?",
+  "fact": "Huntsville, Alabama, was first settled as Twickenham in 1805, after the home of the poet Alexander Pope, a kinsman of its founder.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1805,
+  "topic": "names"
+ },
+ {
+  "id": "rm-powder-mills-walpole-windows",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Hounslow Powder Mills, River Crane, Whitton",
+  "points": [
+   [
+    51.4488,
+    -0.3513,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1772 gunpowder blast by the River Crane blew out Horace Walpole's windows?",
+  "fact": "In 1772 three gunpowder mills by the River Crane blew up. The writer Horace Walpole said it broke the painted glass at his house, Strawberry Hill.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1772,
+  "topic": "work"
+ },
+ {
+  "id": "rm-twickenham-bridge-speed-camera",
+  "kind": "modern",
+  "score": 7,
+  "place": "Twickenham Bridge, St Margarets",
+  "points": [
+   [
+    51.46056,
+    -0.31444,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the first Gatso speed cameras went up on Twickenham Bridge in 1992?",
+  "fact": "In 1992 a Gatso speed camera went up on Twickenham Bridge, one of the first in the United Kingdom.",
+  "source": "Wikipedia: Twickenham Bridge",
+  "year": 1992,
+  "topic": "transport"
+ },
+ {
+  "id": "rm-swing-low-1988",
+  "kind": "modern",
+  "score": 8,
+  "place": "Twickenham Stadium, Twickenham",
+  "points": [
+   [
+    51.45611,
+    -0.34167,
+    400
+   ]
+  ],
+  "line": "Did you know, England rugby fans took up Swing Low, Sweet Chariot at Twickenham in 1988?",
+  "fact": "The song Swing Low, Sweet Chariot caught on at Twickenham Stadium in 1988, when schoolboys sang it for each try by England's winger Chris Oti.",
+  "source": "Wikipedia: Twickenham Stadium",
+  "year": 1988,
+  "topic": "sport"
+ },
+ {
+  "id": "rm-richmond-virginia-view",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Terrace Walk, Richmond Hill",
+  "points": [
+   [
+    51.4536,
+    -0.3009,
+    400
+   ]
+  ],
+  "line": "Did you know, Richmond in Virginia was named after the view from Richmond Hill?",
+  "fact": "Richmond in Virginia was named after Richmond Hill, by a man who saw a bend in the James River that reminded him of the view from the hill.",
+  "source": "Wikipedia: Terrace Gardens",
+  "year": 1737,
+  "topic": "names"
+ },
+ {
+  "id": "rs-teddington-lock-blunderbuss",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Teddington Lock, Teddington",
+  "points": [
+   [
+    51.4315,
+    -0.3239,
+    350
+   ]
+  ],
+  "line": "Did you know, the keeper of Teddington Lock was once allowed a blunderbuss to fend off attacks?",
+  "fact": "When Teddington Lock opened in 1811, local fishermen and bargemen tried to smash it. Its keeper was allowed a blunderbuss with a bayonet.",
+  "source": "Wikipedia: Teddington Lock",
+  "year": 1811,
+  "topic": "transport"
+ },
+ {
+  "id": "rs-teddington-lock-fish-slapping",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington Lock, Teddington",
+  "points": [
+   [
+    51.4315,
+    -0.3239,
+    350
+   ]
+  ],
+  "line": "Did you know, Monty Python's Fish-Slapping Dance sketch was filmed at Teddington Lock?",
+  "fact": "The comedy series Monty Python's Flying Circus filmed its Fish-Slapping Dance sketch at Teddington Lock, on the Thames between Teddington and Ham.",
+  "source": "Wikipedia: Teddington Lock",
+  "year": 1972,
+  "topic": "comedy"
+ },
+ {
+  "id": "rs-teddington-studios-greenhouse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Teddington Studios, Teddington",
+  "points": [
+   [
+    51.4287,
+    -0.3217,
+    300
+   ]
+  ],
+  "line": "Did you know, Teddington Studios began in a stockbroker's greenhouse?",
+  "fact": "Teddington Studios, later Thames Television's base, began in the early 1900s when a stockbroker let filmmakers use his greenhouse as a studio.",
+  "source": "Wikipedia: Teddington Studios",
+  "year": 1910,
+  "topic": "film"
+ },
+ {
+  "id": "rs-teddington-studios-comedy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington Studios, Teddington",
+  "points": [
+   [
+    51.4287,
+    -0.3217,
+    300
+   ]
+  ],
+  "line": "Did you know, Morecambe and Wise made their last series by the Thames at Teddington?",
+  "fact": "Studio 1 at Teddington Studios recorded the comedy shows of Benny Hill and Tommy Cooper, and the final four series of The Morecambe & Wise Show.",
+  "source": "Wikipedia: Teddington Studios",
+  "year": 1978,
+  "topic": "comedy"
+ },
+ {
+  "id": "rs-strawberry-hill-chopped-straw",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Strawberry Hill House, Strawberry Hill",
+  "points": [
+   [
+    51.438,
+    -0.33511,
+    300
+   ]
+  ],
+  "line": "Did you know, Strawberry Hill was once called Chopped Straw Hall?",
+  "fact": "Horace Walpole's Gothic house, Strawberry Hill, began as a coachman's cottage called Chopped Straw Hall. Walpole found the new name in an old lease.",
+  "source": "Wikipedia: Strawberry Hill House",
+  "year": 1748,
+  "topic": "names"
+ },
+ {
+  "id": "rs-strawberry-hill-hiding",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Strawberry Hill House, Strawberry Hill",
+  "points": [
+   [
+    51.438,
+    -0.33511,
+    300
+   ]
+  ],
+  "line": "Did you know, Horace Walpole hid from the crowds touring his Gothic house at Strawberry Hill?",
+  "fact": "Horace Walpole's Gothic house at Strawberry Hill drew so many sightseers that he hid in a garden cottage while his housekeeper showed them round.",
+  "source": "Wikipedia: Strawberry Hill House",
+  "year": 1763,
+  "topic": "everyday"
+ },
+ {
+  "id": "rs-strawbs-strawberry-hill-boys",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's University, Strawberry Hill",
+  "points": [
+   [
+    51.4381,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, the folk-rock band the Strawbs took their name from Strawberry Hill?",
+  "fact": "The folk-rock band the Strawbs began as the Strawberry Hill Boys, a bluegrass group of students at St Mary's training college in Strawberry Hill.",
+  "source": "Wikipedia: Strawberry Hill, London",
+  "year": 1964,
+  "topic": "music"
+ },
+ {
+  "id": "rs-normansfield-theatre",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Normansfield, Teddington",
+  "points": [
+   [
+    51.4202,
+    -0.31256,
+    300
+   ]
+  ],
+  "line": "Did you know, a home for disabled children in Teddington opened its own theatre in 1879?",
+  "fact": "Normansfield in Teddington, a home for disabled children run by John Langdon Down, after whom Down syndrome is named, opened its own theatre in 1879.",
+  "source": "Wikipedia: Normansfield Hospital",
+  "year": 1879,
+  "topic": "people"
+ },
+ {
+  "id": "rs-taggs-island-clockwork-orange",
+  "kind": "modern",
+  "score": 9,
+  "place": "Tagg's Island, Hampton",
+  "points": [
+   [
+    51.40889,
+    -0.35222,
+    350
+   ]
+  ],
+  "line": "Did you know, the opening fight of A Clockwork Orange was filmed on a Thames island at Hampton?",
+  "fact": "The gang fight that opens the 1971 film A Clockwork Orange was shot in the ruined ballroom of an abandoned hotel on Tagg's Island, Hampton.",
+  "source": "Wikipedia: Tagg's Island",
+  "year": 1971,
+  "topic": "film"
+ },
+ {
+  "id": "rs-taggs-island-invalid-cars",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tagg's Island, Hampton",
+  "points": [
+   [
+    51.40889,
+    -0.35222,
+    350
+   ]
+  ],
+  "line": "Did you know, three-wheeled cars for disabled servicemen were built on a Thames island at Hampton?",
+  "fact": "From 1948 the carmaker AC Cars built three-wheeled cars for disabled servicemen in its factory on Tagg's Island, a Thames island at Hampton.",
+  "source": "Wikipedia: Tagg's Island",
+  "year": 1948,
+  "topic": "work"
+ },
+ {
+  "id": "rs-astoria-pink-floyd",
+  "kind": "modern",
+  "score": 8,
+  "place": "Astoria houseboat, Hampton",
+  "points": [
+   [
+    51.4119,
+    -0.3581,
+    300
+   ]
+  ],
+  "line": "Did you know, Pink Floyd recorded an album on a houseboat moored at Hampton?",
+  "fact": "The rock band Pink Floyd recorded most of their 1987 album A Momentary Lapse of Reason on Astoria, a houseboat on the Thames at Hampton.",
+  "source": "Wikipedia: Astoria (houseboat)",
+  "year": 1987,
+  "topic": "music"
+ },
+ {
+  "id": "rs-garricks-temple-statue",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Garrick's Temple, Hampton",
+  "points": [
+   [
+    51.4124,
+    -0.35943,
+    300
+   ]
+  ],
+  "line": "Did you know, the Shakespeare statue in Garrick's Temple looked more like the actor David Garrick?",
+  "fact": "The Shakespeare statue in Garrick's Temple, a Hampton riverside folly, looked more like the actor David Garrick, who is said to have posed for it.",
+  "source": "Wikipedia: Garrick's Temple to Shakespeare",
+  "year": 1756,
+  "topic": "art"
+ },
+ {
+  "id": "rs-garricks-temple-may-day",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Garrick's Temple, Hampton",
+  "points": [
+   [
+    51.4124,
+    -0.35943,
+    300
+   ]
+  ],
+  "line": "Did you know, the actor David Garrick gave Hampton's poor children plum cake every May Day?",
+  "fact": "Each May Day the actor David Garrick sat in his riverside temple at Hampton, giving every poor village child a shilling and a piece of plum cake.",
+  "source": "Wikipedia: Garrick's Temple to Shakespeare",
+  "year": 1770,
+  "topic": "traditions"
+ },
+ {
+  "id": "rs-hampton-court-george-iii",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Hampton Court Palace, Hampton Court",
+  "points": [
+   [
+    51.4034,
+    -0.3375,
+    400
+   ]
+  ],
+  "line": "Did you know, George III never once set foot in Hampton Court Palace as king?",
+  "fact": "George III never set foot in Hampton Court Palace as king. He linked its state rooms with the humiliating day his grandfather George II struck him.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1760,
+  "topic": "royals"
+ },
+ {
+  "id": "rs-hampton-court-mary-phantom-baby",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Hampton Court Palace, Hampton Court",
+  "points": [
+   [
+    51.4034,
+    -0.3375,
+    400
+   ]
+  ],
+  "line": "Did you know, Mary I waited five months at Hampton Court for a baby that never came?",
+  "fact": "Queen Mary I waited over five months at Hampton Court for a baby that never came. Her court left only when the crowded palace became unliveable.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1555,
+  "topic": "royals"
+ },
+ {
+  "id": "rs-hampton-court-clock-tide",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Clock Court gatehouse, Hampton Court",
+  "points": [
+   [
+    51.40342,
+    -0.33789,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1540 clock at Hampton Court Palace showed the tide at London Bridge?",
+  "fact": "The 1540 clock at Hampton Court Palace showed high water at London Bridge, as visitors came by barge and at low tide the bridge made dangerous rapids.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1540,
+  "topic": "science"
+ },
+ {
+  "id": "rs-hampton-court-maze-rats",
+  "kind": "modern",
+  "score": 9,
+  "place": "Hampton Court Maze, Hampton Court",
+  "points": [
+   [
+    51.4062,
+    -0.3376,
+    300
+   ]
+  ],
+  "line": "Did you know, Hampton Court Maze inspired the mazes scientists built for laboratory rats?",
+  "fact": "Hampton Court Maze gave the psychologist Edmund Sanford the idea of building mazes for laboratory rats, to study how they learn.",
+  "source": "Wikipedia: Hampton Court Maze",
+  "year": 1901,
+  "topic": "science"
+ },
+ {
+  "id": "rs-wilderness-house-xenia",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wilderness House, Hampton Court",
+  "points": [
+   [
+    51.4064,
+    -0.3384,
+    250
+   ]
+  ],
+  "line": "Did you know, a sister of Nicholas II of Russia lived in a house in Hampton Court's gardens?",
+  "fact": "Grand Duchess Xenia, sister of Nicholas II of Russia, lived in Wilderness House, in Hampton Court Palace's gardens, from 1937 to 1960.",
+  "source": "Wikipedia: Wilderness House",
+  "year": 1937,
+  "topic": "royals"
+ },
+ {
+  "id": "rs-old-court-house-wren-wages",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Old Court House, Hampton Court Green",
+  "points": [
+   [
+    51.4051,
+    -0.34236,
+    300
+   ]
+  ],
+  "line": "Did you know, Christopher Wren's Hampton Court house partly made up for wages owed to him?",
+  "fact": "In 1708 Christopher Wren got Hampton Court's Old Court House partly for pay owed on St Paul's, held back as officials thought he worked too slowly.",
+  "source": "Wikipedia: The Old Court House",
+  "year": 1708,
+  "topic": "people"
+ },
+ {
+  "id": "rs-platts-eyot-torpedo-boats",
+  "kind": "modern",
+  "score": 7,
+  "place": "Platt's Eyot, Hampton",
+  "points": [
+   [
+    51.4098,
+    -0.3716,
+    350
+   ]
+  ],
+  "line": "Did you know, a new kind of torpedo boat was secretly built on a Thames island at Hampton?",
+  "fact": "In 1916 the boatbuilder Thornycroft secretly built a new, fast torpedo boat for the navy on Platt's Eyot, a Thames island at Hampton.",
+  "source": "Wikipedia: Platt's Eyot",
+  "year": 1916,
+  "topic": "war"
+ },
+ {
+  "id": "rs-hampton-waterworks-cholera",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hampton Water Treatment Works, Hampton",
+  "points": [
+   [
+    51.41257,
+    -0.37145,
+    400
+   ]
+  ],
+  "line": "Did you know, Hampton's waterworks were built because the Thames below Teddington was too foul to drink?",
+  "fact": "Hampton's waterworks were built after cholera led to an 1852 law banning the taking of drinking water from the Thames below Teddington Lock.",
+  "source": "Wikipedia: Hampton Water Treatment Works",
+  "year": 1855,
+  "topic": "everyday"
+ },
+ {
+  "id": "rs-bell-inn-ts-eliot",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bell Inn, Thames Street, Hampton",
+  "points": [
+   [
+    51.41302,
+    -0.36138,
+    400
+   ]
+  ],
+  "line": "Did you know, the poet T.S. Eliot once hid from London's literary world at a Hampton pub?",
+  "fact": "In 1936 the poet T.S. Eliot escaped London's literary world, and his wife, by hiding away at the Bell Inn, a Hampton pub.",
+  "source": "Wikipedia: Hampton, London",
+  "year": 1936,
+  "topic": "books"
+ },
+ {
+  "id": "rs-fulwell-king-of-portugal",
+  "kind": "modern",
+  "score": 9,
+  "place": "Fulwell Lodge, Fulwell",
+  "points": [
+   [
+    51.4346,
+    -0.3475,
+    600
+   ]
+  ],
+  "line": "Did you know, the last King of Portugal spent his exile in Fulwell?",
+  "fact": "Manuel II, last King of Portugal, made Fulwell Lodge his home in exile in 1910. Its grounds became Manoel Road, Lisbon Avenue and Portugal Gardens.",
+  "source": "Wikipedia: Fulwell, London",
+  "year": 1910,
+  "topic": "royals"
+ },
+ {
+  "id": "rs-camp-griffiss-bushey",
+  "kind": "modern",
+  "score": 8,
+  "place": "Camp Griffiss, Bushy Park",
+  "points": [
+   [
+    51.4194,
+    -0.3291,
+    400
+   ]
+  ],
+  "line": "Did you know, staff at Bushy Park's D-Day base believed it was meant for Bushey in Hertfordshire?",
+  "fact": "At Camp Griffiss, the US base in Bushy Park where D-Day was planned, many believed it was meant for Bushey in Hertfordshire and built by mistake.",
+  "source": "Wikipedia: Camp Griffiss",
+  "year": 1942,
+  "topic": "war"
+ },
+ {
+  "id": "rs-lensbury-name",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Lensbury, Teddington",
+  "points": [
+   [
+    51.4278,
+    -0.3186,
+    300
+   ]
+  ],
+  "line": "Did you know, the Lensbury in Teddington was named after two Shell offices in the City?",
+  "fact": "The Lensbury, a Teddington club for staff of the oil company Shell, was named in 1920 from two Shell offices: St Helens Court and Finsbury Circus.",
+  "source": "Wikipedia: The Lensbury",
+  "year": 1920,
+  "topic": "names"
+ },
+ {
+  "id": "rs-st-albans-a-ha-video",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Alban's Church, Teddington",
+  "points": [
+   [
+    51.4281,
+    -0.3245,
+    300
+   ]
+  ],
+  "line": "Did you know, the pop band A-ha filmed a hit video inside an empty Teddington church?",
+  "fact": "In 1985 the Norwegian pop band A-ha filmed the video for The Sun Always Shines on TV inside St Alban's, an empty, vandalised Teddington church.",
+  "source": "Wikipedia: St Alban's Church, Teddington",
+  "year": 1985,
+  "topic": "music"
+ },
+ {
+  "id": "rs-st-albans-notre-dame",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Alban's Church, Teddington",
+  "points": [
+   [
+    51.4281,
+    -0.3245,
+    300
+   ]
+  ],
+  "line": "Did you know, Teddington tried to build its own Notre-Dame and ran out of money?",
+  "fact": "St Alban's in Teddington was to be a vast church based on Notre-Dame de Paris. Funds ran short, and a temporary wall closed its end until 1993.",
+  "source": "Wikipedia: St Alban's Church, Teddington",
+  "year": 1889,
+  "topic": "religion"
+ },
+ {
+  "id": "rs-teddington-station-suffragettes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington station, Teddington",
+  "points": [
+   [
+    51.4247,
+    -0.3325,
+    300
+   ]
+  ],
+  "line": "Did you know, suffragettes set fire to a train at Teddington station in 1913?",
+  "fact": "In April 1913 suffragettes set fire to a train that had stopped at Teddington station. Several of its carriages were destroyed.",
+  "source": "Wikipedia: Teddington railway station",
+  "year": 1913,
+  "topic": "politics"
+ },
+ {
+  "id": "rs-ham-house-king-refused",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ham House, Ham",
+  "points": [
+   [
+    51.44417,
+    -0.31417,
+    350
+   ]
+  ],
+  "line": "Did you know, the owner of Ham House turned down a visit from King George III?",
+  "fact": "The family at Ham House was so private and eccentric that the fifth Earl of Dysart turned down King George III when the king asked to visit.",
+  "source": "Wikipedia: Ham House",
+  "year": 1780,
+  "topic": "royals"
+ },
+ {
+  "id": "rs-ham-common-sawn-boards",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Ham Common, Ham",
+  "points": [
+   [
+    51.435,
+    -0.306,
+    400
+   ]
+  ],
+  "line": "Did you know, four men who sawed down a landowner's signs on Ham Common were acquitted?",
+  "fact": "In 1891 four men sawed down signs the Dysarts, the local landowners, put on Ham Common. They were acquitted, though the Solicitor General prosecuted.",
+  "source": "Wikipedia: Ham Common, London",
+  "year": 1891,
+  "topic": "politics"
+ },
+ {
+  "id": "rs-ham-lands-bomb-rubble",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ham Lands, Ham",
+  "points": [
+   [
+    51.435,
+    -0.325,
+    500
+   ]
+  ],
+  "line": "Did you know, a riverside nature reserve in Ham grew over London's wartime bomb rubble?",
+  "fact": "Ham Lands, a riverside nature reserve, grew over gravel pits filled with London's wartime bomb rubble. The alkaline rubble gives it unusual plants.",
+  "source": "Wikipedia: Ham, London",
+  "year": 1950,
+  "topic": "nature"
+ },
+ {
+  "id": "rs-latchmere-camp-020",
+  "kind": "modern",
+  "score": 8,
+  "place": "Latchmere House, Ham",
+  "points": [
+   [
+    51.4284,
+    -0.2966,
+    300
+   ]
+  ],
+  "line": "Did you know, MI5 held captured enemy agents in a Victorian house near Ham Common?",
+  "fact": "In the Second World War MI5, the security service, held enemy agents at Camp 020, Latchmere House in Ham, in 30 cells with hidden microphones.",
+  "source": "Wikipedia: Latchmere House",
+  "year": 1940,
+  "topic": "secrets"
+ },
+ {
+  "id": "rs-sudbrook-park-darwin",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Sudbrook Park, Petersham",
+  "points": [
+   [
+    51.4398,
+    -0.29711,
+    400
+   ]
+  ],
+  "line": "Did you know, Charles Darwin took a water cure at Sudbrook Park in Petersham?",
+  "fact": "From 1844 Sudbrook Park, a grand house in Petersham, was a clinic offering water cures. The naturalist Charles Darwin was one of its patients in 1860.",
+  "source": "Wikipedia: Sudbrook Park, Petersham",
+  "year": 1860,
+  "topic": "science"
+ },
+ {
+  "id": "rs-all-saints-petersham-pavarotti",
+  "kind": "modern",
+  "score": 8,
+  "place": "All Saints' Church, Petersham",
+  "points": [
+   [
+    51.44357,
+    -0.30017,
+    300
+   ]
+  ],
+  "line": "Did you know, Pavarotti recorded a best-selling album in a Petersham church that was never consecrated?",
+  "fact": "In 1976 the tenor Luciano Pavarotti made his best-selling album O Holy Night in All Saints', a Petersham church that was never consecrated.",
+  "source": "Wikipedia: All Saints' Church, Petersham, London",
+  "year": 1976,
+  "topic": "music"
+ },
+ {
+  "id": "rs-hardwicke-house-tryon",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Hardwicke House, Ham Common",
+  "points": [
+   [
+    51.43637,
+    -0.30643,
+    250
+   ]
+  ],
+  "line": "Did you know, a house on Ham Common was designed in 1688 by an early vegetarian?",
+  "fact": "Hardwicke House on Ham Common was designed in 1688 by Thomas Tryon, a merchant and author, and an early champion of animal rights and vegetarianism.",
+  "source": "Wikipedia: Hardwicke House, Ham Common",
+  "year": 1688,
+  "topic": "people"
+ },
+ {
+  "id": "rs-isabella-plantation-name",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Isabella Plantation, Richmond Park",
+  "points": [
+   [
+    51.43306,
+    -0.27694,
+    400
+   ]
+  ],
+  "line": "Did you know, Isabella Plantation in Richmond Park is named after the colour of its mud?",
+  "fact": "Isabella Plantation in Richmond Park was Isabell Slade on a 1771 map: slade meant a boggy clearing, and isabel a dirty greyish brown, like its soil.",
+  "source": "Wikipedia: Isabella Plantation",
+  "year": 1771,
+  "topic": "names"
+ },
+ {
+  "id": "rs-hanworth-whiteleys-farms",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hanworth Farms, Hanworth",
+  "points": [
+   [
+    51.4312,
+    -0.3807,
+    600
+   ]
+  ],
+  "line": "Did you know, a Bayswater store's food hall was stocked from farms in Hanworth?",
+  "fact": "In the late 1800s Hanworth Farms grew all the produce for the food hall of Whiteleys, a Bayswater store, sending it there daily by horse and cart.",
+  "source": "Wikipedia: Hanworth",
+  "year": 1895,
+  "topic": "shops"
+ },
+ {
+  "id": "rs-hanworth-amelia-earhart",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hanworth Aerodrome, Hanworth",
+  "points": [
+   [
+    51.4312,
+    -0.3807,
+    600
+   ]
+  ],
+  "line": "Did you know, Amelia Earhart flew on to Hanworth after crossing the Atlantic in 1932?",
+  "fact": "After her 1932 Atlantic crossing ended in Ireland, the aviator Amelia Earhart flew on to Hanworth Aerodrome, a grass airfield in Hanworth Park.",
+  "source": "Wikipedia: Hanworth",
+  "year": 1932,
+  "topic": "transport"
+ },
+ {
+  "id": "rs-hampton-court-house-refugees",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hampton Court House, Hampton Court",
+  "points": [
+   [
+    51.40838,
+    -0.34262,
+    300
+   ]
+  ],
+  "line": "Did you know, Vietnamese refugee children lived in an 18th-century mansion beside Bushy Park?",
+  "fact": "In the 1980s Hampton Court House, a mansion built around 1757 on the edge of Bushy Park, was home to Vietnamese refugee children.",
+  "source": "Wikipedia: Hampton Court House",
+  "year": 1980,
+  "topic": "people"
+ },
+ {
+  "id": "rs-teddington-name-tide-end",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Teddington High Street, Teddington",
+  "points": [
+   [
+    51.4242,
+    -0.3321,
+    600
+   ]
+  ],
+  "line": "Did you know, Teddington doesn't mean Tide End Town, whatever Kipling's poem says?",
+  "fact": "Kipling's poem The River's Tale calls Teddington Tide-end-town. The name, first written in 969, really means the settlement of one man's people.",
+  "source": "Wikipedia: Teddington",
+  "year": 969,
+  "topic": "names"
+ },
+ {
+  "id": "rs-bushy-park-hockey-rules",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Bushy Park, Teddington",
+  "points": [
+   [
+    51.41278,
+    -0.33806,
+    600
+   ]
+  ],
+  "line": "Did you know, the rules of modern field hockey were largely worked out in Bushy Park?",
+  "fact": "The rules of modern field hockey were largely devised in Bushy Park from 1871 onwards, by Teddington Hockey Club, which played there.",
+  "source": "Wikipedia: Bushy Park",
+  "year": 1871,
+  "topic": "sport"
  }
 ]

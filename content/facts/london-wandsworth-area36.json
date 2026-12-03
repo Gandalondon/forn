@@ -1,0 +1,2125 @@
+[
+ {
+  "id": "ww-civil-war-barge-bridge",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Putney Bridge, Putney",
+  "points": [
+   [
+    51.46656,
+    -0.21339,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1642 Parliament's army crossed the Thames at Putney on a bridge made of barges?",
+  "fact": "In 1642, in the Civil War, Parliamentary forces crossed the Thames at Putney on a bridge of barges, with forts to guard each end.",
+  "source": "Wikipedia: Putney Bridge",
+  "year": 1642,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-walpole-drinking-ferrymen",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Putney Bridge, Putney",
+  "points": [
+   [
+    51.46656,
+    -0.21339,
+    300
+   ]
+  ],
+  "line": "Did you know, Putney Bridge may owe its start to ferrymen who were drinking when Robert Walpole needed to cross?",
+  "fact": "In 1720 Putney's ferrymen were drinking in the Swan Inn when the politician Robert Walpole needed to cross. It seems to have made him back a bridge.",
+  "source": "Wikipedia: Putney Bridge",
+  "year": 1720,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-putney-debates-soldiers",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Putney",
+  "points": [
+   [
+    51.46565,
+    -0.21382,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1647 ordinary soldiers argued for yearly elections inside a Putney church?",
+  "fact": "In 1647 private soldiers of the Roundheads' New Model Army argued with their officers in St Mary's Church, Putney, for yearly elections.",
+  "source": "Wikipedia: Putney",
+  "year": 1647,
+  "topic": "politics",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-pepys-hat-pulpit",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Putney",
+  "points": [
+   [
+    51.46565,
+    -0.21382,
+    300
+   ]
+  ],
+  "line": "Did you know, Samuel Pepys lost his hat down a hole under the pulpit of a Putney church?",
+  "fact": "In 1667 the diarist Samuel Pepys's hat fell through a hole under the pulpit of St Mary's Church, Putney. He got it back with a stick.",
+  "source": "Wikipedia: Putney",
+  "year": 1667,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-pitt-duel-heath",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Green Man, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    350
+   ]
+  ],
+  "line": "Did you know, a serving prime minister fought a duel on Putney Heath in 1798?",
+  "fact": "In May 1798 the prime minister William Pitt fought a duel on Putney Heath with the MP George Tierney. Each fired twice and every shot missed.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1798,
+  "topic": "politics",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-green-man-highway-robbers",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Green Man, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    350
+   ]
+  ],
+  "line": "Did you know, two highwaymen robbed drunk drinkers on their way home from a Putney Heath pub?",
+  "fact": "The highwaymen Joseph Witlock and William Brown robbed drinkers walking home drunk from the Green Man, a Putney Heath pub. Both were hanged in 1773.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1773,
+  "topic": "crime",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-tibbets-corner-gibbet",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Tibbet's Corner, Putney Heath",
+  "points": [
+   [
+    51.45344,
+    -0.22379,
+    400
+   ]
+  ],
+  "line": "Did you know, Tibbet's Corner may be named after a gibbet where a highwayman's body hung?",
+  "fact": "Tibbet's Corner on Putney Heath may be named after the gibbet, a kind of gallows, where the highwayman Jerry Abershawe's corpse was shown in 1795.",
+  "source": "Wikipedia: Green Man, Putney",
+  "year": 1795,
+  "topic": "names",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-anderson-henson-workshop",
+  "kind": "modern",
+  "score": 9,
+  "place": "Rotherwood Road, Putney",
+  "points": [
+   [
+    51.4649,
+    -0.2211,
+    600
+   ]
+  ],
+  "line": "Did you know, the puppeteers Gerry Anderson and Jim Henson both rented the same Putney workshop?",
+  "fact": "The television puppeteers Gerry Anderson and Jim Henson rented the same workshop on Rotherwood Road, Putney, at different times.",
+  "source": "Wikipedia: Putney",
+  "year": 1975,
+  "topic": "film",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "ww-benes-exile",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gwendolen Avenue, Putney",
+  "points": [
+   [
+    51.4649,
+    -0.2211,
+    600
+   ]
+  ],
+  "line": "Did you know, Czechoslovakia's president lived on a Putney street through World War II?",
+  "fact": "Edvard Beneš, Czechoslovakia's president, spent his London exile on Gwendolen Avenue, Putney, from October 1938 until World War II ended.",
+  "source": "Wikipedia: Putney",
+  "year": 1938,
+  "topic": "war",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "ww-mr-benn-festing-road",
+  "kind": "modern",
+  "score": 9,
+  "place": "Festing Road, Putney",
+  "points": [
+   [
+    51.46814,
+    -0.22298,
+    500
+   ]
+  ],
+  "line": "Did you know, Mr Benn's creator lived at 54 Festing Road, Putney, and gave his hero 52 Festive Road?",
+  "fact": "Mr Benn, the children's character who lived at 52 Festive Road, was created by David McKee, who lived at 54 Festing Road, Putney.",
+  "source": "Wikipedia: Putney",
+  "year": 1971,
+  "topic": "books",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "ww-zinovieff-synthesizer",
+  "kind": "modern",
+  "score": 8,
+  "place": "Deodar Road, Putney",
+  "points": [
+   [
+    51.46401,
+    -0.20977,
+    300
+   ]
+  ],
+  "line": "Did you know, a synthesizer played by early prog rock bands came from a house on Deodar Road, Putney?",
+  "fact": "In the late 1960s the company of Peter Zinovieff, of 49 Deodar Road, Putney, made the VCS3, a synthesizer many early prog rock bands used.",
+  "source": "Wikipedia: Deodar Road",
+  "year": 1969,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-deodar-glass-women",
+  "kind": "modern",
+  "score": 6,
+  "place": "Deodar Road, Putney",
+  "points": [
+   [
+    51.46401,
+    -0.20977,
+    300
+   ]
+  ],
+  "line": "Did you know, Deodar Road in Putney was full of women stained-glass artists?",
+  "fact": "Deodar Road in Putney was home to several women stained-glass artists. Joan Howson and Caroline Townshend turned number 61 into a studio and workshop.",
+  "source": "Wikipedia: Deodar Road",
+  "year": 1926,
+  "topic": "art",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-thornhill-house-salvage",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Thornhill House, Deodar Road, Putney",
+  "points": [
+   [
+    51.46346,
+    -0.20854,
+    250
+   ]
+  ],
+  "line": "Did you know, a house on Deodar Road, Putney, was fitted out with panelling from a demolished manor?",
+  "fact": "Thornhill House, 78 Deodar Road, Putney, was built around 1890 with panelling, stairs and wall paintings from Wandsworth Manor, a demolished house.",
+  "source": "Wikipedia: Thornhill House, Putney",
+  "year": 1890,
+  "topic": "buildings",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-costello-sandwiches",
+  "kind": "modern",
+  "score": 9,
+  "place": "The Half Moon, Putney",
+  "points": [
+   [
+    51.4672,
+    -0.22028,
+    300
+   ]
+  ],
+  "line": "Did you know, Elvis Costello played a Putney pub for 50 pence and a plate of sandwiches?",
+  "fact": "In the mid-1970s the singer Elvis Costello played the Half Moon, a Putney pub, a couple of times a month for 50 pence and a plate of sandwiches.",
+  "source": "Wikipedia: The Half Moon, Putney",
+  "year": 1975,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-half-moon-folksville",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Half Moon, Putney",
+  "points": [
+   [
+    51.4672,
+    -0.22028,
+    300
+   ]
+  ],
+  "line": "Did you know, American bluesmen played folk and blues nights at a Putney pub from 1963?",
+  "fact": "From 1963 the Half Moon, a Putney pub, ran Folksville, folk and blues nights where American bluesmen such as Sonny Terry and Brownie McGhee played.",
+  "source": "Wikipedia: The Half Moon, Putney",
+  "year": 1963,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-wyman-first-stones-gig",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hotham Hall, Putney",
+  "points": [
+   [
+    51.4648,
+    -0.222,
+    300
+   ]
+  ],
+  "line": "Did you know, Bill Wyman played his first Rolling Stones gig in a Putney church hall?",
+  "fact": "Bill Wyman's first gig with the band the Rolling Stones was on 15 December 1962, at St Mary's Hall, a church hall on Hotham Road in Putney.",
+  "source": "Wikipedia: Hotham Hall, Putney",
+  "year": 1962,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-police-railway-gig",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Railway, Putney",
+  "points": [
+   [
+    51.46118,
+    -0.21945,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Police headlined their first gig at a Putney pub in 1977?",
+  "fact": "In 1977 the band the Police played their first gig as headliners at the Railway, a pub in Putney.",
+  "source": "Wikipedia: The Railway, Putney",
+  "year": 1977,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-fuchs-spotted-horse",
+  "kind": "modern",
+  "score": 9,
+  "place": "Spotted Horse, Putney",
+  "points": [
+   [
+    51.46265,
+    -0.21858,
+    300
+   ]
+  ],
+  "line": "Did you know, a spy met his Soviet handler in secret at a Putney pub in 1949?",
+  "fact": "The spy Klaus Fuchs met his Soviet handler, Aleksandr Feklisov, in secret at the Spotted Horse, a Putney pub, in 1949.",
+  "source": "Wikipedia: Spotted Horse, Putney",
+  "year": 1949,
+  "topic": "secrets",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-bricklayers-watermans",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bricklayer's Arms, Putney",
+  "points": [
+   [
+    51.4661,
+    -0.21675,
+    300
+   ]
+  ],
+  "line": "Did you know, the Bricklayer's Arms in Putney was named for the builders of the District line?",
+  "fact": "The Bricklayer's Arms in Putney opened in 1826 as the Waterman's Arms, a boatmen's pub. It was renamed when the District line brought builders.",
+  "source": "Wikipedia: Bricklayer's Arms, Putney",
+  "year": 1826,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-fazl-mosque-women",
+  "kind": "modern",
+  "score": 8,
+  "place": "Fazl Mosque, Southfields",
+  "points": [
+   [
+    51.4511,
+    -0.2075,
+    300
+   ]
+  ],
+  "line": "Did you know, Muslim women in Punjab paid for a mosque in Southfields in the 1920s?",
+  "fact": "The Fazl Mosque in Southfields, opened in 1926, was paid for by donations from Ahmadi Muslim women in Qadian, Punjab, in British India.",
+  "source": "Wikipedia: Fazl Mosque, London",
+  "year": 1926,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-fazl-mosque-caliphs",
+  "kind": "modern",
+  "score": 7,
+  "place": "Fazl Mosque, Southfields",
+  "points": [
+   [
+    51.4511,
+    -0.2075,
+    300
+   ]
+  ],
+  "line": "Did you know, the world leaders of the Ahmadi Muslims lived at a Southfields mosque from 1984 to 2019?",
+  "fact": "From 1984 to 2019 the Ahmadi Muslims' leaders lived at the Fazl Mosque, Southfields, after Pakistan banned Ahmadis from openly practising Islam.",
+  "source": "Wikipedia: Fazl Mosque, London",
+  "year": 1984,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-klg-spark-plugs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Putney Vale",
+  "points": [
+   [
+    51.4348,
+    -0.2506,
+    600
+   ]
+  ],
+  "line": "Did you know, spark plugs for cars and planes were made in an old inn at Putney Vale?",
+  "fact": "In 1912 the racer Kenelm Lee Guinness started making spark plugs in an old Putney Vale inn. By 1917 his KLG works had over 1,200 staff, mostly women.",
+  "source": "Wikipedia: Putney Vale",
+  "year": 1912,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-queen-marys-limbs",
+  "kind": "modern",
+  "score": 8,
+  "place": "Queen Mary's Hospital, Roehampton",
+  "points": [
+   [
+    51.4553,
+    -0.2422,
+    350
+   ]
+  ],
+  "line": "Did you know, a Roehampton hospital made artificial limbs for soldiers in its basement from 1915?",
+  "fact": "In 1915 Mary Eleanor Gwynne-Holford set up Queen Mary's Hospital, Roehampton, for amputee soldiers. Their artificial limbs were made in its basement.",
+  "source": "Wikipedia: Queen Mary's Hospital, Roehampton",
+  "year": 1915,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-lyne-stephens-lover",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Lyne-Stephens Mausoleum, Roehampton",
+  "points": [
+   [
+    51.45495,
+    -0.24366,
+    250
+   ]
+  ],
+  "line": "Did you know, a ballerina's secret lover and his wife share a grave outside her Roehampton mausoleum?",
+  "fact": "Colonel Edward Claremont, secret lover of the ballerina Yolande Lyne-Stephens, is buried with his wife in front of her mausoleum in Roehampton.",
+  "source": "Wikipedia: Lyne-Stephens Mausoleum",
+  "year": 1890,
+  "topic": "people",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-manresa-jesuits-towers",
+  "kind": "modern",
+  "score": 6,
+  "place": "Parkstead House, Roehampton",
+  "points": [
+   [
+    51.44861,
+    -0.24372,
+    300
+   ]
+  ],
+  "line": "Did you know, Jesuits left their Roehampton house when tower blocks were planned next door?",
+  "fact": "Jesuits trained new members at Manresa House, Roehampton, from 1861. In 1962 they chose to leave, as high-rise flats were planned next door.",
+  "source": "Wikipedia: Parkstead House",
+  "year": 1962,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-alton-fahrenheit-451",
+  "kind": "modern",
+  "score": 8,
+  "place": "Alton Estate, Roehampton",
+  "points": [
+   [
+    51.45,
+    -0.245,
+    600
+   ]
+  ],
+  "line": "Did you know, the 1966 film Fahrenheit 451 used a Roehampton council estate for its bleak future?",
+  "fact": "The 1966 film Fahrenheit 451 used parts of the Alton Estate, a Roehampton council estate, as the backdrop for its bleak future society.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1966,
+  "topic": "film",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-sweeney-2-danebury",
+  "kind": "modern",
+  "score": 6,
+  "place": "Danebury Avenue, Roehampton",
+  "points": [
+   [
+    51.4521,
+    -0.24795,
+    500
+   ]
+  ],
+  "line": "Did you know, the 1978 film Sweeney 2 opened with scenes shot on a Roehampton council estate?",
+  "fact": "The opening scenes of the 1978 film Sweeney 2 were shot on Danebury Avenue, on the Alton Estate in Roehampton.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1978,
+  "topic": "film",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "ww-dover-house-hedges",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dover House Estate, Roehampton",
+  "points": [
+   [
+    51.4607,
+    -0.2397,
+    500
+   ]
+  ],
+  "line": "Did you know, the council trimmed every front hedge on a Roehampton estate to the same height?",
+  "fact": "Council workers cut every front hedge on the Dover House Estate, Roehampton's 1920s council cottages, to one height each summer.",
+  "source": "Wikipedia: Dover House Estate",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-wells-flying-stage",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Roehampton",
+  "points": [
+   [
+    51.4561,
+    -0.2359,
+    600
+   ]
+  ],
+  "line": "Did you know, H. G. Wells put a future airport in Roehampton and staged a battle there?",
+  "fact": "In H. G. Wells's novel The Sleeper Awakes, Roehampton is one of London's Flying Stages, simple future airports, and the scene of a major battle.",
+  "source": "Wikipedia: Roehampton",
+  "year": 1899,
+  "topic": "books",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-scio-house-chios",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Scio House, Putney Heath",
+  "points": [
+   [
+    51.4472,
+    -0.2322,
+    350
+   ]
+  ],
+  "line": "Did you know, a Putney mansion was named after a Greek island by the merchant who built it?",
+  "fact": "Scio House in Putney was built by Eustratios Ralli, of a family of Greek merchants, and named after their birthplace, the island of Chios.",
+  "source": "Wikipedia: Scio House Hospital",
+  "year": 1860,
+  "topic": "people",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-nuns-on-the-run-hospital",
+  "kind": "modern",
+  "score": 6,
+  "place": "Putney Hospital, Putney",
+  "points": [
+   [
+    51.46901,
+    -0.2286,
+    300
+   ]
+  ],
+  "line": "Did you know, the 1990 film Nuns on the Run was partly filmed at Putney Hospital?",
+  "fact": "Putney Hospital, which closed in 2002, was used for outdoor scenes in Nuns on the Run, a 1990 film with Eric Idle and Robbie Coltrane.",
+  "source": "Wikipedia: Putney Hospital",
+  "year": 1990,
+  "topic": "film",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-hawkins-dinosaur-grave",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Putney Lower Common Cemetery, Putney",
+  "points": [
+   [
+    51.4695,
+    -0.2323,
+    300
+   ]
+  ],
+  "line": "Did you know, the sculptor of Crystal Palace's dinosaurs is buried in a small Putney cemetery?",
+  "fact": "Benjamin Waterhouse Hawkins, the sculptor who designed and made the dinosaurs in Crystal Palace Park, is buried in Putney Lower Common Cemetery.",
+  "source": "Wikipedia: Putney Lower Common Cemetery",
+  "year": 1894,
+  "topic": "art",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-all-saints-calcutta",
+  "kind": "victorian",
+  "score": 6,
+  "place": "All Saints' Church, Putney Common",
+  "points": [
+   [
+    51.46714,
+    -0.22874,
+    300
+   ]
+  ],
+  "line": "Did you know, seven windows in a Putney church use designs first drawn for a church in Calcutta?",
+  "fact": "Seven windows by the design firm Morris & Co. in All Saints Church, Putney Common, reuse designs drawn in 1874 for a church in Calcutta.",
+  "source": "Wikipedia: All Saints' Church, Putney Common",
+  "year": 1874,
+  "topic": "art",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-polish-church-lease",
+  "kind": "modern",
+  "score": 6,
+  "place": "St John the Evangelist, Putney",
+  "points": [
+   [
+    51.4599,
+    -0.21937,
+    300
+   ]
+  ],
+  "line": "Did you know, Polish Catholics' rent on one Putney church helped rebuild another after a fire?",
+  "fact": "Polish Catholics paid £80,000 to lease St John's, a closed Putney church, in 1977. The money rebuilt St Mary's, Putney, after a fire.",
+  "source": "Wikipedia: Polish Church of St John the Evangelist, Putney",
+  "year": 1977,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-east-putney-one-pound",
+  "kind": "modern",
+  "score": 7,
+  "place": "East Putney station, Putney",
+  "points": [
+   [
+    51.4587,
+    -0.2113,
+    300
+   ]
+  ],
+  "line": "Did you know, the railway line through East Putney station was sold to the Underground for £1?",
+  "fact": "In 1994 British Rail sold the line through East Putney station to London Underground for £1.",
+  "source": "Wikipedia: East Putney tube station",
+  "year": 1994,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-carol-kenilworth-court",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kenilworth Court, Putney",
+  "points": [
+   [
+    51.4661,
+    -0.21579,
+    300
+   ]
+  ],
+  "line": "Did you know, a future King of Romania lived in a Putney flat with his staff next door?",
+  "fact": "Before he became King of Romania in 1930, Crown Prince Carol lived in Flat 113 of Kenilworth Court, Putney, with his staff in Flat 112.",
+  "source": "Wikipedia: Kenilworth Court",
+  "year": 1925,
+  "topic": "royals",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "ww-wolsey-putney-hill-ring",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Putney Hill, Putney",
+  "points": [
+   [
+    51.46018,
+    -0.21699,
+    500
+   ]
+  ],
+  "line": "Did you know, Cardinal Wolsey knelt in joy on Putney Hill when Henry VIII sent him a ring?",
+  "fact": "In 1529 Cardinal Wolsey, out of Henry VIII's favour, was riding up Putney Hill when the king sent him a ring. He leapt off his mule and knelt for joy.",
+  "source": "Wikipedia: Putney",
+  "year": 1529,
+  "topic": "royals",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "ww-booth-pleasure-seeking",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Putney Hill, Putney",
+  "points": [
+   [
+    51.46018,
+    -0.21699,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1900 a social researcher found Putney's well-off hardly went to church?",
+  "fact": "In 1900 the social researcher Charles Booth found the well-off of Putney Hill hardly went to church. He called it pleasure-seeking Putney.",
+  "source": "Wikipedia: Putney",
+  "year": 1900,
+  "topic": "everyday",
+  "area": "Wandsworth",
+  "rough": true
+ },
+ {
+  "id": "wm9-garrat-mock-elections",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Leather Bottle, Garratt Lane, Earlsfield",
+  "points": [
+   [
+    51.43685,
+    -0.18727,
+    300
+   ]
+  ],
+  "line": "Did you know, Earlsfield's joke elections for a Mayor of Garratt began over dinner at a pub?",
+  "fact": "The mock Garrat Elections, a joke vote for a Mayor of Garratt, were begun by Wandsworth boatmen dining at the Leather Bottle, an Earlsfield pub.",
+  "source": "Wikipedia: Leather Bottle, Earlsfield",
+  "year": 1781,
+  "topic": "traditions",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-garratt-lane-name-swap",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Garratt Lane, Tooting",
+  "points": [
+   [
+    51.4276,
+    -0.168,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, two streets near Tooting Broadway swapped names because people kept mixing them up?",
+  "fact": "The south end of Garratt Lane, by Tooting Broadway, was once Garratt Terrace. Many people called it Garratt Lane, so the two streets swapped names.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1900,
+  "topic": "names",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-corruganza-strike",
+  "kind": "modern",
+  "score": 7,
+  "place": "582 Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4392,
+    -0.1868,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a 1908 strike by Garratt Lane boxmakers was a key moment for women's rights at work?",
+  "fact": "In 1908 boxmakers at the Corruganza box works on Garratt Lane, Summerstown, went on strike, a key moment in the fight for women's rights at work.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1908,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-bolan-summerstown",
+  "kind": "modern",
+  "score": 7,
+  "place": "Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the singer Marc Bolan washed dishes at a Tooting Wimpy bar as a teenager?",
+  "fact": "From 1961 the teenage Marc Feld, later the singer Marc Bolan, lived in Summerstown. He washed dishes at a Tooting Wimpy bar and busked outside a pub.",
+  "source": "Wikipedia: Summerstown, London",
+  "year": 1961,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-copenhagen-running-grounds",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Copenhagen Running Grounds, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, from 1853 Summerstown had a major venue for foot races?",
+  "fact": "From 1853 to 1864 Summerstown, south of Earlsfield, had the Copenhagen Running Grounds, a major venue for pedestrianism, or racing on foot.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1853,
+  "topic": "sport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-airfix-haldane-place",
+  "kind": "modern",
+  "score": 7,
+  "place": "Haldane Place, Earlsfield",
+  "points": [
+   [
+    51.4439,
+    -0.1854,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Airfix model kits were made in Earlsfield from 1939 to 1981?",
+  "fact": "From 1939 to 1981 Airfix, the model kit maker, had its main factory at Haldane Place in Earlsfield, near the River Wandle.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1939,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-frame-foods-factory",
+  "kind": "modern",
+  "score": 6,
+  "place": "Standen Road, Southfields",
+  "points": [
+   [
+    51.4465,
+    -0.1931,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Southfields street had a baby food factory with its slogan in green tiles?",
+  "fact": "In 1904 Frame Foods, a baby food company, opened a factory on Standen Road in Southfields, with green tiles and the slogan Nourish and Flourish.",
+  "source": "Wikipedia: Southfields",
+  "year": 1904,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-southfields-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Southfields",
+  "points": [
+   [
+    51.4465,
+    -0.1931,
+    600
+   ]
+  ],
+  "line": "Did you know, Southfields is named after the south field of a medieval estate?",
+  "fact": "Southfields was the South Field of Dunsford, a medieval estate. Its North Field, by West Hill, lives on in a short road named Northfields.",
+  "source": "Wikipedia: Southfields",
+  "year": 1247,
+  "topic": "names",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-kgp-soviet-spy",
+  "kind": "modern",
+  "score": 8,
+  "place": "King George's Park, Wandsworth",
+  "points": [
+   [
+    51.4489,
+    -0.19417,
+    600
+   ]
+  ],
+  "line": "Did you know, a Soviet spy was arrested in a Wandsworth park in 1952?",
+  "fact": "In June 1952 Special Branch police arrested William Martin Marshall, a Soviet agent, in King George's Park, Wandsworth.",
+  "source": "Wikipedia: King George's Park",
+  "year": 1952,
+  "topic": "secrets",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-kgp-prefabs",
+  "kind": "modern",
+  "score": 7,
+  "place": "King George's Park, Wandsworth",
+  "points": [
+   [
+    51.4489,
+    -0.19417,
+    600
+   ]
+  ],
+  "line": "Did you know, about 400 people once lived in prefab houses in the middle of a Wandsworth park?",
+  "fact": "After World War II nearly 100 prefab houses filled the middle of King George's Park, Wandsworth, home to about 400 people for 18 years.",
+  "source": "Wikipedia: King George's Park",
+  "year": 1946,
+  "topic": "everyday",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-quaker-joan-stringer",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Quaker Meeting House, Wandsworth",
+  "points": [
+   [
+    51.45651,
+    -0.1918,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth's Quakers first met in sheds rented from a woman called Joan Stringer?",
+  "fact": "In 1673 Wandsworth's Quakers began meeting in sheds and a small house rented from Joan Stringer. A 1697 stone named her the giver of the ground.",
+  "source": "Wikipedia: Wandsworth Quaker Meeting House",
+  "year": 1673,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-quaker-penn",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Quaker Meeting House, Wandsworth",
+  "points": [
+   [
+    51.45651,
+    -0.1918,
+    300
+   ]
+  ],
+  "line": "Did you know, William Penn, who founded Pennsylvania, was one of Wandsworth's early Quakers?",
+  "fact": "William Penn, later the founder of Pennsylvania, was one of the early Quakers meeting in Wandsworth, on the site of its 1778 Quaker meeting house.",
+  "source": "Wikipedia: Wandsworth Quaker Meeting House",
+  "year": 1673,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-mount-nod-huguenots",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Mount Nod, East Hill, Wandsworth",
+  "points": [
+   [
+    51.45815,
+    -0.18343,
+    300
+   ]
+  ],
+  "line": "Did you know, a burial ground on East Hill was for refugees who made Wandsworth famous for hats?",
+  "fact": "Mount Nod, a burial ground on East Hill, Wandsworth, opened in 1687 for Huguenots, Protestant refugees from France who made the town famous for hats.",
+  "source": "Wikipedia: Huguenot Burial Site",
+  "year": 1687,
+  "topic": "people",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-coat-of-arms-tears",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town Hall, Wandsworth",
+  "points": [
+   [
+    51.45741,
+    -0.19105,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth's coat of arms has blue drops for the tears of refugees?",
+  "fact": "Wandsworth's coat of arms, on the front of its town hall, has blue drops for the tears of French Huguenot refugees, who arrived in 1685.",
+  "source": "Wikipedia: Metropolitan Borough of Wandsworth",
+  "year": 1901,
+  "topic": "design",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-villers-plouich",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town Hall, Wandsworth",
+  "points": [
+   [
+    51.45741,
+    -0.19105,
+    300
+   ]
+  ],
+  "line": "Did you know, Wandsworth adopted a village in France after World War I?",
+  "fact": "After World War I, Wandsworth adopted Villers-Plouich, a village in northern France freed by the Wandsworth Battalion, and gave money to rebuild it.",
+  "source": "Wikipedia: London Borough of Wandsworth",
+  "year": 1918,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-all-saints-italy",
+  "kind": "medieval",
+  "score": 6,
+  "place": "All Saints Church, Wandsworth",
+  "points": [
+   [
+    51.4576,
+    -0.19539,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1234 the man holding Wandsworth's parish church held one in Italy too?",
+  "fact": "In 1234 John de Panormo was given special leave to hold All Saints, Wandsworth's parish church, and a church in Italy at the same time.",
+  "source": "Wikipedia: All Saints Church, Wandsworth",
+  "year": 1234,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-black-sea-windmill",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wandsworth Common Windmill, Wandsworth Common",
+  "points": [
+   [
+    51.45497,
+    -0.17634,
+    400
+   ]
+  ],
+  "line": "Did you know, Wandsworth Common's windmill was built to drain a railway cutting?",
+  "fact": "Wandsworth Common's windmill was built in 1837 to drain a railway cutting. It pumped the water into a lake on the common called the Black Sea.",
+  "source": "Wikipedia: Wandsworth Common Windmill",
+  "year": 1837,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-newfoundland-graves",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wandsworth Cemetery, Earlsfield",
+  "points": [
+   [
+    51.44491,
+    -0.18314,
+    400
+   ]
+  ],
+  "line": "Did you know, an Earlsfield cemetery holds a large group of First World War soldiers from Newfoundland?",
+  "fact": "Wandsworth Cemetery, Earlsfield, holds nearly 600 war graves, with a large group of Royal Newfoundland Regiment soldiers of the First World War.",
+  "source": "Wikipedia: Wandsworth Cemetery",
+  "year": 1918,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-earlsfield-name",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Earlsfield station, Earlsfield",
+  "points": [
+   [
+    51.4424,
+    -0.1877,
+    400
+   ]
+  ],
+  "line": "Did you know, Earlsfield is named after a house, thanks to a deal over its railway station?",
+  "fact": "Earlsfield is named after a house. The Davis family sold land for the station on condition it took their house's name, and it opened in 1884.",
+  "source": "Wikipedia: Earlsfield railway station",
+  "year": 1884,
+  "topic": "names",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-corelli-earlsfield",
+  "kind": "modern",
+  "score": 6,
+  "place": "Earlsfield",
+  "points": [
+   [
+    51.4439,
+    -0.1854,
+    600
+   ]
+  ],
+  "line": "Did you know, Captain Corelli's Mandolin was written in Earlsfield?",
+  "fact": "The novelist Louis de Bernières wrote his book Captain Corelli's Mandolin while living in Earlsfield, south London.",
+  "source": "Wikipedia: Earlsfield",
+  "year": 1994,
+  "topic": "books",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-southside-greyhound",
+  "kind": "modern",
+  "score": 6,
+  "place": "Southside, Wandsworth",
+  "points": [
+   [
+    51.4547,
+    -0.19361,
+    350
+   ]
+  ],
+  "line": "Did you know, Wandsworth's shopping centre was built on a greyhound stadium?",
+  "fact": "Southside, Wandsworth's shopping centre, opened in 1971 as the Arndale Centre on the site of the Wandsworth Greyhound Stadium, which seated 20,000.",
+  "source": "Wikipedia: Southside Wandsworth",
+  "year": 1971,
+  "topic": "sport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-arndale-dark-walkways",
+  "kind": "modern",
+  "score": 6,
+  "place": "Southside, Wandsworth",
+  "points": [
+   [
+    51.4547,
+    -0.19361,
+    350
+   ]
+  ],
+  "line": "Did you know, the Wandsworth Arndale Centre kept its walkways dark on purpose?",
+  "fact": "The Wandsworth Arndale Centre, later Southside, kept its walkways dark on purpose, so the lights of its shops would shine out.",
+  "source": "Wikipedia: Southside Wandsworth",
+  "year": 1971,
+  "topic": "shops",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-wandle-water-wheels",
+  "kind": "georgian",
+  "score": 7,
+  "place": "River Wandle, Wandsworth",
+  "points": [
+   [
+    51.45938,
+    -0.19357,
+    600
+   ]
+  ],
+  "line": "Did you know, the River Wandle once turned 68 water wheels?",
+  "fact": "The River Wandle, which reaches the Thames at Wandsworth, once powered 68 water wheels, for mills making mostly tobacco and textiles.",
+  "source": "Wikipedia: River Wandle",
+  "year": 1800,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-dutch-kettles",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "line": "Did you know, Dutchmen were making kettles and frying pans in Summerstown by 1631?",
+  "fact": "By 1631 Dutchmen were making kettles and frying pans in Summerstown, where mills lined the River Wandle.",
+  "source": "Wikipedia: Summerstown, London",
+  "year": 1631,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-sidney-lewis",
+  "kind": "modern",
+  "score": 8,
+  "place": "934 Garratt Lane, Summerstown",
+  "points": [
+   [
+    51.4347,
+    -0.18586,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Garratt Lane boy born in 1903 was a soldier in the First World War?",
+  "fact": "Sidney Lewis of 934 Garratt Lane, Summerstown, was born in 1903 and became one of the youngest British soldiers of the First World War.",
+  "source": "Wikipedia: Garratt Lane",
+  "year": 1916,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-springfield-asylum",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Springfield Hospital, Tooting",
+  "points": [
+   [
+    51.4385,
+    -0.1766,
+    400
+   ]
+  ],
+  "line": "Did you know, Springfield Hospital opened in 1840 as an asylum for poor people?",
+  "fact": "Springfield Hospital in Tooting opened in 1840 as the Surrey County Pauper Lunatic Asylum, for the poor. At its peak it held 2,000 patients.",
+  "source": "Wikipedia: Springfield University Hospital",
+  "year": 1840,
+  "topic": "everyday",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-wandsworth-town-gelignite",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wandsworth Town station, Wandsworth",
+  "points": [
+   [
+    51.4609,
+    -0.1879,
+    300
+   ]
+  ],
+  "line": "Did you know, burglars blew open the safe at Wandsworth Town station in 1958 and found just £10?",
+  "fact": "In 1958 burglars used gelignite, an explosive, to blow open the safe at Wandsworth Town station. It held just £10.",
+  "source": "Wikipedia: Wandsworth Town railway station",
+  "year": 1958,
+  "topic": "crime",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-battersea-bridge-toll-murder",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, a toll collector watched a murder on Battersea Bridge and did nothing?",
+  "fact": "In 1844 a woman was murdered on the old wooden Battersea Bridge in view of a toll collector. He didn't step in, as both people had paid to cross.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1844,
+  "topic": "crime",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-whistler-which-bridge",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, a judge asked the painter Whistler which part of his Battersea Bridge picture was the bridge?",
+  "fact": "At the painter James McNeill Whistler's 1878 libel case, the judge looked at his painting of old Battersea Bridge and asked which part was the bridge.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1878,
+  "topic": "art",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-battersea-bridge-tram-tracks",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea Bridge, Battersea",
+  "points": [
+   [
+    51.48111,
+    -0.1725,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1950 only its tram tracks held Battersea Bridge together after a ship hit it?",
+  "fact": "In 1950 a coal ship hit Battersea Bridge so hard that only the tram tracks held it together. The bridge was shut until January 1951.",
+  "source": "Wikipedia: Battersea Bridge",
+  "year": 1950,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-grove-vitamin-a",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grove Hospital, Tooting",
+  "points": [
+   [
+    51.4278,
+    -0.1684,
+    400
+   ]
+  ],
+  "line": "Did you know, work at a Tooting fever hospital showed vitamin A saves children from measles?",
+  "fact": "In 1932 Joseph Bramhall Ellison, working at the Grove, a Tooting fever hospital, found that vitamin A greatly cuts children's deaths from measles.",
+  "source": "Wikipedia: Grove Hospital",
+  "year": 1932,
+  "topic": "science",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-cohen-tooting-market",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Market, Tooting",
+  "points": [
+   [
+    51.42901,
+    -0.16596,
+    300
+   ]
+  ],
+  "line": "Did you know, the founder of Tesco traded in Tooting Market?",
+  "fact": "In the early 1930s Jack Cohen, who went on to found the supermarket chain Tesco, traded at Tooting Market as Bargain Centres.",
+  "source": "Wikipedia: Tooting Market",
+  "year": 1930,
+  "topic": "shops",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-watkins-wem",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Market, Tooting",
+  "points": [
+   [
+    51.42901,
+    -0.16596,
+    300
+   ]
+  ],
+  "line": "Did you know, a Tooting Market record stall led to the speaker stacks of 1960s music?",
+  "fact": "Charlie Watkins opened a record stall in Tooting Market in 1949. He went on to found WEM, maker of the PA systems and speaker stacks of 1960s music.",
+  "source": "Wikipedia: Tooting Market",
+  "year": 1949,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-falcon-robert-death",
+  "kind": "georgian",
+  "score": 7,
+  "place": "The Falcon, St John's Hill, Battersea",
+  "points": [
+   [
+    51.4639,
+    -0.16823,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea inn once had a landlord called Robert Death?",
+  "fact": "Robert Death was landlord of the Falcon, an inn at the foot of St John's Hill, Battersea. A comic poem of 1785 and a later cartoon played on his name.",
+  "source": "Wikipedia: The Falcon, Battersea",
+  "year": 1785,
+  "topic": "people",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-sacred-heart-penzance",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Sacred Heart Church, Battersea",
+  "points": [
+   [
+    51.47401,
+    -0.17292,
+    300
+   ]
+  ],
+  "line": "Did you know, Battersea's first Sacred Heart church was made of iron and ended up in Penzance?",
+  "fact": "Sacred Heart, a Catholic church in Battersea, began as an iron church. When the brick church opened in 1893, the iron one was moved to Penzance.",
+  "source": "Wikipedia: Sacred Heart Church, Battersea",
+  "year": 1893,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-saklatvala-mp",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea",
+  "points": [
+   [
+    51.46377,
+    -0.16771,
+    600
+   ]
+  ],
+  "line": "Did you know, Battersea elected a Communist MP born in Bombay in 1922?",
+  "fact": "In 1922 Battersea elected Shapurji Saklatvala, a Communist born in Bombay, as its MP. He was one of only 2 Communist members of Parliament.",
+  "source": "Wikipedia: Battersea",
+  "year": 1922,
+  "topic": "politics",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-cathy-come-home",
+  "kind": "modern",
+  "score": 7,
+  "place": "Winstanley Estate, Battersea",
+  "points": [
+   [
+    51.4653,
+    -0.1763,
+    400
+   ]
+  ],
+  "line": "Did you know, Ken Loach filmed much of Cathy Come Home around a Battersea estate?",
+  "fact": "The director Ken Loach shot much of his 1966 drama Cathy Come Home on and around the Winstanley Estate, next to Clapham Junction station.",
+  "source": "Wikipedia: Winstanley and York Road Estate",
+  "year": 1966,
+  "topic": "film",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "wm9-arding-human-league",
+  "kind": "modern",
+  "score": 7,
+  "place": "Arding & Hobbs, Battersea",
+  "points": [
+   [
+    51.46348,
+    -0.16738,
+    300
+   ]
+  ],
+  "line": "Did you know, the band the Human League made a Battersea department store home to the last man alive?",
+  "fact": "In a music video by the band the Human League, the singer is the last person alive in London, living in Arding & Hobbs, a Battersea department store.",
+  "source": "Wikipedia: Arding & Hobbs",
+  "year": 1984,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-power-bbc2-fire",
+  "kind": "modern",
+  "score": 9,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, a fire at Battersea Power Station held up the launch of BBC2 in 1964?",
+  "fact": "On 20 April 1964 a fire at Battersea Power Station cut power across London. BBC2, a new television channel due to start that night, began next day.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1964,
+  "topic": "secrets",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-power-flat-irons",
+  "kind": "modern",
+  "score": 7,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, Battersea Power Station's coal came on ships whose funnels folded down to pass under bridges?",
+  "fact": "Battersea Power Station's coal came by sea on ships called flat-irons. Their funnels and masts folded down to slip under the Thames bridges.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1935,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-power-theme-park",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battersea Power Station, Nine Elms",
+  "points": [
+   [
+    51.4811,
+    -0.14444,
+    350
+   ]
+  ],
+  "line": "Did you know, Alton Towers once bought Battersea Power Station to build an indoor theme park?",
+  "fact": "In 1987 Alton Towers bought Battersea Power Station for an indoor theme park. The roof was ripped off, then money ran out and work stopped in 1989.",
+  "source": "Wikipedia: Battersea Power Station",
+  "year": 1987,
+  "topic": "buildings",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-24th-memorial-free",
+  "kind": "modern",
+  "score": 6,
+  "place": "24th Division War Memorial, Battersea Park",
+  "points": [
+   [
+    51.4805,
+    -0.1538,
+    300
+   ]
+  ],
+  "line": "Did you know, the artist behind a Battersea Park war memorial worked for free and bought its stone himself?",
+  "fact": "Eric Kennington, a soldier turned war artist, made the 24th Division war memorial in Battersea Park for free, and paid £300 for its stone himself.",
+  "source": "Wikipedia: 24th Division War Memorial",
+  "year": 1924,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-all-saints-pavarotti",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Saints Church, Tooting",
+  "points": [
+   [
+    51.43037,
+    -0.1574,
+    300
+   ]
+  ],
+  "line": "Did you know, Pavarotti made recordings in a Tooting parish church?",
+  "fact": "In the 1980s and 1990s the opera singers Luciano Pavarotti, Kiri te Kanawa and Plácido Domingo all made recordings at All Saints Church in Tooting.",
+  "source": "Wikipedia: All Saints Church, Tooting",
+  "year": 1990,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-antiviv-hospital",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Battersea General Hospital, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.4751,
+    -0.164,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea hospital refused to hire any doctor who backed animal experiments?",
+  "fact": "The National Anti-Vivisection Hospital in Battersea, founded in 1896, banned animal experiments and wouldn't hire any doctor who approved of them.",
+  "source": "Wikipedia: Battersea General Hospital",
+  "year": 1896,
+  "topic": "science",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-brown-dog-guard",
+  "kind": "modern",
+  "score": 9,
+  "place": "Latchmere Recreation Ground, Battersea",
+  "points": [
+   [
+    51.472,
+    -0.162,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea statue of a dog needed police guarding day and night?",
+  "fact": "A 1906 statue of a dog used in experiments, in Latchmere Recreation Ground, Battersea, was attacked so often it needed a 24-hour police guard.",
+  "source": "Wikipedia: Brown Dog affair",
+  "year": 1906,
+  "topic": "science",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-latchmere-street-names",
+  "kind": "modern",
+  "score": 6,
+  "place": "Latchmere Estate, Battersea",
+  "points": [
+   [
+    51.4716,
+    -0.16162,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea council estate named its streets Freedom and Reform?",
+  "fact": "The Latchmere Estate, Battersea council homes of 1903, got streets named Freedom and Reform, after the radical politics of the council behind it.",
+  "source": "Wikipedia: Latchmere Estate",
+  "year": 1903,
+  "topic": "politics",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-shaftesbury-no-pub",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Shaftesbury Park Estate, Battersea",
+  "points": [
+   [
+    51.469,
+    -0.155,
+    400
+   ]
+  ],
+  "line": "Did you know, a Battersea estate of 1,200 homes was planned with no pub on purpose?",
+  "fact": "The Shaftesbury Park Estate in Battersea, about 1,200 homes for working people built in the 1870s, was planned with no pub, to keep cheap drink away.",
+  "source": "Wikipedia: Shaftesbury Park Estate",
+  "year": 1873,
+  "topic": "everyday",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-albert-palace-free-park",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Albert Palace, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.476,
+    -0.15309,
+    300
+   ]
+  ],
+  "line": "Did you know, a giant glass palace by Battersea Park failed because the park opposite was free?",
+  "fact": "The Albert Palace, a glass hall from a Dublin exhibition, reopened by Battersea Park in 1885. It shut by 1888: it charged entry; the park was free.",
+  "source": "Wikipedia: The Albert Palace",
+  "year": 1885,
+  "topic": "buildings",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-york-mansions-maids",
+  "kind": "victorian",
+  "score": 6,
+  "place": "York Mansions, Prince of Wales Drive, Battersea",
+  "points": [
+   [
+    51.476,
+    -0.15317,
+    300
+   ]
+  ],
+  "line": "Did you know, maids in a smart Battersea block had to use a toilet out on the balcony?",
+  "fact": "York Mansions, flats by Battersea Park begun in 1897, gave each maid her own toilet, but outside on the kitchen balcony, and no bathroom.",
+  "source": "Wikipedia: York Mansions",
+  "year": 1897,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-marco-polo-mints",
+  "kind": "modern",
+  "score": 7,
+  "place": "Marco Polo House, Queenstown Road, Battersea",
+  "points": [
+   [
+    51.4801,
+    -0.1485,
+    300
+   ]
+  ],
+  "line": "Did you know, a satellite television company announced its Battersea move with Polo mints?",
+  "fact": "In 1990 BSB, a satellite television company, sent contacts Polo mints, not change-of-address cards, to mark its move to Marco Polo House, Battersea.",
+  "source": "Wikipedia: Marco Polo House",
+  "year": 1990,
+  "topic": "shops",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-penge-in-battersea",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Lavender Hill, Battersea",
+  "points": [
+   [
+    51.4648,
+    -0.1607,
+    600
+   ]
+  ],
+  "line": "Did you know, Penge was once part of Battersea, though miles away from it?",
+  "fact": "Until 1866 Penge, a hamlet miles from Battersea, was a detached part of the old parish of Battersea.",
+  "source": "Wikipedia: Metropolitan Borough of Battersea",
+  "year": 1866,
+  "topic": "names",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-electric-house-showroom",
+  "kind": "modern",
+  "score": 6,
+  "place": "Electric House, Lavender Hill, Battersea",
+  "points": [
+   [
+    51.46428,
+    -0.16487,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea showroom of 1927 had eight model rooms to sell people on electricity?",
+  "fact": "Electric House, a Battersea council showroom of 1927 on Lavender Hill, had eight model rooms, bathroom to kitchen, to sell people on electricity.",
+  "source": "Wikipedia: Electric House, Battersea",
+  "year": 1927,
+  "topic": "invention",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-devas-matterhorn",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Devas Club, Stormont Road, Battersea",
+  "points": [
+   [
+    51.46492,
+    -0.15648,
+    300
+   ]
+  ],
+  "line": "Did you know, a Battersea youth club began above a coffee shop in 1884?",
+  "fact": "The Devas Club, a Battersea youth club, began in 1884 above a coffee shop. When its founder died on the Matterhorn, his father paid to keep it going.",
+  "source": "Wikipedia: Devas Club",
+  "year": 1884,
+  "topic": "people",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-ascension-no-tower",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Ascension, Lavender Hill, Battersea",
+  "points": [
+   [
+    51.4655,
+    -0.1574,
+    300
+   ]
+  ],
+  "line": "Did you know, a Lavender Hill church lost its tower because the architect overspent on the foundations?",
+  "fact": "The Ascension, a church on Lavender Hill, never got its planned tower. Its architect, James Brooks, spent too much on foundations and was dismissed.",
+  "source": "Wikipedia: The Ascension, Lavender Hill",
+  "year": 1874,
+  "topic": "buildings",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-pimlico-station-battersea",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Chelsea Bridge, Battersea",
+  "points": [
+   [
+    51.4823,
+    -0.1486,
+    300
+   ]
+  ],
+  "line": "Did you know, Pimlico station, opened in 1858, was not in Pimlico at all?",
+  "fact": "Pimlico station, opened in 1858, wasn't in Pimlico. It was across the river in Battersea, so Pimlico people had to cross Chelsea Bridge to reach it.",
+  "source": "Wikipedia: Pimlico railway station",
+  "year": 1858,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-vauxhall-motors-nine-elms",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Wandsworth Road, Nine Elms",
+  "points": [
+   [
+    51.4818,
+    -0.14437,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Vauxhall Motors started out in Nine Elms in 1857?",
+  "fact": "Vauxhall Motors began in Nine Elms in 1857 as Alex Wilson and Company, started by a Scottish engineer. It stayed until it moved to Luton in 1907.",
+  "source": "Wikipedia: Nine Elms",
+  "year": 1857,
+  "topic": "invention",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-nine-elms-terminus",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Nine Elms station site, Nine Elms",
+  "points": [
+   [
+    51.4846,
+    -0.1278,
+    300
+   ]
+  ],
+  "line": "Did you know, trains from Southampton once stopped at Nine Elms, and passengers went on by boat?",
+  "fact": "From 1838 to 1848 the railway from Southampton ended at Nine Elms, so passengers finished the trip into central London by road or by steam boat.",
+  "source": "Wikipedia: Nine Elms railway station",
+  "year": 1838,
+  "topic": "transport",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-seax-beagnoth",
+  "kind": "saxon",
+  "score": 8,
+  "place": "Thames foreshore, Battersea",
+  "points": [
+   [
+    51.4842,
+    -0.14387,
+    400
+   ]
+  ],
+  "line": "Did you know, a labourer found an Anglo-Saxon knife carved with a whole runic alphabet in the Thames at Battersea?",
+  "fact": "In 1857 a labourer found a 10th-century Anglo-Saxon knife in the Thames near Battersea. Its blade is inlaid with the whole Anglo-Saxon runic alphabet.",
+  "source": "Wikipedia: Seax of Beagnoth",
+  "year": 950,
+  "topic": "ancient",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-bedford-clash-u2",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Bedford, Bedford Hill, Balham",
+  "points": [
+   [
+    51.44268,
+    -0.14928,
+    300
+   ]
+  ],
+  "line": "Did you know, the Clash and U2 played early gigs at a Balham pub?",
+  "fact": "The bands the Clash and U2 both played early gigs at the Bedford, a pub on Bedford Hill in Balham.",
+  "source": "Wikipedia: The Bedford, Balham",
+  "year": 1980,
+  "topic": "music",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-bedford-bravo-inquest",
+  "kind": "victorian",
+  "score": 7,
+  "place": "The Bedford, Bedford Hill, Balham",
+  "points": [
+   [
+    51.44268,
+    -0.14928,
+    300
+   ]
+  ],
+  "line": "Did you know, a Balham pub hosted the inquest into a poisoning that was never solved?",
+  "fact": "In 1876 the Bedford, a Balham pub, held the inquest into the death of the lawyer Charles Bravo, poisoned at home. His murder was never solved.",
+  "source": "Wikipedia: The Bedford, Balham",
+  "year": 1876,
+  "topic": "crime",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-balham-gateway-monkee",
+  "kind": "modern",
+  "score": 7,
+  "place": "Balham",
+  "points": [
+   [
+    51.4434,
+    -0.1525,
+    600
+   ]
+  ],
+  "line": "Did you know, one of the Monkees directed a film of a comedy sketch mocking Balham?",
+  "fact": "In 1979 Micky Dolenz of the band the Monkees filmed Balham, Gateway to the South, an old comedy sketch spoofing travel films with Balham's sights.",
+  "source": "Wikipedia: Balham",
+  "year": 1979,
+  "topic": "comedy",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-balham-bus-crater",
+  "kind": "modern",
+  "score": 7,
+  "place": "Balham station, Balham High Road, Balham",
+  "points": [
+   [
+    51.44342,
+    -0.15318,
+    300
+   ]
+  ],
+  "line": "Did you know, a bus fell into a bomb crater on Balham High Road in 1940?",
+  "fact": "In October 1940 a bomb blew a crater in Balham High Road and a number 88 bus fell in. All on board got off first. It took two weeks to haul it out.",
+  "source": "Wikipedia: Balham",
+  "year": 1940,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-du-cane-court-rumour",
+  "kind": "modern",
+  "score": 7,
+  "place": "Du Cane Court, Balham High Road, Balham",
+  "points": [
+   [
+    51.4415,
+    -0.15681,
+    300
+   ]
+  ],
+  "line": "Did you know, people said German bombers spared a Balham block of flats on purpose?",
+  "fact": "In the Second World War some thought Du Cane Court, a vast Balham block of flats, escaped bombs as it was meant for officers after a German invasion.",
+  "source": "Wikipedia: Du Cane Court",
+  "year": 1940,
+  "topic": "war",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-mcc-sistova-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Sistova Road, Balham",
+  "points": [
+   [
+    51.4438,
+    -0.14724,
+    400
+   ]
+  ],
+  "line": "Did you know, a 1970s church mainly for gay and lesbian worshippers made its home in Balham?",
+  "fact": "MCC London, a church founded in 1972 mainly for gay, lesbian and transgender worshippers, made its home on Sistova Road in Balham.",
+  "source": "Wikipedia: Metropolitan Community Church London",
+  "year": 1972,
+  "topic": "religion",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-lido-unemployed-men",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Bec Lido, Tooting Bec Common",
+  "points": [
+   [
+    51.4317,
+    -0.13917,
+    400
+   ]
+  ],
+  "line": "Did you know, Tooting Bec Lido was dug to give jobless men work?",
+  "fact": "Tooting Bec Lido, an open-air pool on Tooting Bec Common, was dug to give unemployed local men work, an idea of Tooting's rector. It opened in 1906.",
+  "source": "Wikipedia: Tooting Bec Lido",
+  "year": 1906,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-lido-women-one-morning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting Bec Lido, Tooting Bec Common",
+  "points": [
+   [
+    51.4317,
+    -0.13917,
+    400
+   ]
+  ],
+  "line": "Did you know, women could swim at Tooting Bec Lido only one morning a week?",
+  "fact": "When Tooting Bec Lido opened in 1906, women and girls could swim there only one morning a week. Mixed bathing didn't start until 1931.",
+  "source": "Wikipedia: Tooting Bec Lido",
+  "year": 1906,
+  "topic": "everyday",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-citizen-smith-tooting",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tooting",
+  "points": [
+   [
+    51.428,
+    -0.165,
+    600
+   ]
+  ],
+  "line": "Did you know, a BBC comedy made Freedom for Tooting a catchphrase?",
+  "fact": "Citizen Smith, a BBC comedy that began in 1977, made Freedom for Tooting a catchphrase. Its hero, Wolfie Smith, led the made-up Tooting Popular Front.",
+  "source": "Wikipedia: Tooting",
+  "year": 1977,
+  "topic": "comedy",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-tooting-common-elizabeth-oaks",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Tooting Bec Common",
+  "points": [
+   [
+    51.4333,
+    -0.14472,
+    600
+   ]
+  ],
+  "line": "Did you know, Tooting Bec Common's first recorded avenue was planted for a visit by Elizabeth I?",
+  "fact": "The first recorded avenue of trees on Tooting Bec Common was a line of oaks planted to mark a visit by Elizabeth I in 1600.",
+  "source": "Wikipedia: Tooting Commons",
+  "year": 1600,
+  "topic": "royals",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-doctor-johnson-avenue",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Doctor Johnson Avenue, Tooting Bec Common",
+  "points": [
+   [
+    51.4333,
+    -0.14472,
+    600
+   ]
+  ],
+  "line": "Did you know, Doctor Johnson is reputed to have walked a Tooting Bec Common path to visit Hester Thrale?",
+  "fact": "Doctor Johnson Avenue on Tooting Bec Common was a path the dictionary maker Doctor Johnson is reputed to have walked to see his friend Hester Thrale.",
+  "source": "Wikipedia: Tooting Commons",
+  "year": 1770,
+  "topic": "books",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-streatham-park-peace",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Streatham Park, Furzedown",
+  "points": [
+   [
+    51.428,
+    -0.142,
+    500
+   ]
+  ],
+  "line": "Did you know, peace with France was negotiated at a mansion in Furzedown in 1783?",
+  "fact": "Streatham Park, a Georgian mansion in Furzedown, was leased by the prime minister Lord Shelburne. In 1783 it hosted the talks for peace with France.",
+  "source": "Wikipedia: Streatham Park",
+  "year": 1783,
+  "topic": "politics",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-st-benedicts-sit-in",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Benedict's Hospital, Church Lane, Tooting",
+  "points": [
+   [
+    51.4258,
+    -0.1567,
+    300
+   ]
+  ],
+  "line": "Did you know, staff occupied a Tooting hospital for months to stop it closing?",
+  "fact": "At St Benedict's Hospital in Tooting, the staff occupied the building from November 1979 to September 1980 to fight its closure. It shut in 1981.",
+  "source": "Wikipedia: St Benedict's Hospital",
+  "year": 1979,
+  "topic": "work",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-moore-shelter-figures",
+  "kind": "modern",
+  "score": 7,
+  "place": "Three Standing Figures, Battersea Park",
+  "points": [
+   [
+    51.4781,
+    -0.1569,
+    300
+   ]
+  ],
+  "line": "Did you know, Henry Moore's stone women in Battersea Park came from his drawings of bomb shelters?",
+  "fact": "Three Standing Figures, Henry Moore's stone women in Battersea Park, grew out of his drawings of people in underground bomb shelters in the war.",
+  "source": "Wikipedia: Three Standing Figures 1947",
+  "year": 1948,
+  "topic": "art",
+  "area": "Wandsworth"
+ },
+ {
+  "id": "we-greene-north-side-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Clapham Common North Side, Clapham Common",
+  "points": [
+   [
+    51.4612,
+    -0.1519,
+    400
+   ]
+  ],
+  "line": "Did you know, Graham Greene's house on Clapham Common was bombed in 1940?",
+  "fact": "In 1940 a bomb destroyed the novelist Graham Greene's house on Clapham Common North Side. He put such scenes in his Blitz novel The Ministry of Fear.",
+  "source": "Wikipedia: Clapham Common Northside",
+  "year": 1940,
+  "topic": "books",
+  "area": "Wandsworth"
+ }
+]

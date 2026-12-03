@@ -65,3 +65,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 3 Dec 2026, morning: extra area run 8 (no answers to log)
 - Spot check batches 21 (Camden and Croydon) and 22 (areas 22 to 33) still unanswered: collections empty, no comments. Nothing pulled.
 - Westminster (130) and the inner west, Hammersmith and Fulham plus Kensington and Chelsea (124), shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 37 of 256 (14%, down from 24% on the nightly run): mostly people and buildings left unexplained (York House, Northumberland House, Nell Gwyn, John Christie, the Moravians), a few garbled cards (the French House's claret, Marylebone's gallows name) and stray details. 35 fixed, 2 dropped before shipping.
+
+## 3 Dec 2026, morning: extra area run 9 (no answers to log)
+- Spot check batches 21 (Camden and Croydon) and 22 (areas 22 to 33) still unanswered: collections empty, no comments. Nothing pulled.
+- Wandsworth (111) and Richmond upon Thames (122) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 31 of 236 (13%): people and places left unexplained (the New Model Army, Barn Elms, Doughty House, Lady Howe), garbled cards (the Morris windows, the Kilmorey Mausoleum's moves, Wren's back pay) and stray second details. 28 fixed, 3 dropped before shipping.

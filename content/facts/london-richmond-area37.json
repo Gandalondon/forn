@@ -1,0 +1,2337 @@
+[
+ {
+  "id": "re-barn-elms-handel",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Barn Elms, Barnes",
+  "points": [
+   [
+    51.4736,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, Handel stayed at Barn Elms in Barnes when he first came to England?",
+  "fact": "In 1711, new to England, the composer Handel stayed with the opera manager John James Heidegger at his house at Barn Elms, by the Thames in Barnes.",
+  "source": "Wikipedia: Barn Elms",
+  "year": 1711,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-barn-elms-judge-in-lake",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Barn Elms, Barnes",
+  "points": [
+   [
+    51.4736,
+    -0.23083,
+    400
+   ]
+  ],
+  "line": "Did you know, a judge at Barn Elms once issued a court order up to his neck in the lake?",
+  "fact": "Sir Lancelot Shadwell, a senior judge who lived in the house at Barn Elms, Barnes, in the 1800s, once issued a court order up to his neck in its lake.",
+  "source": "Wikipedia: Barn Elms",
+  "year": 1840,
+  "topic": "law",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-barnes-cemetery-sirrie",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Barnes Cemetery, Barnes",
+  "points": [
+   [
+    51.47101,
+    -0.23448,
+    350
+   ]
+  ],
+  "line": "Did you know, a Syrian-born servant buried in Barnes inherited his employer's estate?",
+  "fact": "Youssef Sirrie, a Syrian-born servant buried in Barnes Cemetery, inherited the estate of his employer, the property developer Henry Scarth.",
+  "source": "Wikipedia: Barnes Cemetery",
+  "year": 1880,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-st-marys-barnes-langton",
+  "kind": "medieval",
+  "score": 8,
+  "place": "St Mary's Church, Barnes",
+  "points": [
+   [
+    51.4751,
+    -0.24123,
+    300
+   ]
+  ],
+  "line": "Did you know, straight after Magna Carta the Archbishop of Canterbury went to Barnes to bless its church?",
+  "fact": "In 1215, just after Magna Carta was sealed, Archbishop Stephen Langton stopped at Barnes by river to dedicate St Mary's, its village church.",
+  "source": "Wikipedia: Barnes, London",
+  "year": 1215,
+  "topic": "religion",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-white-hart-football-balls",
+  "kind": "victorian",
+  "score": 7,
+  "place": "White Hart, The Terrace, Barnes",
+  "points": [
+   [
+    51.471,
+    -0.25575,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnes Football Club had to keep its balls at a riverside pub?",
+  "fact": "In 1862 the rules of Barnes Football Club said its balls had to be kept at the White Hart, a pub on the Barnes riverside, for any four members to use.",
+  "source": "Wikipedia: White Hart, Barnes",
+  "year": 1862,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-terrace-dantraigues-murder",
+  "kind": "georgian",
+  "score": 8,
+  "place": "27 The Terrace, Barnes",
+  "points": [
+   [
+    51.47278,
+    -0.25239,
+    300
+   ]
+  ],
+  "line": "Did you know, a spy and his opera singer wife were murdered at 27 The Terrace, Barnes?",
+  "fact": "In 1812 the spy comte d'Antraigues and his wife, the opera singer Madame Saint-Huberty, were killed by a sacked servant at 27 The Terrace, Barnes.",
+  "source": "Wikipedia: The Terrace, Barnes",
+  "year": 1812,
+  "topic": "crime",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-olympic-tapes-in-skips",
+  "kind": "modern",
+  "score": 8,
+  "place": "Olympic Studios, Church Road, Barnes",
+  "points": [
+   [
+    51.4752,
+    -0.2407,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barnes recording studio once threw its old master tapes into skips?",
+  "fact": "When Virgin Music bought Olympic Studios, a Barnes recording studio, in 1987, its master tapes sat in skips outside for days. Some became bootlegs.",
+  "source": "Wikipedia: Olympic Studios",
+  "year": 1987,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-olympic-whiter-shade",
+  "kind": "modern",
+  "score": 7,
+  "place": "Olympic Studios, Church Road, Barnes",
+  "points": [
+   [
+    51.4752,
+    -0.2407,
+    300
+   ]
+  ],
+  "line": "Did you know, the song A Whiter Shade of Pale was recorded in Barnes?",
+  "fact": "The band Procol Harum recorded their whole first album, including the single A Whiter Shade of Pale, at Olympic Studios in Barnes in 1967.",
+  "source": "Wikipedia: Olympic Studios",
+  "year": 1967,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-st-anns-ground-australians",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Ann's Ground, Barnes",
+  "points": [
+   [
+    51.4744,
+    -0.24939,
+    350
+   ]
+  ],
+  "line": "Did you know, the touring Australians lost a cricket match on a vanished ground in Barnes?",
+  "fact": "In 1890 a side called the Lyric Club beat the touring Australians at cricket by 96 runs at St Ann's Ground in Barnes.",
+  "source": "Wikipedia: St Ann's Ground",
+  "year": 1890,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-mortlake-colston",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Cromwell House, Mortlake",
+  "points": [
+   [
+    51.4655,
+    -0.2643,
+    500
+   ]
+  ],
+  "line": "Did you know, the Bristol slave trader Edward Colston lived and died in Mortlake?",
+  "fact": "Edward Colston, the Bristol merchant who was involved in the Atlantic slave trade, lived in Mortlake from about 1689 until his death in 1721.",
+  "source": "Wikipedia: Mortlake",
+  "year": 1689,
+  "topic": "people",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-mortlake-dee-tapestry-works",
+  "kind": "stuart",
+  "score": 7,
+  "place": "John Dee's house, Mortlake",
+  "points": [
+   [
+    51.4655,
+    -0.2643,
+    500
+   ]
+  ],
+  "line": "Did you know, John Dee's house in Mortlake became a tapestry works?",
+  "fact": "The Mortlake home of John Dee, astrologer and adviser to Elizabeth I, later became the Mortlake Tapestry Works, and then a girls' school.",
+  "source": "Wikipedia: Mortlake",
+  "year": 1617,
+  "topic": "work",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-mortlake-station-victoria",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mortlake station, Mortlake",
+  "points": [
+   [
+    51.4682,
+    -0.2672,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Victoria had her own waiting room at Mortlake station?",
+  "fact": "Mortlake station had its own waiting room for Queen Victoria and Prince Albert, built for their visits to family at White Lodge in Richmond Park.",
+  "source": "Wikipedia: Mortlake railway station",
+  "year": 1860,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-burton-tent-tomb",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Burton Mausoleum, Mortlake",
+  "points": [
+   [
+    51.4682,
+    -0.26142,
+    250
+   ]
+  ],
+  "line": "Did you know, the explorer Richard Burton is buried in a stone tent in Mortlake?",
+  "fact": "The explorer Sir Richard Burton's tomb in Mortlake is shaped like the tent he and his wife Isabel used in the Syrian desert. She designed it.",
+  "source": "Wikipedia: Mausoleum of Sir Richard and Lady Burton",
+  "year": 1891,
+  "topic": "buildings",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-michael-field-poets",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary Magdalen's Church, Mortlake",
+  "points": [
+   [
+    51.4683,
+    -0.2618,
+    300
+   ]
+  ],
+  "line": "Did you know, the poet Michael Field was really an aunt and her niece?",
+  "fact": "Michael Field was the pen name of two poets, Katharine Bradley and her niece Edith Cooper. Both are buried together at St Mary Magdalen's in Mortlake.",
+  "source": "Wikipedia: St Mary Magdalen Roman Catholic Church, Mortlake",
+  "year": 1913,
+  "topic": "books",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-east-sheen-lodge-proposal",
+  "kind": "victorian",
+  "score": 8,
+  "place": "East Sheen Lodge, Sheen Lane, East Sheen",
+  "points": [
+   [
+    51.46,
+    -0.2693,
+    350
+   ]
+  ],
+  "line": "Did you know, the future George V proposed to Queen Mary beside a garden pond in East Sheen?",
+  "fact": "The future King George V proposed to Queen Mary by the garden pond of East Sheen Lodge, the home of his sister Louise.",
+  "source": "Wikipedia: East Sheen Lodge",
+  "year": 1893,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-christ-church-thomas-hardy",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Christ Church, East Sheen",
+  "points": [
+   [
+    51.46031,
+    -0.27507,
+    300
+   ]
+  ],
+  "line": "Did you know, the novelist Thomas Hardy worked on a church in East Sheen?",
+  "fact": "The novelist Thomas Hardy, also an architect, assisted the architect Arthur Blomfield on Christ Church in East Sheen, built between 1862 and 1864.",
+  "source": "Wikipedia: Christ Church, East Sheen",
+  "year": 1862,
+  "topic": "books",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-pembroke-lodge-molecatcher",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Pembroke Lodge, Richmond Park",
+  "points": [
+   [
+    51.4425,
+    -0.29444,
+    350
+   ]
+  ],
+  "line": "Did you know, Pembroke Lodge in Richmond Park began as a molecatcher's cottage?",
+  "fact": "Pembroke Lodge, a Richmond Park mansion, began in 1754 as a one-room cottage for a molecatcher, paid to clear molehills that spoiled deer hunting.",
+  "source": "Wikipedia: Pembroke Lodge, Richmond Park",
+  "year": 1754,
+  "topic": "work",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-richmond-park-brewer-lewis",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Sheen Gate, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, a Richmond brewer won Richmond Park back for the public in court?",
+  "fact": "After the king's daughter Princess Amelia shut Richmond Park, John Lewis, a Richmond brewer, sued its gatekeeper in 1758 and won the public back in.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1758,
+  "topic": "law",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-richmond-park-sun-radio",
+  "kind": "modern",
+  "score": 9,
+  "place": "Sheen Cross, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, a wartime army scientist in Richmond Park found that the Sun gives off radio waves?",
+  "fact": "In World War II, at an army radar research site in Richmond Park, the scientist Stanley Hey found that the Sun gives off radio waves.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1942,
+  "topic": "science",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-richmond-park-pen-ponds-drained",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pen Ponds, Richmond Park",
+  "points": [
+   [
+    51.44333,
+    -0.275,
+    600
+   ]
+  ],
+  "line": "Did you know, Richmond Park's Pen Ponds were drained in the war so the enemy couldn't use them?",
+  "fact": "In World War II the Pen Ponds in Richmond Park were drained, so that the enemy couldn't use them as a landmark.",
+  "source": "Wikipedia: Richmond Park",
+  "year": 1940,
+  "topic": "war",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-richmond-park-golf-working-men",
+  "kind": "modern",
+  "score": 7,
+  "place": "Richmond Park Golf Course, Richmond Park",
+  "points": [
+   [
+    51.4519,
+    -0.2547,
+    500
+   ]
+  ],
+  "line": "Did you know, George V had a golf course laid out in Richmond Park for working men?",
+  "fact": "The public golf course in Richmond Park, opened in 1923, was ordered by George V for local working men who couldn't afford to join private golf clubs.",
+  "source": "Wikipedia: Richmond Park Golf Course",
+  "year": 1923,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-ancaster-house-kings-stick",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ancaster House, Richmond Hill",
+  "points": [
+   [
+    51.45043,
+    -0.29616,
+    300
+   ]
+  ],
+  "line": "Did you know, George III gave away a piece of Richmond Park by marking it out with a stick?",
+  "fact": "Sir Lionel Darrell of Ancaster House, a Richmond mansion, wanted Richmond Park land for greenhouses. His friend George III marked a plot with a stick.",
+  "source": "Wikipedia: Ancaster House, Richmond",
+  "year": 1790,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-doughty-house-claflin",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Doughty House, Richmond Hill",
+  "points": [
+   [
+    51.45209,
+    -0.29808,
+    300
+   ]
+  ],
+  "line": "Did you know, a woman who opened a Wall Street brokerage firm became lady of a Richmond Hill mansion?",
+  "fact": "Tennessee Claflin, a suffragist who opened a Wall Street brokerage with her sister in 1870, was mistress of Doughty House, a Richmond Hill mansion.",
+  "source": "Wikipedia: Doughty House",
+  "year": 1885,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-the-wick-only-rock-n-roll",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Wick, Richmond Hill",
+  "points": [
+   [
+    51.45162,
+    -0.29815,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones song It's Only Rock 'n' Roll was written on Richmond Hill?",
+  "fact": "The Rolling Stones song It's Only Rock 'n' Roll, released in 1974, grew out of a jam at The Wick, Ronnie Wood's house on Richmond Hill.",
+  "source": "Wikipedia: The Wick",
+  "year": 1974,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-star-and-garter-paralympics",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Star and Garter Home, Richmond Hill",
+  "points": [
+   [
+    51.4502,
+    -0.2974,
+    300
+   ]
+  ],
+  "line": "Did you know, injured servicemen from Richmond Hill took part in a forerunner of the Paralympics?",
+  "fact": "In 1948 residents of the Star and Garter Home on Richmond Hill, a home for injured servicemen, took part in a forerunner of the Paralympic Games.",
+  "source": "Wikipedia: Royal Star and Garter Home, Richmond",
+  "year": 1948,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-richmond-cemetery-wall-torn-down",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Richmond Cemetery, Richmond",
+  "points": [
+   [
+    51.45532,
+    -0.28842,
+    400
+   ]
+  ],
+  "line": "Did you know, a vicar's wall splitting Richmond Cemetery was found torn down one morning?",
+  "fact": "In 1873 the vicar built a wall in Richmond Cemetery to keep Church of England graves apart from the rest. One morning it was found torn down.",
+  "source": "Wikipedia: Richmond Cemetery",
+  "year": 1873,
+  "topic": "religion",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-richmond-cemetery-elizabeth-evans",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Richmond Cemetery, Richmond",
+  "points": [
+   [
+    51.45532,
+    -0.28842,
+    400
+   ]
+  ],
+  "line": "Did you know, a woman buried in Richmond saw the front lines of the Crimean War?",
+  "fact": "Elizabeth Evans, buried in Richmond Cemetery, went with her husband to the Crimean War and left a rare woman's eyewitness account of its front lines.",
+  "source": "Wikipedia: Richmond Cemetery",
+  "year": 1854,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-mortuary-surrey-paid-more",
+  "kind": "victorian",
+  "score": 9,
+  "place": "Kew Mortuary, Kew Green, Kew",
+  "points": [
+   [
+    51.4856,
+    -0.28709,
+    300
+   ]
+  ],
+  "line": "Did you know, bodies found in the Thames were landed at Kew because Surrey paid more for them?",
+  "fact": "Bodies found in the Thames at Kew were mostly landed on the Surrey bank, at Kew Mortuary: Surrey paid finders 5 shillings each, Middlesex only half.",
+  "source": "Wikipedia: Kew Mortuary",
+  "year": 1886,
+  "topic": "work",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-constabulary-parliament-square",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Gardens, Kew",
+  "points": [
+   [
+    51.475,
+    -0.29167,
+    500
+   ]
+  ],
+  "line": "Did you know, Kew Gardens' own little police force once had powers in Parliament Square?",
+  "fact": "The Kew Constabulary, the small police force of Kew Gardens, in theory had police powers in Parliament Square until 1999.",
+  "source": "Wikipedia: Kew Constabulary",
+  "year": 1999,
+  "topic": "law",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-green-womens-world-cup",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Green, Kew",
+  "points": [
+   [
+    51.48458,
+    -0.28846,
+    400
+   ]
+  ],
+  "line": "Did you know, Kew Green was meant to host a match in the first Women's Cricket World Cup?",
+  "fact": "In 1973 Kew Green was due to host New Zealand against Jamaica in the first Women's Cricket World Cup, but the match was called off before the toss.",
+  "source": "Wikipedia: Kew Green",
+  "year": 1973,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-bridge-toll-gates-parade",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Kew Bridge, Kew",
+  "points": [
+   [
+    51.48694,
+    -0.2875,
+    350
+   ]
+  ],
+  "line": "Did you know, Kew Bridge's old toll gates were paraded round Kew Green on a brewer's cart?",
+  "fact": "When Kew Bridge's tolls were scrapped in 1873, its toll gates were taken off and paraded on a brewer's cart through Brentford and round Kew Green.",
+  "source": "Wikipedia: Kew Bridge",
+  "year": 1873,
+  "topic": "traditions",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-palace-double-wedding",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Kew Palace, Kew Gardens",
+  "points": [
+   [
+    51.4838,
+    -0.29506,
+    300
+   ]
+  ],
+  "line": "Did you know, two royal princes had a double wedding in Kew Palace's drawing room?",
+  "fact": "In 1818 Queen Charlotte fell ill at Kew Palace on her way to Windsor, so her sons William and Edward held their double wedding in its drawing room.",
+  "source": "Wikipedia: Kew Palace",
+  "year": 1818,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-gardens-chalk-warships",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Kew Gardens wall, Kew",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, a disabled sailor once chalked the whole Royal Navy on the Kew Gardens wall?",
+  "fact": "An 1815 almanac told of a disabled sailor who chalked every Royal Navy warship along the Kew Gardens wall, and came back each year to touch them up.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1815,
+  "topic": "people",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-kew-gardens-suffragette-arson",
+  "kind": "modern",
+  "score": 8,
+  "place": "Kew Gardens, Kew",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, two suffragettes burned down the Kew Gardens tea house in 1913?",
+  "fact": "In 1913 the suffragettes Olive Wharry and Lilian Lenton burned down the Tea House in Kew Gardens, in a run of arson attacks across London.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1913,
+  "topic": "politics",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-kew-pagoda-bomb-tests",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great Pagoda, Kew Gardens",
+  "points": [
+   [
+    51.47889,
+    -0.29361,
+    600
+   ]
+  ],
+  "line": "Did you know, model bombs were dropped down the inside of the Great Pagoda at Kew in the war?",
+  "fact": "In the Second World War holes were cut through every floor of the Great Pagoda in Kew Gardens, so that model bombs could be dropped down it in tests.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1940,
+  "topic": "war",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "re-palm-house-coal-railway",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Palm House, Kew Gardens",
+  "points": [
+   [
+    51.47917,
+    -0.29278,
+    300
+   ]
+  ],
+  "line": "Did you know, coal for Kew's Palm House came through a tunnel on wagons pushed by hand?",
+  "fact": "Coal for the boilers of the Palm House in Kew Gardens came in on a little railway running in a tunnel, its wagons pushed by hand.",
+  "source": "Wikipedia: Kew Gardens",
+  "year": 1848,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-herbarium-tutankhamun",
+  "kind": "prehistory",
+  "score": 8,
+  "place": "Kew Herbarium, Kew Green, Kew",
+  "points": [
+   [
+    51.485,
+    -0.29111,
+    300
+   ]
+  ],
+  "line": "Did you know, the Kew Herbarium keeps an olive branch from Tutankhamun's tomb?",
+  "fact": "The Kew Herbarium, a huge store of pressed plants by Kew Green, holds a 4,000-year-old olive branch from Tutankhamun's tomb.",
+  "source": "Wikipedia: Kew Herbarium",
+  "year": -1323,
+  "topic": "ancient",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-gardens-station-footbridge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kew Gardens station, Kew",
+  "points": [
+   [
+    51.47714,
+    -0.28498,
+    300
+   ]
+  ],
+  "line": "Did you know, the Kew Gardens station footbridge was walled high to keep train smoke off people's clothes?",
+  "fact": "The 1912 footbridge by Kew Gardens station has very high walls, built to keep smoke from the steam trains below off the clothes of people crossing.",
+  "source": "Wikipedia: Kew Gardens station (London)",
+  "year": 1912,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-kew-railway-bridge-tardis",
+  "kind": "modern",
+  "score": 7,
+  "place": "Kew Railway Bridge, Kew",
+  "points": [
+   [
+    51.48389,
+    -0.27944,
+    350
+   ]
+  ],
+  "line": "Did you know, the TARDIS from Doctor Who was trapped under Kew Railway Bridge in 1964?",
+  "fact": "In The Dalek Invasion of Earth, a 1964 Doctor Who story on the BBC, the TARDIS lands under Kew Railway Bridge and is trapped when the bridge falls.",
+  "source": "Wikipedia: Kew Railway Bridge",
+  "year": 1964,
+  "topic": "film",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-barn-church-numbered-beams",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Barn Church, Kew",
+  "points": [
+   [
+    51.4721,
+    -0.28221,
+    300
+   ]
+  ],
+  "line": "Did you know, a Kew church is an old Surrey barn, moved there beam by numbered beam?",
+  "fact": "The Barn Church in Kew is a 17th-century barn from Oxted in Surrey. In 1928 it was taken down, every beam numbered, and put back up in Kew.",
+  "source": "Wikipedia: The Barn Church, Kew",
+  "year": 1928,
+  "topic": "religion",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-north-sheen-war-of-the-worlds",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Sheen, North Sheen",
+  "points": [
+   [
+    51.47478,
+    -0.27842,
+    600
+   ]
+  ],
+  "line": "Did you know, the Martians of The War of the Worlds laid waste to Sheen?",
+  "fact": "A large part of H. G. Wells' novel The War of the Worlds is set in Sheen, and Wells shows the Martian invaders' destruction of it in close detail.",
+  "source": "Wikipedia: North Sheen",
+  "year": 1898,
+  "topic": "books",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "re-north-sheen-cemetery-chimney-sweep",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Sheen Cemetery, Kew",
+  "points": [
+   [
+    51.4711,
+    -0.2782,
+    350
+   ]
+  ],
+  "line": "Did you know, a chimney sweep who won the George Cross lay in an unmarked grave in North Sheen Cemetery?",
+  "fact": "Tony Smith, a chimney sweep given the George Cross for a 1944 rescue in a bombed London building, lay unmarked in North Sheen Cemetery until 1999.",
+  "source": "Wikipedia: North Sheen Cemetery",
+  "year": 1944,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-crawdaddy-snowed-in",
+  "kind": "modern",
+  "score": 9,
+  "place": "Crawdaddy Club, Station Hotel, Richmond",
+  "points": [
+   [
+    51.4636,
+    -0.30194,
+    300
+   ]
+  ],
+  "line": "Did you know, the Rolling Stones got their Richmond club night because the booked band was snowed in?",
+  "fact": "In February 1963 the band the Rolling Stones stood in at the Crawdaddy Club, a Richmond blues night, because the booked band was snowed in.",
+  "source": "Wikipedia: Crawdaddy Club",
+  "year": 1963,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-pelabon-canary-girls",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pelabon munitions works, East Twickenham",
+  "points": [
+   [
+    51.4545,
+    -0.3048,
+    400
+   ]
+  ],
+  "line": "Did you know, a Belgian refugee ran a munitions works in East Twickenham during the First World War?",
+  "fact": "Belgian refugee Charles Pelabon ran a First World War munitions works in East Twickenham. Its women were called canary girls, for their yellow skin.",
+  "source": "Wikipedia: Belgian Village on the Thames",
+  "year": 1915,
+  "topic": "work",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-ribbentrop-ice-rink",
+  "kind": "modern",
+  "score": 7,
+  "place": "Richmond Ice Rink, East Twickenham",
+  "points": [
+   [
+    51.455,
+    -0.3,
+    400
+   ]
+  ],
+  "line": "Did you know, the German ambassador of the 1930s lived next door to an ice rink in East Twickenham?",
+  "fact": "Joachim von Ribbentrop, German ambassador to Britain from 1936, bought a house by Richmond Ice Rink and reputedly spent his evenings skating there.",
+  "source": "Wikipedia: Richmond Ice Rink",
+  "year": 1936,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-bulbous-betty-swimsuit",
+  "kind": "modern",
+  "score": 7,
+  "place": "Terrace Gardens, Richmond Hill",
+  "points": [
+   [
+    51.45408,
+    -0.3001,
+    300
+   ]
+  ],
+  "line": "Did you know, a nude statue in Terrace Gardens on Richmond Hill was once painted wearing a swimsuit?",
+  "fact": "A nude stone statue of the goddess Aphrodite in Terrace Gardens, Richmond Hill, known locally as Bulbous Betty, was once painted with a swimsuit.",
+  "source": "Wikipedia: Bulbous Betty",
+  "year": 1952,
+  "topic": "art",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-cardigan-house-dorothea-jordan",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Cardigan House site, Richmond Hill",
+  "points": [
+   [
+    51.4554,
+    -0.3021,
+    300
+   ]
+  ],
+  "line": "Did you know, a future king lived on Richmond Hill with an Irish actress and their children?",
+  "fact": "From 1794 to 1797 the Irish actress Dorothea Jordan lived at Cardigan House, Richmond Hill, with her lover, the future William IV, and their children.",
+  "source": "Wikipedia: Cardigan House",
+  "year": 1794,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-de-la-mare-blackout",
+  "kind": "modern",
+  "score": 7,
+  "place": "Montpelier Row, Twickenham",
+  "points": [
+   [
+    51.4506,
+    -0.3174,
+    300
+   ]
+  ],
+  "line": "Did you know, police once rowed across the river to tell a Twickenham poet his lit windows could guide bombers?",
+  "fact": "In World War II police rowed over the river to tell the poet Walter de la Mare, of Montpelier Row, Twickenham, his lit windows could guide bombers.",
+  "source": "Wikipedia: Chapel House, Twickenham",
+  "year": 1940,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-townshend-boat-commute",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Boathouse, Ranelagh Drive, St Margarets",
+  "points": [
+   [
+    51.4623,
+    -0.3192,
+    300
+   ]
+  ],
+  "line": "Did you know, Pete Townshend of the Who went to his Twickenham studio by boat?",
+  "fact": "Pete Townshend of the band the Who had a recording studio in a boathouse by Twickenham Bridge. He had lost his driving licence, so he went by boat.",
+  "source": "Wikipedia: Eel Pie Studios",
+  "year": 1981,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-corporation-island-beatles",
+  "kind": "modern",
+  "score": 8,
+  "place": "Corporation Island, Richmond",
+  "points": [
+   [
+    51.45806,
+    -0.30889,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the last photos of the Beatles together shows them on a Richmond island?",
+  "fact": "In 1969 the band the Beatles were photographed on Corporation Island, a wooded Thames island at Richmond. It was one of their last photos together.",
+  "source": "Wikipedia: Corporation Island",
+  "year": 1969,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-all-hallows-wren-tower",
+  "kind": "modern",
+  "score": 7,
+  "place": "All Hallows, Chertsey Road, Twickenham",
+  "points": [
+   [
+    51.4542,
+    -0.33381,
+    300
+   ]
+  ],
+  "line": "Did you know, a Twickenham church has a tower Christopher Wren built in the City of London?",
+  "fact": "All Hallows, a church on Chertsey Road, Twickenham, has a tower Christopher Wren built in the City. It moved when its City church came down in 1937.",
+  "source": "Wikipedia: All Hallows, Twickenham",
+  "year": 1937,
+  "topic": "religion",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-glover-island-pears",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Glover's Island, Petersham",
+  "points": [
+   [
+    51.45,
+    -0.30556,
+    400
+   ]
+  ],
+  "line": "Did you know, a Thames island below Richmond Hill was nearly sold for a giant soap advert?",
+  "fact": "In 1898 Joseph Glover, a Richmond boatman, threatened to sell his small Thames island below Richmond Hill to Pears soap, for a giant advert.",
+  "source": "Wikipedia: Glover's Island",
+  "year": 1898,
+  "topic": "shops",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-hammerton-ferry-lords",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hammerton's Ferry, Marble Hill, Twickenham",
+  "points": [
+   [
+    51.4467,
+    -0.31401,
+    300
+   ]
+  ],
+  "line": "Did you know, a Twickenham rowing ferry fought for its life all the way to the House of Lords?",
+  "fact": "A rival ferry sued to shut Walter Hammerton's rowing ferry at Twickenham. The public paid for his appeal, and in 1915 the House of Lords backed him.",
+  "source": "Wikipedia: Hammerton's Ferry",
+  "year": 1915,
+  "topic": "law",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-kilmorey-mausoleum-moved",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Kilmorey Mausoleum, St Margarets",
+  "points": [
+   [
+    51.46113,
+    -0.32286,
+    300
+   ]
+  ],
+  "line": "Did you know, an earl's Egyptian-style tomb in St Margarets was moved twice before it settled there?",
+  "fact": "The Kilmorey Mausoleum in St Margarets, an earl's Egyptian-style tomb shared with his mistress, began in Brompton Cemetery and was moved twice.",
+  "source": "Wikipedia: Kilmorey Mausoleum",
+  "year": 1868,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-kings-observatory-magnets",
+  "kind": "modern",
+  "score": 7,
+  "place": "King's Observatory, Old Deer Park, Richmond",
+  "points": [
+   [
+    51.4689,
+    -0.3147,
+    350
+   ]
+  ],
+  "line": "Did you know, electric power in London drove a Richmond observatory's magnet instruments to Scotland?",
+  "fact": "London's electric supply upset the magnetic instruments at the King's Observatory in Richmond's Old Deer Park. In 1908 they moved to Scotland.",
+  "source": "Wikipedia: King's Observatory",
+  "year": 1908,
+  "topic": "science",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-blair-vineyard-discos",
+  "kind": "modern",
+  "score": 8,
+  "place": "Vineyard Chapel, The Vineyard, Richmond",
+  "points": [
+   [
+    51.4575,
+    -0.30361,
+    300
+   ]
+  ],
+  "line": "Did you know, the young Tony Blair ran discos in a Richmond church basement?",
+  "fact": "In 1971 and 1972 the future Prime Minister Tony Blair and a friend held weekly discos in the basement of the Vineyard Chapel, a church in Richmond.",
+  "source": "Wikipedia: Life Church, Richmond",
+  "year": 1971,
+  "topic": "politics",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-van-gogh-preached",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Methodist chapels, Richmond and Ham",
+  "points": [
+   [
+    51.4575,
+    -0.30361,
+    600
+   ]
+  ],
+  "line": "Did you know, Vincent van Gogh once preached in Richmond and Ham?",
+  "fact": "In autumn 1876 the painter Vincent van Gogh, then teaching at a boarding school in Isleworth, preached at Methodist chapels in Richmond and Ham.",
+  "source": "Wikipedia: Life Church, Richmond",
+  "year": 1876,
+  "topic": "religion",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rm-marble-hill-vampire",
+  "kind": "modern",
+  "score": 6,
+  "place": "Marble Hill House, Twickenham",
+  "points": [
+   [
+    51.44944,
+    -0.31333,
+    350
+   ]
+  ],
+  "line": "Did you know, Marble Hill House in Twickenham played a plantation house in Interview with the Vampire?",
+  "fact": "Marble Hill House, a 1720s Twickenham villa built for a royal mistress, played a plantation house in Interview with the Vampire, a 1994 film.",
+  "source": "Wikipedia: Marble Hill House",
+  "year": 1994,
+  "topic": "film",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-scout-jamboree-1920",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Deer Park, Richmond",
+  "points": [
+   [
+    51.4692,
+    -0.31068,
+    500
+   ]
+  ],
+  "line": "Did you know, 5000 Scouts camped in Richmond's Old Deer Park in 1920?",
+  "fact": "In 1920, 5000 Scouts from the first World Scout Jamboree camped in the Old Deer Park in Richmond. The whole gathering had 8000.",
+  "source": "Wikipedia: Old Deer Park",
+  "year": 1920,
+  "topic": "traditions",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-james-iv-sheen-priory",
+  "kind": "tudor",
+  "score": 9,
+  "place": "Sheen Priory site, Old Deer Park, Richmond",
+  "points": [
+   [
+    51.46769,
+    -0.3162,
+    400
+   ]
+  ],
+  "line": "Did you know, the body of a king of Scotland killed in battle was sent to a Richmond monastery?",
+  "fact": "James IV of Scotland died at the Battle of Flodden in 1513. His body went in a lead coffin to Sheen Priory, a Richmond monastery, and was lost.",
+  "source": "Wikipedia: Sheen Priory",
+  "year": 1513,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-orleans-house-nellie-ionides",
+  "kind": "modern",
+  "score": 6,
+  "place": "Orleans House Gallery, Twickenham",
+  "points": [
+   [
+    51.4473,
+    -0.31902,
+    300
+   ]
+  ],
+  "line": "Did you know, one local woman saved what was left of Orleans House in Twickenham?",
+  "fact": "When Orleans House in Twickenham was pulled down in 1926, a local woman, Nellie Ionides, saved its octagon room and left it to the borough.",
+  "source": "Wikipedia: Orleans House",
+  "year": 1926,
+  "topic": "buildings",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-petersham-hole-party",
+  "kind": "modern",
+  "score": 8,
+  "place": "Petersham Road, Petersham",
+  "points": [
+   [
+    51.4457,
+    -0.30315,
+    350
+   ]
+  ],
+  "line": "Did you know, Petersham threw a party for the first birthday of a hole in its main road?",
+  "fact": "In 1979 a sewer collapse shut the main road through Petersham. The repairs dragged on so long that a party marked the Petersham Hole's first birthday.",
+  "source": "Wikipedia: Petersham Hole",
+  "year": 1980,
+  "topic": "everyday",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-dickens-nickleby-petersham",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Elm Cottage, Petersham",
+  "points": [
+   [
+    51.44636,
+    -0.30333,
+    600
+   ]
+  ],
+  "line": "Did you know, Charles Dickens wrote Nicholas Nickleby in a rented cottage in Petersham?",
+  "fact": "In 1839 Charles Dickens rented Elm Cottage in Petersham, a village by the Thames south of Richmond, and wrote his novel Nicholas Nickleby there.",
+  "source": "Wikipedia: Petersham, London",
+  "year": 1839,
+  "topic": "books",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rm-queen-charlotte-kangaroos",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Queen Charlotte's Cottage, Kew Gardens",
+  "points": [
+   [
+    51.4729,
+    -0.30375,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Charlotte kept kangaroos at Kew?",
+  "fact": "From 1792 Queen Charlotte, wife of George III, kept kangaroos in the paddock behind her thatched cottage in what became Kew Gardens.",
+  "source": "Wikipedia: Queen Charlotte's Cottage",
+  "year": 1792,
+  "topic": "animals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-richmond-bridge-tontine",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Richmond Bridge, Richmond",
+  "points": [
+   [
+    51.45725,
+    -0.30732,
+    300
+   ]
+  ],
+  "line": "Did you know, Richmond Bridge charged tolls until the last of its investors died?",
+  "fact": "Richmond Bridge was paid for by investors who shared its tolls, a bigger share as each one died. When the last died, in 1859, the tolls ended.",
+  "source": "Wikipedia: Richmond Bridge, London",
+  "year": 1859,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-richmond-green-cricket-riot",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Richmond Green, Richmond",
+  "points": [
+   [
+    51.4615,
+    -0.3067,
+    350
+   ]
+  ],
+  "line": "Did you know, a cricket match on Richmond Green in 1731 ended in a riot?",
+  "fact": "A 1731 cricket match on Richmond Green ended in a riot. The Duke of Richmond had come late and held up the start, but play stopped on time anyway.",
+  "source": "Wikipedia: Richmond Green cricket ground",
+  "year": 1731,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-richmond-lock-sightseer-toll",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Richmond Lock footbridge, Richmond",
+  "points": [
+   [
+    51.46222,
+    -0.31722,
+    300
+   ]
+  ],
+  "line": "Did you know, sightseers paid double to walk onto Richmond Lock's footbridge and back?",
+  "fact": "At Richmond Lock the footbridge cost a penny to cross, and sightseers who walked on and came back off the same side paid twice that.",
+  "source": "Wikipedia: Richmond Lock and Footbridge",
+  "year": 1894,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-thomson-rule-britannia",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Richmond Royal Hospital, Kew Foot Road, Richmond",
+  "points": [
+   [
+    51.46678,
+    -0.30047,
+    300
+   ]
+  ],
+  "line": "Did you know, Rule, Britannia was written in a Richmond house that became a hospital?",
+  "fact": "The poet James Thomson wrote Rule, Britannia in 1740 at his home on Kew Foot Road, Richmond, a house that later became Richmond Royal Hospital.",
+  "source": "Wikipedia: Richmond Royal Hospital",
+  "year": 1740,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-sandycombe-lodge-uniforms",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sandycombe Lodge, St Margarets",
+  "points": [
+   [
+    51.4538,
+    -0.3163,
+    300
+   ]
+  ],
+  "line": "Did you know, the house J. M. W. Turner designed made airmen's uniforms in World War II?",
+  "fact": "In World War II Sandycombe Lodge, the Twickenham house designed by the painter J. M. W. Turner for himself, was a factory making airmen's uniforms.",
+  "source": "Wikipedia: Sandycombe Lodge",
+  "year": 1940,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-st-elizabeth-crypt-gigs",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Elizabeth of Portugal Church, The Vineyard, Richmond",
+  "points": [
+   [
+    51.4576,
+    -0.3034,
+    300
+   ]
+  ],
+  "line": "Did you know, Elvis Costello played gigs in the crypt of a Richmond church?",
+  "fact": "From the late 1960s into the 1970s the crypt of St Elizabeth of Portugal, a Catholic church in Richmond, hosted gigs by singers like Elvis Costello.",
+  "source": "Wikipedia: St Elizabeth of Portugal Church",
+  "year": 1970,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-bowes-lyon-wedding",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Peter's Church, Petersham",
+  "points": [
+   [
+    51.4467,
+    -0.3013,
+    300
+   ]
+  ],
+  "line": "Did you know, the parents of Queen Elizabeth, wife of George VI, married in Petersham?",
+  "fact": "In 1881 Claude Bowes-Lyon and Cecilia Cavendish-Bentinck married at St Peter's Church, Petersham. Their daughter Elizabeth became queen to George VI.",
+  "source": "Wikipedia: St Peter's Church, Petersham",
+  "year": 1881,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-richmond-palace-flush",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Richmond Palace site, Richmond",
+  "points": [
+   [
+    51.46039,
+    -0.31022,
+    350
+   ]
+  ],
+  "line": "Did you know, Richmond Palace had a flushing lavatory in Elizabeth I's time?",
+  "fact": "Richmond Palace was one of the first buildings with a flushing lavatory. Its inventor was Sir John Harington, godson of Elizabeth I.",
+  "source": "Wikipedia: Richmond Palace",
+  "year": 1596,
+  "topic": "invention",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-sheen-palace-fire-1497",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Richmond Palace site, Richmond",
+  "points": [
+   [
+    51.46039,
+    -0.31022,
+    350
+   ]
+  ],
+  "line": "Did you know, six-year-old Henry VIII was carried from a burning palace at Sheen, later Richmond?",
+  "fact": "At Christmas 1497 fire swept the royal palace at Sheen, later rebuilt as Richmond Palace. A six-year-old Henry VIII was carried out by his nursemaid.",
+  "source": "Wikipedia: Richmond Palace",
+  "year": 1497,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-naked-ladies-blackout",
+  "kind": "modern",
+  "score": 8,
+  "place": "York House gardens, Twickenham",
+  "points": [
+   [
+    51.44675,
+    -0.32419,
+    300
+   ]
+  ],
+  "line": "Did you know, Twickenham's marble Naked Ladies were smeared grey in the Blitz?",
+  "fact": "In the Blitz the white marble Naked Ladies statues in York House gardens, Twickenham, were smeared grey so moonlight on them couldn't guide bombers.",
+  "source": "Wikipedia: The Naked Ladies",
+  "year": 1940,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-york-house-ratan-tata",
+  "kind": "modern",
+  "score": 6,
+  "place": "York House, Twickenham",
+  "points": [
+   [
+    51.4478,
+    -0.32444,
+    300
+   ]
+  ],
+  "line": "Did you know, an industrialist from India held garden parties at York House in Twickenham?",
+  "fact": "Sir Ratan Tata, an industrialist from India, bought York House in Twickenham in 1906 and threw garden parties there until 1914.",
+  "source": "Wikipedia: York House, Twickenham",
+  "year": 1906,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-pope-villa-tourists",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Pope's villa site, Twickenham",
+  "points": [
+   [
+    51.4486,
+    -0.3369,
+    600
+   ]
+  ],
+  "line": "Did you know, Alexander Pope's Twickenham villa was knocked down because of its tourists?",
+  "fact": "The poet Alexander Pope's Twickenham villa was knocked down in 1808 on the orders of Lady Howe, who was fed up with all the tourists coming to see it.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1808,
+  "topic": "books",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rm-huntsville-was-twickenham",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Twickenham",
+  "points": [
+   [
+    51.4486,
+    -0.3369,
+    600
+   ]
+  ],
+  "line": "Did you know, Huntsville in Alabama was first called Twickenham?",
+  "fact": "Huntsville, Alabama, was first settled as Twickenham in 1805, after the home of the poet Alexander Pope, a kinsman of its founder.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1805,
+  "topic": "names",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rm-powder-mills-walpole-windows",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Hounslow Powder Mills, River Crane, Whitton",
+  "points": [
+   [
+    51.4488,
+    -0.3513,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1772 gunpowder blast by the River Crane blew out Horace Walpole's windows?",
+  "fact": "In 1772 three gunpowder mills by the River Crane blew up. The writer Horace Walpole said it broke the painted glass at his house, Strawberry Hill.",
+  "source": "Wikipedia: Twickenham",
+  "year": 1772,
+  "topic": "work",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rm-twickenham-bridge-speed-camera",
+  "kind": "modern",
+  "score": 7,
+  "place": "Twickenham Bridge, St Margarets",
+  "points": [
+   [
+    51.46056,
+    -0.31444,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the first Gatso speed cameras went up on Twickenham Bridge in 1992?",
+  "fact": "In 1992 a Gatso speed camera went up on Twickenham Bridge, one of the first in the United Kingdom.",
+  "source": "Wikipedia: Twickenham Bridge",
+  "year": 1992,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-swing-low-1988",
+  "kind": "modern",
+  "score": 8,
+  "place": "Twickenham Stadium, Twickenham",
+  "points": [
+   [
+    51.45611,
+    -0.34167,
+    400
+   ]
+  ],
+  "line": "Did you know, England rugby fans took up Swing Low, Sweet Chariot at Twickenham in 1988?",
+  "fact": "The song Swing Low, Sweet Chariot caught on at Twickenham Stadium in 1988, when schoolboys sang it for each try by England's winger Chris Oti.",
+  "source": "Wikipedia: Twickenham Stadium",
+  "year": 1988,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rm-richmond-virginia-view",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Terrace Walk, Richmond Hill",
+  "points": [
+   [
+    51.4536,
+    -0.3009,
+    400
+   ]
+  ],
+  "line": "Did you know, Richmond in Virginia was named after the view from Richmond Hill?",
+  "fact": "Richmond in Virginia was named after Richmond Hill, by a man who saw a bend in the James River that reminded him of the view from the hill.",
+  "source": "Wikipedia: Terrace Gardens",
+  "year": 1737,
+  "topic": "names",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-lock-blunderbuss",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Teddington Lock, Teddington",
+  "points": [
+   [
+    51.4315,
+    -0.3239,
+    350
+   ]
+  ],
+  "line": "Did you know, the keeper of Teddington Lock was once allowed a blunderbuss to fend off attacks?",
+  "fact": "When Teddington Lock opened in 1811, local fishermen and bargemen tried to smash it. Its keeper was allowed a blunderbuss with a bayonet.",
+  "source": "Wikipedia: Teddington Lock",
+  "year": 1811,
+  "topic": "transport",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-lock-fish-slapping",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington Lock, Teddington",
+  "points": [
+   [
+    51.4315,
+    -0.3239,
+    350
+   ]
+  ],
+  "line": "Did you know, Monty Python's Fish-Slapping Dance sketch was filmed at Teddington Lock?",
+  "fact": "The comedy series Monty Python's Flying Circus filmed its Fish-Slapping Dance sketch at Teddington Lock, on the Thames between Teddington and Ham.",
+  "source": "Wikipedia: Teddington Lock",
+  "year": 1972,
+  "topic": "comedy",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-studios-greenhouse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Teddington Studios, Teddington",
+  "points": [
+   [
+    51.4287,
+    -0.3217,
+    300
+   ]
+  ],
+  "line": "Did you know, Teddington Studios began in a stockbroker's greenhouse?",
+  "fact": "Teddington Studios, later Thames Television's base, began in the early 1900s when a stockbroker let filmmakers use his greenhouse as a studio.",
+  "source": "Wikipedia: Teddington Studios",
+  "year": 1910,
+  "topic": "film",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-studios-comedy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington Studios, Teddington",
+  "points": [
+   [
+    51.4287,
+    -0.3217,
+    300
+   ]
+  ],
+  "line": "Did you know, Morecambe and Wise made their last series by the Thames at Teddington?",
+  "fact": "Studio 1 at Teddington Studios recorded the comedy shows of Benny Hill and Tommy Cooper, and the final four series of The Morecambe & Wise Show.",
+  "source": "Wikipedia: Teddington Studios",
+  "year": 1978,
+  "topic": "comedy",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-strawberry-hill-chopped-straw",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Strawberry Hill House, Strawberry Hill",
+  "points": [
+   [
+    51.438,
+    -0.33511,
+    300
+   ]
+  ],
+  "line": "Did you know, Strawberry Hill was once called Chopped Straw Hall?",
+  "fact": "Horace Walpole's Gothic house, Strawberry Hill, began as a coachman's cottage called Chopped Straw Hall. Walpole found the new name in an old lease.",
+  "source": "Wikipedia: Strawberry Hill House",
+  "year": 1748,
+  "topic": "names",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-strawberry-hill-hiding",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Strawberry Hill House, Strawberry Hill",
+  "points": [
+   [
+    51.438,
+    -0.33511,
+    300
+   ]
+  ],
+  "line": "Did you know, Horace Walpole hid from the crowds touring his Gothic house at Strawberry Hill?",
+  "fact": "Horace Walpole's Gothic house at Strawberry Hill drew so many sightseers that he hid in a garden cottage while his housekeeper showed them round.",
+  "source": "Wikipedia: Strawberry Hill House",
+  "year": 1763,
+  "topic": "everyday",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-strawbs-strawberry-hill-boys",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's University, Strawberry Hill",
+  "points": [
+   [
+    51.4381,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, the folk-rock band the Strawbs took their name from Strawberry Hill?",
+  "fact": "The folk-rock band the Strawbs began as the Strawberry Hill Boys, a bluegrass group of students at St Mary's training college in Strawberry Hill.",
+  "source": "Wikipedia: Strawberry Hill, London",
+  "year": 1964,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-normansfield-theatre",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Normansfield, Teddington",
+  "points": [
+   [
+    51.4202,
+    -0.31256,
+    300
+   ]
+  ],
+  "line": "Did you know, a home for disabled children in Teddington opened its own theatre in 1879?",
+  "fact": "Normansfield in Teddington, a home for disabled children run by John Langdon Down, after whom Down syndrome is named, opened its own theatre in 1879.",
+  "source": "Wikipedia: Normansfield Hospital",
+  "year": 1879,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-taggs-island-clockwork-orange",
+  "kind": "modern",
+  "score": 9,
+  "place": "Tagg's Island, Hampton",
+  "points": [
+   [
+    51.40889,
+    -0.35222,
+    350
+   ]
+  ],
+  "line": "Did you know, the opening fight of A Clockwork Orange was filmed on a Thames island at Hampton?",
+  "fact": "The gang fight that opens the 1971 film A Clockwork Orange was shot in the ruined ballroom of an abandoned hotel on Tagg's Island, Hampton.",
+  "source": "Wikipedia: Tagg's Island",
+  "year": 1971,
+  "topic": "film",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-taggs-island-invalid-cars",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tagg's Island, Hampton",
+  "points": [
+   [
+    51.40889,
+    -0.35222,
+    350
+   ]
+  ],
+  "line": "Did you know, three-wheeled cars for disabled servicemen were built on a Thames island at Hampton?",
+  "fact": "From 1948 the carmaker AC Cars built three-wheeled cars for disabled servicemen in its factory on Tagg's Island, a Thames island at Hampton.",
+  "source": "Wikipedia: Tagg's Island",
+  "year": 1948,
+  "topic": "work",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-astoria-pink-floyd",
+  "kind": "modern",
+  "score": 8,
+  "place": "Astoria houseboat, Hampton",
+  "points": [
+   [
+    51.4119,
+    -0.3581,
+    300
+   ]
+  ],
+  "line": "Did you know, Pink Floyd recorded an album on a houseboat moored at Hampton?",
+  "fact": "The rock band Pink Floyd recorded most of their 1987 album A Momentary Lapse of Reason on Astoria, a houseboat on the Thames at Hampton.",
+  "source": "Wikipedia: Astoria (houseboat)",
+  "year": 1987,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-garricks-temple-statue",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Garrick's Temple, Hampton",
+  "points": [
+   [
+    51.4124,
+    -0.35943,
+    300
+   ]
+  ],
+  "line": "Did you know, the Shakespeare statue in Garrick's Temple looked more like the actor David Garrick?",
+  "fact": "The Shakespeare statue in Garrick's Temple, a Hampton riverside folly, looked more like the actor David Garrick, who is said to have posed for it.",
+  "source": "Wikipedia: Garrick's Temple to Shakespeare",
+  "year": 1756,
+  "topic": "art",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-garricks-temple-may-day",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Garrick's Temple, Hampton",
+  "points": [
+   [
+    51.4124,
+    -0.35943,
+    300
+   ]
+  ],
+  "line": "Did you know, the actor David Garrick gave Hampton's poor children plum cake every May Day?",
+  "fact": "Each May Day the actor David Garrick sat in his riverside temple at Hampton, giving every poor village child a shilling and a piece of plum cake.",
+  "source": "Wikipedia: Garrick's Temple to Shakespeare",
+  "year": 1770,
+  "topic": "traditions",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hampton-court-george-iii",
+  "kind": "georgian",
+  "score": 9,
+  "place": "Hampton Court Palace, Hampton Court",
+  "points": [
+   [
+    51.4034,
+    -0.3375,
+    400
+   ]
+  ],
+  "line": "Did you know, George III never once set foot in Hampton Court Palace as king?",
+  "fact": "George III never set foot in Hampton Court Palace as king. He linked its state rooms with the humiliating day his grandfather George II struck him.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1760,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hampton-court-mary-phantom-baby",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Hampton Court Palace, Hampton Court",
+  "points": [
+   [
+    51.4034,
+    -0.3375,
+    400
+   ]
+  ],
+  "line": "Did you know, Mary I waited five months at Hampton Court for a baby that never came?",
+  "fact": "Queen Mary I waited over five months at Hampton Court for a baby that never came. Her court left only when the crowded palace became unliveable.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1555,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hampton-court-clock-tide",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Clock Court gatehouse, Hampton Court",
+  "points": [
+   [
+    51.40342,
+    -0.33789,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1540 clock at Hampton Court Palace showed the tide at London Bridge?",
+  "fact": "The 1540 clock at Hampton Court Palace showed high water at London Bridge, as visitors came by barge and at low tide the bridge made dangerous rapids.",
+  "source": "Wikipedia: Hampton Court Palace",
+  "year": 1540,
+  "topic": "science",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hampton-court-maze-rats",
+  "kind": "modern",
+  "score": 9,
+  "place": "Hampton Court Maze, Hampton Court",
+  "points": [
+   [
+    51.4062,
+    -0.3376,
+    300
+   ]
+  ],
+  "line": "Did you know, Hampton Court Maze inspired the mazes scientists built for laboratory rats?",
+  "fact": "Hampton Court Maze gave the psychologist Edmund Sanford the idea of building mazes for laboratory rats, to study how they learn.",
+  "source": "Wikipedia: Hampton Court Maze",
+  "year": 1901,
+  "topic": "science",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-wilderness-house-xenia",
+  "kind": "modern",
+  "score": 8,
+  "place": "Wilderness House, Hampton Court",
+  "points": [
+   [
+    51.4064,
+    -0.3384,
+    250
+   ]
+  ],
+  "line": "Did you know, a sister of Nicholas II of Russia lived in a house in Hampton Court's gardens?",
+  "fact": "Grand Duchess Xenia, sister of Nicholas II of Russia, lived in Wilderness House, in Hampton Court Palace's gardens, from 1937 to 1960.",
+  "source": "Wikipedia: Wilderness House",
+  "year": 1937,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-old-court-house-wren-wages",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Old Court House, Hampton Court Green",
+  "points": [
+   [
+    51.4051,
+    -0.34236,
+    300
+   ]
+  ],
+  "line": "Did you know, Christopher Wren's Hampton Court house partly made up for wages owed to him?",
+  "fact": "In 1708 Christopher Wren got Hampton Court's Old Court House partly for pay owed on St Paul's, held back as officials thought he worked too slowly.",
+  "source": "Wikipedia: The Old Court House",
+  "year": 1708,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-platts-eyot-torpedo-boats",
+  "kind": "modern",
+  "score": 7,
+  "place": "Platt's Eyot, Hampton",
+  "points": [
+   [
+    51.4098,
+    -0.3716,
+    350
+   ]
+  ],
+  "line": "Did you know, a new kind of torpedo boat was secretly built on a Thames island at Hampton?",
+  "fact": "In 1916 the boatbuilder Thornycroft secretly built a new, fast torpedo boat for the navy on Platt's Eyot, a Thames island at Hampton.",
+  "source": "Wikipedia: Platt's Eyot",
+  "year": 1916,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hampton-waterworks-cholera",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hampton Water Treatment Works, Hampton",
+  "points": [
+   [
+    51.41257,
+    -0.37145,
+    400
+   ]
+  ],
+  "line": "Did you know, Hampton's waterworks were built because the Thames below Teddington was too foul to drink?",
+  "fact": "Hampton's waterworks were built after cholera led to an 1852 law banning the taking of drinking water from the Thames below Teddington Lock.",
+  "source": "Wikipedia: Hampton Water Treatment Works",
+  "year": 1855,
+  "topic": "everyday",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-bell-inn-ts-eliot",
+  "kind": "modern",
+  "score": 8,
+  "place": "Bell Inn, Thames Street, Hampton",
+  "points": [
+   [
+    51.41302,
+    -0.36138,
+    400
+   ]
+  ],
+  "line": "Did you know, the poet T.S. Eliot once hid from London's literary world at a Hampton pub?",
+  "fact": "In 1936 the poet T.S. Eliot escaped London's literary world, and his wife, by hiding away at the Bell Inn, a Hampton pub.",
+  "source": "Wikipedia: Hampton, London",
+  "year": 1936,
+  "topic": "books",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rs-fulwell-king-of-portugal",
+  "kind": "modern",
+  "score": 9,
+  "place": "Fulwell Lodge, Fulwell",
+  "points": [
+   [
+    51.4346,
+    -0.3475,
+    600
+   ]
+  ],
+  "line": "Did you know, the last King of Portugal spent his exile in Fulwell?",
+  "fact": "Manuel II, last King of Portugal, made Fulwell Lodge his home in exile in 1910. Its grounds became Manoel Road, Lisbon Avenue and Portugal Gardens.",
+  "source": "Wikipedia: Fulwell, London",
+  "year": 1910,
+  "topic": "royals",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rs-camp-griffiss-bushey",
+  "kind": "modern",
+  "score": 8,
+  "place": "Camp Griffiss, Bushy Park",
+  "points": [
+   [
+    51.4194,
+    -0.3291,
+    400
+   ]
+  ],
+  "line": "Did you know, staff at Bushy Park's D-Day base believed it was meant for Bushey in Hertfordshire?",
+  "fact": "At Camp Griffiss, the US base in Bushy Park where D-Day was planned, many believed it was meant for Bushey in Hertfordshire and built by mistake.",
+  "source": "Wikipedia: Camp Griffiss",
+  "year": 1942,
+  "topic": "war",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-lensbury-name",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Lensbury, Teddington",
+  "points": [
+   [
+    51.4278,
+    -0.3186,
+    300
+   ]
+  ],
+  "line": "Did you know, the Lensbury in Teddington was named after two Shell offices in the City?",
+  "fact": "The Lensbury, a Teddington club for staff of the oil company Shell, was named in 1920 from two Shell offices: St Helens Court and Finsbury Circus.",
+  "source": "Wikipedia: The Lensbury",
+  "year": 1920,
+  "topic": "names",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-st-albans-a-ha-video",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Alban's Church, Teddington",
+  "points": [
+   [
+    51.4281,
+    -0.3245,
+    300
+   ]
+  ],
+  "line": "Did you know, the pop band A-ha filmed a hit video inside an empty Teddington church?",
+  "fact": "In 1985 the Norwegian pop band A-ha filmed the video for The Sun Always Shines on TV inside St Alban's, an empty, vandalised Teddington church.",
+  "source": "Wikipedia: St Alban's Church, Teddington",
+  "year": 1985,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-st-albans-notre-dame",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Alban's Church, Teddington",
+  "points": [
+   [
+    51.4281,
+    -0.3245,
+    300
+   ]
+  ],
+  "line": "Did you know, Teddington tried to build its own Notre-Dame and ran out of money?",
+  "fact": "St Alban's in Teddington was to be a vast church based on Notre-Dame de Paris. Funds ran short, and a temporary wall closed its end until 1993.",
+  "source": "Wikipedia: St Alban's Church, Teddington",
+  "year": 1889,
+  "topic": "religion",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-station-suffragettes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Teddington station, Teddington",
+  "points": [
+   [
+    51.4247,
+    -0.3325,
+    300
+   ]
+  ],
+  "line": "Did you know, suffragettes set fire to a train at Teddington station in 1913?",
+  "fact": "In April 1913 suffragettes set fire to a train that had stopped at Teddington station. Several of its carriages were destroyed.",
+  "source": "Wikipedia: Teddington railway station",
+  "year": 1913,
+  "topic": "politics",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-ham-house-king-refused",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ham House, Ham",
+  "points": [
+   [
+    51.44417,
+    -0.31417,
+    350
+   ]
+  ],
+  "line": "Did you know, the owner of Ham House turned down a visit from King George III?",
+  "fact": "The family at Ham House was so private and eccentric that the fifth Earl of Dysart turned down King George III when the king asked to visit.",
+  "source": "Wikipedia: Ham House",
+  "year": 1780,
+  "topic": "royals",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-ham-common-sawn-boards",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Ham Common, Ham",
+  "points": [
+   [
+    51.435,
+    -0.306,
+    400
+   ]
+  ],
+  "line": "Did you know, four men who sawed down a landowner's signs on Ham Common were acquitted?",
+  "fact": "In 1891 four men sawed down signs the Dysarts, the local landowners, put on Ham Common. They were acquitted, though the Solicitor General prosecuted.",
+  "source": "Wikipedia: Ham Common, London",
+  "year": 1891,
+  "topic": "politics",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-ham-lands-bomb-rubble",
+  "kind": "modern",
+  "score": 8,
+  "place": "Ham Lands, Ham",
+  "points": [
+   [
+    51.435,
+    -0.325,
+    500
+   ]
+  ],
+  "line": "Did you know, a riverside nature reserve in Ham grew over London's wartime bomb rubble?",
+  "fact": "Ham Lands, a riverside nature reserve, grew over gravel pits filled with London's wartime bomb rubble. The alkaline rubble gives it unusual plants.",
+  "source": "Wikipedia: Ham, London",
+  "year": 1950,
+  "topic": "nature",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-latchmere-camp-020",
+  "kind": "modern",
+  "score": 8,
+  "place": "Latchmere House, Ham",
+  "points": [
+   [
+    51.4284,
+    -0.2966,
+    300
+   ]
+  ],
+  "line": "Did you know, MI5 held captured enemy agents in a Victorian house near Ham Common?",
+  "fact": "In the Second World War MI5, the security service, held enemy agents at Camp 020, Latchmere House in Ham, in 30 cells with hidden microphones.",
+  "source": "Wikipedia: Latchmere House",
+  "year": 1940,
+  "topic": "secrets",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-sudbrook-park-darwin",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Sudbrook Park, Petersham",
+  "points": [
+   [
+    51.4398,
+    -0.29711,
+    400
+   ]
+  ],
+  "line": "Did you know, Charles Darwin took a water cure at Sudbrook Park in Petersham?",
+  "fact": "From 1844 Sudbrook Park, a grand house in Petersham, was a clinic offering water cures. The naturalist Charles Darwin was one of its patients in 1860.",
+  "source": "Wikipedia: Sudbrook Park, Petersham",
+  "year": 1860,
+  "topic": "science",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-all-saints-petersham-pavarotti",
+  "kind": "modern",
+  "score": 8,
+  "place": "All Saints' Church, Petersham",
+  "points": [
+   [
+    51.44357,
+    -0.30017,
+    300
+   ]
+  ],
+  "line": "Did you know, Pavarotti recorded a best-selling album in a Petersham church that was never consecrated?",
+  "fact": "In 1976 the tenor Luciano Pavarotti made his best-selling album O Holy Night in All Saints', a Petersham church that was never consecrated.",
+  "source": "Wikipedia: All Saints' Church, Petersham, London",
+  "year": 1976,
+  "topic": "music",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hardwicke-house-tryon",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Hardwicke House, Ham Common",
+  "points": [
+   [
+    51.43637,
+    -0.30643,
+    250
+   ]
+  ],
+  "line": "Did you know, a house on Ham Common was designed in 1688 by an early vegetarian?",
+  "fact": "Hardwicke House on Ham Common was designed in 1688 by Thomas Tryon, a merchant and author, and an early champion of animal rights and vegetarianism.",
+  "source": "Wikipedia: Hardwicke House, Ham Common",
+  "year": 1688,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-isabella-plantation-name",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Isabella Plantation, Richmond Park",
+  "points": [
+   [
+    51.43306,
+    -0.27694,
+    400
+   ]
+  ],
+  "line": "Did you know, Isabella Plantation in Richmond Park is named after the colour of its mud?",
+  "fact": "Isabella Plantation in Richmond Park was Isabell Slade on a 1771 map: slade meant a boggy clearing, and isabel a dirty greyish brown, like its soil.",
+  "source": "Wikipedia: Isabella Plantation",
+  "year": 1771,
+  "topic": "names",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-hanworth-whiteleys-farms",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hanworth Farms, Hanworth",
+  "points": [
+   [
+    51.4312,
+    -0.3807,
+    600
+   ]
+  ],
+  "line": "Did you know, a Bayswater store's food hall was stocked from farms in Hanworth?",
+  "fact": "In the late 1800s Hanworth Farms grew all the produce for the food hall of Whiteleys, a Bayswater store, sending it there daily by horse and cart.",
+  "source": "Wikipedia: Hanworth",
+  "year": 1895,
+  "topic": "shops",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rs-hanworth-amelia-earhart",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hanworth Aerodrome, Hanworth",
+  "points": [
+   [
+    51.4312,
+    -0.3807,
+    600
+   ]
+  ],
+  "line": "Did you know, Amelia Earhart flew on to Hanworth after crossing the Atlantic in 1932?",
+  "fact": "After her 1932 Atlantic crossing ended in Ireland, the aviator Amelia Earhart flew on to Hanworth Aerodrome, a grass airfield in Hanworth Park.",
+  "source": "Wikipedia: Hanworth",
+  "year": 1932,
+  "topic": "transport",
+  "area": "Richmond upon Thames",
+  "rough": true
+ },
+ {
+  "id": "rs-hampton-court-house-refugees",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hampton Court House, Hampton Court",
+  "points": [
+   [
+    51.40838,
+    -0.34262,
+    300
+   ]
+  ],
+  "line": "Did you know, Vietnamese refugee children lived in an 18th-century mansion beside Bushy Park?",
+  "fact": "In the 1980s Hampton Court House, a mansion built around 1757 on the edge of Bushy Park, was home to Vietnamese refugee children.",
+  "source": "Wikipedia: Hampton Court House",
+  "year": 1980,
+  "topic": "people",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-teddington-name-tide-end",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Teddington High Street, Teddington",
+  "points": [
+   [
+    51.4242,
+    -0.3321,
+    600
+   ]
+  ],
+  "line": "Did you know, Teddington doesn't mean Tide End Town, whatever Kipling's poem says?",
+  "fact": "Kipling's poem The River's Tale calls Teddington Tide-end-town. The name, first written in 969, really means the settlement of one man's people.",
+  "source": "Wikipedia: Teddington",
+  "year": 969,
+  "topic": "names",
+  "area": "Richmond upon Thames"
+ },
+ {
+  "id": "rs-bushy-park-hockey-rules",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Bushy Park, Teddington",
+  "points": [
+   [
+    51.41278,
+    -0.33806,
+    600
+   ]
+  ],
+  "line": "Did you know, the rules of modern field hockey were largely worked out in Bushy Park?",
+  "fact": "The rules of modern field hockey were largely devised in Bushy Park from 1871 onwards, by Teddington Hockey Club, which played there.",
+  "source": "Wikipedia: Bushy Park",
+  "year": 1871,
+  "topic": "sport",
+  "area": "Richmond upon Thames"
+ }
+]
