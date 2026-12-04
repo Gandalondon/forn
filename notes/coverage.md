@@ -1,6 +1,6 @@
 # Coverage (built by tools/coverage/coverage.py)
 
-3546 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
+3705 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
 
 ## By borough (first point of each fact)
 
@@ -9,10 +9,12 @@
 | Bromley | 197 | 199 | 13.3 |
 | Westminster | 170 | 170 | 77.2 |
 | Merton | 164 | 164 | 43.7 |
+| Hillingdon | 149 | 149 | 12.9 |
 | Enfield | 143 | 143 | 17.4 |
 | Wandsworth | 137 | 137 | 39.0 |
 | Hammersmith and Fulham | 135 | 135 | 78.7 |
 | Camden | 131 | 131 | 60.1 |
+| Havering | 127 | 127 | 11.1 |
 | Richmond upon Thames | 127 | 127 | 21.7 |
 | Southwark | 123 | 123 | 41.2 |
 | City of London | 119 | 119 | 377.7 |
@@ -37,8 +39,6 @@
 | Kingston upon Thames | 69 | 69 | 18.6 |
 | Sutton | 66 | 66 | 15.1 |
 | Waltham Forest | 65 | 65 | 16.7 |
-| Havering | 62 | 62 | 5.4 |
-| Hillingdon | 55 | 55 | 4.8 |
 | Outside Greater London | 12 | 12 | |
 
 ## By ring from Charing Cross
@@ -49,7 +49,7 @@
 | 2 to 5km | 547 | 547 | 8.29 |
 | 5 to 10km | 876 | 880 | 3.73 |
 | 10 to 15km | 877 | 879 | 2.24 |
-| 15 to 20km | 732 | 732 | 1.33 |
-| 20 to 30km | 275 | 277 | 0.18 |
+| 15 to 20km | 741 | 741 | 1.35 |
+| 20 to 30km | 424 | 426 | 0.27 |
 
 Boroughs with nothing shipped or waiting: none.

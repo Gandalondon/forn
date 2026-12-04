@@ -101,3 +101,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 - Spot check batch 23 (quality pass) still unanswered: collection empty, no comments. Nothing pulled.
 - Second passes on Bromley (102) and Barking and Dagenham plus Redbridge (104) shipped on the automatic gate. Spot check batch 24 published from everything shipped since batch 22 (areas 34 to 45); backlog cleared. Two pages wait (23 and 24).
 - The blind read flagged 45 of 221 (20%): people and things left unexplained (Pownsett's deal, the London May Queen, the Sparrow Simpson Crucifixion, William Penn), confusing cards (the Iguanodon horn, the South Tower's sway, Mottingham's bump of Kent, Rumpole's bungalows), stray second details (Holbein, Levertov, the 1238 bridge) and dull ones. Second passes run thinner and drier: 30 fixed, 15 dropped before shipping.
+
+## 4 Dec 2026, morning: extra area run 14 (no answers to log)
+- Spot check batches 23 (quality pass) and 24 still unanswered: collections empty. Nothing pulled.
+- Second passes on Hillingdon (94) and Havering (65) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 45 of 177 (25%): dull leftovers (disused platforms, station moves, manor names), old money (3s 4d, £1 6s), jargon (packet boats, Wrens, Huguenot, tithe barn), garbled cards (the High Street bridge, the Cottage Hospital court case, Gidea Hall's builder) and stray second details. 27 fixed, 18 dropped before shipping. Hillingdon's and Havering's Wikipedia seams are close to used up.

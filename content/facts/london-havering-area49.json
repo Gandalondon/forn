@@ -1,0 +1,1248 @@
+[
+ {
+  "id": "hv2s-river-beam-wooden-bridge",
+  "kind": "tudor",
+  "score": 6,
+  "place": "River Beam, South Hornchurch",
+  "points": [
+   [
+    51.5125,
+    0.15917,
+    400
+   ]
+  ],
+  "line": "Did you know, the River Beam got its name from a bridge made of a beam of wood?",
+  "fact": "The River Beam, which divides Dagenham from Havering, took its name from an early bridge over it that was nothing more than a beam of wood.",
+  "source": "Wikipedia: River Rom",
+  "year": 1500,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-rainham-smallholders-green-belt",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rainham",
+  "points": [
+   [
+    51.5177,
+    0.1948,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, smallholders from Bow and West Ham kept Rainham out of the Green Belt?",
+  "fact": "In the 1940s, smallholders from Bow and West Ham with plots in Rainham fought off a return to farming, so the land was kept out of the Green Belt.",
+  "source": "Wikipedia: Rainham, London",
+  "year": 1945,
+  "topic": "everyday",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-rainham-marshes-dredged-soil",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rainham Marshes, Rainham",
+  "points": [
+   [
+    51.5029,
+    0.195,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, 9 million tons of dredged soil were dumped on Rainham Marshes?",
+  "fact": "The Port of London Authority filled in part of Rainham Marshes, beside the Thames, with 9 million tons of dredged soil.",
+  "source": "Wikipedia: Rainham, London",
+  "year": 1960,
+  "topic": "nature",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-hornchurch-marshes-cattle",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Hornchurch Marshes, South Hornchurch",
+  "points": [
+   [
+    51.518,
+    0.164,
+    600
+   ]
+  ],
+  "line": "Did you know, Hornchurch Marshes were once famous for their cattle?",
+  "fact": "In the 19th century Hornchurch Marshes, beside the Thames, were famous for the quality of the cattle grazed there and sent to the London meat market.",
+  "source": "Wikipedia: Hornchurch Marshes",
+  "year": 1850,
+  "topic": "animals",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-harrow-lodge-park-costain-deal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow Lodge Park, Hornchurch",
+  "points": [
+   [
+    51.5549,
+    0.19344,
+    500
+   ]
+  ],
+  "line": "Did you know, part of Harrow Lodge Park was a builder's trade for packing in more houses?",
+  "fact": "The builder Costain gave land for Harrow Lodge Park in Hornchurch, in return for packing more houses into Elm Park than was usually allowed.",
+  "source": "Wikipedia: Elm Park",
+  "year": 1933,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-rainham-hall-bone-border",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rainham Hall, Rainham",
+  "points": [
+   [
+    51.5179,
+    0.1907,
+    250
+   ]
+  ],
+  "line": "Did you know, a garden border at Rainham Hall was made of animal bones?",
+  "fact": "In 2013 archaeologists digging the garden of Rainham Hall, a Georgian merchant's house, found an unusual planting border made of animal bones.",
+  "source": "Wikipedia: Rainham Hall",
+  "year": 2013,
+  "topic": "secrets",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-coldharbour-lighthouse",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Coldharbour Point, Rainham",
+  "points": [
+   [
+    51.4913,
+    0.1882,
+    400
+   ]
+  ],
+  "line": "Did you know, there has been a lighthouse on the Thames by Rainham since 1885?",
+  "fact": "Coldharbour Point, on the Thames beside Rainham Marshes, got its own lighthouse in 1885.",
+  "source": "Wikipedia: Coldharbour, Havering",
+  "year": 1885,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-rainham-creek-dammed",
+  "kind": "modern",
+  "score": 5,
+  "place": "Rainham Creek, Rainham",
+  "points": [
+   [
+    51.50663,
+    0.17732,
+    400
+   ]
+  ],
+  "line": "Did you know, works for the Thames Barrier dammed Rainham Creek in 1980?",
+  "fact": "In 1980 Rainham Creek, where the River Ingrebourne met the Thames, was dammed as part of the works for the Thames Barrier.",
+  "source": "Wikipedia: Frog Island, London",
+  "year": 1980,
+  "topic": "nature",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-st-helen-freemasons",
+  "kind": "victorian",
+  "score": 5,
+  "place": "St Helen and St Giles, Rainham",
+  "points": [
+   [
+    51.5183,
+    0.1905,
+    250
+   ]
+  ],
+  "line": "Did you know, the Freemasons paid to restore Rainham's Norman church?",
+  "fact": "Rainham's Norman church, St Helen and St Giles, was restored between 1893 and 1906 with money given by the Freemasons.",
+  "source": "Wikipedia: Church of St Helen and St Giles",
+  "year": 1893,
+  "topic": "religion",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-wennington-domesday",
+  "kind": "medieval",
+  "score": 5,
+  "place": "Wennington",
+  "points": [
+   [
+    51.5022,
+    0.2269,
+    600
+   ]
+  ],
+  "line": "Did you know, Wennington had only three households in 1086?",
+  "fact": "In the Domesday Book of 1086, Wennington, a village southeast of Rainham, was a manor with just three households.",
+  "source": "Wikipedia: Wennington, London",
+  "year": 1086,
+  "topic": "everyday",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-north-ockendon-poyntz-canopy",
+  "kind": "stuart",
+  "score": 6,
+  "place": "St Mary Magdalene, North Ockendon",
+  "points": [
+   [
+    51.542,
+    0.288,
+    300
+   ]
+  ],
+  "line": "Did you know, a North Ockendon tomb has a canopy decorated with the sun, moon and stars?",
+  "fact": "A wooden canopy with no posts, decorated with the sun, moon and stars, sits over the tomb of Sir Gabriel Poyntz, died 1608, in North Ockendon church.",
+  "source": "Wikipedia: Church of St Mary Magdalene, North Ockendon",
+  "year": 1608,
+  "topic": "art",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-upminster-lord-upminster",
+  "kind": "modern",
+  "score": 6,
+  "place": "Upminster",
+  "points": [
+   [
+    51.55574,
+    0.25124,
+    600
+   ]
+  ],
+  "line": "Did you know, Ian Dury named a whole album after Upminster?",
+  "fact": "Lord Upminster, the singer Ian Dury's 1981 album, took its title from Upminster, the East London town he was closely linked with.",
+  "source": "Wikipedia: Upminster",
+  "year": 1981,
+  "topic": "music",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-upminster-church-meetings",
+  "kind": "georgian",
+  "score": 5,
+  "place": "St Laurence's Church, Upminster",
+  "points": [
+   [
+    51.555,
+    0.248,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster's parish was run from inside its church until 1798?",
+  "fact": "Until 1798 the parish meetings that ran Upminster were held inside St Laurence's, its church. Then they moved to the Bell Inn.",
+  "source": "Wikipedia: Upminster",
+  "year": 1798,
+  "topic": "politics",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-cranham-hall-petre",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Cranham Hall, Cranham",
+  "points": [
+   [
+    51.5519,
+    0.2666,
+    300
+   ]
+  ],
+  "line": "Did you know, James II's confessor lived at Cranham Hall?",
+  "fact": "Around 1600 a red brick house stood where Cranham Hall is. One of its owners, the priest Sir Edward Petre, was King James II's confessor.",
+  "source": "Wikipedia: Cranham Hall",
+  "year": 1680,
+  "topic": "religion",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-suttons-institution-airmen",
+  "kind": "modern",
+  "score": 6,
+  "place": "Suttons Lane, Hornchurch",
+  "points": [
+   [
+    51.5468,
+    0.2186,
+    400
+   ]
+  ],
+  "line": "Did you know, wartime airmen lived in a Hornchurch home for the elderly?",
+  "fact": "In the Second World War, RAF Hornchurch airmen lived in the Suttons Institution, a new home for the elderly that became St George's Hospital.",
+  "source": "Wikipedia: St George's Hospital, Havering",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-richard-hillary-hornchurch",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, the author of The Last Enemy flew from Hornchurch in 1940?",
+  "fact": "Richard Hillary, the pilot who wrote the book The Last Enemy, claimed five kills in a week from RAF Hornchurch in 1940, then was shot down but lived.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-airfield-trench-goggles",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, a TV dig at Hornchurch's old airfield found a 1940 pilot's goggles?",
+  "fact": "When the BBC TV series Two Men in a Trench dug up a wartime defence post on the old RAF Hornchurch airfield, it found 1940 RAF pilot's goggles.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-airfield-balloon-george-medal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, a soldier won the George Medal at RAF Hornchurch in 1961?",
+  "fact": "In 1961 Albert Small, a parachute training soldier at RAF Hornchurch, won the George Medal for gallantry when his balloon began deflating 800 ft up.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1961,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-diver-tides",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Diver, Rainham",
+  "points": [
+   [
+    51.4974,
+    0.18236,
+    300
+   ]
+  ],
+  "line": "Did you know, a sculpture in the Thames at Rainham vanishes under spring tides?",
+  "fact": "The Diver, a steel sculpture in the Thames at Rainham, is partly under water at every high tide and disappears completely beneath spring tides.",
+  "source": "Wikipedia: The Diver",
+  "year": 2000,
+  "topic": "art",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-hacton-name",
+  "kind": "saxon",
+  "score": 5,
+  "place": "Hacton, Upminster",
+  "points": [
+   [
+    51.538,
+    0.227,
+    500
+   ]
+  ],
+  "line": "Did you know, the name Hacton means a farm on a hook of land?",
+  "fact": "The name of Hacton, a hamlet between Upminster and Rainham, means 'farmstead on a hook-shaped piece of land', a spot beside the River Ingrebourne.",
+  "source": "Wikipedia: Hacton",
+  "year": 900,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2s-mardyke-estate-towers",
+  "kind": "modern",
+  "score": 5,
+  "place": "Orchard Village, South Hornchurch",
+  "points": [
+   [
+    51.5292,
+    0.1701,
+    400
+   ]
+  ],
+  "line": "Did you know, six 13-floor tower blocks stood where Orchard Village is?",
+  "fact": "Orchard Village in South Hornchurch replaced the 1960s Mardyke Estate, whose six council tower blocks of 13 floors each were demolished after 2009.",
+  "source": "Wikipedia: Orchard Village",
+  "year": 1962,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-romford-oldchurch-floods",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Oldchurch, Romford",
+  "points": [
+   [
+    51.5713,
+    0.1781,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Romford once moved the whole town north to escape floods?",
+  "fact": "Romford first stood further south, at Oldchurch. In the late Middle Ages the town moved north to escape the River Rom's frequent floods.",
+  "source": "Wikipedia: Romford",
+  "year": 1350,
+  "topic": "nature",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-star-brewery-electricity",
+  "kind": "modern",
+  "score": 6,
+  "place": "Star Brewery site, Romford",
+  "points": [
+   [
+    51.5753,
+    0.17953,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford's first electricity was made inside a brewery?",
+  "fact": "When Romford got an electricity supply in 1913, the power was first generated on the site of the Star Brewery, a Romford beer brewery.",
+  "source": "Wikipedia: Romford",
+  "year": 1913,
+  "topic": "science",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-suburban-base-boogie-times",
+  "kind": "modern",
+  "score": 6,
+  "place": "Town centre, Romford",
+  "points": [
+   [
+    51.5768,
+    0.1801,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Romford record shop grew into a dance music label?",
+  "fact": "Suburban Base, a dance music record label, grew out of Boogie Times, a Romford record shop, as the town became a hub for electronic music.",
+  "source": "Wikipedia: Romford",
+  "year": 1992,
+  "topic": "music",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-greyhound-ford-engine",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Road, Romford",
+  "points": [
+   [
+    51.5747,
+    0.165,
+    350
+   ]
+  ],
+  "line": "Did you know, Romford's first dog track used an old car engine to pull its hare?",
+  "fact": "Romford's first greyhound track opened in 1929 near the Crown Hotel on London Road. The dogs chased a hare pulled along by an old Ford car engine.",
+  "source": "Wikipedia: Romford Greyhound Stadium",
+  "year": 1929,
+  "topic": "sport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-romford-two-stations",
+  "kind": "victorian",
+  "score": 7,
+  "place": "South Street, Romford",
+  "points": [
+   [
+    51.5749,
+    0.1827,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford once had two rival stations on opposite sides of one street?",
+  "fact": "Until 1934 Romford had two rival stations facing each other across South Street. Their footbridge was shut unless an Upminster train was due.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1893,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-oldchurch-radio-174",
+  "kind": "modern",
+  "score": 7,
+  "place": "Oldchurch Hospital, Romford",
+  "points": [
+   [
+    51.5713,
+    0.1781,
+    300
+   ]
+  ],
+  "line": "Did you know, a Romford hospital radio station was named after a bus route?",
+  "fact": "Hospital Radio 174, a volunteer station for Oldchurch Hospital in Romford from 1985, was named after the 174 bus between Rush Green and Oldchurch.",
+  "source": "Wikipedia: Oldchurch Hospital",
+  "year": 1985,
+  "topic": "music",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-emerson-park-eldest-son",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Emerson Park, Hornchurch",
+  "points": [
+   [
+    51.5741,
+    0.2304,
+    600
+   ]
+  ],
+  "line": "Did you know, Emerson Park is named after a developer's eldest son?",
+  "fact": "Emerson Park in Hornchurch is named after Emerson, eldest son of William Carter, a Dorset man who bought the land in 1895 to build houses.",
+  "source": "Wikipedia: Emerson Park",
+  "year": 1895,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-emerson-park-rival-bus",
+  "kind": "modern",
+  "score": 6,
+  "place": "Emerson Park station, Hornchurch",
+  "points": [
+   [
+    51.5687,
+    0.2204,
+    300
+   ]
+  ],
+  "line": "Did you know, Emerson Park station opened because a rival railway was coming?",
+  "fact": "Emerson Park station in Hornchurch opened in 1909 because a rival railway planned its own station at Gidea Park, about a mile away.",
+  "source": "Wikipedia: Emerson Park railway station",
+  "year": 1909,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-liberty-line-theatre-trains",
+  "kind": "modern",
+  "score": 6,
+  "place": "Romford to Upminster line, Emerson Park",
+  "points": [
+   [
+    51.5679,
+    0.2222,
+    400
+   ]
+  ],
+  "line": "Did you know, the Emerson Park railway once ran late trains for theatregoers?",
+  "fact": "From 1909 the railway between Emerson Park and Upminster ran extra late evening trains for people coming home from West End theatres.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1909,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-liberty-line-subsidy-error",
+  "kind": "modern",
+  "score": 7,
+  "place": "Romford to Upminster line, Emerson Park",
+  "points": [
+   [
+    51.5679,
+    0.2222,
+    400
+   ]
+  ],
+  "line": "Did you know, the Romford to Upminster railway was nearly closed over a sum somebody got wrong?",
+  "fact": "A 1968 plan to close the Romford to Upminster line rested on its subsidy rising from £1,500 to £5,000. An economist found the rise was an error.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1968,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-st-andrews-long-peal",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Andrew's Church, Hornchurch",
+  "points": [
+   [
+    51.56,
+    0.226,
+    250
+   ]
+  ],
+  "line": "Did you know, Hornchurch bell ringers once rang for 9 hours and 49 minutes?",
+  "fact": "In 1912 a team of ringers at St Andrew's Church, Hornchurch, rang its bells through 15,264 changes, a feat that took 9 hours and 49 minutes.",
+  "source": "Wikipedia: St Andrew's Church, Hornchurch",
+  "year": 1912,
+  "topic": "traditions",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-new-college-landlord",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Hornchurch Priory site, Hornchurch",
+  "points": [
+   [
+    51.56162,
+    0.22601,
+    400
+   ]
+  ],
+  "line": "Did you know, an Oxford college owned Hornchurch's priory lands from 1391 until 1927?",
+  "fact": "New College, Oxford, bought the old priory lands around St Andrew's Church, Hornchurch, in 1391. It only sold them for housing between 1927 and 1931.",
+  "source": "Wikipedia: Hornchurch",
+  "year": 1391,
+  "topic": "everyday",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-borough-15",
+  "kind": "modern",
+  "score": 6,
+  "place": "Langtons, Hornchurch",
+  "points": [
+   [
+    51.566,
+    0.217,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the London Borough of Havering was planned as 'Borough 15'?",
+  "fact": "The London Borough of Havering, formed in 1965 from Romford and Hornchurch, was planned as 'Borough 15'. Its name came from Havering-atte-Bower.",
+  "source": "Wikipedia: Hornchurch Urban District",
+  "year": 1965,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-langton-park-essex-cricket",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Fielders Sports Ground, Hornchurch",
+  "points": [
+   [
+    51.5656,
+    0.2172,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hornchurch cricket club once played as the whole county of Essex?",
+  "fact": "In the 1780s and 1790s Hornchurch Cricket Club represented the whole county of Essex in major matches at Langton Park, a Hornchurch cricket ground.",
+  "source": "Wikipedia: Fielders Sports Ground",
+  "year": 1785,
+  "topic": "sport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-hylands-grey-towers-gates",
+  "kind": "modern",
+  "score": 6,
+  "place": "Osborne Road gates, Hylands Park, Hornchurch",
+  "points": [
+   [
+    51.5709,
+    0.2005,
+    400
+   ]
+  ],
+  "line": "Did you know, Hylands Park's gates came from a demolished Hornchurch mansion?",
+  "fact": "The stone and wrought iron gates at Hylands Park's Osborne Road entrance came from Grey Towers, a Hornchurch mansion demolished in 1931.",
+  "source": "Wikipedia: Hylands Park (London)",
+  "year": 1931,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-hylands-spitfire",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hylands Park, Hornchurch",
+  "points": [
+   [
+    51.5709,
+    0.2005,
+    500
+   ]
+  ],
+  "line": "Did you know, a Spitfire once crash-landed between two houses by Hylands Park?",
+  "fact": "In October 1940 a Spitfire from RAF Hornchurch nearly crashed into crowded Hylands Park. The pilot, John McAdam, came down between two houses.",
+  "source": "Wikipedia: Hylands Park (London)",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-towers-cinema-bond",
+  "kind": "modern",
+  "score": 6,
+  "place": "Towers Cinema site, High Street, Hornchurch",
+  "points": [
+   [
+    51.56335,
+    0.21453,
+    300
+   ]
+  ],
+  "line": "Did you know, Hornchurch's Towers Cinema ended with a James Bond film?",
+  "fact": "The Towers, an Art Deco cinema in Hornchurch, closed in 1973 with the James Bond film Live and Let Die as its final show, then became a bingo hall.",
+  "source": "Wikipedia: Towers Cinema",
+  "year": 1973,
+  "topic": "film",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-queens-theatre-rentaseat",
+  "kind": "modern",
+  "score": 6,
+  "place": "Queen's Theatre, Billet Lane, Hornchurch",
+  "points": [
+   [
+    51.56528,
+    0.21917,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hornchurch theatre season ticket also got holders into the football club?",
+  "fact": "When the Queen's Theatre, Hornchurch, moved to Billet Lane in 1975, its 'Rentaseat' season ticket also got holders into Hornchurch Football Club.",
+  "source": "Wikipedia: Queen's Theatre, Hornchurch",
+  "year": 1975,
+  "topic": "everyday",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-upminster-hall-harold",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Upminster Hall, Upminster",
+  "points": [
+   [
+    51.5663,
+    0.25791,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster Hall's manor was a gift from King Harold II around 1050?",
+  "fact": "In 1927 the old house of Upminster Hall, a manor King Harold II had given to the abbots of Waltham Abbey around 1050, became a golf clubhouse.",
+  "source": "Wikipedia: Upminster Hall",
+  "year": 1050,
+  "topic": "royals",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-tithe-barn-misnamed",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Upminster Tithe Barn, Upminster",
+  "points": [
+   [
+    51.5668,
+    0.25693,
+    300
+   ]
+  ],
+  "line": "Did you know, there's no sign Upminster's Tithe Barn ever held tithes?",
+  "fact": "There's no evidence that Upminster Tithe Barn, a thatched barn from about 1450, ever stored tithes, the tenth of crops owed to the church.",
+  "source": "Wikipedia: Upminster Tithe Barn",
+  "year": 1450,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-upminster-bridge-time-capsule",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Upminster Bridge, Upminster",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    250
+   ]
+  ],
+  "line": "Did you know, there's a time capsule inside Upminster Bridge?",
+  "fact": "Upminster Bridge, the stone and brick bridge carrying the A124 over the River Ingrebourne, was finished in 1892 with a time capsule inside it.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1892,
+  "topic": "secrets",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-hornminster-glen-name",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornminster Glen, Upminster Bridge",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    400
+   ]
+  ],
+  "line": "Did you know, Hornminster Glen's name blends Hornchurch and Upminster?",
+  "fact": "Hornminster Glen, a street near Upminster Bridge, blends Hornchurch and Upminster, as the River Ingrebourne there divided the two old parishes.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1934,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2m-north-ockendon-stayed-london",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Ockendon, Upminster",
+  "points": [
+   [
+    51.56,
+    0.31,
+    600
+   ]
+  ],
+  "line": "Did you know, North Ockendon fought to stay part of London in 1992?",
+  "fact": "In 1992 North Ockendon, a rural spot beyond the M25, was set to move from London to Essex. It stayed in London after strong local opposition.",
+  "source": "Wikipedia: North Ockendon",
+  "year": 1992,
+  "topic": "politics",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-collier-row-charcoal",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Collier Row",
+  "points": [
+   [
+    51.5931,
+    0.1736,
+    600
+   ]
+  ],
+  "line": "Did you know, Collier Row was named after charcoal burners?",
+  "fact": "Collier Row, a district north of Romford, takes its name from the charcoal burners who once lived and worked in the area.",
+  "source": "Wikipedia: Collier Row",
+  "year": 1400,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-harold-hill-green-belt",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harold Hill",
+  "points": [
+   [
+    51.61,
+    0.2322,
+    600
+   ]
+  ],
+  "line": "Did you know, Harold Hill was built on green belt land as a special exception?",
+  "fact": "Harold Hill, a council estate begun in 1948, was allowed on green belt land because London's housing need after the Second World War was so great.",
+  "source": "Wikipedia: Harold Hill",
+  "year": 1948,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-harold-wood-horalds",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Harold Wood",
+  "points": [
+   [
+    51.592,
+    0.2313,
+    600
+   ]
+  ],
+  "line": "Did you know, Harold Wood was named after the king beaten by William the Conqueror?",
+  "fact": "Harold Wood was written down as Horalds Wood in about 1237. It was named after King Harold, who lost his throne to William the Conqueror in 1066.",
+  "source": "Wikipedia: Harold Wood",
+  "year": 1237,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-have-ring-legend",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Village green, Havering-atte-Bower",
+  "points": [
+   [
+    51.6203,
+    0.1877,
+    600
+   ]
+  ],
+  "line": "Did you know, Havering was once said to be named after a king's ring?",
+  "fact": "A 17th-century tale said Havering was named for Edward the Confessor's ring: 'have ring'. The name really means the settlement of Hæfer's followers.",
+  "source": "Wikipedia: Havering-atte-Bower",
+  "year": 1600,
+  "topic": "names",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-country-park-redwoods",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Havering Country Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6137,
+    0.1733,
+    600
+   ]
+  ],
+  "line": "Did you know, Havering Country Park has a rare plantation of redwoods from California?",
+  "fact": "The woods of Havering Country Park, near Havering-atte-Bower, include a rare plantation of redwood trees, brought over from California.",
+  "source": "Wikipedia: Havering-atte-Bower",
+  "year": 1850,
+  "topic": "nature",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-romford-trams-never-built",
+  "kind": "modern",
+  "score": 6,
+  "place": "Main Road, Romford",
+  "points": [
+   [
+    51.5812,
+    0.1837,
+    500
+   ]
+  ],
+  "line": "Did you know, Romford won the right to build trams in 1903 but never did?",
+  "fact": "A 1903 law, the Romford and District Tramways Act, let Romford build trams linking to Ilford's network through Dagenham. The trams were never built.",
+  "source": "Wikipedia: Municipal Borough of Romford",
+  "year": 1903,
+  "topic": "transport",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-rise-park-went-private",
+  "kind": "modern",
+  "score": 5,
+  "place": "Rise Park, Romford",
+  "points": [
+   [
+    51.597,
+    0.185,
+    500
+   ]
+  ],
+  "line": "Did you know, Rise Park was meant for council houses but went private?",
+  "fact": "Rise Park in Romford was meant for council houses, but in 1953 the council's land purchase was blocked. 400 houses for private sale went up instead.",
+  "source": "Wikipedia: Rise Park",
+  "year": 1953,
+  "topic": "buildings",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-catholics-moorfields",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Edward the Confessor Catholic Church, Romford",
+  "points": [
+   [
+    51.58094,
+    0.1823,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford's Catholics once had to travel into London for Mass?",
+  "fact": "Until 1848 Romford's Catholics went all the way to St Mary Moorfields, a London church, for Mass. Then a priest began holding it in a Romford cottage.",
+  "source": "Wikipedia: St Edward the Confessor Catholic Church, Romford",
+  "year": 1848,
+  "topic": "religion",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-mercury-pulse-floor",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Mercury Mall, Romford",
+  "points": [
+   [
+    51.5794,
+    0.1857,
+    300
+   ]
+  ],
+  "line": "Did you know, a Romford shopping centre left a whole floor empty when its nightclub shut in 1999?",
+  "fact": "The Mercury Mall, a Romford shopping centre, had the Pulse nightclub on its fourth floor. When the club closed in 1999, the floor was left empty.",
+  "source": "Wikipedia: The Mercury Mall",
+  "year": 1999,
+  "topic": "music",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-oldchurch-chapel",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Oldchurch, Romford",
+  "points": [
+   [
+    51.5792,
+    0.18065,
+    600
+   ]
+  ],
+  "line": "Did you know, Romford's Oldchurch is named after a chapel that vanished centuries ago?",
+  "fact": "Oldchurch in Romford is named after the town's earliest known chapel, St Andrew's, built by the River Rom in 1177. It later fell into ruin.",
+  "source": "Wikipedia: Church of St Edward the Confessor, Romford",
+  "year": 1177,
+  "topic": "names",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-gallows-corner-lit-policeman",
+  "kind": "modern",
+  "score": 6,
+  "place": "Gallows Corner, Romford",
+  "points": [
+   [
+    51.59279,
+    0.21284,
+    400
+   ]
+  ],
+  "line": "Did you know, Gallows Corner once needed a policeman, lit up at night, to keep traffic safe?",
+  "fact": "In 1925 the new Gallows Corner junction near Romford was so dangerous that a policeman was posted there, lit up at night, beside a first aid hut.",
+  "source": "Wikipedia: Gallows Corner",
+  "year": 1925,
+  "topic": "transport",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-palace-grievance-court",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Havering Palace, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, Edward III opened a royal court to Havering's locals for five months?",
+  "fact": "In 1358 King Edward III opened his own household's court at Havering Palace to local people for five months, to hear their personal grievances.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1358,
+  "topic": "law",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-palace-deane-trees",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Havering Palace, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, a man who signed Charles I's death warrant began tearing down Havering Palace?",
+  "fact": "Richard Deane, one of the men who signed Charles I's death warrant, began pulling down Havering Palace and had every mature tree in its park cut down.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1650,
+  "topic": "politics",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-nightingales-legend",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Havering Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6137,
+    0.1733,
+    600
+   ]
+  ],
+  "line": "Did you know, Edward the Confessor was said to have banished nightingales from Havering?",
+  "fact": "An old legend says Edward the Confessor was so disturbed at his prayers by the nightingales of Havering Park that he prayed them away, and it worked.",
+  "source": "Wikipedia: Pyrgo Park",
+  "year": 1050,
+  "topic": "animals",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-pyrgo-lord-john-grey",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Pyrgo Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6195,
+    0.199,
+    500
+   ]
+  ],
+  "line": "Did you know, Elizabeth I gave away a Havering royal house after its new owner pleaded poverty?",
+  "fact": "In 1559 Elizabeth I gave Pyrgo, a royal house near Havering-atte-Bower, to Lord John Grey, uncle of Lady Jane Grey, after he pleaded poverty.",
+  "source": "Wikipedia: Pyrgo Park",
+  "year": 1559,
+  "topic": "royals",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-market-keech-sandford",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Romford Market, Romford",
+  "points": [
+   [
+    51.57912,
+    0.1817,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1726 case about Romford Market helped found a branch of English law?",
+  "fact": "A 1726 court case over Romford Market, Keech v Sandford, helped found English trust law: the rules for anyone looking after property for others.",
+  "source": "Wikipedia: Romford Market",
+  "year": 1726,
+  "topic": "law",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-market-black-market",
+  "kind": "modern",
+  "score": 6,
+  "place": "Romford Market, Romford",
+  "points": [
+   [
+    51.57912,
+    0.1817,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford Market was known for black market sales of rationed goods?",
+  "fact": "During and just after the Second World War, Romford Market got a name for black market sales of rationed goods.",
+  "source": "Wikipedia: Romford Market",
+  "year": 1945,
+  "topic": "war",
+  "area": "london-havering-area49"
+ },
+ {
+  "id": "hv2n-heath-drive-stone-garage",
+  "kind": "modern",
+  "score": 7,
+  "place": "16 Heath Drive, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    500
+   ]
+  ],
+  "line": "Did you know, a Gidea Park suburb's foundation stone ended up inside a garage?",
+  "fact": "The foundation stone of Gidea Park's garden suburb, laid by the politician John Burns in 1910, ended up hidden inside the garage of 16 Heath Drive.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1910,
+  "topic": "buildings",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-wells-house-judge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Romford Garden Suburb, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    500
+   ]
+  ],
+  "line": "Did you know, H. G. Wells judged a competition for the best new house in Gidea Park?",
+  "fact": "The writer H. G. Wells was one of the judges of the 1911 competition to find the best new house in the Romford Garden Suburb at Gidea Park.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1911,
+  "topic": "books",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-repton-cottage-bank",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Balgores Lane, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    600
+   ]
+  ],
+  "line": "Did you know, a bank replaced the Gidea Park cottage of the garden designer Humphry Repton?",
+  "fact": "The landscape designer Humphry Repton lived and worked in a cottage by Balgores Lane, Gidea Park, in the early 1800s. A bank replaced it in the 1960s.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1800,
+  "topic": "design",
+  "area": "london-havering-area49",
+  "rough": true
+ },
+ {
+  "id": "hv2n-gidea-hall-cooke-treason",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Gidea Hall, Gidea Park",
+  "points": [
+   [
+    51.5878,
+    0.19418,
+    400
+   ]
+  ],
+  "line": "Did you know, Gidea Hall took a century to finish because its builder kept being jailed?",
+  "fact": "Gidea Hall in Romford stayed unfinished for a century: its builder, the London Mayor Thomas Cooke, was jailed in the Tower for treason so often.",
+  "source": "Wikipedia: Gidea Park",
+  "year": 1466,
+  "topic": "crime",
+  "area": "london-havering-area49"
+ }
+]

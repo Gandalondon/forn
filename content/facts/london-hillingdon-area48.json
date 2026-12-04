@@ -1,0 +1,1816 @@
+[
+ {
+  "id": "hi2s-bolingbroke-farm-tools",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Site of Dawley House, Harlington",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a politician paid £200 to have spades and rakes painted in his Harlington hall?",
+  "fact": "At Dawley House, Harlington, the politician Bolingbroke posed as a farmer, paying a painter £200 to cover his hall in spades, rakes and prongs.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1725,
+  "topic": "people",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-greyhound-bath-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bath Road, Harlington",
+  "points": [
+   [
+    51.48124,
+    -0.43368,
+    300
+   ]
+  ],
+  "line": "Did you know, greyhounds raced beside the Bath Road at Harlington until 1962?",
+  "fact": "Harlington had a greyhound track off the Bath Road from the 1930s. Its last race meeting, on 22 January 1962, made way for two big Heathrow hotels.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1962,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-harlington-sewers",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harlington",
+  "points": [
+   [
+    51.4859,
+    -0.4364,
+    600
+   ]
+  ],
+  "line": "Did you know, Harlington merged with Hayes in 1930 mainly to get sewers?",
+  "fact": "Harlington agreed to merge its council with Hayes in 1930 mainly because that looked like the cheapest, quickest way to get its sewers built.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1930,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-sipson-jam-factory",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kenwood Close, Sipson",
+  "points": [
+   [
+    51.4951,
+    -0.4505,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Sipson street was once a jam factory using local fruit?",
+  "fact": "Kenwood Close, a street in Sipson, was once the site of a jam factory, set up by Jonathan Smith to use the plentiful fruit grown all around.",
+  "source": "Wikipedia: Sipson",
+  "year": 1905,
+  "topic": "work",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-sipson-1946-runways",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sipson",
+  "points": [
+   [
+    51.4951,
+    -0.4505,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1946 plan for Heathrow would have wiped Sipson off the map?",
+  "fact": "In January 1946 the Cabinet agreed a plan for 3 more Heathrow runways north of the Bath Road. It would have wiped out Sipson and most of Harlington.",
+  "source": "Wikipedia: Sipson",
+  "year": 1946,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-longford-river-blocked",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Longford River, Longford",
+  "points": [
+   [
+    51.48056,
+    -0.49306,
+    400
+   ]
+  ],
+  "line": "Did you know, the Longford River is an artificial channel dug for Charles I in 1638?",
+  "fact": "The Longford River was dug for Charles I in 1638-39 to water Hampton Court. It was illegally blocked within ten years, blamed for flooding crops.",
+  "source": "Wikipedia: Longford River",
+  "year": 1638,
+  "topic": "royals",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-longford-quaker-cottage",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Longford Cottage, Bath Road, Longford",
+  "points": [
+   [
+    51.4813,
+    -0.48509,
+    300
+   ]
+  ],
+  "line": "Did you know, Longford Cottage on the Bath Road was built for Quaker worship?",
+  "fact": "Longford Cottage, a timber-framed house on the Bath Road at Longford, was built as a Quaker meeting house and used for worship from 1676 to 1794.",
+  "source": "Wikipedia: Longford Meeting House",
+  "year": 1676,
+  "topic": "religion",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-hatton-little-dorrit",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hatton Road, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the inspiration for Little Dorrit lived in a house later lost to Heathrow?",
+  "fact": "Mary Ann Cooper, who inspired Charles Dickens to create Little Dorrit, lived at the Cedars, a house on Hatton Road. Heathrow car parks took its site.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1850,
+  "topic": "books",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-hatton-himalaya-rockery",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hatton Gore, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a plant collector built a gorge from the Himalayas in his Hatton garden?",
+  "fact": "In 1923 the plant collector Frank Kingdon-Ward moved to Hatton Gore, a Hatton Road house, and built a rockery like a river gorge in the Himalayas.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1923,
+  "topic": "nature",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-temple-hatton-orphanage",
+  "kind": "modern",
+  "score": 6,
+  "place": "Temple Hatton, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, aircraft noise drove an orphanage out of Hatton in 1958?",
+  "fact": "Temple Hatton, a country house in Hatton, became St. Anthony's Home, a Catholic orphanage, in 1899. Its sale in 1958 was forced by aircraft noise.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1958,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-heathrow-ploughing-match",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow hamlet, Heathrow",
+  "points": [
+   [
+    51.4673,
+    -0.4529,
+    600
+   ]
+  ],
+  "line": "Did you know, Heathrow held the yearly Middlesex ploughing matches until 1937?",
+  "fact": "Heathrow, the hamlet under the airport, held the yearly Middlesex ploughing match. The 99th, in 1937, was the last: drought and war stopped the 100th.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1937,
+  "topic": "traditions",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-perry-oaks-sludge-row",
+  "kind": "modern",
+  "score": 7,
+  "place": "Perry Oaks, Terminal 5, Heathrow",
+  "points": [
+   [
+    51.4728,
+    -0.48756,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a sewage works beat the Air Ministry in a 1944 fight over Heathrow?",
+  "fact": "In 1944 the Air Ministry tried to seize the Perry Oaks sewage works for its Heathrow airfield. Middlesex said the sludge had to go somewhere, and won.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1944,
+  "topic": "politics",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-macmillan-forced-landing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great West Aerodrome, Heathrow",
+  "points": [
+   [
+    51.4775,
+    -0.46139,
+    600
+   ]
+  ],
+  "line": "Did you know, Heathrow airport began with a test pilot's forced landing in 1925?",
+  "fact": "Heathrow began with a forced landing: in 1925 test pilot Norman Macmillan came down there, saw how flat it was, and urged Fairey Aviation to use it.",
+  "source": "Wikipedia: Great West Aerodrome",
+  "year": 1925,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-heathrow-star-runways",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow Airport, Heathrow",
+  "points": [
+   [
+    51.4775,
+    -0.46139,
+    600
+   ]
+  ],
+  "line": "Did you know, 1950s Heathrow had six runways laid out like a six-pointed star?",
+  "fact": "In the 1950s Heathrow had six runways in three pairs, laid out like a six-pointed star. Its taxiways later took in almost all of them.",
+  "source": "Wikipedia: Heathrow Airport",
+  "year": 1950,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-cargo-tunnel-bus-82",
+  "kind": "modern",
+  "score": 8,
+  "place": "Heathrow Cargo Tunnel, Heathrow",
+  "points": [
+   [
+    51.464,
+    -0.456,
+    400
+   ]
+  ],
+  "line": "Did you know, a public bus once took anyone airside at Heathrow with no security check?",
+  "fact": "From 1972 the 82, a London Transport bus, ran through the Heathrow Cargo Tunnel. Until 1989 anyone could ride it airside without a security check.",
+  "source": "Wikipedia: Heathrow Cargo Tunnel",
+  "year": 1972,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-heathrow-junction-stopgap",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow Junction, Stockley Park",
+  "points": [
+   [
+    51.5033,
+    -0.4491,
+    300
+   ]
+  ],
+  "line": "Did you know, for 126 days in 1998 the new Heathrow airport trains stopped short in Stockley Park?",
+  "fact": "In 1998 airport trains stopped for 126 days at Heathrow Junction, a stopgap station in Stockley Park, as tunnel collapses had delayed the line.",
+  "source": "Wikipedia: Heathrow Junction railway station",
+  "year": 1998,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-wyche-burned",
+  "kind": "medieval",
+  "score": 7,
+  "place": "St Mary's Church, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Harmondsworth vicar was burned at the stake in 1440?",
+  "fact": "Richard Wyche, the vicar of Harmondsworth from 1437, was burned at the stake for heresy in 1440.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1440,
+  "topic": "religion",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-burt-secret-wedding",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Harmondsworth vicar performed the secret wedding of the Prince of Wales in 1785?",
+  "fact": "Robert Burt, vicar of Harmondsworth from 1779, conducted the secret 1785 wedding of George, Prince of Wales, to Maria Fitzherbert.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1785,
+  "topic": "royals",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-harmondsworth-blankets",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Harmondsworth Hall, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Harmondsworth man left £300 in 1875 for blankets for the poor?",
+  "fact": "In 1875 Henry Smith of Harmondsworth Hall left £300 to buy blankets for the poor. In 1958 the charity's income, just over £7, bought six.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1875,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-great-barn-north-wing",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Great Barn, Harmondsworth",
+  "points": [
+   [
+    51.4897,
+    -0.4799,
+    300
+   ]
+  ],
+  "line": "Did you know, part of the Great Barn at Harmondsworth was moved to Heathrow in 1774?",
+  "fact": "Harmondsworth's medieval Great Barn once had two wings. In 1774 the north wing was moved to Heathrow hamlet, on land later taken by the airport.",
+  "source": "Wikipedia: Harmondsworth Great Barn",
+  "year": 1774,
+  "topic": "buildings",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-napoleon-cottages",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Money Lane, West Drayton",
+  "points": [
+   [
+    51.5043,
+    -0.4646,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a French emperor visited Drayton Hall in West Drayton in 1872?",
+  "fact": "Napoleon Cottages, on Money Lane in West Drayton, were named after a visit by Napoleon III, the former French emperor, to Drayton Hall in 1872.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1872,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-paget-armada",
+  "kind": "tudor",
+  "score": 7,
+  "place": "West Drayton",
+  "points": [
+   [
+    51.5043,
+    -0.4646,
+    600
+   ]
+  ],
+  "line": "Did you know, the lord of West Drayton manor helped Spain plan the Armada?",
+  "fact": "Thomas Paget, the Catholic lord of West Drayton manor, fled to Paris in 1583. Spain then paid him a pension and consulted him on its Armada plan.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1583,
+  "topic": "politics",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-raf-olympic-athletes",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF West Drayton, West Drayton",
+  "points": [
+   [
+    51.5049,
+    -0.4615,
+    400
+   ]
+  ],
+  "line": "Did you know, 700 athletes from the 1948 Olympics slept at an RAF station in West Drayton?",
+  "fact": "In 1948 RAF West Drayton, an air force station, housed 700 athletes competing in the London Olympics.",
+  "source": "Wikipedia: RAF West Drayton",
+  "year": 1948,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-raf-write-backwards",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF West Drayton, West Drayton",
+  "points": [
+   [
+    51.5049,
+    -0.4615,
+    400
+   ]
+  ],
+  "line": "Did you know, RAF trainees at West Drayton learned to write backwards until 1990?",
+  "fact": "Until 1990 the School of Fighter Control at RAF West Drayton taught trainee air controllers to plot aircraft by hand and to write backwards.",
+  "source": "Wikipedia: RAF West Drayton",
+  "year": 1990,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-otter-dock-poplar-avenue",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Poplar Avenue, Yiewsley",
+  "points": [
+   [
+    51.5127,
+    -0.4694,
+    500
+   ]
+  ],
+  "line": "Did you know, a Yiewsley avenue was once a canal for shipping bricks?",
+  "fact": "Poplar Avenue in Yiewsley was once part of Otter Dock, a canal arm that carried local bricks away to build 19th-century London.",
+  "source": "Wikipedia: Otter Dock",
+  "year": 1820,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-gracie-fields-record",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Vinyl Factory, Hayes",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Gracie Fields pressed her four millionth record at a Hayes factory?",
+  "fact": "In 1933 the singer Gracie Fields visited the Gramophone factory in Hayes, pressed her own four millionth record and sang to cheering workers.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1933,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-tetrazzini-cornerstone",
+  "kind": "modern",
+  "score": 6,
+  "place": "Old Vinyl Factory, Hayes",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    300
+   ]
+  ],
+  "line": "Did you know, an opera singer laid the cornerstone of a Hayes record factory in 1911?",
+  "fact": "In 1911 the Italian soprano Luisa Tetrazzini laid the cornerstone of a record factory building in Hayes, for the company that became EMI.",
+  "source": "Wikipedia: Old Vinyl Factory",
+  "year": 1911,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-marshall-first-factory",
+  "kind": "modern",
+  "score": 7,
+  "place": "Silverdale Road, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Marshall amplifiers were first built in a Hayes factory in 1964?",
+  "fact": "The first factory making Marshall guitar amplifiers opened in June 1964 on Silverdale Road, Hayes, with 15 staff building amps and speaker cabinets.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1964,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-bargee-bulls-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bull's Bridge, Hayes",
+  "points": [
+   [
+    51.502,
+    -0.409,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Ronnie Barker played a canal boatman at Bull's Bridge, Hayes, in 1964?",
+  "fact": "In the 1964 comedy film The Bargee, Harry H. Corbett and Ronnie Barker played boatmen on the Grand Union Canal at Bull's Bridge, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1964,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-daleks-bulls-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bull's Bridge, Hayes",
+  "points": [
+   [
+    51.502,
+    -0.409,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Daleks were filmed by the canal at Bull's Bridge, Hayes, in 1972?",
+  "fact": "Day of the Daleks, a 1972 Doctor Who story where Jon Pertwee's Doctor first met the Daleks, was partly filmed by the canal at Bull's Bridge, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1972,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-mr-bean-baths",
+  "kind": "modern",
+  "score": 7,
+  "place": "Central Avenue, Hayes",
+  "points": [
+   [
+    51.5035,
+    -0.4196,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Mr. Bean episode was filmed at the old Hayes swimming baths?",
+  "fact": "The swimming pool episode of Mr. Bean, the comedy series starring Rowan Atkinson, was filmed in 1990 at the old public baths on Central Avenue, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1990,
+  "topic": "comedy",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-skyline-wild-west",
+  "kind": "modern",
+  "score": 6,
+  "place": "Skyline Hotel, Bath Road, Heathrow",
+  "points": [
+   [
+    51.4815,
+    -0.4366,
+    300
+   ]
+  ],
+  "line": "Did you know, a Heathrow hotel ran a Wild West cabaret up to six nights a week in the 1970s?",
+  "fact": "In the 1970s the Skyline Hotel near Heathrow ran Diamond Lil's Wild West Cabaret up to six nights a week, with a house band called the Banjo Boys.",
+  "source": "Wikipedia: Sheraton Skyline Hotel London Heathrow",
+  "year": 1975,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-shackle-orchard-railway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harlington Locomotive Society, Harlington",
+  "points": [
+   [
+    51.4885,
+    -0.43442,
+    300
+   ]
+  ],
+  "line": "Did you know, a former railwayman built a model railway in his Harlington orchard in 1927?",
+  "fact": "In 1927 Charles Shackle built a model railway in his Harlington orchard and asked the public to help. It grew into the Harlington Locomotive Society.",
+  "source": "Wikipedia: Harlington Locomotive Society",
+  "year": 1927,
+  "topic": "traditions",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2s-lake-farm-radar",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lake Farm Country Park, Hayes",
+  "points": [
+   [
+    51.5117,
+    -0.43056,
+    500
+   ]
+  ],
+  "line": "Did you know, Lake Farm Country Park in Hayes was once a radar test site?",
+  "fact": "After the Second World War, Lake Farm in Hayes, later a country park, was used to test radar for armoured vehicles. A test tower was left behind.",
+  "source": "Wikipedia: Lake Farm Country Park",
+  "year": 1946,
+  "topic": "secrets",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-cowley-packet-boats",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Packet Boat Lane, Cowley",
+  "points": [
+   [
+    51.528,
+    -0.481,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, boats pulled by four horses once ran from Paddington to Cowley Peachey?",
+  "fact": "From 1801 passenger boats pulled by four horses ran on the canal from Paddington Basin to Cowley Peachey. Packet Boat Lane recalls them.",
+  "source": "Wikipedia: Cowley, London",
+  "year": 1801,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-cowley-stock-brick",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Grand Union Canal, Cowley",
+  "points": [
+   [
+    51.528,
+    -0.481,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the common brick of west Middlesex was named after Cowley?",
+  "fact": "The everyday brick of west Middlesex was called the Cowley Stock Brick, after the brickfields dug beside the canal at Cowley from 1811.",
+  "source": "Wikipedia: Cowley, London",
+  "year": 1811,
+  "topic": "work",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-windsor-street-old-bill",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Windsor Street, Uxbridge",
+  "points": [
+   [
+    51.54597,
+    -0.48012,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Uxbridge's old police station became a pub called the Old Bill?",
+  "fact": "In 1996 Uxbridge's first purpose-built police station, opened on Windsor Street in 1871 and used by police until 1988, became a pub, the Old Bill.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1871,
+  "topic": "law",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-brunel-chrysanthemums",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kingston Lane, Uxbridge",
+  "points": [
+   [
+    51.53306,
+    -0.47278,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Brunel University was built on an old flower nursery?",
+  "fact": "Chrysanthemums went on Uxbridge's coat of arms to remember Lowe & Shawyer, a Kingston Lane flower nursery. Brunel University was built on its site.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1962,
+  "topic": "nature",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-raf-uxbridge-greenhouses",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Uxbridge, Uxbridge",
+  "points": [
+   [
+    51.5415,
+    -0.4719,
+    400
+   ]
+  ],
+  "line": "Did you know, greenhouses may have kept Luftwaffe bombs off RAF Uxbridge?",
+  "fact": "Luftwaffe pilots may have taken the greenhouses of a plant nursery beside RAF Uxbridge for water missing from their maps. Few bombs fell on the base.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-lido-1948-olympics",
+  "kind": "modern",
+  "score": 7,
+  "place": "Uxbridge Lido, Uxbridge",
+  "points": [
+   [
+    51.551,
+    -0.4676,
+    350
+   ]
+  ],
+  "line": "Did you know, athletes at the 1948 London Olympics trained in Uxbridge Lido?",
+  "fact": "Athletes at the 1948 London Olympics were housed at RAF Uxbridge and trained in Uxbridge Lido, an Art Deco outdoor pool from 1935.",
+  "source": "Wikipedia: Hillingdon Sports and Leisure Complex",
+  "year": 1948,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-bunker-no-reserves",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battle of Britain Bunker, Uxbridge",
+  "points": [
+   [
+    51.5412,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, Churchill was told at Uxbridge in 1940 that the RAF had no reserves left?",
+  "fact": "At RAF Uxbridge on 15 September 1940, Churchill asked the RAF commander Keith Park how many reserves they had. Park answered: \"There are none.\"",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-bunker-pinewood-copy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Battle of Britain Bunker, Uxbridge",
+  "points": [
+   [
+    51.5412,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, the Uxbridge bunker was copied at Pinewood for the film Battle of Britain?",
+  "fact": "The RAF operations room in the Uxbridge bunker was measured in detail so that Pinewood Studios could build a copy for the 1969 film Battle of Britain.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1969,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-hillingdon-house-bomber-command",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hillingdon House, Uxbridge",
+  "points": [
+   [
+    51.5428,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, RAF Bomber Command began in an Uxbridge mansion?",
+  "fact": "RAF Bomber Command was set up in July 1936 with its headquarters in Hillingdon House, an 1844 mansion inside RAF Uxbridge.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1936,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-hillingdon-court-tunnel",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hillingdon Court, Hillingdon",
+  "points": [
+   [
+    51.5433,
+    -0.46062,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hillingdon mansion had a tunnel to keep tradesmen out of sight?",
+  "fact": "Hillingdon Court, a banker's mansion of 1858, had a tunnel to its tradesmen's entrance so nobody in the house had to see tradesmen come or go.",
+  "source": "Wikipedia: Hillingdon Court",
+  "year": 1858,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-regal-saved",
+  "kind": "modern",
+  "score": 6,
+  "place": "Regal Cinema, High Street, Uxbridge",
+  "points": [
+   [
+    51.5446,
+    -0.47432,
+    300
+   ]
+  ],
+  "line": "Did you know, Uxbridge's Egyptian-style cinema was nearly knocked down for offices?",
+  "fact": "The Regal, an Egyptian-style Uxbridge cinema built in 1930–31, was nearly demolished for offices and flats. A local campaign got it listed in 1977.",
+  "source": "Wikipedia: Regal Cinema, Uxbridge",
+  "year": 1977,
+  "topic": "buildings",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-high-street-station-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Oxford Road, Uxbridge",
+  "points": [
+   [
+    51.5504,
+    -0.4833,
+    350
+   ]
+  ],
+  "line": "Did you know, a railway was meant to cross Uxbridge High Street but never did?",
+  "fact": "Uxbridge High Street station opened in 1907 on a line meant to cross the town. The tracks got only as far as a bridge over the High Street.",
+  "source": "Wikipedia: Uxbridge High Street railway station",
+  "year": 1907,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-chimes-market-bells",
+  "kind": "modern",
+  "score": 5,
+  "place": "The Chimes, Uxbridge",
+  "points": [
+   [
+    51.5461,
+    -0.47556,
+    300
+   ]
+  ],
+  "line": "Did you know, Uxbridge's Chimes shopping centre was named after the old market bells?",
+  "fact": "The Chimes, an Uxbridge shopping centre opened in 2001, took its name from the bells rung at the old High Street market house to open the market.",
+  "source": "Wikipedia: The Chimes, Uxbridge",
+  "year": 2001,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-uxbridge-arabin-teeth",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Uxbridge",
+  "points": [
+   [
+    51.5404,
+    -0.4778,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a lawyer once said Uxbridge people would steal the teeth out of a stranger's mouth?",
+  "fact": "In the early 19th century Uxbridge had a bad name. The lawyer William Arabin said its people would steal \"the very teeth\" out of a passer-by's mouth.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1820,
+  "topic": "crime",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-uxbridge-london-flour",
+  "kind": "georgian",
+  "score": 7,
+  "place": "River Colne, Uxbridge",
+  "points": [
+   [
+    51.5407,
+    -0.4917,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, most of London's flour once came from around Uxbridge?",
+  "fact": "For about 200 years, most of London's flour was milled around Uxbridge, where large flour mills lined the River Colne.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1750,
+  "topic": "work",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-rayners-shopfront",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Pavilions, Uxbridge",
+  "points": [
+   [
+    51.5465,
+    -0.4811,
+    300
+   ]
+  ],
+  "line": "Did you know, an Uxbridge chemist's shopfront was saved by the Museum of London?",
+  "fact": "When Uxbridge's Market Square precinct was built in the late 1970s, Rayner's pharmacy was knocked down. The Museum of London saved its shopfront.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1978,
+  "topic": "shops",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-uxbridge-fc-heron",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Uxbridge F.C., Honeycroft, Yiewsley",
+  "points": [
+   [
+    51.5141,
+    -0.4577,
+    400
+   ]
+  ],
+  "line": "Did you know, Uxbridge's football club folded in 1874 when its star left for a London team?",
+  "fact": "Uxbridge F.C., the town's football club, folded in 1874 when its captain, the England player Hubert Heron, left to play for Wanderers, a London team.",
+  "source": "Wikipedia: Uxbridge F.C.",
+  "year": 1874,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-hayes-cottage-hospital-occupation",
+  "kind": "modern",
+  "score": 6,
+  "place": "Grange Road, Hayes",
+  "points": [
+   [
+    51.5216,
+    -0.4236,
+    300
+   ]
+  ],
+  "line": "Did you know, workers occupied Hayes Cottage Hospital to stop it closing?",
+  "fact": "At the end of 1983 workers occupied Hayes Cottage Hospital in Grange Road to save it. After a second, failed occupation in 1990, it closed.",
+  "source": "Wikipedia: Hayes Cottage Hospital",
+  "year": 1983,
+  "topic": "work",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-beck-billy-fury",
+  "kind": "modern",
+  "score": 7,
+  "place": "Beck Theatre, Hayes",
+  "points": [
+   [
+    51.5215,
+    -0.4234,
+    300
+   ]
+  ],
+  "line": "Did you know, Billy Fury gave his final concert in Hayes?",
+  "fact": "The singer Billy Fury gave his final concert in 1982 at the Beck Theatre, a 600-seat theatre in Hayes.",
+  "source": "Wikipedia: Beck Theatre",
+  "year": 1982,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-st-mary-hayes-steve-priest",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Mary the Virgin Church, Church Road, Hayes",
+  "points": [
+   [
+    51.518,
+    -0.42026,
+    300
+   ]
+  ],
+  "line": "Did you know, a member of the rock band Sweet sang in a Hayes church choir?",
+  "fact": "Steve Priest of the rock band Sweet was a choirboy at St Mary the Virgin, a partly medieval flint church on Church Road, Hayes.",
+  "source": "Wikipedia: St Mary the Virgin Church, Hayes, Hillingdon",
+  "year": 1958,
+  "topic": "music",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-hayes-bypass-wiggins",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hayes Bypass, Hayes",
+  "points": [
+   [
+    51.513,
+    -0.401,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bradley Wiggins learned to race on a Hayes road before it opened?",
+  "fact": "In the 1990s the cyclist Bradley Wiggins, later a Tour de France winner, began racing as a schoolboy on the Hayes Bypass, before it opened to traffic.",
+  "source": "Wikipedia: Hillingdon Cycle Circuit",
+  "year": 1995,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-yeading-dirt-darkness",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Yeading",
+  "points": [
+   [
+    51.5303,
+    -0.3916,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a writer in 1861 said Yeading was ruled by dirt and darkness?",
+  "fact": "In 1861 the writer Elizabeth Hunt wrote that in Yeading, a brickmaking village, \"dirt, ignorance and darkness reign supreme\".",
+  "source": "Wikipedia: Yeading",
+  "year": 1861,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-yeading-no-mains-1956",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tilbury Square, Yeading",
+  "points": [
+   [
+    51.5303,
+    -0.3916,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, part of Yeading had no gas or electricity as late as 1956?",
+  "fact": "As late as 1956, Tilbury Square in Yeading had no gas or electricity. Its homes relied on oil stoves and open fires.",
+  "source": "Wikipedia: Yeading",
+  "year": 1956,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-polish-memorial-portal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Polish War Memorial, South Ruislip",
+  "points": [
+   [
+    51.54886,
+    -0.40028,
+    300
+   ]
+  ],
+  "line": "Did you know, the Polish airmen's memorial was unveiled with a regret that they couldn't go home?",
+  "fact": "At the Polish Air Force Memorial's unveiling in 1948, Lord Portal of the RAF mourned that many Polish airmen couldn't go home to Soviet-held Poland.",
+  "source": "Wikipedia: Polish Air Force Memorial",
+  "year": 1948,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-northolt-fake-houses",
+  "kind": "modern",
+  "score": 9,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt was disguised as houses and gardens in the war?",
+  "fact": "In 1940 RAF Northolt was disguised so well as houses and gardens, with a fake stream across its runway, that pilots often struggled to find it.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-northolt-upside-down-map",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt may be on the wrong side of the railway because of an upside-down map?",
+  "fact": "RAF Northolt, opened in 1915, is said to sit on the wrong side of the railway because the official sent to take the land held his map upside down.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1915,
+  "topic": "secrets",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-northolt-bond-films",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt appeared in three James Bond films?",
+  "fact": "RAF Northolt was a location for three James Bond films, Goldfinger, Thunderball and Octopussy, with its own staff as extras in Octopussy.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1983,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-northolt-junction-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "South Ruislip station, South Ruislip",
+  "points": [
+   [
+    51.55639,
+    -0.39861,
+    300
+   ]
+  ],
+  "line": "Did you know, RAF Northolt is in South Ruislip, named after a station?",
+  "fact": "RAF Northolt is in South Ruislip. It took its name from the nearest station, Northolt Junction, later renamed South Ruislip station.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1915,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-south-ruislip-z-cars",
+  "kind": "modern",
+  "score": 6,
+  "place": "Victoria Road, South Ruislip",
+  "points": [
+   [
+    51.5558,
+    -0.3825,
+    400
+   ]
+  ],
+  "line": "Did you know, the last series of Z Cars was filmed at an empty air force base in South Ruislip?",
+  "fact": "In 1977 the BBC filmed the last series of the police drama Z Cars in the empty buildings of RAF South Ruislip, a United States air base until 1972.",
+  "source": "Wikipedia: RAF South Ruislip",
+  "year": 1977,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2m-hillingdon-hospital-floors",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hillingdon Hospital, Hillingdon",
+  "points": [
+   [
+    51.52583,
+    -0.46111,
+    400
+   ]
+  ],
+  "line": "Did you know, Hillingdon Hospital's floors were once too weak for an operating table?",
+  "fact": "Hillingdon Hospital began as an 1838 workhouse infirmary. When it was upgraded from 1932, its wooden floors were too weak for an operating table.",
+  "source": "Wikipedia: Hillingdon Hospital",
+  "year": 1932,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-ruislip-rushes",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, Ruislip's name is thought to mean a rushy spot for leaping over a river?",
+  "fact": "Ruislip was Rislepe in the Domesday Book, a name thought to mean a spot where rushes grew and people leapt across the river: the River Pinn.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1086,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-poor-cow",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1967 film told its audience that its heroine and her man chose Ruislip?",
+  "fact": "In the 1967 film Poor Cow, a title card says \"the world was our oyster, and we chose Ruislip\", then cuts to an aerial view of a council estate.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1967,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-stardust-green-cross",
+  "kind": "modern",
+  "score": 6,
+  "place": "High Street, Ruislip",
+  "points": [
+   [
+    51.57655,
+    -0.42706,
+    400
+   ]
+  ],
+  "line": "Did you know, the pop star Alvin Stardust filmed a road safety advert on Ruislip High Street?",
+  "fact": "In about 1976 the pop singer Alvin Stardust filmed a Green Cross Code advert, teaching road safety, on Ruislip High Street.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1976,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-two-ronnies-viking",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, Ronnie Barker once dressed as a Viking to demand home rule for Ruislip?",
+  "fact": "The Two Ronnies, the TV comedy duo, did a sketch called Home Rule for Ruislip, with Ronnie Barker as its spokesman, dressed as a Viking.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1978,
+  "topic": "comedy",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-park-hearne-drowned",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ruislip Lido, Ruislip",
+  "points": [
+   [
+    51.5903,
+    -0.4323,
+    400
+   ]
+  ],
+  "line": "Did you know, a hamlet lies under the water of Ruislip Lido?",
+  "fact": "Ruislip Lido drowned a hamlet. In 1811 a canal company dammed the valley for a reservoir, flooding the cottages and gardens of Park Hearne.",
+  "source": "Wikipedia: Ruislip Lido",
+  "year": 1811,
+  "topic": "buildings",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-pertwee-waterski",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ruislip Lido, Ruislip",
+  "points": [
+   [
+    51.5903,
+    -0.4323,
+    400
+   ]
+  ],
+  "line": "Did you know, a Doctor Who actor helped found a water ski club on Ruislip Lido?",
+  "fact": "Jon Pertwee, the actor who played Doctor Who, was a founder member of Ruislip Water Ski Club, which skied on Ruislip Lido.",
+  "source": "Wikipedia: Ruislip Lido",
+  "year": 1960,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-mad-bess-poachers",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Mad Bess Wood, Ruislip",
+  "points": [
+   [
+    51.593,
+    -0.431,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Mad Bess Wood in Ruislip may be named after a woman who hunted poachers?",
+  "fact": "The origin of the name Mad Bess Wood, in Ruislip, is unknown. One theory is a woman who owned the land and patrolled the wood looking for poachers.",
+  "source": "Wikipedia: Ruislip Woods",
+  "year": 1800,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-park-wood-not-free",
+  "kind": "modern",
+  "score": 6,
+  "place": "Park Wood, Ruislip",
+  "points": [
+   [
+    51.593,
+    -0.431,
+    600
+   ]
+  ],
+  "line": "Did you know, Ruislip's Park Wood was meant to be a gift but the law said no?",
+  "fact": "In 1931 King's College, Cambridge, wanted to give Ruislip its Park Wood. As trustee of the land the law made it sell, so the council paid £28,100.",
+  "source": "Wikipedia: Ruislip Woods",
+  "year": 1931,
+  "topic": "law",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-kline-ship-furniture",
+  "kind": "modern",
+  "score": 6,
+  "place": "Copse Wood, Ruislip",
+  "points": [
+   [
+    51.5942,
+    -0.43722,
+    300
+   ]
+  ],
+  "line": "Did you know, a house in Ruislip's woods was furnished with wood from ships' luxury cabins?",
+  "fact": "From 1920 Meyer Franklin Kline, an American shipping magnate, had furniture for his house in Copse Wood, Ruislip, made from his ships' luxury cabins.",
+  "source": "Wikipedia: Battle of Britain House",
+  "year": 1920,
+  "topic": "design",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-eastcote-house-timber",
+  "kind": "modern",
+  "score": 6,
+  "place": "Eastcote House Gardens, Eastcote",
+  "points": [
+   [
+    51.5867,
+    -0.40222,
+    300
+   ]
+  ],
+  "line": "Did you know, Eastcote House hid its old timber frame under brick until the day it was demolished?",
+  "fact": "Eastcote House, first recorded in 1507, hid its original timber frame under brick. It wasn't seen again until the council demolished it in 1964.",
+  "source": "Wikipedia: Eastcote House Gardens",
+  "year": 1964,
+  "topic": "buildings",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-eastcote-wrens-footpath",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Eastcote, Eastcote",
+  "points": [
+   [
+    51.5822,
+    -0.40583,
+    400
+   ]
+  ],
+  "line": "Did you know, a public footpath ran through Eastcote's secret wartime codebreaking station?",
+  "fact": "In the war, 800 navy women ran 100 codebreaker machines at RAF Eastcote to read German Enigma messages. A public footpath ran between the blocks.",
+  "source": "Wikipedia: RAF Eastcote",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-lady-bankes-corfe",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lady Bankes School, Ruislip Manor",
+  "points": [
+   [
+    51.5722,
+    -0.41111,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Ruislip Manor school is named after a woman who held a castle in the Civil War?",
+  "fact": "Lady Bankes School in Ruislip Manor, opened in 1936, honours Mary Bankes, who held Corfe Castle against the Roundheads in the English Civil War.",
+  "source": "Wikipedia: Ruislip Manor",
+  "year": 1936,
+  "topic": "people",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-mount-vernon-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mount Vernon Hospital, Northwood",
+  "points": [
+   [
+    51.6168,
+    -0.4447,
+    400
+   ]
+  ],
+  "line": "Did you know, Northwood's Mount Vernon Hospital is named after a place in Hampstead?",
+  "fact": "Mount Vernon Hospital in Northwood is named after Mount Vernon in Hampstead, where it treated consumption, a lung disease, until it moved out in 1904.",
+  "source": "Wikipedia: Mount Vernon Hospital",
+  "year": 1904,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-polish-airmen-graves",
+  "kind": "modern",
+  "score": 6,
+  "place": "Northwood Cemetery, Northwood",
+  "points": [
+   [
+    51.60039,
+    -0.41837,
+    300
+   ]
+  ],
+  "line": "Did you know, 63 Polish airmen are buried in Northwood Cemetery?",
+  "fact": "Northwood Cemetery holds the graves of 63 Polish Air Force airmen, among the many from nearby RAF Northolt buried there.",
+  "source": "Wikipedia: Northwood Cemetery, London",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-cottage-hospital-occupation",
+  "kind": "modern",
+  "score": 7,
+  "place": "Northwood and Pinner Cottage Hospital, Northwood",
+  "points": [
+   [
+    51.6039,
+    -0.4138,
+    300
+   ]
+  ],
+  "line": "Did you know, workers occupied a Northwood hospital in 1983 to stop it closing?",
+  "fact": "In 1983 staff occupied Northwood and Pinner Cottage Hospital, a First World War memorial, to keep it open, then won a court review of the closure.",
+  "source": "Wikipedia: Northwood and Pinner Cottage Hospital",
+  "year": 1983,
+  "topic": "work",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-northwood-hills-lower",
+  "kind": "modern",
+  "score": 6,
+  "place": "Northwood Hills station, Northwood Hills",
+  "points": [
+   [
+    51.60056,
+    -0.40917,
+    400
+   ]
+  ],
+  "line": "Did you know, Northwood Hills actually sits lower than Northwood?",
+  "fact": "Northwood Hills got its name in a 1933 competition, won by a woman from North Harrow. The area actually lies lower than Northwood.",
+  "source": "Wikipedia: Northwood Hills tube station",
+  "year": 1933,
+  "topic": "names",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-great-common-wood",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Great Common Wood, Northwood Hills",
+  "points": [
+   [
+    51.60056,
+    -0.40917,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Northwood Hills was once a common wood where locals grazed their animals?",
+  "fact": "Northwood Hills stands on the Great Common Wood, where locals grazed animals and gathered firewood until the Earl of Salisbury sold it off in 1608.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1608,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-carew-servant-cottages",
+  "kind": "victorian",
+  "score": 6,
+  "place": "High Street, Northwood",
+  "points": [
+   [
+    51.601,
+    -0.4176,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Northwood's High Street cottages were priced for servants of the big houses?",
+  "fact": "Frank Carew, who built up Northwood from 1887, priced its High Street cottages at £120, hoping servants from the big houses would own them.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1887,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-harefield-pigs",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Harefield",
+  "points": [
+   [
+    51.6034,
+    -0.478,
+    600
+   ]
+  ],
+  "line": "Did you know, the Domesday Book measured Harefield's woods in pigs?",
+  "fact": "The Domesday Book measured Middlesex woods by how many pigs they could feed. Harefield's could support 1,200.",
+  "source": "Wikipedia: Harefield",
+  "year": 1086,
+  "topic": "nature",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-balsam-carpet-moth",
+  "kind": "modern",
+  "score": 6,
+  "place": "Denham Lock Wood, Denham Lock",
+  "points": [
+   [
+    51.566,
+    -0.479,
+    400
+   ]
+  ],
+  "line": "Did you know, a moth new to Britain was found in a wood by Denham Lock in 1955?",
+  "fact": "In 1955 the balsam carpet moth turned up at Denham Lock Wood, a wet wood by the canal. It was the first record of the moth in Britain.",
+  "source": "Wikipedia: Denham Lock Wood",
+  "year": 1955,
+  "topic": "animals",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-west-ruislip-trackbed",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Ruislip station, West Ruislip",
+  "points": [
+   [
+    51.56944,
+    -0.43778,
+    300
+   ]
+  ],
+  "line": "Did you know, track bed for a Central line that never came lies beyond West Ruislip's buffers?",
+  "fact": "At West Ruislip, past the Central line buffers, lies track bed built before the war for a line to Denham. The post-war green belt killed the plan.",
+  "source": "Wikipedia: West Ruislip station",
+  "year": 1939,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-ruislip-depot-guns",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip depot, Ruislip Gardens",
+  "points": [
+   [
+    51.564,
+    -0.425,
+    400
+   ]
+  ],
+  "line": "Did you know, Ruislip's Underground train depot made anti-aircraft guns in the war?",
+  "fact": "Ruislip's Central line train depot was nearly done in 1939. In the war it made anti-aircraft guns instead, and only opened for trains in 1948.",
+  "source": "Wikipedia: Ruislip Depot",
+  "year": 1939,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-depot-isle-of-wight",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip depot, Ruislip Gardens",
+  "points": [
+   [
+    51.564,
+    -0.425,
+    400
+   ]
+  ],
+  "line": "Did you know, old London Underground trains left Ruislip for the Isle of Wight in 1988?",
+  "fact": "In 1988, 34 London Underground carriages of the 1938 type left Ruislip's train depot to be done up for a new life on the Isle of Wight's Island Line.",
+  "source": "Wikipedia: Ruislip Depot",
+  "year": 1988,
+  "topic": "transport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-ickenham-pond-spoil",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Ickenham pond, Ickenham",
+  "points": [
+   [
+    51.5649,
+    -0.44399,
+    300
+   ]
+  ],
+  "line": "Did you know, the village pond in Ickenham was dug to take the waste from digging a well?",
+  "fact": "Ickenham's village pond was dug in 1866 to take the waste from sinking a well for the new village pump.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1866,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-ickenham-pump-handle",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ickenham pump, Ickenham",
+  "points": [
+   [
+    51.5649,
+    -0.44399,
+    300
+   ]
+  ],
+  "line": "Did you know, the pump handle in Ickenham went for safe keeping in 1921 and never came back?",
+  "fact": "In 1921 the council took the handle of the village pump in Ickenham for safe keeping. It never came back, and a similar handle was fitted in 2004.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-roger-crab-hermit",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Ickenham",
+  "points": [
+   [
+    51.558,
+    -0.4484,
+    600
+   ]
+  ],
+  "line": "Did you know, a vegetarian hermit lived in Ickenham in the 1650s?",
+  "fact": "Roger Crab, a former soldier and herbal doctor who ate no meat for his Christian faith, lived as a hermit in Ickenham from 1652 to 1657.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1652,
+  "topic": "religion",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-swakeleys-croquet",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Swakeleys House, Ickenham",
+  "points": [
+   [
+    51.56,
+    -0.45167,
+    400
+   ]
+  ],
+  "line": "Did you know, the All England Croquet Championships were once held at Swakeleys in Ickenham?",
+  "fact": "Croquet's national championships, the All England Croquet Championships, were played on the lawns of Swakeleys House in Ickenham in the 1890s.",
+  "source": "Wikipedia: Swakeleys House",
+  "year": 1895,
+  "topic": "sport",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-swakeleys-carry-on",
+  "kind": "modern",
+  "score": 6,
+  "place": "Swakeleys House, Ickenham",
+  "points": [
+   [
+    51.56,
+    -0.45167,
+    400
+   ]
+  ],
+  "line": "Did you know, a Carry On film's cricket scene was shot at Swakeleys in Ickenham?",
+  "fact": "The opening cricket scene of the 1967 film Carry On Follow that Camel was filmed in the grounds of Swakeleys House, a mansion in Ickenham.",
+  "source": "Wikipedia: Swakeleys House",
+  "year": 1967,
+  "topic": "film",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-ark-kolin",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Ark Synagogue, Northwood",
+  "points": [
+   [
+    51.6127,
+    -0.4251,
+    300
+   ]
+  ],
+  "line": "Did you know, part of a Northwood synagogue was rescued from a Czech cemetery chapel?",
+  "fact": "The Ark Synagogue in Northwood rebuilt an ark surround saved from a chapel in Kolin, Czechoslovakia, for Kolin's Jews sent to the camps by the Nazis.",
+  "source": "Wikipedia: The Ark Synagogue",
+  "year": 1981,
+  "topic": "religion",
+  "area": "london-hillingdon-area48"
+ },
+ {
+  "id": "hi2n-us-base-ickenham",
+  "kind": "modern",
+  "score": 6,
+  "place": "RAF West Ruislip, Ickenham",
+  "points": [
+   [
+    51.5688,
+    -0.43772,
+    400
+   ]
+  ],
+  "line": "Did you know, a US military base in Ickenham had its own bowling alley and baseball ground?",
+  "fact": "From 1955 to 2006 the US forces ran RAF West Ruislip in Ickenham. It had a bowling alley and a baseball ground, and later a cinema and a school.",
+  "source": "Wikipedia: RAF West Ruislip",
+  "year": 1955,
+  "topic": "war",
+  "area": "london-hillingdon-area48"
+ }
+]

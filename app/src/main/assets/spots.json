@@ -63841,5 +63841,2867 @@
   "source": "Wikipedia: Edmonton, London",
   "year": 1810,
   "topic": "books"
+ },
+ {
+  "id": "hi2s-bolingbroke-farm-tools",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Site of Dawley House, Harlington",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    500
+   ]
+  ],
+  "line": "Did you know, a politician paid £200 to have spades and rakes painted in his Harlington hall?",
+  "fact": "At Dawley House, Harlington, the politician Bolingbroke posed as a farmer, paying a painter £200 to cover his hall in spades, rakes and prongs.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1725,
+  "topic": "people"
+ },
+ {
+  "id": "hi2s-greyhound-bath-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bath Road, Harlington",
+  "points": [
+   [
+    51.48124,
+    -0.43368,
+    300
+   ]
+  ],
+  "line": "Did you know, greyhounds raced beside the Bath Road at Harlington until 1962?",
+  "fact": "Harlington had a greyhound track off the Bath Road from the 1930s. Its last race meeting, on 22 January 1962, made way for two big Heathrow hotels.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1962,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2s-harlington-sewers",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harlington",
+  "points": [
+   [
+    51.4859,
+    -0.4364,
+    600
+   ]
+  ],
+  "line": "Did you know, Harlington merged with Hayes in 1930 mainly to get sewers?",
+  "fact": "Harlington agreed to merge its council with Hayes in 1930 mainly because that looked like the cheapest, quickest way to get its sewers built.",
+  "source": "Wikipedia: Harlington, London",
+  "year": 1930,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2s-sipson-jam-factory",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kenwood Close, Sipson",
+  "points": [
+   [
+    51.4951,
+    -0.4505,
+    500
+   ]
+  ],
+  "line": "Did you know, a Sipson street was once a jam factory using local fruit?",
+  "fact": "Kenwood Close, a street in Sipson, was once the site of a jam factory, set up by Jonathan Smith to use the plentiful fruit grown all around.",
+  "source": "Wikipedia: Sipson",
+  "year": 1905,
+  "topic": "work"
+ },
+ {
+  "id": "hi2s-sipson-1946-runways",
+  "kind": "modern",
+  "score": 7,
+  "place": "Sipson",
+  "points": [
+   [
+    51.4951,
+    -0.4505,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1946 plan for Heathrow would have wiped Sipson off the map?",
+  "fact": "In January 1946 the Cabinet agreed a plan for 3 more Heathrow runways north of the Bath Road. It would have wiped out Sipson and most of Harlington.",
+  "source": "Wikipedia: Sipson",
+  "year": 1946,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-longford-river-blocked",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Longford River, Longford",
+  "points": [
+   [
+    51.48056,
+    -0.49306,
+    400
+   ]
+  ],
+  "line": "Did you know, the Longford River is an artificial channel dug for Charles I in 1638?",
+  "fact": "The Longford River was dug for Charles I in 1638-39 to water Hampton Court. It was illegally blocked within ten years, blamed for flooding crops.",
+  "source": "Wikipedia: Longford River",
+  "year": 1638,
+  "topic": "royals"
+ },
+ {
+  "id": "hi2s-longford-quaker-cottage",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Longford Cottage, Bath Road, Longford",
+  "points": [
+   [
+    51.4813,
+    -0.48509,
+    300
+   ]
+  ],
+  "line": "Did you know, Longford Cottage on the Bath Road was built for Quaker worship?",
+  "fact": "Longford Cottage, a timber-framed house on the Bath Road at Longford, was built as a Quaker meeting house and used for worship from 1676 to 1794.",
+  "source": "Wikipedia: Longford Meeting House",
+  "year": 1676,
+  "topic": "religion"
+ },
+ {
+  "id": "hi2s-hatton-little-dorrit",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Hatton Road, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "line": "Did you know, the inspiration for Little Dorrit lived in a house later lost to Heathrow?",
+  "fact": "Mary Ann Cooper, who inspired Charles Dickens to create Little Dorrit, lived at the Cedars, a house on Hatton Road. Heathrow car parks took its site.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1850,
+  "topic": "books"
+ },
+ {
+  "id": "hi2s-hatton-himalaya-rockery",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hatton Gore, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "line": "Did you know, a plant collector built a gorge from the Himalayas in his Hatton garden?",
+  "fact": "In 1923 the plant collector Frank Kingdon-Ward moved to Hatton Gore, a Hatton Road house, and built a rockery like a river gorge in the Himalayas.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1923,
+  "topic": "nature"
+ },
+ {
+  "id": "hi2s-temple-hatton-orphanage",
+  "kind": "modern",
+  "score": 6,
+  "place": "Temple Hatton, Hatton",
+  "points": [
+   [
+    51.4678,
+    -0.4226,
+    600
+   ]
+  ],
+  "line": "Did you know, aircraft noise drove an orphanage out of Hatton in 1958?",
+  "fact": "Temple Hatton, a country house in Hatton, became St. Anthony's Home, a Catholic orphanage, in 1899. Its sale in 1958 was forced by aircraft noise.",
+  "source": "Wikipedia: Hatton, London",
+  "year": 1958,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2s-heathrow-ploughing-match",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow hamlet, Heathrow",
+  "points": [
+   [
+    51.4673,
+    -0.4529,
+    600
+   ]
+  ],
+  "line": "Did you know, Heathrow held the yearly Middlesex ploughing matches until 1937?",
+  "fact": "Heathrow, the hamlet under the airport, held the yearly Middlesex ploughing match. The 99th, in 1937, was the last: drought and war stopped the 100th.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1937,
+  "topic": "traditions"
+ },
+ {
+  "id": "hi2s-perry-oaks-sludge-row",
+  "kind": "modern",
+  "score": 7,
+  "place": "Perry Oaks, Terminal 5, Heathrow",
+  "points": [
+   [
+    51.4728,
+    -0.48756,
+    500
+   ]
+  ],
+  "line": "Did you know, a sewage works beat the Air Ministry in a 1944 fight over Heathrow?",
+  "fact": "In 1944 the Air Ministry tried to seize the Perry Oaks sewage works for its Heathrow airfield. Middlesex said the sludge had to go somewhere, and won.",
+  "source": "Wikipedia: Heathrow (hamlet)",
+  "year": 1944,
+  "topic": "politics"
+ },
+ {
+  "id": "hi2s-macmillan-forced-landing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Great West Aerodrome, Heathrow",
+  "points": [
+   [
+    51.4775,
+    -0.46139,
+    600
+   ]
+  ],
+  "line": "Did you know, Heathrow airport began with a test pilot's forced landing in 1925?",
+  "fact": "Heathrow began with a forced landing: in 1925 test pilot Norman Macmillan came down there, saw how flat it was, and urged Fairey Aviation to use it.",
+  "source": "Wikipedia: Great West Aerodrome",
+  "year": 1925,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-heathrow-star-runways",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow Airport, Heathrow",
+  "points": [
+   [
+    51.4775,
+    -0.46139,
+    600
+   ]
+  ],
+  "line": "Did you know, 1950s Heathrow had six runways laid out like a six-pointed star?",
+  "fact": "In the 1950s Heathrow had six runways in three pairs, laid out like a six-pointed star. Its taxiways later took in almost all of them.",
+  "source": "Wikipedia: Heathrow Airport",
+  "year": 1950,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-cargo-tunnel-bus-82",
+  "kind": "modern",
+  "score": 8,
+  "place": "Heathrow Cargo Tunnel, Heathrow",
+  "points": [
+   [
+    51.464,
+    -0.456,
+    400
+   ]
+  ],
+  "line": "Did you know, a public bus once took anyone airside at Heathrow with no security check?",
+  "fact": "From 1972 the 82, a London Transport bus, ran through the Heathrow Cargo Tunnel. Until 1989 anyone could ride it airside without a security check.",
+  "source": "Wikipedia: Heathrow Cargo Tunnel",
+  "year": 1972,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-heathrow-junction-stopgap",
+  "kind": "modern",
+  "score": 7,
+  "place": "Heathrow Junction, Stockley Park",
+  "points": [
+   [
+    51.5033,
+    -0.4491,
+    300
+   ]
+  ],
+  "line": "Did you know, for 126 days in 1998 the new Heathrow airport trains stopped short in Stockley Park?",
+  "fact": "In 1998 airport trains stopped for 126 days at Heathrow Junction, a stopgap station in Stockley Park, as tunnel collapses had delayed the line.",
+  "source": "Wikipedia: Heathrow Junction railway station",
+  "year": 1998,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-wyche-burned",
+  "kind": "medieval",
+  "score": 7,
+  "place": "St Mary's Church, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "line": "Did you know, a Harmondsworth vicar was burned at the stake in 1440?",
+  "fact": "Richard Wyche, the vicar of Harmondsworth from 1437, was burned at the stake for heresy in 1440.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1440,
+  "topic": "religion"
+ },
+ {
+  "id": "hi2s-burt-secret-wedding",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "line": "Did you know, a Harmondsworth vicar performed the secret wedding of the Prince of Wales in 1785?",
+  "fact": "Robert Burt, vicar of Harmondsworth from 1779, conducted the secret 1785 wedding of George, Prince of Wales, to Maria Fitzherbert.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1785,
+  "topic": "royals"
+ },
+ {
+  "id": "hi2s-harmondsworth-blankets",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Harmondsworth Hall, Harmondsworth",
+  "points": [
+   [
+    51.4865,
+    -0.4796,
+    500
+   ]
+  ],
+  "line": "Did you know, a Harmondsworth man left £300 in 1875 for blankets for the poor?",
+  "fact": "In 1875 Henry Smith of Harmondsworth Hall left £300 to buy blankets for the poor. In 1958 the charity's income, just over £7, bought six.",
+  "source": "Wikipedia: Harmondsworth",
+  "year": 1875,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2s-great-barn-north-wing",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Great Barn, Harmondsworth",
+  "points": [
+   [
+    51.4897,
+    -0.4799,
+    300
+   ]
+  ],
+  "line": "Did you know, part of the Great Barn at Harmondsworth was moved to Heathrow in 1774?",
+  "fact": "Harmondsworth's medieval Great Barn once had two wings. In 1774 the north wing was moved to Heathrow hamlet, on land later taken by the airport.",
+  "source": "Wikipedia: Harmondsworth Great Barn",
+  "year": 1774,
+  "topic": "buildings"
+ },
+ {
+  "id": "hi2s-napoleon-cottages",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Money Lane, West Drayton",
+  "points": [
+   [
+    51.5043,
+    -0.4646,
+    600
+   ]
+  ],
+  "line": "Did you know, a French emperor visited Drayton Hall in West Drayton in 1872?",
+  "fact": "Napoleon Cottages, on Money Lane in West Drayton, were named after a visit by Napoleon III, the former French emperor, to Drayton Hall in 1872.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1872,
+  "topic": "names"
+ },
+ {
+  "id": "hi2s-paget-armada",
+  "kind": "tudor",
+  "score": 7,
+  "place": "West Drayton",
+  "points": [
+   [
+    51.5043,
+    -0.4646,
+    600
+   ]
+  ],
+  "line": "Did you know, the lord of West Drayton manor helped Spain plan the Armada?",
+  "fact": "Thomas Paget, the Catholic lord of West Drayton manor, fled to Paris in 1583. Spain then paid him a pension and consulted him on its Armada plan.",
+  "source": "Wikipedia: West Drayton",
+  "year": 1583,
+  "topic": "politics"
+ },
+ {
+  "id": "hi2s-raf-olympic-athletes",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF West Drayton, West Drayton",
+  "points": [
+   [
+    51.5049,
+    -0.4615,
+    400
+   ]
+  ],
+  "line": "Did you know, 700 athletes from the 1948 Olympics slept at an RAF station in West Drayton?",
+  "fact": "In 1948 RAF West Drayton, an air force station, housed 700 athletes competing in the London Olympics.",
+  "source": "Wikipedia: RAF West Drayton",
+  "year": 1948,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2s-raf-write-backwards",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF West Drayton, West Drayton",
+  "points": [
+   [
+    51.5049,
+    -0.4615,
+    400
+   ]
+  ],
+  "line": "Did you know, RAF trainees at West Drayton learned to write backwards until 1990?",
+  "fact": "Until 1990 the School of Fighter Control at RAF West Drayton taught trainee air controllers to plot aircraft by hand and to write backwards.",
+  "source": "Wikipedia: RAF West Drayton",
+  "year": 1990,
+  "topic": "war"
+ },
+ {
+  "id": "hi2s-otter-dock-poplar-avenue",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Poplar Avenue, Yiewsley",
+  "points": [
+   [
+    51.5127,
+    -0.4694,
+    500
+   ]
+  ],
+  "line": "Did you know, a Yiewsley avenue was once a canal for shipping bricks?",
+  "fact": "Poplar Avenue in Yiewsley was once part of Otter Dock, a canal arm that carried local bricks away to build 19th-century London.",
+  "source": "Wikipedia: Otter Dock",
+  "year": 1820,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2s-gracie-fields-record",
+  "kind": "modern",
+  "score": 7,
+  "place": "Old Vinyl Factory, Hayes",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    500
+   ]
+  ],
+  "line": "Did you know, Gracie Fields pressed her four millionth record at a Hayes factory?",
+  "fact": "In 1933 the singer Gracie Fields visited the Gramophone factory in Hayes, pressed her own four millionth record and sang to cheering workers.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1933,
+  "topic": "music"
+ },
+ {
+  "id": "hi2s-tetrazzini-cornerstone",
+  "kind": "modern",
+  "score": 6,
+  "place": "Old Vinyl Factory, Hayes",
+  "points": [
+   [
+    51.5053,
+    -0.42583,
+    300
+   ]
+  ],
+  "line": "Did you know, an opera singer laid the cornerstone of a Hayes record factory in 1911?",
+  "fact": "In 1911 the Italian soprano Luisa Tetrazzini laid the cornerstone of a record factory building in Hayes, for the company that became EMI.",
+  "source": "Wikipedia: Old Vinyl Factory",
+  "year": 1911,
+  "topic": "music"
+ },
+ {
+  "id": "hi2s-marshall-first-factory",
+  "kind": "modern",
+  "score": 7,
+  "place": "Silverdale Road, Hayes",
+  "points": [
+   [
+    51.50294,
+    -0.41912,
+    500
+   ]
+  ],
+  "line": "Did you know, Marshall amplifiers were first built in a Hayes factory in 1964?",
+  "fact": "The first factory making Marshall guitar amplifiers opened in June 1964 on Silverdale Road, Hayes, with 15 staff building amps and speaker cabinets.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1964,
+  "topic": "music"
+ },
+ {
+  "id": "hi2s-bargee-bulls-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bull's Bridge, Hayes",
+  "points": [
+   [
+    51.502,
+    -0.409,
+    500
+   ]
+  ],
+  "line": "Did you know, Ronnie Barker played a canal boatman at Bull's Bridge, Hayes, in 1964?",
+  "fact": "In the 1964 comedy film The Bargee, Harry H. Corbett and Ronnie Barker played boatmen on the Grand Union Canal at Bull's Bridge, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1964,
+  "topic": "film"
+ },
+ {
+  "id": "hi2s-daleks-bulls-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bull's Bridge, Hayes",
+  "points": [
+   [
+    51.502,
+    -0.409,
+    500
+   ]
+  ],
+  "line": "Did you know, the Daleks were filmed by the canal at Bull's Bridge, Hayes, in 1972?",
+  "fact": "Day of the Daleks, a 1972 Doctor Who story where Jon Pertwee's Doctor first met the Daleks, was partly filmed by the canal at Bull's Bridge, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1972,
+  "topic": "film"
+ },
+ {
+  "id": "hi2s-mr-bean-baths",
+  "kind": "modern",
+  "score": 7,
+  "place": "Central Avenue, Hayes",
+  "points": [
+   [
+    51.5035,
+    -0.4196,
+    500
+   ]
+  ],
+  "line": "Did you know, a Mr. Bean episode was filmed at the old Hayes swimming baths?",
+  "fact": "The swimming pool episode of Mr. Bean, the comedy series starring Rowan Atkinson, was filmed in 1990 at the old public baths on Central Avenue, Hayes.",
+  "source": "Wikipedia: Hayes, Hillingdon",
+  "year": 1990,
+  "topic": "comedy"
+ },
+ {
+  "id": "hi2s-skyline-wild-west",
+  "kind": "modern",
+  "score": 6,
+  "place": "Skyline Hotel, Bath Road, Heathrow",
+  "points": [
+   [
+    51.4815,
+    -0.4366,
+    300
+   ]
+  ],
+  "line": "Did you know, a Heathrow hotel ran a Wild West cabaret up to six nights a week in the 1970s?",
+  "fact": "In the 1970s the Skyline Hotel near Heathrow ran Diamond Lil's Wild West Cabaret up to six nights a week, with a house band called the Banjo Boys.",
+  "source": "Wikipedia: Sheraton Skyline Hotel London Heathrow",
+  "year": 1975,
+  "topic": "music"
+ },
+ {
+  "id": "hi2s-shackle-orchard-railway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harlington Locomotive Society, Harlington",
+  "points": [
+   [
+    51.4885,
+    -0.43442,
+    300
+   ]
+  ],
+  "line": "Did you know, a former railwayman built a model railway in his Harlington orchard in 1927?",
+  "fact": "In 1927 Charles Shackle built a model railway in his Harlington orchard and asked the public to help. It grew into the Harlington Locomotive Society.",
+  "source": "Wikipedia: Harlington Locomotive Society",
+  "year": 1927,
+  "topic": "traditions"
+ },
+ {
+  "id": "hi2s-lake-farm-radar",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lake Farm Country Park, Hayes",
+  "points": [
+   [
+    51.5117,
+    -0.43056,
+    500
+   ]
+  ],
+  "line": "Did you know, Lake Farm Country Park in Hayes was once a radar test site?",
+  "fact": "After the Second World War, Lake Farm in Hayes, later a country park, was used to test radar for armoured vehicles. A test tower was left behind.",
+  "source": "Wikipedia: Lake Farm Country Park",
+  "year": 1946,
+  "topic": "secrets"
+ },
+ {
+  "id": "hi2m-cowley-packet-boats",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Packet Boat Lane, Cowley",
+  "points": [
+   [
+    51.528,
+    -0.481,
+    600
+   ]
+  ],
+  "line": "Did you know, boats pulled by four horses once ran from Paddington to Cowley Peachey?",
+  "fact": "From 1801 passenger boats pulled by four horses ran on the canal from Paddington Basin to Cowley Peachey. Packet Boat Lane recalls them.",
+  "source": "Wikipedia: Cowley, London",
+  "year": 1801,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2m-cowley-stock-brick",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Grand Union Canal, Cowley",
+  "points": [
+   [
+    51.528,
+    -0.481,
+    600
+   ]
+  ],
+  "line": "Did you know, the common brick of west Middlesex was named after Cowley?",
+  "fact": "The everyday brick of west Middlesex was called the Cowley Stock Brick, after the brickfields dug beside the canal at Cowley from 1811.",
+  "source": "Wikipedia: Cowley, London",
+  "year": 1811,
+  "topic": "work"
+ },
+ {
+  "id": "hi2m-windsor-street-old-bill",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Windsor Street, Uxbridge",
+  "points": [
+   [
+    51.54597,
+    -0.48012,
+    400
+   ]
+  ],
+  "line": "Did you know, Uxbridge's old police station became a pub called the Old Bill?",
+  "fact": "In 1996 Uxbridge's first purpose-built police station, opened on Windsor Street in 1871 and used by police until 1988, became a pub, the Old Bill.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1871,
+  "topic": "law"
+ },
+ {
+  "id": "hi2m-brunel-chrysanthemums",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kingston Lane, Uxbridge",
+  "points": [
+   [
+    51.53306,
+    -0.47278,
+    500
+   ]
+  ],
+  "line": "Did you know, Brunel University was built on an old flower nursery?",
+  "fact": "Chrysanthemums went on Uxbridge's coat of arms to remember Lowe & Shawyer, a Kingston Lane flower nursery. Brunel University was built on its site.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1962,
+  "topic": "nature"
+ },
+ {
+  "id": "hi2m-raf-uxbridge-greenhouses",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Uxbridge, Uxbridge",
+  "points": [
+   [
+    51.5415,
+    -0.4719,
+    400
+   ]
+  ],
+  "line": "Did you know, greenhouses may have kept Luftwaffe bombs off RAF Uxbridge?",
+  "fact": "Luftwaffe pilots may have taken the greenhouses of a plant nursery beside RAF Uxbridge for water missing from their maps. Few bombs fell on the base.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hi2m-lido-1948-olympics",
+  "kind": "modern",
+  "score": 7,
+  "place": "Uxbridge Lido, Uxbridge",
+  "points": [
+   [
+    51.551,
+    -0.4676,
+    350
+   ]
+  ],
+  "line": "Did you know, athletes at the 1948 London Olympics trained in Uxbridge Lido?",
+  "fact": "Athletes at the 1948 London Olympics were housed at RAF Uxbridge and trained in Uxbridge Lido, an Art Deco outdoor pool from 1935.",
+  "source": "Wikipedia: Hillingdon Sports and Leisure Complex",
+  "year": 1948,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2m-bunker-no-reserves",
+  "kind": "modern",
+  "score": 8,
+  "place": "Battle of Britain Bunker, Uxbridge",
+  "points": [
+   [
+    51.5412,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, Churchill was told at Uxbridge in 1940 that the RAF had no reserves left?",
+  "fact": "At RAF Uxbridge on 15 September 1940, Churchill asked the RAF commander Keith Park how many reserves they had. Park answered: \"There are none.\"",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hi2m-bunker-pinewood-copy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Battle of Britain Bunker, Uxbridge",
+  "points": [
+   [
+    51.5412,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, the Uxbridge bunker was copied at Pinewood for the film Battle of Britain?",
+  "fact": "The RAF operations room in the Uxbridge bunker was measured in detail so that Pinewood Studios could build a copy for the 1969 film Battle of Britain.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1969,
+  "topic": "film"
+ },
+ {
+  "id": "hi2m-hillingdon-house-bomber-command",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hillingdon House, Uxbridge",
+  "points": [
+   [
+    51.5428,
+    -0.46528,
+    350
+   ]
+  ],
+  "line": "Did you know, RAF Bomber Command began in an Uxbridge mansion?",
+  "fact": "RAF Bomber Command was set up in July 1936 with its headquarters in Hillingdon House, an 1844 mansion inside RAF Uxbridge.",
+  "source": "Wikipedia: RAF Uxbridge",
+  "year": 1936,
+  "topic": "war"
+ },
+ {
+  "id": "hi2m-hillingdon-court-tunnel",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hillingdon Court, Hillingdon",
+  "points": [
+   [
+    51.5433,
+    -0.46062,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hillingdon mansion had a tunnel to keep tradesmen out of sight?",
+  "fact": "Hillingdon Court, a banker's mansion of 1858, had a tunnel to its tradesmen's entrance so nobody in the house had to see tradesmen come or go.",
+  "source": "Wikipedia: Hillingdon Court",
+  "year": 1858,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2m-regal-saved",
+  "kind": "modern",
+  "score": 6,
+  "place": "Regal Cinema, High Street, Uxbridge",
+  "points": [
+   [
+    51.5446,
+    -0.47432,
+    300
+   ]
+  ],
+  "line": "Did you know, Uxbridge's Egyptian-style cinema was nearly knocked down for offices?",
+  "fact": "The Regal, an Egyptian-style Uxbridge cinema built in 1930–31, was nearly demolished for offices and flats. A local campaign got it listed in 1977.",
+  "source": "Wikipedia: Regal Cinema, Uxbridge",
+  "year": 1977,
+  "topic": "buildings"
+ },
+ {
+  "id": "hi2m-high-street-station-bridge",
+  "kind": "modern",
+  "score": 6,
+  "place": "Oxford Road, Uxbridge",
+  "points": [
+   [
+    51.5504,
+    -0.4833,
+    350
+   ]
+  ],
+  "line": "Did you know, a railway was meant to cross Uxbridge High Street but never did?",
+  "fact": "Uxbridge High Street station opened in 1907 on a line meant to cross the town. The tracks got only as far as a bridge over the High Street.",
+  "source": "Wikipedia: Uxbridge High Street railway station",
+  "year": 1907,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2m-chimes-market-bells",
+  "kind": "modern",
+  "score": 5,
+  "place": "The Chimes, Uxbridge",
+  "points": [
+   [
+    51.5461,
+    -0.47556,
+    300
+   ]
+  ],
+  "line": "Did you know, Uxbridge's Chimes shopping centre was named after the old market bells?",
+  "fact": "The Chimes, an Uxbridge shopping centre opened in 2001, took its name from the bells rung at the old High Street market house to open the market.",
+  "source": "Wikipedia: The Chimes, Uxbridge",
+  "year": 2001,
+  "topic": "names"
+ },
+ {
+  "id": "hi2m-uxbridge-arabin-teeth",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Uxbridge",
+  "points": [
+   [
+    51.5404,
+    -0.4778,
+    600
+   ]
+  ],
+  "line": "Did you know, a lawyer once said Uxbridge people would steal the teeth out of a stranger's mouth?",
+  "fact": "In the early 19th century Uxbridge had a bad name. The lawyer William Arabin said its people would steal \"the very teeth\" out of a passer-by's mouth.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1820,
+  "topic": "crime"
+ },
+ {
+  "id": "hi2m-uxbridge-london-flour",
+  "kind": "georgian",
+  "score": 7,
+  "place": "River Colne, Uxbridge",
+  "points": [
+   [
+    51.5407,
+    -0.4917,
+    600
+   ]
+  ],
+  "line": "Did you know, most of London's flour once came from around Uxbridge?",
+  "fact": "For about 200 years, most of London's flour was milled around Uxbridge, where large flour mills lined the River Colne.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1750,
+  "topic": "work"
+ },
+ {
+  "id": "hi2m-rayners-shopfront",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Pavilions, Uxbridge",
+  "points": [
+   [
+    51.5465,
+    -0.4811,
+    300
+   ]
+  ],
+  "line": "Did you know, an Uxbridge chemist's shopfront was saved by the Museum of London?",
+  "fact": "When Uxbridge's Market Square precinct was built in the late 1970s, Rayner's pharmacy was knocked down. The Museum of London saved its shopfront.",
+  "source": "Wikipedia: Uxbridge",
+  "year": 1978,
+  "topic": "shops"
+ },
+ {
+  "id": "hi2m-uxbridge-fc-heron",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Uxbridge F.C., Honeycroft, Yiewsley",
+  "points": [
+   [
+    51.5141,
+    -0.4577,
+    400
+   ]
+  ],
+  "line": "Did you know, Uxbridge's football club folded in 1874 when its star left for a London team?",
+  "fact": "Uxbridge F.C., the town's football club, folded in 1874 when its captain, the England player Hubert Heron, left to play for Wanderers, a London team.",
+  "source": "Wikipedia: Uxbridge F.C.",
+  "year": 1874,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2m-hayes-cottage-hospital-occupation",
+  "kind": "modern",
+  "score": 6,
+  "place": "Grange Road, Hayes",
+  "points": [
+   [
+    51.5216,
+    -0.4236,
+    300
+   ]
+  ],
+  "line": "Did you know, workers occupied Hayes Cottage Hospital to stop it closing?",
+  "fact": "At the end of 1983 workers occupied Hayes Cottage Hospital in Grange Road to save it. After a second, failed occupation in 1990, it closed.",
+  "source": "Wikipedia: Hayes Cottage Hospital",
+  "year": 1983,
+  "topic": "work"
+ },
+ {
+  "id": "hi2m-beck-billy-fury",
+  "kind": "modern",
+  "score": 7,
+  "place": "Beck Theatre, Hayes",
+  "points": [
+   [
+    51.5215,
+    -0.4234,
+    300
+   ]
+  ],
+  "line": "Did you know, Billy Fury gave his final concert in Hayes?",
+  "fact": "The singer Billy Fury gave his final concert in 1982 at the Beck Theatre, a 600-seat theatre in Hayes.",
+  "source": "Wikipedia: Beck Theatre",
+  "year": 1982,
+  "topic": "music"
+ },
+ {
+  "id": "hi2m-st-mary-hayes-steve-priest",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Mary the Virgin Church, Church Road, Hayes",
+  "points": [
+   [
+    51.518,
+    -0.42026,
+    300
+   ]
+  ],
+  "line": "Did you know, a member of the rock band Sweet sang in a Hayes church choir?",
+  "fact": "Steve Priest of the rock band Sweet was a choirboy at St Mary the Virgin, a partly medieval flint church on Church Road, Hayes.",
+  "source": "Wikipedia: St Mary the Virgin Church, Hayes, Hillingdon",
+  "year": 1958,
+  "topic": "music"
+ },
+ {
+  "id": "hi2m-hayes-bypass-wiggins",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hayes Bypass, Hayes",
+  "points": [
+   [
+    51.513,
+    -0.401,
+    600
+   ]
+  ],
+  "line": "Did you know, Bradley Wiggins learned to race on a Hayes road before it opened?",
+  "fact": "In the 1990s the cyclist Bradley Wiggins, later a Tour de France winner, began racing as a schoolboy on the Hayes Bypass, before it opened to traffic.",
+  "source": "Wikipedia: Hillingdon Cycle Circuit",
+  "year": 1995,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2m-yeading-dirt-darkness",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Yeading",
+  "points": [
+   [
+    51.5303,
+    -0.3916,
+    600
+   ]
+  ],
+  "line": "Did you know, a writer in 1861 said Yeading was ruled by dirt and darkness?",
+  "fact": "In 1861 the writer Elizabeth Hunt wrote that in Yeading, a brickmaking village, \"dirt, ignorance and darkness reign supreme\".",
+  "source": "Wikipedia: Yeading",
+  "year": 1861,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2m-yeading-no-mains-1956",
+  "kind": "modern",
+  "score": 7,
+  "place": "Tilbury Square, Yeading",
+  "points": [
+   [
+    51.5303,
+    -0.3916,
+    600
+   ]
+  ],
+  "line": "Did you know, part of Yeading had no gas or electricity as late as 1956?",
+  "fact": "As late as 1956, Tilbury Square in Yeading had no gas or electricity. Its homes relied on oil stoves and open fires.",
+  "source": "Wikipedia: Yeading",
+  "year": 1956,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2m-polish-memorial-portal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Polish War Memorial, South Ruislip",
+  "points": [
+   [
+    51.54886,
+    -0.40028,
+    300
+   ]
+  ],
+  "line": "Did you know, the Polish airmen's memorial was unveiled with a regret that they couldn't go home?",
+  "fact": "At the Polish Air Force Memorial's unveiling in 1948, Lord Portal of the RAF mourned that many Polish airmen couldn't go home to Soviet-held Poland.",
+  "source": "Wikipedia: Polish Air Force Memorial",
+  "year": 1948,
+  "topic": "war"
+ },
+ {
+  "id": "hi2m-northolt-fake-houses",
+  "kind": "modern",
+  "score": 9,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt was disguised as houses and gardens in the war?",
+  "fact": "In 1940 RAF Northolt was disguised so well as houses and gardens, with a fake stream across its runway, that pilots often struggled to find it.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hi2m-northolt-upside-down-map",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt may be on the wrong side of the railway because of an upside-down map?",
+  "fact": "RAF Northolt, opened in 1915, is said to sit on the wrong side of the railway because the official sent to take the land held his map upside down.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1915,
+  "topic": "secrets"
+ },
+ {
+  "id": "hi2m-northolt-bond-films",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Northolt, South Ruislip",
+  "points": [
+   [
+    51.55306,
+    -0.41833,
+    600
+   ]
+  ],
+  "line": "Did you know, RAF Northolt appeared in three James Bond films?",
+  "fact": "RAF Northolt was a location for three James Bond films, Goldfinger, Thunderball and Octopussy, with its own staff as extras in Octopussy.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1983,
+  "topic": "film"
+ },
+ {
+  "id": "hi2m-northolt-junction-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "South Ruislip station, South Ruislip",
+  "points": [
+   [
+    51.55639,
+    -0.39861,
+    300
+   ]
+  ],
+  "line": "Did you know, RAF Northolt is in South Ruislip, named after a station?",
+  "fact": "RAF Northolt is in South Ruislip. It took its name from the nearest station, Northolt Junction, later renamed South Ruislip station.",
+  "source": "Wikipedia: RAF Northolt",
+  "year": 1915,
+  "topic": "names"
+ },
+ {
+  "id": "hi2m-south-ruislip-z-cars",
+  "kind": "modern",
+  "score": 6,
+  "place": "Victoria Road, South Ruislip",
+  "points": [
+   [
+    51.5558,
+    -0.3825,
+    400
+   ]
+  ],
+  "line": "Did you know, the last series of Z Cars was filmed at an empty air force base in South Ruislip?",
+  "fact": "In 1977 the BBC filmed the last series of the police drama Z Cars in the empty buildings of RAF South Ruislip, a United States air base until 1972.",
+  "source": "Wikipedia: RAF South Ruislip",
+  "year": 1977,
+  "topic": "film"
+ },
+ {
+  "id": "hi2m-hillingdon-hospital-floors",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hillingdon Hospital, Hillingdon",
+  "points": [
+   [
+    51.52583,
+    -0.46111,
+    400
+   ]
+  ],
+  "line": "Did you know, Hillingdon Hospital's floors were once too weak for an operating table?",
+  "fact": "Hillingdon Hospital began as an 1838 workhouse infirmary. When it was upgraded from 1932, its wooden floors were too weak for an operating table.",
+  "source": "Wikipedia: Hillingdon Hospital",
+  "year": 1932,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2n-ruislip-rushes",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, Ruislip's name is thought to mean a rushy spot for leaping over a river?",
+  "fact": "Ruislip was Rislepe in the Domesday Book, a name thought to mean a spot where rushes grew and people leapt across the river: the River Pinn.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1086,
+  "topic": "names"
+ },
+ {
+  "id": "hi2n-poor-cow",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, a 1967 film told its audience that its heroine and her man chose Ruislip?",
+  "fact": "In the 1967 film Poor Cow, a title card says \"the world was our oyster, and we chose Ruislip\", then cuts to an aerial view of a council estate.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1967,
+  "topic": "film"
+ },
+ {
+  "id": "hi2n-stardust-green-cross",
+  "kind": "modern",
+  "score": 6,
+  "place": "High Street, Ruislip",
+  "points": [
+   [
+    51.57655,
+    -0.42706,
+    400
+   ]
+  ],
+  "line": "Did you know, the pop star Alvin Stardust filmed a road safety advert on Ruislip High Street?",
+  "fact": "In about 1976 the pop singer Alvin Stardust filmed a Green Cross Code advert, teaching road safety, on Ruislip High Street.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1976,
+  "topic": "film"
+ },
+ {
+  "id": "hi2n-two-ronnies-viking",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ruislip",
+  "points": [
+   [
+    51.576,
+    -0.433,
+    600
+   ]
+  ],
+  "line": "Did you know, Ronnie Barker once dressed as a Viking to demand home rule for Ruislip?",
+  "fact": "The Two Ronnies, the TV comedy duo, did a sketch called Home Rule for Ruislip, with Ronnie Barker as its spokesman, dressed as a Viking.",
+  "source": "Wikipedia: Ruislip",
+  "year": 1978,
+  "topic": "comedy"
+ },
+ {
+  "id": "hi2n-park-hearne-drowned",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Ruislip Lido, Ruislip",
+  "points": [
+   [
+    51.5903,
+    -0.4323,
+    400
+   ]
+  ],
+  "line": "Did you know, a hamlet lies under the water of Ruislip Lido?",
+  "fact": "Ruislip Lido drowned a hamlet. In 1811 a canal company dammed the valley for a reservoir, flooding the cottages and gardens of Park Hearne.",
+  "source": "Wikipedia: Ruislip Lido",
+  "year": 1811,
+  "topic": "buildings"
+ },
+ {
+  "id": "hi2n-pertwee-waterski",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ruislip Lido, Ruislip",
+  "points": [
+   [
+    51.5903,
+    -0.4323,
+    400
+   ]
+  ],
+  "line": "Did you know, a Doctor Who actor helped found a water ski club on Ruislip Lido?",
+  "fact": "Jon Pertwee, the actor who played Doctor Who, was a founder member of Ruislip Water Ski Club, which skied on Ruislip Lido.",
+  "source": "Wikipedia: Ruislip Lido",
+  "year": 1960,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2n-mad-bess-poachers",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Mad Bess Wood, Ruislip",
+  "points": [
+   [
+    51.593,
+    -0.431,
+    600
+   ]
+  ],
+  "line": "Did you know, Mad Bess Wood in Ruislip may be named after a woman who hunted poachers?",
+  "fact": "The origin of the name Mad Bess Wood, in Ruislip, is unknown. One theory is a woman who owned the land and patrolled the wood looking for poachers.",
+  "source": "Wikipedia: Ruislip Woods",
+  "year": 1800,
+  "topic": "names"
+ },
+ {
+  "id": "hi2n-park-wood-not-free",
+  "kind": "modern",
+  "score": 6,
+  "place": "Park Wood, Ruislip",
+  "points": [
+   [
+    51.593,
+    -0.431,
+    600
+   ]
+  ],
+  "line": "Did you know, Ruislip's Park Wood was meant to be a gift but the law said no?",
+  "fact": "In 1931 King's College, Cambridge, wanted to give Ruislip its Park Wood. As trustee of the land the law made it sell, so the council paid £28,100.",
+  "source": "Wikipedia: Ruislip Woods",
+  "year": 1931,
+  "topic": "law"
+ },
+ {
+  "id": "hi2n-kline-ship-furniture",
+  "kind": "modern",
+  "score": 6,
+  "place": "Copse Wood, Ruislip",
+  "points": [
+   [
+    51.5942,
+    -0.43722,
+    300
+   ]
+  ],
+  "line": "Did you know, a house in Ruislip's woods was furnished with wood from ships' luxury cabins?",
+  "fact": "From 1920 Meyer Franklin Kline, an American shipping magnate, had furniture for his house in Copse Wood, Ruislip, made from his ships' luxury cabins.",
+  "source": "Wikipedia: Battle of Britain House",
+  "year": 1920,
+  "topic": "design"
+ },
+ {
+  "id": "hi2n-eastcote-house-timber",
+  "kind": "modern",
+  "score": 6,
+  "place": "Eastcote House Gardens, Eastcote",
+  "points": [
+   [
+    51.5867,
+    -0.40222,
+    300
+   ]
+  ],
+  "line": "Did you know, Eastcote House hid its old timber frame under brick until the day it was demolished?",
+  "fact": "Eastcote House, first recorded in 1507, hid its original timber frame under brick. It wasn't seen again until the council demolished it in 1964.",
+  "source": "Wikipedia: Eastcote House Gardens",
+  "year": 1964,
+  "topic": "buildings"
+ },
+ {
+  "id": "hi2n-eastcote-wrens-footpath",
+  "kind": "modern",
+  "score": 8,
+  "place": "RAF Eastcote, Eastcote",
+  "points": [
+   [
+    51.5822,
+    -0.40583,
+    400
+   ]
+  ],
+  "line": "Did you know, a public footpath ran through Eastcote's secret wartime codebreaking station?",
+  "fact": "In the war, 800 navy women ran 100 codebreaker machines at RAF Eastcote to read German Enigma messages. A public footpath ran between the blocks.",
+  "source": "Wikipedia: RAF Eastcote",
+  "year": 1944,
+  "topic": "war"
+ },
+ {
+  "id": "hi2n-lady-bankes-corfe",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lady Bankes School, Ruislip Manor",
+  "points": [
+   [
+    51.5722,
+    -0.41111,
+    500
+   ]
+  ],
+  "line": "Did you know, a Ruislip Manor school is named after a woman who held a castle in the Civil War?",
+  "fact": "Lady Bankes School in Ruislip Manor, opened in 1936, honours Mary Bankes, who held Corfe Castle against the Roundheads in the English Civil War.",
+  "source": "Wikipedia: Ruislip Manor",
+  "year": 1936,
+  "topic": "people"
+ },
+ {
+  "id": "hi2n-mount-vernon-name",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mount Vernon Hospital, Northwood",
+  "points": [
+   [
+    51.6168,
+    -0.4447,
+    400
+   ]
+  ],
+  "line": "Did you know, Northwood's Mount Vernon Hospital is named after a place in Hampstead?",
+  "fact": "Mount Vernon Hospital in Northwood is named after Mount Vernon in Hampstead, where it treated consumption, a lung disease, until it moved out in 1904.",
+  "source": "Wikipedia: Mount Vernon Hospital",
+  "year": 1904,
+  "topic": "names"
+ },
+ {
+  "id": "hi2n-polish-airmen-graves",
+  "kind": "modern",
+  "score": 6,
+  "place": "Northwood Cemetery, Northwood",
+  "points": [
+   [
+    51.60039,
+    -0.41837,
+    300
+   ]
+  ],
+  "line": "Did you know, 63 Polish airmen are buried in Northwood Cemetery?",
+  "fact": "Northwood Cemetery holds the graves of 63 Polish Air Force airmen, among the many from nearby RAF Northolt buried there.",
+  "source": "Wikipedia: Northwood Cemetery, London",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hi2n-cottage-hospital-occupation",
+  "kind": "modern",
+  "score": 7,
+  "place": "Northwood and Pinner Cottage Hospital, Northwood",
+  "points": [
+   [
+    51.6039,
+    -0.4138,
+    300
+   ]
+  ],
+  "line": "Did you know, workers occupied a Northwood hospital in 1983 to stop it closing?",
+  "fact": "In 1983 staff occupied Northwood and Pinner Cottage Hospital, a First World War memorial, to keep it open, then won a court review of the closure.",
+  "source": "Wikipedia: Northwood and Pinner Cottage Hospital",
+  "year": 1983,
+  "topic": "work"
+ },
+ {
+  "id": "hi2n-northwood-hills-lower",
+  "kind": "modern",
+  "score": 6,
+  "place": "Northwood Hills station, Northwood Hills",
+  "points": [
+   [
+    51.60056,
+    -0.40917,
+    400
+   ]
+  ],
+  "line": "Did you know, Northwood Hills actually sits lower than Northwood?",
+  "fact": "Northwood Hills got its name in a 1933 competition, won by a woman from North Harrow. The area actually lies lower than Northwood.",
+  "source": "Wikipedia: Northwood Hills tube station",
+  "year": 1933,
+  "topic": "names"
+ },
+ {
+  "id": "hi2n-great-common-wood",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Great Common Wood, Northwood Hills",
+  "points": [
+   [
+    51.60056,
+    -0.40917,
+    600
+   ]
+  ],
+  "line": "Did you know, Northwood Hills was once a common wood where locals grazed their animals?",
+  "fact": "Northwood Hills stands on the Great Common Wood, where locals grazed animals and gathered firewood until the Earl of Salisbury sold it off in 1608.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1608,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2n-carew-servant-cottages",
+  "kind": "victorian",
+  "score": 6,
+  "place": "High Street, Northwood",
+  "points": [
+   [
+    51.601,
+    -0.4176,
+    500
+   ]
+  ],
+  "line": "Did you know, Northwood's High Street cottages were priced for servants of the big houses?",
+  "fact": "Frank Carew, who built up Northwood from 1887, priced its High Street cottages at £120, hoping servants from the big houses would own them.",
+  "source": "Wikipedia: Northwood, London",
+  "year": 1887,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2n-harefield-pigs",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Harefield",
+  "points": [
+   [
+    51.6034,
+    -0.478,
+    600
+   ]
+  ],
+  "line": "Did you know, the Domesday Book measured Harefield's woods in pigs?",
+  "fact": "The Domesday Book measured Middlesex woods by how many pigs they could feed. Harefield's could support 1,200.",
+  "source": "Wikipedia: Harefield",
+  "year": 1086,
+  "topic": "nature"
+ },
+ {
+  "id": "hi2n-balsam-carpet-moth",
+  "kind": "modern",
+  "score": 6,
+  "place": "Denham Lock Wood, Denham Lock",
+  "points": [
+   [
+    51.566,
+    -0.479,
+    400
+   ]
+  ],
+  "line": "Did you know, a moth new to Britain was found in a wood by Denham Lock in 1955?",
+  "fact": "In 1955 the balsam carpet moth turned up at Denham Lock Wood, a wet wood by the canal. It was the first record of the moth in Britain.",
+  "source": "Wikipedia: Denham Lock Wood",
+  "year": 1955,
+  "topic": "animals"
+ },
+ {
+  "id": "hi2n-west-ruislip-trackbed",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Ruislip station, West Ruislip",
+  "points": [
+   [
+    51.56944,
+    -0.43778,
+    300
+   ]
+  ],
+  "line": "Did you know, track bed for a Central line that never came lies beyond West Ruislip's buffers?",
+  "fact": "At West Ruislip, past the Central line buffers, lies track bed built before the war for a line to Denham. The post-war green belt killed the plan.",
+  "source": "Wikipedia: West Ruislip station",
+  "year": 1939,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2n-ruislip-depot-guns",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip depot, Ruislip Gardens",
+  "points": [
+   [
+    51.564,
+    -0.425,
+    400
+   ]
+  ],
+  "line": "Did you know, Ruislip's Underground train depot made anti-aircraft guns in the war?",
+  "fact": "Ruislip's Central line train depot was nearly done in 1939. In the war it made anti-aircraft guns instead, and only opened for trains in 1948.",
+  "source": "Wikipedia: Ruislip Depot",
+  "year": 1939,
+  "topic": "war"
+ },
+ {
+  "id": "hi2n-depot-isle-of-wight",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ruislip depot, Ruislip Gardens",
+  "points": [
+   [
+    51.564,
+    -0.425,
+    400
+   ]
+  ],
+  "line": "Did you know, old London Underground trains left Ruislip for the Isle of Wight in 1988?",
+  "fact": "In 1988, 34 London Underground carriages of the 1938 type left Ruislip's train depot to be done up for a new life on the Isle of Wight's Island Line.",
+  "source": "Wikipedia: Ruislip Depot",
+  "year": 1988,
+  "topic": "transport"
+ },
+ {
+  "id": "hi2n-ickenham-pond-spoil",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Ickenham pond, Ickenham",
+  "points": [
+   [
+    51.5649,
+    -0.44399,
+    300
+   ]
+  ],
+  "line": "Did you know, the village pond in Ickenham was dug to take the waste from digging a well?",
+  "fact": "Ickenham's village pond was dug in 1866 to take the waste from sinking a well for the new village pump.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1866,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2n-ickenham-pump-handle",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ickenham pump, Ickenham",
+  "points": [
+   [
+    51.5649,
+    -0.44399,
+    300
+   ]
+  ],
+  "line": "Did you know, the pump handle in Ickenham went for safe keeping in 1921 and never came back?",
+  "fact": "In 1921 the council took the handle of the village pump in Ickenham for safe keeping. It never came back, and a similar handle was fitted in 2004.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1921,
+  "topic": "everyday"
+ },
+ {
+  "id": "hi2n-roger-crab-hermit",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Ickenham",
+  "points": [
+   [
+    51.558,
+    -0.4484,
+    600
+   ]
+  ],
+  "line": "Did you know, a vegetarian hermit lived in Ickenham in the 1650s?",
+  "fact": "Roger Crab, a former soldier and herbal doctor who ate no meat for his Christian faith, lived as a hermit in Ickenham from 1652 to 1657.",
+  "source": "Wikipedia: Ickenham",
+  "year": 1652,
+  "topic": "religion"
+ },
+ {
+  "id": "hi2n-swakeleys-croquet",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Swakeleys House, Ickenham",
+  "points": [
+   [
+    51.56,
+    -0.45167,
+    400
+   ]
+  ],
+  "line": "Did you know, the All England Croquet Championships were once held at Swakeleys in Ickenham?",
+  "fact": "Croquet's national championships, the All England Croquet Championships, were played on the lawns of Swakeleys House in Ickenham in the 1890s.",
+  "source": "Wikipedia: Swakeleys House",
+  "year": 1895,
+  "topic": "sport"
+ },
+ {
+  "id": "hi2n-swakeleys-carry-on",
+  "kind": "modern",
+  "score": 6,
+  "place": "Swakeleys House, Ickenham",
+  "points": [
+   [
+    51.56,
+    -0.45167,
+    400
+   ]
+  ],
+  "line": "Did you know, a Carry On film's cricket scene was shot at Swakeleys in Ickenham?",
+  "fact": "The opening cricket scene of the 1967 film Carry On Follow that Camel was filmed in the grounds of Swakeleys House, a mansion in Ickenham.",
+  "source": "Wikipedia: Swakeleys House",
+  "year": 1967,
+  "topic": "film"
+ },
+ {
+  "id": "hi2n-ark-kolin",
+  "kind": "modern",
+  "score": 8,
+  "place": "The Ark Synagogue, Northwood",
+  "points": [
+   [
+    51.6127,
+    -0.4251,
+    300
+   ]
+  ],
+  "line": "Did you know, part of a Northwood synagogue was rescued from a Czech cemetery chapel?",
+  "fact": "The Ark Synagogue in Northwood rebuilt an ark surround saved from a chapel in Kolin, Czechoslovakia, for Kolin's Jews sent to the camps by the Nazis.",
+  "source": "Wikipedia: The Ark Synagogue",
+  "year": 1981,
+  "topic": "religion"
+ },
+ {
+  "id": "hi2n-us-base-ickenham",
+  "kind": "modern",
+  "score": 6,
+  "place": "RAF West Ruislip, Ickenham",
+  "points": [
+   [
+    51.5688,
+    -0.43772,
+    400
+   ]
+  ],
+  "line": "Did you know, a US military base in Ickenham had its own bowling alley and baseball ground?",
+  "fact": "From 1955 to 2006 the US forces ran RAF West Ruislip in Ickenham. It had a bowling alley and a baseball ground, and later a cinema and a school.",
+  "source": "Wikipedia: RAF West Ruislip",
+  "year": 1955,
+  "topic": "war"
+ },
+ {
+  "id": "hv2s-river-beam-wooden-bridge",
+  "kind": "tudor",
+  "score": 6,
+  "place": "River Beam, South Hornchurch",
+  "points": [
+   [
+    51.5125,
+    0.15917,
+    400
+   ]
+  ],
+  "line": "Did you know, the River Beam got its name from a bridge made of a beam of wood?",
+  "fact": "The River Beam, which divides Dagenham from Havering, took its name from an early bridge over it that was nothing more than a beam of wood.",
+  "source": "Wikipedia: River Rom",
+  "year": 1500,
+  "topic": "names"
+ },
+ {
+  "id": "hv2s-rainham-smallholders-green-belt",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rainham",
+  "points": [
+   [
+    51.5177,
+    0.1948,
+    600
+   ]
+  ],
+  "line": "Did you know, smallholders from Bow and West Ham kept Rainham out of the Green Belt?",
+  "fact": "In the 1940s, smallholders from Bow and West Ham with plots in Rainham fought off a return to farming, so the land was kept out of the Green Belt.",
+  "source": "Wikipedia: Rainham, London",
+  "year": 1945,
+  "topic": "everyday"
+ },
+ {
+  "id": "hv2s-rainham-marshes-dredged-soil",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rainham Marshes, Rainham",
+  "points": [
+   [
+    51.5029,
+    0.195,
+    600
+   ]
+  ],
+  "line": "Did you know, 9 million tons of dredged soil were dumped on Rainham Marshes?",
+  "fact": "The Port of London Authority filled in part of Rainham Marshes, beside the Thames, with 9 million tons of dredged soil.",
+  "source": "Wikipedia: Rainham, London",
+  "year": 1960,
+  "topic": "nature"
+ },
+ {
+  "id": "hv2s-hornchurch-marshes-cattle",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Hornchurch Marshes, South Hornchurch",
+  "points": [
+   [
+    51.518,
+    0.164,
+    600
+   ]
+  ],
+  "line": "Did you know, Hornchurch Marshes were once famous for their cattle?",
+  "fact": "In the 19th century Hornchurch Marshes, beside the Thames, were famous for the quality of the cattle grazed there and sent to the London meat market.",
+  "source": "Wikipedia: Hornchurch Marshes",
+  "year": 1850,
+  "topic": "animals"
+ },
+ {
+  "id": "hv2s-harrow-lodge-park-costain-deal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow Lodge Park, Hornchurch",
+  "points": [
+   [
+    51.5549,
+    0.19344,
+    500
+   ]
+  ],
+  "line": "Did you know, part of Harrow Lodge Park was a builder's trade for packing in more houses?",
+  "fact": "The builder Costain gave land for Harrow Lodge Park in Hornchurch, in return for packing more houses into Elm Park than was usually allowed.",
+  "source": "Wikipedia: Elm Park",
+  "year": 1933,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2s-rainham-hall-bone-border",
+  "kind": "modern",
+  "score": 7,
+  "place": "Rainham Hall, Rainham",
+  "points": [
+   [
+    51.5179,
+    0.1907,
+    250
+   ]
+  ],
+  "line": "Did you know, a garden border at Rainham Hall was made of animal bones?",
+  "fact": "In 2013 archaeologists digging the garden of Rainham Hall, a Georgian merchant's house, found an unusual planting border made of animal bones.",
+  "source": "Wikipedia: Rainham Hall",
+  "year": 2013,
+  "topic": "secrets"
+ },
+ {
+  "id": "hv2s-coldharbour-lighthouse",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Coldharbour Point, Rainham",
+  "points": [
+   [
+    51.4913,
+    0.1882,
+    400
+   ]
+  ],
+  "line": "Did you know, there has been a lighthouse on the Thames by Rainham since 1885?",
+  "fact": "Coldharbour Point, on the Thames beside Rainham Marshes, got its own lighthouse in 1885.",
+  "source": "Wikipedia: Coldharbour, Havering",
+  "year": 1885,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2s-rainham-creek-dammed",
+  "kind": "modern",
+  "score": 5,
+  "place": "Rainham Creek, Rainham",
+  "points": [
+   [
+    51.50663,
+    0.17732,
+    400
+   ]
+  ],
+  "line": "Did you know, works for the Thames Barrier dammed Rainham Creek in 1980?",
+  "fact": "In 1980 Rainham Creek, where the River Ingrebourne met the Thames, was dammed as part of the works for the Thames Barrier.",
+  "source": "Wikipedia: Frog Island, London",
+  "year": 1980,
+  "topic": "nature"
+ },
+ {
+  "id": "hv2s-st-helen-freemasons",
+  "kind": "victorian",
+  "score": 5,
+  "place": "St Helen and St Giles, Rainham",
+  "points": [
+   [
+    51.5183,
+    0.1905,
+    250
+   ]
+  ],
+  "line": "Did you know, the Freemasons paid to restore Rainham's Norman church?",
+  "fact": "Rainham's Norman church, St Helen and St Giles, was restored between 1893 and 1906 with money given by the Freemasons.",
+  "source": "Wikipedia: Church of St Helen and St Giles",
+  "year": 1893,
+  "topic": "religion"
+ },
+ {
+  "id": "hv2s-wennington-domesday",
+  "kind": "medieval",
+  "score": 5,
+  "place": "Wennington",
+  "points": [
+   [
+    51.5022,
+    0.2269,
+    600
+   ]
+  ],
+  "line": "Did you know, Wennington had only three households in 1086?",
+  "fact": "In the Domesday Book of 1086, Wennington, a village southeast of Rainham, was a manor with just three households.",
+  "source": "Wikipedia: Wennington, London",
+  "year": 1086,
+  "topic": "everyday"
+ },
+ {
+  "id": "hv2s-north-ockendon-poyntz-canopy",
+  "kind": "stuart",
+  "score": 6,
+  "place": "St Mary Magdalene, North Ockendon",
+  "points": [
+   [
+    51.542,
+    0.288,
+    300
+   ]
+  ],
+  "line": "Did you know, a North Ockendon tomb has a canopy decorated with the sun, moon and stars?",
+  "fact": "A wooden canopy with no posts, decorated with the sun, moon and stars, sits over the tomb of Sir Gabriel Poyntz, died 1608, in North Ockendon church.",
+  "source": "Wikipedia: Church of St Mary Magdalene, North Ockendon",
+  "year": 1608,
+  "topic": "art"
+ },
+ {
+  "id": "hv2s-upminster-lord-upminster",
+  "kind": "modern",
+  "score": 6,
+  "place": "Upminster",
+  "points": [
+   [
+    51.55574,
+    0.25124,
+    600
+   ]
+  ],
+  "line": "Did you know, Ian Dury named a whole album after Upminster?",
+  "fact": "Lord Upminster, the singer Ian Dury's 1981 album, took its title from Upminster, the East London town he was closely linked with.",
+  "source": "Wikipedia: Upminster",
+  "year": 1981,
+  "topic": "music"
+ },
+ {
+  "id": "hv2s-upminster-church-meetings",
+  "kind": "georgian",
+  "score": 5,
+  "place": "St Laurence's Church, Upminster",
+  "points": [
+   [
+    51.555,
+    0.248,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster's parish was run from inside its church until 1798?",
+  "fact": "Until 1798 the parish meetings that ran Upminster were held inside St Laurence's, its church. Then they moved to the Bell Inn.",
+  "source": "Wikipedia: Upminster",
+  "year": 1798,
+  "topic": "politics"
+ },
+ {
+  "id": "hv2s-cranham-hall-petre",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Cranham Hall, Cranham",
+  "points": [
+   [
+    51.5519,
+    0.2666,
+    300
+   ]
+  ],
+  "line": "Did you know, James II's confessor lived at Cranham Hall?",
+  "fact": "Around 1600 a red brick house stood where Cranham Hall is. One of its owners, the priest Sir Edward Petre, was King James II's confessor.",
+  "source": "Wikipedia: Cranham Hall",
+  "year": 1680,
+  "topic": "religion"
+ },
+ {
+  "id": "hv2s-suttons-institution-airmen",
+  "kind": "modern",
+  "score": 6,
+  "place": "Suttons Lane, Hornchurch",
+  "points": [
+   [
+    51.5468,
+    0.2186,
+    400
+   ]
+  ],
+  "line": "Did you know, wartime airmen lived in a Hornchurch home for the elderly?",
+  "fact": "In the Second World War, RAF Hornchurch airmen lived in the Suttons Institution, a new home for the elderly that became St George's Hospital.",
+  "source": "Wikipedia: St George's Hospital, Havering",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hv2s-richard-hillary-hornchurch",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, the author of The Last Enemy flew from Hornchurch in 1940?",
+  "fact": "Richard Hillary, the pilot who wrote the book The Last Enemy, claimed five kills in a week from RAF Hornchurch in 1940, then was shot down but lived.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hv2s-airfield-trench-goggles",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, a TV dig at Hornchurch's old airfield found a 1940 pilot's goggles?",
+  "fact": "When the BBC TV series Two Men in a Trench dug up a wartime defence post on the old RAF Hornchurch airfield, it found 1940 RAF pilot's goggles.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hv2s-airfield-balloon-george-medal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornchurch Country Park, Hornchurch",
+  "points": [
+   [
+    51.53917,
+    0.20833,
+    500
+   ]
+  ],
+  "line": "Did you know, a soldier won the George Medal at RAF Hornchurch in 1961?",
+  "fact": "In 1961 Albert Small, a parachute training soldier at RAF Hornchurch, won the George Medal for gallantry when his balloon began deflating 800 ft up.",
+  "source": "Wikipedia: RAF Hornchurch",
+  "year": 1961,
+  "topic": "war"
+ },
+ {
+  "id": "hv2s-diver-tides",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Diver, Rainham",
+  "points": [
+   [
+    51.4974,
+    0.18236,
+    300
+   ]
+  ],
+  "line": "Did you know, a sculpture in the Thames at Rainham vanishes under spring tides?",
+  "fact": "The Diver, a steel sculpture in the Thames at Rainham, is partly under water at every high tide and disappears completely beneath spring tides.",
+  "source": "Wikipedia: The Diver",
+  "year": 2000,
+  "topic": "art"
+ },
+ {
+  "id": "hv2s-hacton-name",
+  "kind": "saxon",
+  "score": 5,
+  "place": "Hacton, Upminster",
+  "points": [
+   [
+    51.538,
+    0.227,
+    500
+   ]
+  ],
+  "line": "Did you know, the name Hacton means a farm on a hook of land?",
+  "fact": "The name of Hacton, a hamlet between Upminster and Rainham, means 'farmstead on a hook-shaped piece of land', a spot beside the River Ingrebourne.",
+  "source": "Wikipedia: Hacton",
+  "year": 900,
+  "topic": "names"
+ },
+ {
+  "id": "hv2s-mardyke-estate-towers",
+  "kind": "modern",
+  "score": 5,
+  "place": "Orchard Village, South Hornchurch",
+  "points": [
+   [
+    51.5292,
+    0.1701,
+    400
+   ]
+  ],
+  "line": "Did you know, six 13-floor tower blocks stood where Orchard Village is?",
+  "fact": "Orchard Village in South Hornchurch replaced the 1960s Mardyke Estate, whose six council tower blocks of 13 floors each were demolished after 2009.",
+  "source": "Wikipedia: Orchard Village",
+  "year": 1962,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2m-romford-oldchurch-floods",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Oldchurch, Romford",
+  "points": [
+   [
+    51.5713,
+    0.1781,
+    500
+   ]
+  ],
+  "line": "Did you know, Romford once moved the whole town north to escape floods?",
+  "fact": "Romford first stood further south, at Oldchurch. In the late Middle Ages the town moved north to escape the River Rom's frequent floods.",
+  "source": "Wikipedia: Romford",
+  "year": 1350,
+  "topic": "nature"
+ },
+ {
+  "id": "hv2m-star-brewery-electricity",
+  "kind": "modern",
+  "score": 6,
+  "place": "Star Brewery site, Romford",
+  "points": [
+   [
+    51.5753,
+    0.17953,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford's first electricity was made inside a brewery?",
+  "fact": "When Romford got an electricity supply in 1913, the power was first generated on the site of the Star Brewery, a Romford beer brewery.",
+  "source": "Wikipedia: Romford",
+  "year": 1913,
+  "topic": "science"
+ },
+ {
+  "id": "hv2m-suburban-base-boogie-times",
+  "kind": "modern",
+  "score": 6,
+  "place": "Town centre, Romford",
+  "points": [
+   [
+    51.5768,
+    0.1801,
+    600
+   ]
+  ],
+  "line": "Did you know, a Romford record shop grew into a dance music label?",
+  "fact": "Suburban Base, a dance music record label, grew out of Boogie Times, a Romford record shop, as the town became a hub for electronic music.",
+  "source": "Wikipedia: Romford",
+  "year": 1992,
+  "topic": "music"
+ },
+ {
+  "id": "hv2m-greyhound-ford-engine",
+  "kind": "modern",
+  "score": 7,
+  "place": "London Road, Romford",
+  "points": [
+   [
+    51.5747,
+    0.165,
+    350
+   ]
+  ],
+  "line": "Did you know, Romford's first dog track used an old car engine to pull its hare?",
+  "fact": "Romford's first greyhound track opened in 1929 near the Crown Hotel on London Road. The dogs chased a hare pulled along by an old Ford car engine.",
+  "source": "Wikipedia: Romford Greyhound Stadium",
+  "year": 1929,
+  "topic": "sport"
+ },
+ {
+  "id": "hv2m-romford-two-stations",
+  "kind": "victorian",
+  "score": 7,
+  "place": "South Street, Romford",
+  "points": [
+   [
+    51.5749,
+    0.1827,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford once had two rival stations on opposite sides of one street?",
+  "fact": "Until 1934 Romford had two rival stations facing each other across South Street. Their footbridge was shut unless an Upminster train was due.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1893,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2m-oldchurch-radio-174",
+  "kind": "modern",
+  "score": 7,
+  "place": "Oldchurch Hospital, Romford",
+  "points": [
+   [
+    51.5713,
+    0.1781,
+    300
+   ]
+  ],
+  "line": "Did you know, a Romford hospital radio station was named after a bus route?",
+  "fact": "Hospital Radio 174, a volunteer station for Oldchurch Hospital in Romford from 1985, was named after the 174 bus between Rush Green and Oldchurch.",
+  "source": "Wikipedia: Oldchurch Hospital",
+  "year": 1985,
+  "topic": "music"
+ },
+ {
+  "id": "hv2m-emerson-park-eldest-son",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Emerson Park, Hornchurch",
+  "points": [
+   [
+    51.5741,
+    0.2304,
+    600
+   ]
+  ],
+  "line": "Did you know, Emerson Park is named after a developer's eldest son?",
+  "fact": "Emerson Park in Hornchurch is named after Emerson, eldest son of William Carter, a Dorset man who bought the land in 1895 to build houses.",
+  "source": "Wikipedia: Emerson Park",
+  "year": 1895,
+  "topic": "names"
+ },
+ {
+  "id": "hv2m-emerson-park-rival-bus",
+  "kind": "modern",
+  "score": 6,
+  "place": "Emerson Park station, Hornchurch",
+  "points": [
+   [
+    51.5687,
+    0.2204,
+    300
+   ]
+  ],
+  "line": "Did you know, Emerson Park station opened because a rival railway was coming?",
+  "fact": "Emerson Park station in Hornchurch opened in 1909 because a rival railway planned its own station at Gidea Park, about a mile away.",
+  "source": "Wikipedia: Emerson Park railway station",
+  "year": 1909,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2m-liberty-line-theatre-trains",
+  "kind": "modern",
+  "score": 6,
+  "place": "Romford to Upminster line, Emerson Park",
+  "points": [
+   [
+    51.5679,
+    0.2222,
+    400
+   ]
+  ],
+  "line": "Did you know, the Emerson Park railway once ran late trains for theatregoers?",
+  "fact": "From 1909 the railway between Emerson Park and Upminster ran extra late evening trains for people coming home from West End theatres.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1909,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2m-liberty-line-subsidy-error",
+  "kind": "modern",
+  "score": 7,
+  "place": "Romford to Upminster line, Emerson Park",
+  "points": [
+   [
+    51.5679,
+    0.2222,
+    400
+   ]
+  ],
+  "line": "Did you know, the Romford to Upminster railway was nearly closed over a sum somebody got wrong?",
+  "fact": "A 1968 plan to close the Romford to Upminster line rested on its subsidy rising from £1,500 to £5,000. An economist found the rise was an error.",
+  "source": "Wikipedia: Liberty line",
+  "year": 1968,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2m-st-andrews-long-peal",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Andrew's Church, Hornchurch",
+  "points": [
+   [
+    51.56,
+    0.226,
+    250
+   ]
+  ],
+  "line": "Did you know, Hornchurch bell ringers once rang for 9 hours and 49 minutes?",
+  "fact": "In 1912 a team of ringers at St Andrew's Church, Hornchurch, rang its bells through 15,264 changes, a feat that took 9 hours and 49 minutes.",
+  "source": "Wikipedia: St Andrew's Church, Hornchurch",
+  "year": 1912,
+  "topic": "traditions"
+ },
+ {
+  "id": "hv2m-new-college-landlord",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Hornchurch Priory site, Hornchurch",
+  "points": [
+   [
+    51.56162,
+    0.22601,
+    400
+   ]
+  ],
+  "line": "Did you know, an Oxford college owned Hornchurch's priory lands from 1391 until 1927?",
+  "fact": "New College, Oxford, bought the old priory lands around St Andrew's Church, Hornchurch, in 1391. It only sold them for housing between 1927 and 1931.",
+  "source": "Wikipedia: Hornchurch",
+  "year": 1391,
+  "topic": "everyday"
+ },
+ {
+  "id": "hv2m-borough-15",
+  "kind": "modern",
+  "score": 6,
+  "place": "Langtons, Hornchurch",
+  "points": [
+   [
+    51.566,
+    0.217,
+    600
+   ]
+  ],
+  "line": "Did you know, the London Borough of Havering was planned as 'Borough 15'?",
+  "fact": "The London Borough of Havering, formed in 1965 from Romford and Hornchurch, was planned as 'Borough 15'. Its name came from Havering-atte-Bower.",
+  "source": "Wikipedia: Hornchurch Urban District",
+  "year": 1965,
+  "topic": "names"
+ },
+ {
+  "id": "hv2m-langton-park-essex-cricket",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Fielders Sports Ground, Hornchurch",
+  "points": [
+   [
+    51.5656,
+    0.2172,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hornchurch cricket club once played as the whole county of Essex?",
+  "fact": "In the 1780s and 1790s Hornchurch Cricket Club represented the whole county of Essex in major matches at Langton Park, a Hornchurch cricket ground.",
+  "source": "Wikipedia: Fielders Sports Ground",
+  "year": 1785,
+  "topic": "sport"
+ },
+ {
+  "id": "hv2m-hylands-grey-towers-gates",
+  "kind": "modern",
+  "score": 6,
+  "place": "Osborne Road gates, Hylands Park, Hornchurch",
+  "points": [
+   [
+    51.5709,
+    0.2005,
+    400
+   ]
+  ],
+  "line": "Did you know, Hylands Park's gates came from a demolished Hornchurch mansion?",
+  "fact": "The stone and wrought iron gates at Hylands Park's Osborne Road entrance came from Grey Towers, a Hornchurch mansion demolished in 1931.",
+  "source": "Wikipedia: Hylands Park (London)",
+  "year": 1931,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2m-hylands-spitfire",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hylands Park, Hornchurch",
+  "points": [
+   [
+    51.5709,
+    0.2005,
+    500
+   ]
+  ],
+  "line": "Did you know, a Spitfire once crash-landed between two houses by Hylands Park?",
+  "fact": "In October 1940 a Spitfire from RAF Hornchurch nearly crashed into crowded Hylands Park. The pilot, John McAdam, came down between two houses.",
+  "source": "Wikipedia: Hylands Park (London)",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "hv2m-towers-cinema-bond",
+  "kind": "modern",
+  "score": 6,
+  "place": "Towers Cinema site, High Street, Hornchurch",
+  "points": [
+   [
+    51.56335,
+    0.21453,
+    300
+   ]
+  ],
+  "line": "Did you know, Hornchurch's Towers Cinema ended with a James Bond film?",
+  "fact": "The Towers, an Art Deco cinema in Hornchurch, closed in 1973 with the James Bond film Live and Let Die as its final show, then became a bingo hall.",
+  "source": "Wikipedia: Towers Cinema",
+  "year": 1973,
+  "topic": "film"
+ },
+ {
+  "id": "hv2m-queens-theatre-rentaseat",
+  "kind": "modern",
+  "score": 6,
+  "place": "Queen's Theatre, Billet Lane, Hornchurch",
+  "points": [
+   [
+    51.56528,
+    0.21917,
+    300
+   ]
+  ],
+  "line": "Did you know, a Hornchurch theatre season ticket also got holders into the football club?",
+  "fact": "When the Queen's Theatre, Hornchurch, moved to Billet Lane in 1975, its 'Rentaseat' season ticket also got holders into Hornchurch Football Club.",
+  "source": "Wikipedia: Queen's Theatre, Hornchurch",
+  "year": 1975,
+  "topic": "everyday"
+ },
+ {
+  "id": "hv2m-upminster-hall-harold",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Upminster Hall, Upminster",
+  "points": [
+   [
+    51.5663,
+    0.25791,
+    300
+   ]
+  ],
+  "line": "Did you know, Upminster Hall's manor was a gift from King Harold II around 1050?",
+  "fact": "In 1927 the old house of Upminster Hall, a manor King Harold II had given to the abbots of Waltham Abbey around 1050, became a golf clubhouse.",
+  "source": "Wikipedia: Upminster Hall",
+  "year": 1050,
+  "topic": "royals"
+ },
+ {
+  "id": "hv2m-tithe-barn-misnamed",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Upminster Tithe Barn, Upminster",
+  "points": [
+   [
+    51.5668,
+    0.25693,
+    300
+   ]
+  ],
+  "line": "Did you know, there's no sign Upminster's Tithe Barn ever held tithes?",
+  "fact": "There's no evidence that Upminster Tithe Barn, a thatched barn from about 1450, ever stored tithes, the tenth of crops owed to the church.",
+  "source": "Wikipedia: Upminster Tithe Barn",
+  "year": 1450,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2m-upminster-bridge-time-capsule",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Upminster Bridge, Upminster",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    250
+   ]
+  ],
+  "line": "Did you know, there's a time capsule inside Upminster Bridge?",
+  "fact": "Upminster Bridge, the stone and brick bridge carrying the A124 over the River Ingrebourne, was finished in 1892 with a time capsule inside it.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1892,
+  "topic": "secrets"
+ },
+ {
+  "id": "hv2m-hornminster-glen-name",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hornminster Glen, Upminster Bridge",
+  "points": [
+   [
+    51.5577,
+    0.2397,
+    400
+   ]
+  ],
+  "line": "Did you know, Hornminster Glen's name blends Hornchurch and Upminster?",
+  "fact": "Hornminster Glen, a street near Upminster Bridge, blends Hornchurch and Upminster, as the River Ingrebourne there divided the two old parishes.",
+  "source": "Wikipedia: Upminster Bridge",
+  "year": 1934,
+  "topic": "names"
+ },
+ {
+  "id": "hv2m-north-ockendon-stayed-london",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Ockendon, Upminster",
+  "points": [
+   [
+    51.56,
+    0.31,
+    600
+   ]
+  ],
+  "line": "Did you know, North Ockendon fought to stay part of London in 1992?",
+  "fact": "In 1992 North Ockendon, a rural spot beyond the M25, was set to move from London to Essex. It stayed in London after strong local opposition.",
+  "source": "Wikipedia: North Ockendon",
+  "year": 1992,
+  "topic": "politics"
+ },
+ {
+  "id": "hv2n-collier-row-charcoal",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Collier Row",
+  "points": [
+   [
+    51.5931,
+    0.1736,
+    600
+   ]
+  ],
+  "line": "Did you know, Collier Row was named after charcoal burners?",
+  "fact": "Collier Row, a district north of Romford, takes its name from the charcoal burners who once lived and worked in the area.",
+  "source": "Wikipedia: Collier Row",
+  "year": 1400,
+  "topic": "names"
+ },
+ {
+  "id": "hv2n-harold-hill-green-belt",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harold Hill",
+  "points": [
+   [
+    51.61,
+    0.2322,
+    600
+   ]
+  ],
+  "line": "Did you know, Harold Hill was built on green belt land as a special exception?",
+  "fact": "Harold Hill, a council estate begun in 1948, was allowed on green belt land because London's housing need after the Second World War was so great.",
+  "source": "Wikipedia: Harold Hill",
+  "year": 1948,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2n-harold-wood-horalds",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Harold Wood",
+  "points": [
+   [
+    51.592,
+    0.2313,
+    600
+   ]
+  ],
+  "line": "Did you know, Harold Wood was named after the king beaten by William the Conqueror?",
+  "fact": "Harold Wood was written down as Horalds Wood in about 1237. It was named after King Harold, who lost his throne to William the Conqueror in 1066.",
+  "source": "Wikipedia: Harold Wood",
+  "year": 1237,
+  "topic": "names"
+ },
+ {
+  "id": "hv2n-have-ring-legend",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Village green, Havering-atte-Bower",
+  "points": [
+   [
+    51.6203,
+    0.1877,
+    600
+   ]
+  ],
+  "line": "Did you know, Havering was once said to be named after a king's ring?",
+  "fact": "A 17th-century tale said Havering was named for Edward the Confessor's ring: 'have ring'. The name really means the settlement of Hæfer's followers.",
+  "source": "Wikipedia: Havering-atte-Bower",
+  "year": 1600,
+  "topic": "names"
+ },
+ {
+  "id": "hv2n-country-park-redwoods",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Havering Country Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6137,
+    0.1733,
+    600
+   ]
+  ],
+  "line": "Did you know, Havering Country Park has a rare plantation of redwoods from California?",
+  "fact": "The woods of Havering Country Park, near Havering-atte-Bower, include a rare plantation of redwood trees, brought over from California.",
+  "source": "Wikipedia: Havering-atte-Bower",
+  "year": 1850,
+  "topic": "nature"
+ },
+ {
+  "id": "hv2n-romford-trams-never-built",
+  "kind": "modern",
+  "score": 6,
+  "place": "Main Road, Romford",
+  "points": [
+   [
+    51.5812,
+    0.1837,
+    500
+   ]
+  ],
+  "line": "Did you know, Romford won the right to build trams in 1903 but never did?",
+  "fact": "A 1903 law, the Romford and District Tramways Act, let Romford build trams linking to Ilford's network through Dagenham. The trams were never built.",
+  "source": "Wikipedia: Municipal Borough of Romford",
+  "year": 1903,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2n-rise-park-went-private",
+  "kind": "modern",
+  "score": 5,
+  "place": "Rise Park, Romford",
+  "points": [
+   [
+    51.597,
+    0.185,
+    500
+   ]
+  ],
+  "line": "Did you know, Rise Park was meant for council houses but went private?",
+  "fact": "Rise Park in Romford was meant for council houses, but in 1953 the council's land purchase was blocked. 400 houses for private sale went up instead.",
+  "source": "Wikipedia: Rise Park",
+  "year": 1953,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2n-catholics-moorfields",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Edward the Confessor Catholic Church, Romford",
+  "points": [
+   [
+    51.58094,
+    0.1823,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford's Catholics once had to travel into London for Mass?",
+  "fact": "Until 1848 Romford's Catholics went all the way to St Mary Moorfields, a London church, for Mass. Then a priest began holding it in a Romford cottage.",
+  "source": "Wikipedia: St Edward the Confessor Catholic Church, Romford",
+  "year": 1848,
+  "topic": "religion"
+ },
+ {
+  "id": "hv2n-mercury-pulse-floor",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Mercury Mall, Romford",
+  "points": [
+   [
+    51.5794,
+    0.1857,
+    300
+   ]
+  ],
+  "line": "Did you know, a Romford shopping centre left a whole floor empty when its nightclub shut in 1999?",
+  "fact": "The Mercury Mall, a Romford shopping centre, had the Pulse nightclub on its fourth floor. When the club closed in 1999, the floor was left empty.",
+  "source": "Wikipedia: The Mercury Mall",
+  "year": 1999,
+  "topic": "music"
+ },
+ {
+  "id": "hv2n-oldchurch-chapel",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Oldchurch, Romford",
+  "points": [
+   [
+    51.5792,
+    0.18065,
+    600
+   ]
+  ],
+  "line": "Did you know, Romford's Oldchurch is named after a chapel that vanished centuries ago?",
+  "fact": "Oldchurch in Romford is named after the town's earliest known chapel, St Andrew's, built by the River Rom in 1177. It later fell into ruin.",
+  "source": "Wikipedia: Church of St Edward the Confessor, Romford",
+  "year": 1177,
+  "topic": "names"
+ },
+ {
+  "id": "hv2n-gallows-corner-lit-policeman",
+  "kind": "modern",
+  "score": 6,
+  "place": "Gallows Corner, Romford",
+  "points": [
+   [
+    51.59279,
+    0.21284,
+    400
+   ]
+  ],
+  "line": "Did you know, Gallows Corner once needed a policeman, lit up at night, to keep traffic safe?",
+  "fact": "In 1925 the new Gallows Corner junction near Romford was so dangerous that a policeman was posted there, lit up at night, beside a first aid hut.",
+  "source": "Wikipedia: Gallows Corner",
+  "year": 1925,
+  "topic": "transport"
+ },
+ {
+  "id": "hv2n-palace-grievance-court",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Havering Palace, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, Edward III opened a royal court to Havering's locals for five months?",
+  "fact": "In 1358 King Edward III opened his own household's court at Havering Palace to local people for five months, to hear their personal grievances.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1358,
+  "topic": "law"
+ },
+ {
+  "id": "hv2n-palace-deane-trees",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Havering Palace, Havering-atte-Bower",
+  "points": [
+   [
+    51.6149,
+    0.17685,
+    400
+   ]
+  ],
+  "line": "Did you know, a man who signed Charles I's death warrant began tearing down Havering Palace?",
+  "fact": "Richard Deane, one of the men who signed Charles I's death warrant, began pulling down Havering Palace and had every mature tree in its park cut down.",
+  "source": "Wikipedia: Havering Palace",
+  "year": 1650,
+  "topic": "politics"
+ },
+ {
+  "id": "hv2n-nightingales-legend",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Havering Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6137,
+    0.1733,
+    600
+   ]
+  ],
+  "line": "Did you know, Edward the Confessor was said to have banished nightingales from Havering?",
+  "fact": "An old legend says Edward the Confessor was so disturbed at his prayers by the nightingales of Havering Park that he prayed them away, and it worked.",
+  "source": "Wikipedia: Pyrgo Park",
+  "year": 1050,
+  "topic": "animals"
+ },
+ {
+  "id": "hv2n-pyrgo-lord-john-grey",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Pyrgo Park, Havering-atte-Bower",
+  "points": [
+   [
+    51.6195,
+    0.199,
+    500
+   ]
+  ],
+  "line": "Did you know, Elizabeth I gave away a Havering royal house after its new owner pleaded poverty?",
+  "fact": "In 1559 Elizabeth I gave Pyrgo, a royal house near Havering-atte-Bower, to Lord John Grey, uncle of Lady Jane Grey, after he pleaded poverty.",
+  "source": "Wikipedia: Pyrgo Park",
+  "year": 1559,
+  "topic": "royals"
+ },
+ {
+  "id": "hv2n-market-keech-sandford",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Romford Market, Romford",
+  "points": [
+   [
+    51.57912,
+    0.1817,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1726 case about Romford Market helped found a branch of English law?",
+  "fact": "A 1726 court case over Romford Market, Keech v Sandford, helped found English trust law: the rules for anyone looking after property for others.",
+  "source": "Wikipedia: Romford Market",
+  "year": 1726,
+  "topic": "law"
+ },
+ {
+  "id": "hv2n-market-black-market",
+  "kind": "modern",
+  "score": 6,
+  "place": "Romford Market, Romford",
+  "points": [
+   [
+    51.57912,
+    0.1817,
+    300
+   ]
+  ],
+  "line": "Did you know, Romford Market was known for black market sales of rationed goods?",
+  "fact": "During and just after the Second World War, Romford Market got a name for black market sales of rationed goods.",
+  "source": "Wikipedia: Romford Market",
+  "year": 1945,
+  "topic": "war"
+ },
+ {
+  "id": "hv2n-heath-drive-stone-garage",
+  "kind": "modern",
+  "score": 7,
+  "place": "16 Heath Drive, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    500
+   ]
+  ],
+  "line": "Did you know, a Gidea Park suburb's foundation stone ended up inside a garage?",
+  "fact": "The foundation stone of Gidea Park's garden suburb, laid by the politician John Burns in 1910, ended up hidden inside the garage of 16 Heath Drive.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1910,
+  "topic": "buildings"
+ },
+ {
+  "id": "hv2n-wells-house-judge",
+  "kind": "modern",
+  "score": 7,
+  "place": "Romford Garden Suburb, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    500
+   ]
+  ],
+  "line": "Did you know, H. G. Wells judged a competition for the best new house in Gidea Park?",
+  "fact": "The writer H. G. Wells was one of the judges of the 1911 competition to find the best new house in the Romford Garden Suburb at Gidea Park.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1911,
+  "topic": "books"
+ },
+ {
+  "id": "hv2n-repton-cottage-bank",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Balgores Lane, Gidea Park",
+  "points": [
+   [
+    51.59,
+    0.1925,
+    600
+   ]
+  ],
+  "line": "Did you know, a bank replaced the Gidea Park cottage of the garden designer Humphry Repton?",
+  "fact": "The landscape designer Humphry Repton lived and worked in a cottage by Balgores Lane, Gidea Park, in the early 1800s. A bank replaced it in the 1960s.",
+  "source": "Wikipedia: Romford Garden Suburb",
+  "year": 1800,
+  "topic": "design"
+ },
+ {
+  "id": "hv2n-gidea-hall-cooke-treason",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Gidea Hall, Gidea Park",
+  "points": [
+   [
+    51.5878,
+    0.19418,
+    400
+   ]
+  ],
+  "line": "Did you know, Gidea Hall took a century to finish because its builder kept being jailed?",
+  "fact": "Gidea Hall in Romford stayed unfinished for a century: its builder, the London Mayor Thomas Cooke, was jailed in the Tower for treason so often.",
+  "source": "Wikipedia: Gidea Park",
+  "year": 1466,
+  "topic": "crime"
  }
 ]

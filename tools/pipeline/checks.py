@@ -22,7 +22,8 @@ AREAS = ["content/facts/london-bromley-area16.json", "content/facts/london-lambe
          "content/facts/london-merton-west-area40.json", "content/facts/london-merton-east-area41.json",
          "content/facts/london-bexley-area42.json", "content/facts/london-hf-area43.json",
          "content/facts/london-bromley-area44.json", "content/facts/london-ne-area45.json",
-         "content/facts/london-harrow-area46.json", "content/facts/london-enfield-area47.json"]
+         "content/facts/london-harrow-area46.json", "content/facts/london-enfield-area47.json",
+         "content/facts/london-hillingdon-area48.json", "content/facts/london-havering-area49.json"]
 
 def dist(a, b):
     return math.hypot((a[0]-b[0])*111320, (a[1]-b[1])*111320*math.cos(math.radians(a[0])))
@@ -115,7 +116,8 @@ def borough(p):
     for nm, g in boro:
         if g.contains(pt): return nm
     return None
-EXPECT = {"london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json": {"Lambeth", "Wandsworth"},
+EXPECT = {"london-hillingdon-area48.json": {"Hillingdon"}, "london-havering-area49.json": {"Havering"},
+          "london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json": {"Lambeth", "Wandsworth"},
           "london-city-area18.json": {"City of London"}, "london-greenwich-area19.json": {"Greenwich"},
           "london-camden-area20.json": {"Camden"}, "london-croydon-area21.json": {"Croydon"},
           "london-haringey-area22.json": {"Haringey"}, "london-barking-havering-area23.json": {"Barking and Dagenham", "Havering"},
