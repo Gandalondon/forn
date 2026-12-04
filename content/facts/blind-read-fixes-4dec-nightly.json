@@ -1,0 +1,434 @@
+{
+ "blind_read": [
+  {
+   "id": "bm2-nw-wakeman-dinosaurs",
+   "flag": "Rick Wakeman isn't a household name",
+   "old_fact": "At Rick Wakeman's 1974 Crystal Palace Bowl concert, inflatable dinosaurs were meant to fight on the lake. They never fully inflated and got stuck.",
+   "old_line": "Did you know, inflatable dinosaurs failed to inflate at a 1974 concert in Crystal Palace Park?",
+   "action": "rewrite",
+   "why": "explains Wakeman as 'the musician' (Yes not linked to him in source)",
+   "fact": "At the musician Rick Wakeman's 1974 Crystal Palace Bowl concert, inflatable dinosaurs meant to fight on the lake never fully inflated and got stuck.",
+   "line": "Did you know, inflatable dinosaurs failed to inflate at a 1974 concert in Crystal Palace Park?"
+  },
+  {
+   "id": "bm2-nw-iguanodon-thumb-horn",
+   "flag": "'The Iguanodon fossil behind Crystal Palace Park's models' is confusing: sounds like a fossil physically behind the models",
+   "old_fact": "The Iguanodon fossil behind Crystal Palace Park's models had no skull. The fossil hunter Gideon Mantell guessed its thumb bone was a horn on its nose.",
+   "old_line": "Did you know, the Iguanodon's thumb bone was once mistaken for a horn on its nose?",
+   "action": "rewrite",
+   "why": "models first, then the mistake",
+   "fact": "Crystal Palace Park's Iguanodon models have a nose horn that was really a thumb bone. Lacking a skull, the fossil hunter Gideon Mantell guessed wrong.",
+   "line": "Did you know, the Crystal Palace Iguanodons' nose horn was really a thumb bone?"
+  },
+  {
+   "id": "bm2-nw-palace-radar-secret",
+   "flag": "Garbled: 'the grounds made radar screens'",
+   "old_fact": "In the Second World War the grounds of the burned-out Crystal Palace made radar screens for aircraft. This was kept secret until long after the war.",
+   "old_line": "Did you know, the Crystal Palace grounds secretly made aircraft radar screens in the Second World War?",
+   "action": "rewrite",
+   "why": "a factory in the grounds, not 'the grounds made'",
+   "fact": "In the Second World War a factory in the burned-out Crystal Palace's grounds made aircraft radar screens, kept secret until well after the war.",
+   "line": "Did you know, the Crystal Palace grounds secretly made aircraft radar screens in the Second World War?"
+  },
+  {
+   "id": "bm2-nw-south-tower-rocked",
+   "flag": "Garbled: 'a giddy student was told its top rocked... making it safer' doesn't make sense to a stranger",
+   "old_fact": "The Crystal Palace's engineering school was in its south tower. A giddy student was told its top rocked several inches in wind, making it safer.",
+   "old_line": "Did you know, the Crystal Palace's south tower swayed several inches at the top in strong wind?",
+   "action": "rewrite",
+   "why": "plain statement of the sway and why it was safer; cut the giddy student",
+   "fact": "The Crystal Palace's South Tower, home to an engineering school, swayed several inches at the top in wind. A superintendent said that made it safer.",
+   "line": "Did you know, the Crystal Palace's South Tower swayed several inches at the top in strong wind?"
+  },
+  {
+   "id": "bm2-nw-sullivan-womens-classes",
+   "flag": "Two separate facts; Crystal Palace School never said to be what kind of school",
+   "old_fact": "Most classes at the Crystal Palace School, opened in 1854, were for women. The composer Arthur Sullivan taught there in the 1860s and 1870s.",
+   "old_line": "Did you know, Arthur Sullivan taught piano and singing at a Crystal Palace school mostly for women?",
+   "action": "rewrite",
+   "why": "named the school's kind in full; one surprise (Sullivan taught its mostly-women classes)",
+   "fact": "In the 1860s the composer Arthur Sullivan taught piano and singing at the Crystal Palace School of Art, Science, and Literature, mostly to women.",
+   "line": "Did you know, Arthur Sullivan taught piano and singing at a Crystal Palace school mostly for women?"
+  },
+  {
+   "id": "bm2-nw-anerley-hill-trams",
+   "flag": "Vague 'in the early days' and jargon 'fixed engine', 'special gearing'",
+   "old_fact": "In the early days, trams couldn't climb the steepest part of Anerley Hill. A fixed engine hauled them up until later trams got special gearing.",
+   "old_line": "Did you know, early trams had to be hauled up Anerley Hill by an engine?",
+   "action": "rewrite",
+   "why": "plain words, cut the gearing; source gives no date",
+   "fact": "The first trams on Anerley Hill couldn't climb its steepest stretch on their own, so an engine fixed in one place had to haul them up.",
+   "line": "Did you know, the first trams on Anerley Hill had to be hauled up by an engine?"
+  },
+  {
+   "id": "bm2-nw-rumpole-penge-bungalows",
+   "flag": "Confusing: unclear whether the case is real, and the point about the bungalows doesn't land",
+   "old_fact": "Rumpole of the Bailey, a fictional barrister, boasted of winning the Penge Bungalow Murders. Penge's real bungalows came after the Second World War.",
+   "old_line": "Did you know, the fictional barrister Rumpole's greatest case was the Penge Bungalow Murders?",
+   "action": "rewrite",
+   "why": "says the case is invented and the bungalows came later",
+   "fact": "The fictional barrister Rumpole boasted of winning the made-up Penge Bungalow Murders, but Penge had no bungalows until after the Second World War.",
+   "line": "Did you know, the fictional Penge Bungalow Murders case was set long before Penge had bungalows?"
+  },
+  {
+   "id": "bm2-nw-bowie-sleep-in-penge",
+   "flag": "Song not named; 'walking in New York while asleep in Penge' doesn't land",
+   "old_fact": "In a 1967 song, David Bowie sang of walking around in New York while asleep in Penge.",
+   "old_line": "Did you know, a 1967 David Bowie song mentions sleeping in Penge?",
+   "action": "drop",
+   "why": "song title and lyric both contain 'You' (banned word), so it can't be named or quoted"
+  },
+  {
+   "id": "bm2-nw-beckenham-place-pow-camp",
+   "flag": "Confusing: guns and balloons put up 'to defend' a prisoner of war camp reads oddly",
+   "old_fact": "In the Second World War Beckenham Place Park became a prisoner of war camp, with anti-aircraft guns and barrage balloons put up to defend it.",
+   "old_line": "Did you know, Beckenham Place Park was a prisoner of war camp in the Second World War?",
+   "action": "rewrite",
+   "why": "cut the guns and balloons",
+   "fact": "In the Second World War Beckenham Place Park, a large park near Beckenham, became a prisoner of war camp.",
+   "line": "Did you know, Beckenham Place Park was a prisoner of war camp in the Second World War?"
+  },
+  {
+   "id": "bm2-nw-saunders-hospice",
+   "flag": "Names no place in the card text; reader can't tell the hospice is in Sydenham",
+   "old_fact": "Cicely Saunders founded St Christopher's Hospice in 1967. Her work there is seen as the basis of modern hospice care.",
+   "old_line": "Did you know, modern hospice care grew from St Christopher's Hospice, opened in 1967?",
+   "action": "rewrite",
+   "why": "Saunders now explained as the hospice's founder; place given as south London (Sydenham not in source)",
+   "fact": "Modern hospice care grew from the work of Cicely Saunders, who founded St Christopher's Hospice in south London in 1967.",
+   "line": "Did you know, modern hospice care grew from St Christopher's Hospice, opened in 1967?"
+  },
+  {
+   "id": "bm2-c-bromley-market-charter",
+   "flag": "Present tense about a market that could vanish",
+   "old_fact": "Bromley Charter Market on the High Street goes back to 1205, when King John granted the town the right to hold a market every Tuesday.",
+   "old_line": "Did you know, Bromley's street market goes back to a charter from King John in 1205?",
+   "action": "rewrite",
+   "why": "past tense",
+   "fact": "In 1205 King John granted Bromley a charter to hold a market every Tuesday. It was the start of the Bromley Charter Market on the High Street.",
+   "line": "Did you know, King John granted Bromley a market charter in 1205?"
+  },
+  {
+   "id": "bm2-c-white-hart-kent-cricket",
+   "flag": "'later Queens Gardens' is ambiguous: the field or the inn?",
+   "old_fact": "Kent County Cricket Club's first match after its formation, in August 1842, was on White Hart Field, behind a Bromley inn, later Queens Gardens.",
+   "old_line": "Did you know, Kent's county cricket club played its first match behind a Bromley inn?",
+   "action": "rewrite",
+   "why": "field, not inn, became Queens Gardens",
+   "fact": "Kent's county cricket club played its first match in 1842 on White Hart Field, behind a Bromley inn. The field later became part of Queens Gardens.",
+   "line": "Did you know, Kent's county cricket club played its first match behind a Bromley inn?"
+  },
+  {
+   "id": "bm2-c-simpson-henry-barber",
+   "flag": "Stray second detail: the Holbein painting pulls away from the barber surprise",
+   "old_fact": "Simpson's Place, a moated manor in Bromley, belonged to Nicholas Simpson, barber to Henry VIII. He appears in a painting by the artist Hans Holbein.",
+   "old_line": "Did you know, Henry VIII's barber owned a moated manor in Bromley?",
+   "action": "rewrite",
+   "why": "cut Holbein; tied to the road",
+   "fact": "Simpsons Road in Bromley recalls Simpson's Place, a moated medieval manor house that belonged to Nicholas Simpson, barber to Henry VIII.",
+   "line": "Did you know, Henry VIII's barber owned a moated manor house in Bromley?"
+  },
+  {
+   "id": "bm2-c-blaise-well-penance",
+   "flag": "Old words (Whitsun, penance) and no date",
+   "old_fact": "At Whitsun, pilgrims who confessed and prayed at St Blaise's Chapel, by a holy well in Bromley, were let off 40 days of penance by the Pope.",
+   "old_line": "Did you know, praying at a Bromley holy well once earned pilgrims 40 days off their penance?",
+   "action": "rewrite",
+   "why": "dropped Whitsun/penance; dated as before the Reformation",
+   "fact": "Before the Reformation, the Pope cut 40 days of punishment for sin for pilgrims who confessed and prayed at St Blaise's Chapel by a Bromley holy well.",
+   "line": "Did you know, praying at a Bromley holy well once cut 40 days from pilgrims' punishment for sin?"
+  },
+  {
+   "id": "bm2-c-sheppards-college-daughters",
+   "flag": "Garbled: hard to parse who the daughters were and why they needed housing",
+   "old_fact": "In 1840 a Mrs Sheppard built Sheppard's College for daughters who had shared their mothers' homes at Bromley College, housing for retired clergy.",
+   "old_line": "Did you know, Sheppard's College in Bromley was built in 1840 for daughters of Bromley College's residents?",
+   "action": "drop",
+   "why": "source never says why the daughters needed housing or who Bromley College housed (widows not in text)"
+  },
+  {
+   "id": "bm2-c-chatterton-hit-or-miss",
+   "flag": "'presumably after Shooting Common' is confusing; link from name to highwaymen unclear",
+   "old_fact": "The Chatterton Arms, a Bromley Common pub, was first called the Hit or Miss, presumably after Shooting Common, a name from the days of highwaymen.",
+   "old_line": "Did you know, a Bromley Common pub was first called the Hit or Miss?",
+   "action": "drop",
+   "why": "source only guesses at Shooting Common and never explains the link to highwaymen"
+  },
+  {
+   "id": "bm2-c-west-wickham-season-tickets",
+   "flag": "'Hayes line went electric' is jargon with no date",
+   "old_fact": "After the Hayes line went electric, West Wickham grew fast. Its station sold 336 season tickets in 1925, and 18,711 nine years later.",
+   "old_line": "Did you know, West Wickham station sold 336 season tickets in 1925 and 18,711 nine years later?",
+   "action": "rewrite",
+   "why": "plain words and date for electrification",
+   "fact": "After electric trains came to West Wickham in 1925, house building took off. The station sold 336 season tickets that year and 18,711 nine years on.",
+   "line": "Did you know, West Wickham station sold 336 season tickets in 1925 and 18,711 nine years later?"
+  },
+  {
+   "id": "bm2-c-west-wickham-stocks-tree",
+   "flag": "Dull: moving a tree after sewer works has no surprise",
+   "old_fact": "In 1935 the Stocks Tree, a large elm behind West Wickham's village stocks, was moved to Blake Recreation Ground after sewer works damaged it.",
+   "old_line": "Did you know, West Wickham once moved a whole elm tree to a park?",
+   "action": "drop",
+   "why": "dull; no hook in the source"
+  },
+  {
+   "id": "bm2-c-west-wickham-manfred-mann",
+   "flag": "Dull: a band playing a park gig isn't surprising; the Merseybeats is a stray detail",
+   "old_fact": "On 1 August 1964 the band Manfred Mann played Blakes Recreation Ground, a West Wickham park, on a bill with the Merseybeats.",
+   "old_line": "Did you know, the band Manfred Mann played a West Wickham park in 1964?",
+   "action": "drop",
+   "why": "dull; nothing notable about the gig in the source"
+  },
+  {
+   "id": "bm2-c-warren-biggin-hill-pilots",
+   "flag": "'Sailor' Malan unexplained; present tense about a club that could close",
+   "old_fact": "During World War II The Warren, a police sports club in Hayes, was a favourite haunt of pilots from nearby Biggin Hill, such as 'Sailor' Malan.",
+   "old_line": "Did you know, Biggin Hill's wartime pilots liked to meet at a police club in Hayes?",
+   "action": "rewrite",
+   "why": "cut Malan; past tense",
+   "fact": "In World War II The Warren, a police sports club in Hayes, was a favourite meeting place for pilots from nearby Biggin Hill Airport.",
+   "line": "Did you know, Biggin Hill's wartime pilots liked to meet at a police club in Hayes?"
+  },
+  {
+   "id": "bm2-c-shortlands-clay-hill-name",
+   "flag": "Confusing: two old names, a house and two field names tangled together",
+   "old_fact": "Shortlands was once called Clay Hill. Its name comes, via Shortlands House, from medieval fields called the Shortelonds, beside the long Longelonds.",
+   "old_line": "Did you know, Shortlands was once called Clay Hill?",
+   "action": "rewrite",
+   "why": "one thread: the fields",
+   "fact": "Shortlands, a Bromley suburb, takes its name from the Shortelonds: medieval short fields that lay beside longer ones called the Longelonds.",
+   "line": "Did you know, Shortlands is named after medieval fields?"
+  },
+  {
+   "id": "bm2-c-mottingham-kent-bump",
+   "flag": "The geography is confusing to picture",
+   "old_fact": "When the County of London was formed in 1889, Mottingham was left out: a piece of Kent jutting into London, which lay to its west, north and east.",
+   "old_line": "Did you know, Mottingham was left as a piece of Kent poking into London in 1889?",
+   "action": "rewrite",
+   "why": "simpler geography",
+   "fact": "When the County of London was formed in 1889, Mottingham stayed in Kent: a bump of Kent with London on three sides.",
+   "line": "Did you know, Mottingham was left as a bump of Kent poking into London in 1889?"
+  },
+  {
+   "id": "bm2-c-bethlem-raving-melancholy",
+   "flag": "Never links the statues or museum to Monks Orchard; present tense 'are kept'",
+   "old_fact": "Raving and Melancholy Madness, two statues from the gates of the 17th-century Bethlem Hospital, are kept at the Bethlem Museum of the Mind.",
+   "old_line": "Did you know, two statues from the gates of the old Bethlem Hospital are kept at its museum?",
+   "action": "drop",
+   "why": "source article never mentions Monks Orchard or the move, so the link can't be made"
+  },
+  {
+   "id": "bm2-s-new-chelsfield",
+   "flag": "Dull: a developer built a suburb by a station, so why does it matter?",
+   "old_fact": "Chelsfield station opened in 1868, a mile from the village. In 1925 a developer, Homesteads Ltd., bought land by it and built New Chelsfield.",
+   "old_line": "Did you know, Chelsfield's station was built a mile from its village, so a new Chelsfield grew around it?",
+   "action": "drop",
+   "why": "dull"
+  },
+  {
+   "id": "bm2-s-wilberforce-oak-slices",
+   "flag": "Wilberforce Oak unexplained; sapling-inside-oak plus slices is muddled",
+   "old_fact": "A sapling grew inside Keston's Wilberforce Oak from its own acorn. It fell in the great storm of 1987, and Bromley sold slices of it for new trees.",
+   "old_line": "Did you know, slices of a Keston oak tied to William Wilberforce were sold after the 1987 storm?",
+   "action": "drop",
+   "why": "the Wilberforce diary entry is missing from the source text, so the oak's link to the slave trade can't be stated"
+  },
+  {
+   "id": "bm2-s-keston-marke",
+   "flag": "Confusing: 'no saint's name', 'emblem' and 'inlaid in an altar top' are churchy and unclear; the surprise doesn't land",
+   "old_fact": "Keston's small medieval church has no saint's name. Its emblem instead is the Keston Marke, a cross inlaid in a 17th-century altar top.",
+   "old_line": "Did you know, Keston's medieval church was never named after a saint?",
+   "action": "rewrite",
+   "why": "plain words: no saint, what the Marke is and where",
+   "fact": "Keston's small medieval church is dedicated to no saint. Its symbol instead is the Keston Marke, an elaborate cross set into its altar table.",
+   "line": "Did you know, Keston's medieval church was never dedicated to a saint?"
+  },
+  {
+   "id": "bm2-s-keston-morris-chamberlain",
+   "flag": "Why a visit by Richard Chamberlain started a morris dance is not explained",
+   "old_fact": "The Ravensbourne Morris Men's Boxing Day dance at the Greyhound, a Keston pub, began after the actor Richard Chamberlain visited Keston in 1963.",
+   "old_line": "Did you know, an actor's 1963 visit started a Boxing Day morris dance at a Keston pub?",
+   "action": "drop",
+   "why": "source gives no link between Chamberlain's visit and the dance"
+  },
+  {
+   "id": "bm2-s-hayes-may-queen",
+   "flag": "'London May Queen' unexplained; 'by 2017' feels dated and flat",
+   "old_fact": "By 2017 the London May Queen had been crowned on Hayes Common for 105 years.",
+   "old_line": "Did you know, the London May Queen was crowned on Hayes Common for over a century?",
+   "action": "drop",
+   "why": "source never says what the London May Queen is or when it began"
+  },
+  {
+   "id": "bd2-all-london-bridge-stones",
+   "flag": "'the abbey ruins' points to an abbey the card never names",
+   "old_fact": "In 2007 two small stones from the medieval London Bridge were joined in a sculpture outside St Margaret's Church in Barking, facing the abbey ruins.",
+   "old_line": "Did you know, stones from medieval London Bridge were set in a Barking sculpture?",
+   "action": "rewrite",
+   "why": "named Barking Abbey",
+   "fact": "In 2007 two stones from medieval London Bridge were joined in a sculpture by St Margaret's Church in Barking, facing the ruins of Barking Abbey.",
+   "line": "Did you know, stones from medieval London Bridge were set in a Barking sculpture?"
+  },
+  {
+   "id": "bd2-all-pownsett-prayers",
+   "flag": "'paid for the deal' points to a deal never explained",
+   "old_fact": "From 1557 the vicar of St Margaret's Church in Barking had to pray every Sunday for William Pownsett, a Loxford man whose estate paid for the deal.",
+   "old_line": "Did you know, Barking's vicar once had to pray every Sunday for one local man's soul?",
+   "action": "rewrite",
+   "why": "explained what his estate paid for (the right to choose the vicar)",
+   "fact": "From 1557 the vicar of St Margaret's Church, Barking, prayed weekly for William Pownsett of Loxford, whose estate bought the right to pick vicars.",
+   "line": "Did you know, Barking's vicar once had to pray every Sunday for one local man's soul?"
+  },
+  {
+   "id": "bd2-all-parsloes-buried-brook",
+   "flag": "Dull: a stream culverted under a park; no reason it matters",
+   "old_fact": "In the 1930s the Gores Brook, a stream through Parsloes Park in Becontree, was put in a pipe and buried for about 430 metres under the park.",
+   "old_line": "Did you know, a stream was buried in a pipe under Parsloes Park?",
+   "action": "drop",
+   "why": "dull; source has no surprise beyond the culvert"
+  },
+  {
+   "id": "bd2-all-pete-and-dud-dagenham",
+   "flag": "Garbled and repetitive: says the characters were Dagenham men, then repeats Moore was brought up there",
+   "old_fact": "Pete and Dud, the comic characters of Peter Cook and Dudley Moore, were Dagenham men. Moore himself was brought up in Dagenham.",
+   "old_line": "Did you know, the comedy duo Pete and Dud came from Dagenham?",
+   "action": "rewrite",
+   "why": "one clear line, no repeat",
+   "fact": "Dagenham, where the comedian Dudley Moore grew up, was also home to Pete and Dud, the comic characters he played with Peter Cook.",
+   "line": "Did you know, the comedy duo Pete and Dud were Dagenham men?"
+  },
+  {
+   "id": "rb2-s-cemetery-saved-forest",
+   "flag": "Compressed logic: 'gave it grazing rights to sue' is confusing",
+   "old_fact": "In 1853 the City of London bought Aldersbrook Farm for a cemetery, which gave it grazing rights to sue the landowners fencing Epping Forest.",
+   "old_line": "Did you know, buying land for a cemetery let the City of London fight for Epping Forest in court?",
+   "action": "rewrite",
+   "why": "spelled out the grazing-rights logic",
+   "fact": "Buying Aldersbrook Farm for a cemetery in 1853 gave the City of London grazing rights in Epping Forest, so it could sue landowners fencing the forest.",
+   "line": "Did you know, buying land for a cemetery let the City of London fight for Epping Forest in court?"
+  },
+  {
+   "id": "rb2-s-alders-brook-naked-hall",
+   "flag": "Garbled: a brook 'was once the site of a farm'; 'enclosure' explanation is muddled",
+   "old_fact": "The Alders Brook, a stream in Ilford, was once the site of a farm called Nakethalle, naked hall, after an exposed, empty enclosure, not a building.",
+   "old_line": "Did you know, the Alders Brook in Ilford was once the site of a farm called naked hall?",
+   "action": "rewrite",
+   "why": "farm by the brook; name explained plainly",
+   "fact": "A farm by the Alders Brook, a stream in Ilford, was once called Nakethalle, \"naked hall\". The hall was no building, just a bare, open enclosure.",
+   "line": "Did you know, a farm by Ilford's Alders Brook was once called naked hall?"
+  },
+  {
+   "id": "rb2-s-wanstead-house-gate-piers",
+   "flag": "Dull and vague: 'their builder's monogram', no sense why Wanstead House matters",
+   "old_fact": "Two stone gate piers at Overton Drive and Blake Hall Road, carved with their builder's monogram, once marked the drive to Wanstead House, a mansion.",
+   "old_line": "Did you know, two stone gate piers on Overton Drive once marked the drive to Wanstead House?",
+   "action": "rewrite",
+   "why": "leads with the lost mansion; monogram cut",
+   "fact": "Two stone gate piers on Overton Drive outlasted Wanstead House, a grand mansion built to rival Blenheim Palace and demolished in 1825.",
+   "line": "Did you know, two gate piers on Overton Drive outlasted a grand Wanstead mansion demolished in 1825?"
+  },
+  {
+   "id": "rb2-s-penn-wanstead-station",
+   "flag": "Dull and unexplained: William Penn not identified; no surprise; present tense about a station",
+   "old_fact": "Wanstead tube station stands on the site where William Penn had his home in Wanstead.",
+   "old_line": "Did you know, Wanstead tube station was built where William Penn had his home?",
+   "action": "drop",
+   "why": "source doesn't identify Penn or add any surprise"
+  },
+  {
+   "id": "rb2-s-sparrow-simpson-crucifixion",
+   "flag": "Obscure people and work, and dull: why does it matter?",
+   "old_fact": "W J Sparrow Simpson, who wrote the words of The Crucifixion, a choral work by John Stainer, was chaplain of Ilford Hospital Chapel from 1904 to 1952.",
+   "old_line": "Did you know, the man who wrote the words of The Crucifixion was an Ilford chaplain from 1904 to 1952?",
+   "action": "drop",
+   "why": "obscure people and work; source doesn't say why it matters"
+  },
+  {
+   "id": "rb2-s-raine-suburban-hades",
+   "flag": "Stray second detail: Levertov dilutes the Raine surprise",
+   "old_fact": "The poet Kathleen Raine, born in Ilford in 1908, called it a \"suburban Hades\". Denise Levertov, another Ilford-born poet, wrote lyrically of it.",
+   "old_line": "Did you know, the poet Kathleen Raine called her birthplace Ilford a suburban Hades?",
+   "action": "rewrite",
+   "why": "cut Levertov",
+   "fact": "The poet Kathleen Raine, born in Ilford in 1908 and raised there, later called her home town a \"suburban Hades\".",
+   "line": "Did you know, the poet Kathleen Raine called her birthplace Ilford a suburban Hades?"
+  },
+  {
+   "id": "rb2-s-south-park-rifle-barracks",
+   "flag": "No date; the reader can't tell which French invasion",
+   "old_fact": "South Park in Ilford was once fields holding the barracks of the Second Essex Rifle Volunteers, a militia raised against a feared French invasion.",
+   "old_line": "Did you know, South Park in Ilford was once the barracks of a militia raised against a French invasion?",
+   "action": "rewrite",
+   "why": "adds the period",
+   "fact": "In the mid-nineteenth century South Park in Ilford held the barracks of the Second Essex Rifle Volunteers, a militia raised against a French invasion.",
+   "line": "Did you know, South Park in Ilford once held barracks for a militia raised against a French invasion?"
+  },
+  {
+   "id": "rb2-s-chadwell-wangey-house",
+   "flag": "Doesn't say what kind of thing Wangey House was",
+   "old_fact": "Chadwell Heath station was built on the site of Wangey House, which dated back to 1250. The railway knocked the last of it down in 1901.",
+   "old_line": "Did you know, Chadwell Heath station stands on the site of a house dating back to 1250?",
+   "action": "rewrite",
+   "why": "names it a house (manor not in source)",
+   "fact": "Chadwell Heath station was built on the site of Wangey House, a house dating back to 1250. The railway knocked down the last of it in 1901.",
+   "line": "Did you know, Chadwell Heath station stands on the site of a house dating back to 1250?"
+  },
+  {
+   "id": "rb2-n-ilford-pet-massacre",
+   "flag": "The second sentence reads as if 500,000 of those pets are buried at Ilford; the link is unclear and the claim looks implausible",
+   "old_fact": "At the start of World War II, over 750,000 pets in Britain were put down for fear of food shortages. As many as 500,000 lie at Ilford Animal Cemetery.",
+   "old_line": "Did you know, up to 500,000 pets put down as war began were buried in one Ilford meadow?",
+   "action": "drop",
+   "why": "the 500,000 figure clashes with the same article's 'over three thousand burials'; dropped as doubtful"
+  },
+  {
+   "id": "rb2-n-simon-cat-letters",
+   "flag": "Doesn't say why a ship's cat got fan mail",
+   "old_fact": "Simon, a ship's cat buried at Ilford Animal Cemetery, was sent so many letters that one of the ship's officers was given the job of answering them.",
+   "old_line": "Did you know, a ship's cat buried in Ilford got so many letters an officer had to answer them?",
+   "action": "rewrite",
+   "why": "says why: a Dickin Medal war-hero cat (Amethyst not in source text)",
+   "fact": "Simon, a ship's cat buried at Ilford Animal Cemetery, won the Dickin Medal for bravery and got so many letters that an officer had to answer them.",
+   "line": "Did you know, a medal-winning ship's cat buried in Ilford got so many letters an officer answered them?"
+  },
+  {
+   "id": "rb2-n-woodford-name-ford",
+   "flag": "Stray second details (Roman road, bridged by 1238) dilute the name surprise",
+   "old_fact": "Woodford's name is Old English for a ford in or by the wood: the spot where a Roman road from London crossed the River Roding, bridged by 1238.",
+   "old_line": "Did you know, Woodford is named after a ford where a Roman road crossed the River Roding?",
+   "action": "rewrite",
+   "why": "cut the 1238 bridge",
+   "fact": "Woodford's name is Old English for a ford in or by the wood. The ford was where a Roman road from London crossed the River Roding.",
+   "line": "Did you know, Woodford is named after a ford where a Roman road crossed the River Roding?"
+  },
+  {
+   "id": "rb2-n-attlee-rival-seat",
+   "flag": "Awkward and confusing: 'the seat of his political rival' reads oddly; 'seat' is jargon-ish",
+   "old_fact": "Clement Attlee, later Labour Prime Minister, lived in Woodford Green in the 1920s and 1930s: the seat of his political rival, Winston Churchill.",
+   "old_line": "Did you know, Clement Attlee lived in Woodford Green, the seat of his political rival Churchill?",
+   "action": "rewrite",
+   "why": "plain 'constituency', no 'rival seat'",
+   "fact": "Clement Attlee, later Labour Prime Minister, lived in Woodford Green in the 1920s and 1930s: Winston Churchill's own constituency.",
+   "line": "Did you know, Clement Attlee lived in Woodford Green, in Winston Churchill's own constituency?"
+  },
+  {
+   "id": "rb2-n-hainault-estate-roads",
+   "flag": "Dull: council estate roads named after local history",
+   "old_fact": "The London County Council built most of Hainault from 1947 to 1953, naming its roads after the history of Hainault Forest.",
+   "old_line": "Did you know, the roads of Hainault's council estate were named after the forest's history?",
+   "action": "drop",
+   "why": "dull; source gives no road names"
+  }
+ ],
+ "dropped_before_gate": {
+  "bm2-nw-eden-park-suffragette-bomb": "duplicate of bm2-c-eden-park-suffragette-bomb (that one has the station's own point)",
+  "bd2-all-yiwu-freight-train": "2017, too recent to be history",
+  "bm2-s-wickham-school-fraud": "recent crime (1994 to 1999, convicted 2003), thin as hidden history",
+  "bd2-all-parsloes-flamingos": "the flamingos are undated and the card is really about a 2022 playground",
+  "rb2-n-woodford-africans": "source only says there is 'evidence'; too vague to land",
+  "rb2-n-charlie-brown-rival-pubs": "needs the roundabout explained and sits close to a shipped Charlie Brown card",
+  "rb2-n-raf-fairlop-smog": "a second Fairlop-airport-plan card next to shipped rb-fairlop-heathrow; reads as a repeat",
+  "bm2-s-darwin-sunday-walks": "too close to shipped downe-church-creed (Darwin family and St Mary's services)"
+ }
+}

@@ -96,3 +96,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 3 Dec 2026, late evening: extra area run 12 (no answers to log)
 - Spot check batch 23 (quality pass) still unanswered: collection empty. Nothing pulled.
 - Second passes on Bexley (55) and Hammersmith and Fulham (89) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 25 of 153 (16%): unexplained people and things (Rose Bruford College, the GLC, Alfred Drury, Renton), garbled cards (the Welling cannon, the Grove Road bananas, the Golden Lion), stray second facts (Yeats) and dull ones. 16 fixed, 9 dropped before shipping. Bexley's Wikipedia seam is used up.
+
+## 4 Dec 2026, early hours: nightly run (no answers to log)
+- Spot check batch 23 (quality pass) still unanswered: collection empty, no comments. Nothing pulled.
+- Second passes on Bromley (102) and Barking and Dagenham plus Redbridge (104) shipped on the automatic gate. Spot check batch 24 published from everything shipped since batch 22 (areas 34 to 45); backlog cleared. Two pages wait (23 and 24).
+- The blind read flagged 45 of 221 (20%): people and things left unexplained (Pownsett's deal, the London May Queen, the Sparrow Simpson Crucifixion, William Penn), confusing cards (the Iguanodon horn, the South Tower's sway, Mottingham's bump of Kent, Rumpole's bungalows), stray second details (Holbein, Levertov, the 1238 bridge) and dull ones. Second passes run thinner and drier: 30 fixed, 15 dropped before shipping.

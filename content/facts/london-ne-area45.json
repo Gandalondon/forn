@@ -1,0 +1,2100 @@
+[
+ {
+  "id": "bd2-all-abbey-military-service",
+  "kind": "medieval",
+  "score": 8,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, the abbess of Barking Abbey owed the king military service?",
+  "fact": "The abbess of Barking Abbey had to provide the king with military service, like a baron, under Henry III and Edward I. Only four abbesses owed this.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1270,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-abbey-chaucer-daughter",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, the poet Geoffrey Chaucer's daughter became a nun at Barking Abbey?",
+  "fact": "In 1381 Elizabeth Chaucer, daughter of the poet Geoffrey Chaucer, became a nun at Barking Abbey. The royal prince John of Gaunt paid for the occasion.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1381,
+  "topic": "people",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-abbey-queen-of-scots",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.5359,
+    0.07544,
+    300
+   ]
+  ],
+  "line": "Did you know, a captured Queen of Scots was held at Barking Abbey?",
+  "fact": "Elizabeth de Burgh, Queen of Scots, was captured by the English in 1306. From March 1313 she was held for a year at Barking Abbey, a nunnery.",
+  "source": "Wikipedia: Barking Abbey",
+  "year": 1313,
+  "topic": "royals",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-marie-de-france-abbess",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Barking Abbey, Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the medieval writer Marie de France may have run Barking's nunnery?",
+  "fact": "Marie de France, a celebrated writer of the late 12th century, may have been abbess of the nunnery at Barking Abbey.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1180,
+  "topic": "books",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-london-bridge-stones",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Margaret's Church, Barking",
+  "points": [
+   [
+    51.5355,
+    0.07575,
+    300
+   ]
+  ],
+  "line": "Did you know, stones from medieval London Bridge were set in a Barking sculpture?",
+  "fact": "In 2007 two stones from medieval London Bridge were joined in a sculpture by St Margaret's Church in Barking, facing the ruins of Barking Abbey.",
+  "source": "Wikipedia: St Margaret's Church, Barking",
+  "year": 2007,
+  "topic": "art",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-pownsett-prayers",
+  "kind": "tudor",
+  "score": 6,
+  "place": "St Margaret's Church, Barking",
+  "points": [
+   [
+    51.5355,
+    0.07575,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking's vicar once had to pray every Sunday for one local man's soul?",
+  "fact": "From 1557 the vicar of St Margaret's Church, Barking, prayed weekly for William Pownsett of Loxford, whose estate bought the right to pick vicars.",
+  "source": "Wikipedia: St Margaret's Church, Barking",
+  "year": 1557,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-fish-rowers-lifejackets",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    500
+   ]
+  ],
+  "line": "Did you know, Barking's fish ferrymen refused lifejackets because they slowed their rowing?",
+  "fact": "Barking's fishermen ferried fish between boats at sea in little rowing boats. The rowers refused cork lifejackets, which slowed their rowing.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1870,
+  "topic": "work",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-fishing-nets-1320",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Barking",
+  "points": [
+   [
+    51.54,
+    0.08,
+    500
+   ]
+  ],
+  "line": "Did you know, Barking fishermen had their nets seized in 1320 for being too fine?",
+  "fact": "Barking's fishermen were at sea before 1320, the year officials from the City of London seized their nets for having too fine a mesh.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1320,
+  "topic": "work",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-steamer-collision-1878",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Gallions Reach, Barking Creek",
+  "points": [
+   [
+    51.5162,
+    0.0975,
+    600
+   ]
+  ],
+  "line": "Did you know, an 1878 steamer disaster near Barking Creek gave the river police steam launches?",
+  "fact": "In 1878 a paddle steamer of day-trippers sank after a collision just downstream of Barking Creek. Over 600 died, and river police got steam launches.",
+  "source": "Wikipedia: Barking, London",
+  "year": 1878,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-station-roma-termini",
+  "kind": "modern",
+  "score": 6,
+  "place": "Barking station, Barking",
+  "points": [
+   [
+    51.5393,
+    0.0817,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking station's 1961 booking hall echoes Roma Termini?",
+  "fact": "Barking station's concrete and glass booking hall of 1961 echoes Roma Termini, the grand railway station designed in 1956.",
+  "source": "Wikipedia: Barking station",
+  "year": 1961,
+  "topic": "design",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-riverside-pier-coal-jetty",
+  "kind": "modern",
+  "score": 7,
+  "place": "Barking Riverside Pier, Barking Riverside",
+  "points": [
+   [
+    51.5163,
+    0.1173,
+    300
+   ]
+  ],
+  "line": "Did you know, Barking Riverside Pier was built to land coal for a power station?",
+  "fact": "Barking Riverside Pier, where river buses began calling in 2022, was built in 1940 as a concrete jetty to bring coal to Barking Power Station.",
+  "source": "Wikipedia: Barking Riverside Pier",
+  "year": 1940,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-power-station-cable-tunnel",
+  "kind": "modern",
+  "score": 6,
+  "place": "Barking Power Station site, Creekmouth",
+  "points": [
+   [
+    51.5169,
+    0.0991,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Barking's old power station sent electricity under the Thames?",
+  "fact": "Barking Power Station, opened at Creekmouth in 1925, sent electricity across the Thames to the south bank through a cable tunnel under the river.",
+  "source": "Wikipedia: Barking Power Station",
+  "year": 1925,
+  "topic": "science",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-idris-elba-college",
+  "kind": "modern",
+  "score": 6,
+  "place": "Barking and Dagenham College, Rush Green",
+  "points": [
+   [
+    51.56,
+    0.173,
+    400
+   ]
+  ],
+  "line": "Did you know, the actor Idris Elba studied performing arts at Barking College?",
+  "fact": "The actor Idris Elba studied performing arts at Barking College in the 1990s. In 2021 the college named its new film and TV studio after him.",
+  "source": "Wikipedia: Barking and Dagenham College",
+  "year": 1995,
+  "topic": "film",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-beam-valley-roman-kiln",
+  "kind": "roman",
+  "score": 7,
+  "place": "Beam Valley Country Park, Dagenham",
+  "points": [
+   [
+    51.544,
+    0.179,
+    600
+   ]
+  ],
+  "line": "Did you know, a Dagenham country park holds a Roman pottery kiln?",
+  "fact": "Beam Valley Country Park in Dagenham, laid out on derelict land and old gravel pits, holds a Roman pottery kiln.",
+  "source": "Wikipedia: Beam Valley Country Park",
+  "year": 200,
+  "topic": "ancient",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-becontree-monorail",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree station, Becontree",
+  "points": [
+   [
+    51.54028,
+    0.12667,
+    300
+   ]
+  ],
+  "line": "Did you know, a monorail was once planned to link Becontree to central London?",
+  "fact": "Becontree, a vast 1920s council estate, was to get a monorail tube to central London, the Kearney Monorail. The plan was put off.",
+  "source": "Wikipedia: Becontree tube station",
+  "year": 1925,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-becontree-tenancy-children",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, Becontree tenants' children were promised no home from the estate's landlord?",
+  "fact": "A clause in Becontree estate tenancies said children born there would not be housed by the London County Council, the landlord, when they grew up.",
+  "source": "Wikipedia: Becontree",
+  "year": 1925,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-becontree-garden-prizes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Becontree",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, rent collectors picked Becontree's best front gardens for prizes?",
+  "fact": "On the Becontree estate in Dagenham, rent collectors picked the best front gardens. The winners got up to £20 and a notice on the lawn for passers-by.",
+  "source": "Wikipedia: Becontree",
+  "year": 1950,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-dagenham-population-boom",
+  "kind": "modern",
+  "score": 7,
+  "place": "Becontree estate, Dagenham",
+  "points": [
+   [
+    51.5487,
+    0.1427,
+    600
+   ]
+  ],
+  "line": "Did you know, Dagenham grew from 9,127 people to 89,362 in ten years?",
+  "fact": "Dagenham had just 9,127 people in 1911. By 1921, with the Becontree council estate going up, it had 89,362.",
+  "source": "Wikipedia: Becontree",
+  "year": 1921,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-becontree-name-tree",
+  "kind": "saxon",
+  "score": 7,
+  "place": "Becontree Heath",
+  "points": [
+   [
+    51.5636,
+    0.15261,
+    500
+   ]
+  ],
+  "line": "Did you know, Becontree is named after one man's tree?",
+  "fact": "Becontree is named after a tree: in Old English the name means the tree of a man called Beohha. It would have stood on Becontree Heath.",
+  "source": "Wikipedia: Becontree",
+  "year": 1086,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-castle-green-name",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Castle Green",
+  "points": [
+   [
+    51.5333,
+    0.1224,
+    500
+   ]
+  ],
+  "line": "Did you know, Castle Green's castle was just a house with battlements?",
+  "fact": "Castle Green never had a real castle. It was named after a house with mock battlements, built around 1800, which survived until 1938.",
+  "source": "Wikipedia: Castle Green, London",
+  "year": 1800,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-chadwell-was-blackheath",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Chadwell Heath",
+  "points": [
+   [
+    51.5757,
+    0.144,
+    600
+   ]
+  ],
+  "line": "Did you know, Chadwell Heath used to be called Blackheath?",
+  "fact": "Chadwell Heath was once Blackheath Common. In the 17th century it took the name of nearby Chadwell, a hamlet whose name means the cold spring.",
+  "source": "Wikipedia: Chadwell Heath",
+  "year": 1650,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-marks-francis-bacon",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Warren Hall Farm, Marks Gate",
+  "points": [
+   [
+    51.58367,
+    0.14256,
+    400
+   ]
+  ],
+  "line": "Did you know, Francis Bacon's mother gave him a decaying manor near Marks Gate?",
+  "fact": "In 1584 the writer Francis Bacon was given Marks, a manor house near Marks Gate, by his mother. A survey found a great house in decay.",
+  "source": "Wikipedia: Marks (manor house)",
+  "year": 1584,
+  "topic": "people",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-marks-pow-camp",
+  "kind": "modern",
+  "score": 7,
+  "place": "Whalebone Lane, Marks Gate",
+  "points": [
+   [
+    51.58367,
+    0.14256,
+    400
+   ]
+  ],
+  "line": "Did you know, a prisoner-of-war camp stood by Whalebone Lane in World War II?",
+  "fact": "In World War II, fields by the site of Marks, a lost manor house on Whalebone Lane, held anti-aircraft guns, then a prisoner-of-war camp for Germans.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-marks-gate-forest-gate",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Marks Gate",
+  "points": [
+   [
+    51.593,
+    0.1448,
+    500
+   ]
+  ],
+  "line": "Did you know, Marks Gate was once a real gate into Hainault Forest?",
+  "fact": "Marks Gate was a real gate: an entrance into Hainault Forest at the north end of what became Whalebone Lane North, near the manor of Marks.",
+  "source": "Wikipedia: Marks Gate",
+  "year": 1777,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-ripple-ash-orchids",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ripple Nature Reserve, Dagenham",
+  "points": [
+   [
+    51.524,
+    0.114,
+    400
+   ]
+  ],
+  "line": "Did you know, dumped fuel ash lets orchids grow in a Dagenham nature reserve?",
+  "fact": "Ripple Nature Reserve in Dagenham grows orchids because dumped fuel ash made its soil alkaline, though most soils in London are acidic.",
+  "source": "Wikipedia: Ripple Nature Reserve",
+  "year": 1950,
+  "topic": "nature",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-roding-was-hyle",
+  "kind": "saxon",
+  "score": 7,
+  "place": "River Roding, Barking",
+  "points": [
+   [
+    51.53062,
+    0.07567,
+    400
+   ]
+  ],
+  "line": "Did you know, the River Roding in Barking was once called the Hyle?",
+  "fact": "The lower River Roding, which flows through Barking, was once called the Hyle. Ilford is named after it: the ford on the Hyle.",
+  "source": "Wikipedia: River Roding",
+  "year": 700,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-valence-moat-livestock",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Valence House, Becontree",
+  "points": [
+   [
+    51.5583,
+    0.1342,
+    300
+   ]
+  ],
+  "line": "Did you know, Valence House's moat was dug to keep livestock in?",
+  "fact": "The moat partly around Valence House, a medieval manor house in Dagenham, was built to keep livestock in place.",
+  "source": "Wikipedia: Valence House Museum",
+  "year": 1280,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-church-village-orchestra",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Peter and St Paul, Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.16194,
+    300
+   ]
+  ],
+  "line": "Did you know, a village orchestra once played in Dagenham's parish church?",
+  "fact": "A village orchestra once played in the gallery of St Peter and St Paul, Dagenham's parish church. In 1844 an organ was installed in its place.",
+  "source": "Wikipedia: St Peter and St Paul, Dagenham",
+  "year": 1844,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-church-floor-lowered",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Peter and St Paul, Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.16194,
+    300
+   ]
+  ],
+  "line": "Did you know, the floor of Dagenham's parish church was lowered 15 inches?",
+  "fact": "The windows of St Peter and St Paul, Dagenham's parish church, sit oddly high because its main floor was lowered by 15 inches in 1877.",
+  "source": "Wikipedia: St Peter and St Paul, Dagenham",
+  "year": 1877,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-erkenwald-war-damage",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Erkenwald's Church, Barking",
+  "points": [
+   [
+    51.5435,
+    0.0945,
+    300
+   ]
+  ],
+  "line": "Did you know, a Barking church was paid for with Blitz damage money meant for another?",
+  "fact": "St Erkenwald's Church in Barking was partly paid for with war damage money for a Canning Town church destroyed in the Blitz.",
+  "source": "Wikipedia: St Erkenwald's Church, Barking",
+  "year": 1954,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-deep-water-dock-lost",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Dagenham Dock",
+  "points": [
+   [
+    51.519,
+    0.141,
+    600
+   ]
+  ],
+  "line": "Did you know, a deep-water dock planned at Dagenham lost out to Tilbury?",
+  "fact": "In 1881 Parliament backed a deep-water dock at Dagenham to ease London's crowded docks. A rival dock at Tilbury left it short of money, and it lapsed.",
+  "source": "Wikipedia: Dagenham Dock",
+  "year": 1881,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-barking-rfc-headmaster",
+  "kind": "modern",
+  "score": 6,
+  "place": "Goresbrook, Dagenham",
+  "points": [
+   [
+    51.53212,
+    0.12829,
+    400
+   ]
+  ],
+  "line": "Did you know, Barking's rugby club began because one headmaster chose rugby?",
+  "fact": "Barking RFC, a rugby club, began in 1930 because a headmaster made his new Park Modern School play rugby, though football was more popular locally.",
+  "source": "Wikipedia: Barking RFC",
+  "year": 1930,
+  "topic": "sport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-roundhouse-stray",
+  "kind": "modern",
+  "score": 6,
+  "place": "Roundhouse, Lodge Avenue, Dagenham",
+  "points": [
+   [
+    51.54158,
+    0.11326,
+    300
+   ]
+  ],
+  "line": "Did you know, the band Stray played Dagenham's Roundhouse 13 times?",
+  "fact": "Stray, a rock band, played the Village Blues Club at the Roundhouse, a Dagenham pub, more than any other act in its heyday: 13 times.",
+  "source": "Wikipedia: Dagenham Roundhouse",
+  "year": 1971,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-dagenham-delta",
+  "kind": "modern",
+  "score": 7,
+  "place": "Roundhouse, Lodge Avenue, Dagenham",
+  "points": [
+   [
+    51.54158,
+    0.11326,
+    300
+   ]
+  ],
+  "line": "Did you know, late-1960s London rock was nicknamed the Dagenham Delta?",
+  "fact": "The music writer Nik Cohn called late-1960s London the \"Dagenham Delta\", after the blues-loving bands who played the Roundhouse, a Dagenham pub.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1969,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-sandie-shaw-born",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.1422,
+    600
+   ]
+  ],
+  "line": "Did you know, the Eurovision winner Sandie Shaw was born in Dagenham?",
+  "fact": "Sandie Shaw, the 1960s pop singer whose song Puppet on a String won Eurovision in 1967, was born in Dagenham.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1967,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-pete-and-dud-dagenham",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.1422,
+    600
+   ]
+  ],
+  "line": "Did you know, the comedy duo Pete and Dud were Dagenham men?",
+  "fact": "Dagenham, where the comedian Dudley Moore grew up, was also home to Pete and Dud, the comic characters he played with Peter Cook.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1965,
+  "topic": "comedy",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-dagenham-daggers-speedway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dagenham Greyhound Stadium site, Ripple Road, Dagenham",
+  "points": [
+   [
+    51.5397,
+    0.1422,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Dagenham once had a speedway team called the Dagenham Daggers?",
+  "fact": "From 1932 a greyhound stadium off Ripple Road in Dagenham also staged motorbike speedway races, with a team called the Dagenham Daggers.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1932,
+  "topic": "sport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "bd2-all-tollgate-pub",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Tollgate pub, Whalebone Lane, Chadwell Heath",
+  "points": [
+   [
+    51.5757,
+    0.144,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Chadwell Heath pub stood on the site of an old toll-gate?",
+  "fact": "The Tollgate, a pub on the corner of Whalebone Lane and the High Road near Chadwell Heath, stood where road users once paid at a turnpike toll-gate.",
+  "source": "Wikipedia: Dagenham",
+  "year": 1750,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "bd2-all"
+ },
+ {
+  "id": "rb2-s-flats-cattle-bse",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wanstead Flats, Wanstead",
+  "points": [
+   [
+    51.5582,
+    0.0281,
+    600
+   ]
+  ],
+  "line": "Did you know, cattle grazed freely on Wanstead Flats until 1996?",
+  "fact": "Until 1996, when the BSE crisis forced them off, cattle grazed freely on Wanstead Flats, a common in Wanstead.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1996,
+  "topic": "animals",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-flats-zeppelin-l10",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wanstead Flats, Wanstead",
+  "points": [
+   [
+    51.5582,
+    0.0281,
+    600
+   ]
+  ],
+  "line": "Did you know, a German Zeppelin bombed Wanstead Flats in 1915, breaking windows in 73 houses?",
+  "fact": "On the night of 17 August 1915 a German Zeppelin airship, the L10, dropped a string of bombs on Wanstead Flats, breaking windows in 73 houses.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1915,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-flats-d-day-camp",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wanstead Flats, Wanstead",
+  "points": [
+   [
+    51.5582,
+    0.0281,
+    600
+   ]
+  ],
+  "line": "Did you know, troops for the Normandy Landings camped on Wanstead Flats, in huts that later held prisoners?",
+  "fact": "In 1944 a camp of huts on Wanstead Flats gathered troops for the Normandy Landings. The same huts were later used to hold enemy prisoners of war.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-alexandra-lake-unemployed",
+  "kind": "modern",
+  "score": 6,
+  "place": "Alexandra Lake, Aldersbrook",
+  "points": [
+   [
+    51.5629,
+    0.0375,
+    600
+   ]
+  ],
+  "line": "Did you know, Alexandra Lake on Wanstead Flats was dug in 1907 to make work for the unemployed?",
+  "fact": "Alexandra Lake, by Aldersbrook Road on Wanstead Flats, was dug in 1907 as a scheme to give work to the unemployed.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1907,
+  "topic": "work",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-flats-milk-lorry-crater",
+  "kind": "modern",
+  "score": 7,
+  "place": "Blake Hall Road, Aldersbrook",
+  "points": [
+   [
+    51.5636,
+    0.0344,
+    600
+   ]
+  ],
+  "line": "Did you know, a dip on Wanstead Flats is a wartime bomb crater where a wrecked milk lorry was found?",
+  "fact": "The deep dip where Blake Hall Road meets Aldersbrook Road on Wanstead Flats is a World War II bomb crater. A wrecked milk lorry was found in it.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-cemetery-saved-forest",
+  "kind": "victorian",
+  "score": 8,
+  "place": "City of London Cemetery, Aldersbrook",
+  "points": [
+   [
+    51.5636,
+    0.0344,
+    600
+   ]
+  ],
+  "line": "Did you know, buying land for a cemetery let the City of London fight for Epping Forest in court?",
+  "fact": "Buying Aldersbrook Farm for a cemetery in 1853 gave the City of London grazing rights in Epping Forest, so it could sue landowners fencing the forest.",
+  "source": "Wikipedia: Wanstead Flats",
+  "year": 1853,
+  "topic": "law",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-aldersbrook-no-pubs",
+  "kind": "modern",
+  "score": 6,
+  "place": "Aldersbrook Estate, Aldersbrook",
+  "points": [
+   [
+    51.5629,
+    0.0375,
+    600
+   ]
+  ],
+  "line": "Did you know, the Aldersbrook estate in Wanstead was built without a single pub?",
+  "fact": "Aldersbrook, an Edwardian housing estate in Wanstead, was laid out with no pubs, perhaps due to the era's push against drink or a ban in the deeds.",
+  "source": "Wikipedia: Aldersbrook Estate",
+  "year": 1910,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-alders-brook-naked-hall",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Alders Brook, Ilford",
+  "points": [
+   [
+    51.557,
+    0.06554,
+    400
+   ]
+  ],
+  "line": "Did you know, a farm by Ilford's Alders Brook was once called naked hall?",
+  "fact": "A farm by the Alders Brook, a stream in Ilford, was once called Nakethalle, \"naked hall\". The hall was no building, just a bare, open enclosure.",
+  "source": "Wikipedia: Alders Brook",
+  "year": 1500,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-wanstead-park-trees-injunction",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Wanstead Park, Wanstead",
+  "points": [
+   [
+    51.5694,
+    0.034,
+    400
+   ]
+  ],
+  "line": "Did you know, in 1828 a son went to court to stop his father felling the trees of Wanstead Park?",
+  "fact": "In 1828 a son won a court order to stop his father felling 2,000 more trees in the grounds of Wanstead House, later Wanstead Park, to raise money.",
+  "source": "Wikipedia: Wanstead House",
+  "year": 1828,
+  "topic": "law",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-wanstead-house-gate-piers",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Overton Drive, Wanstead",
+  "points": [
+   [
+    51.5694,
+    0.034,
+    600
+   ]
+  ],
+  "line": "Did you know, two gate piers on Overton Drive outlasted a grand Wanstead mansion demolished in 1825?",
+  "fact": "Two stone gate piers on Overton Drive outlasted Wanstead House, a grand mansion built to rival Blenheim Palace and demolished in 1825.",
+  "source": "Wikipedia: Wanstead House",
+  "year": 1722,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-mary-meets-elizabeth",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Wanstead Hall, Wanstead",
+  "points": [
+   [
+    51.5694,
+    0.034,
+    400
+   ]
+  ],
+  "line": "Did you know, Mary I came to Wanstead in 1553 after defeating Lady Jane Grey's backers?",
+  "fact": "In August 1553 Mary I came to Wanstead Hall, a royal manor house, after defeating Lady Jane Grey's supporters. Her sister Elizabeth met her there.",
+  "source": "Wikipedia: Wanstead Hall",
+  "year": 1553,
+  "topic": "royals",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-john-heron-herons",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Wanstead Park, Wanstead",
+  "points": [
+   [
+    51.5676,
+    0.0403,
+    600
+   ]
+  ],
+  "line": "Did you know, a royal finance officer called John Heron is said to have brought herons to Wanstead Park?",
+  "fact": "John Heron, a royal finance officer and keeper of Wanstead Park until 1521, is said to have brought herons there as a playful mark of his presence.",
+  "source": "Wikipedia: Wanstead Hall",
+  "year": 1515,
+  "topic": "animals",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-josiah-child-ponds",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Wanstead Park, Wanstead",
+  "points": [
+   [
+    51.5676,
+    0.0403,
+    600
+   ]
+  ],
+  "line": "Did you know, the ponds of Wanstead Park were dug for a governor of the East India Company?",
+  "fact": "The chain of ponds in Wanstead Park was dug for Sir Josiah Child, Governor of the East India Company. The diarist John Evelyn marvelled at the cost.",
+  "source": "Wikipedia: Wanstead Hall",
+  "year": 1683,
+  "topic": "nature",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-wanstead-wooden-escalator",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wanstead station, Wanstead",
+  "points": [
+   [
+    51.57556,
+    0.02889,
+    300
+   ]
+  ],
+  "line": "Did you know, Wanstead tube station kept its 1947 wooden escalator until 2003?",
+  "fact": "Until 2003 Wanstead tube station ran the wooden escalator it opened with in 1947, one of the last on the Tube.",
+  "source": "Wikipedia: Wanstead tube station",
+  "year": 2003,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-sukkat-shalom-orphan-chapel",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hermon Hill, Snaresbrook",
+  "points": [
+   [
+    51.5849,
+    0.0263,
+    300
+   ]
+  ],
+  "line": "Did you know, a Snaresbrook synagogue moved into the chapel of an orphanage for sailors' children?",
+  "fact": "In 1995 Sukkat Shalom, a Reform synagogue, moved into a Snaresbrook chapel built in 1863 for an orphanage for merchant seamen's children.",
+  "source": "Wikipedia: Wanstead Hospital",
+  "year": 1995,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-snaresbrook-hidden-pool",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Snaresbrook Crown Court, Snaresbrook",
+  "points": [
+   [
+    51.58079,
+    0.01687,
+    300
+   ]
+  ],
+  "line": "Did you know, the grounds of Snaresbrook Crown Court hide an 1880 swimming pool?",
+  "fact": "Snaresbrook Crown Court's grounds hide an 1880 indoor swimming pool, built when the court was an orphanage. It lies drained under a wooden floor.",
+  "source": "Wikipedia: Snaresbrook Crown Court",
+  "year": 1880,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-snaresbrook-italian-pows",
+  "kind": "modern",
+  "score": 6,
+  "place": "Snaresbrook Crown Court, Snaresbrook",
+  "points": [
+   [
+    51.58079,
+    0.01687,
+    300
+   ]
+  ],
+  "line": "Did you know, Snaresbrook Crown Court held Italian prisoners in the Second World War?",
+  "fact": "In the Second World War the Royal Wanstead School, later Snaresbrook Crown Court, was taken over by British troops and held Italian prisoners of war.",
+  "source": "Wikipedia: Snaresbrook Crown Court",
+  "year": 1942,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-hospital-chapel-lepers",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Ilford Hospital Chapel, Ilford Hill",
+  "points": [
+   [
+    51.5579,
+    0.06927,
+    300
+   ]
+  ],
+  "line": "Did you know, Ilford Hospital Chapel began around 1130 as a hospice for 13 people?",
+  "fact": "Ilford Hospital Chapel began around 1130 as a hospice for 13 residents. Historians differ on whether they were old and infirm men or lepers.",
+  "source": "Wikipedia: Ilford Hospital Chapel",
+  "year": 1130,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-uphall-camp",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Uphall Camp, Loxford",
+  "points": [
+   [
+    51.5481,
+    0.08184,
+    600
+   ]
+  ],
+  "line": "Did you know, an Iron Age earthwork once stood between the River Roding and Ilford Lane?",
+  "fact": "Uphall Camp, an Iron Age earthwork from the 1st and 2nd centuries BC, once stood between the River Roding and Ilford Lane in Ilford.",
+  "source": "Wikipedia: Ilford",
+  "year": -100,
+  "topic": "ancient",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-lavender-mount",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lavender Mount, Loxford",
+  "points": [
+   [
+    51.5481,
+    0.08184,
+    600
+   ]
+  ],
+  "line": "Did you know, an Ilford mound that may have held a 16th-century beacon survived until the 1960s?",
+  "fact": "Lavender Mount, an Ilford mound that may have been a 16th-century beacon mound, survived until building work at Howards chemical works in the 1960s.",
+  "source": "Wikipedia: Ilford",
+  "year": 1960,
+  "topic": "ancient",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-loxford-abbess-oaks",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Loxford, Ilford",
+  "points": [
+   [
+    51.5481,
+    0.08184,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1319 an abbess was allowed to fell forest oaks to rebuild her burnt house in Loxford?",
+  "fact": "In 1319 the Abbess of Barking was given leave to cut down Hainault Forest oaks to rebuild her house at Loxford, in Ilford, after a fire.",
+  "source": "Wikipedia: Loxford",
+  "year": 1319,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-raine-suburban-hades",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ilford",
+  "points": [
+   [
+    51.5575,
+    0.08583,
+    600
+   ]
+  ],
+  "line": "Did you know, the poet Kathleen Raine called her birthplace Ilford a suburban Hades?",
+  "fact": "The poet Kathleen Raine, born in Ilford in 1908 and raised there, later called her home town a \"suburban Hades\".",
+  "source": "Wikipedia: Ilford",
+  "year": 1908,
+  "topic": "books",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-valentines-sunday-cricket",
+  "kind": "modern",
+  "score": 6,
+  "place": "Valentines Park, Ilford",
+  "points": [
+   [
+    51.5706,
+    0.07111,
+    500
+   ]
+  ],
+  "line": "Did you know, Valentines Park in Ilford hosted one of the first county cricket matches on a Sunday?",
+  "fact": "On 15 May 1966 Valentines Park, Ilford, hosted Essex against Somerset, one of the first county cricket matches on a Sunday. 6,000 came.",
+  "source": "Wikipedia: Valentines Mansion",
+  "year": 1966,
+  "topic": "sport",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-valentines-tillotson-widow",
+  "kind": "stuart",
+  "score": 5,
+  "place": "Valentines Mansion, Ilford",
+  "points": [
+   [
+    51.5721,
+    0.06633,
+    300
+   ]
+  ],
+  "line": "Did you know, Valentines Mansion in Ilford was built for an archbishop's widow in 1696?",
+  "fact": "Lady Tillotson, widow of an Archbishop of Canterbury, had Valentines Mansion in Ilford built for her in 1696.",
+  "source": "Wikipedia: Valentines Mansion",
+  "year": 1696,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-south-park-rifle-barracks",
+  "kind": "victorian",
+  "score": 6,
+  "place": "South Park, Ilford",
+  "points": [
+   [
+    51.5566,
+    0.0915,
+    500
+   ]
+  ],
+  "line": "Did you know, South Park in Ilford once held barracks for a militia raised against a French invasion?",
+  "fact": "In the mid-nineteenth century South Park in Ilford held the barracks of the Second Essex Rifle Volunteers, a militia raised against a French invasion.",
+  "source": "Wikipedia: South Park, Ilford",
+  "year": 1860,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-south-park-clock-tower",
+  "kind": "modern",
+  "score": 6,
+  "place": "South Park, Ilford",
+  "points": [
+   [
+    51.5566,
+    0.0915,
+    500
+   ]
+  ],
+  "line": "Did you know, Ilford's clock tower was moved to South Park because it blocked road works?",
+  "fact": "Ilford's clock tower was moved from Ilford Broadway to the entrance of South Park in the 1920s, as it was in the way of road improvements.",
+  "source": "Wikipedia: South Park, Ilford",
+  "year": 1925,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-chadwell-wangey-house",
+  "kind": "modern",
+  "score": 6,
+  "place": "Chadwell Heath station, Chadwell Heath",
+  "points": [
+   [
+    51.5678,
+    0.1292,
+    300
+   ]
+  ],
+  "line": "Did you know, Chadwell Heath station stands on the site of a house dating back to 1250?",
+  "fact": "Chadwell Heath station was built on the site of Wangey House, a house dating back to 1250. The railway knocked down the last of it in 1901.",
+  "source": "Wikipedia: Chadwell Heath railway station",
+  "year": 1901,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-embassy-moving-screen",
+  "kind": "modern",
+  "score": 6,
+  "place": "Embassy Cinema, Chadwell Heath",
+  "points": [
+   [
+    51.56994,
+    0.1284,
+    300
+   ]
+  ],
+  "line": "Did you know, the screen at the Embassy cinema in Chadwell Heath moved towards the audience?",
+  "fact": "The screen at the Embassy, a 1934 cinema in Chadwell Heath, could move: during a film it was lowered towards the audience to ease eye-strain.",
+  "source": "Wikipedia: Embassy Cinema",
+  "year": 1934,
+  "topic": "film",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-cardew-robinson-goodmayes",
+  "kind": "modern",
+  "score": 5,
+  "place": "Goodmayes",
+  "points": [
+   [
+    51.56306,
+    0.11333,
+    600
+   ]
+  ],
+  "line": "Did you know, the fakir in Carry On Up the Khyber was born in Goodmayes?",
+  "fact": "Cardew Robinson, an actor best known as the fakir in Carry On Up the Khyber, a 1968 film, was born in Goodmayes in 1917.",
+  "source": "Wikipedia: Goodmayes",
+  "year": 1917,
+  "topic": "film",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-king-george-newbury-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Eastern Avenue, Newbury Park",
+  "points": [
+   [
+    51.5767,
+    0.0862,
+    600
+   ]
+  ],
+  "line": "Did you know, King George Hospital first stood on Eastern Avenue in Newbury Park?",
+  "fact": "King George Hospital first stood on Eastern Avenue in Newbury Park, where King George V opened new buildings in 1931. It moved to Goodmayes in 1993.",
+  "source": "Wikipedia: King George Hospital, London",
+  "year": 1931,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-hatch-lane",
+  "kind": "modern",
+  "score": 5,
+  "place": "Eastern Avenue, Newbury Park",
+  "points": [
+   [
+    51.5767,
+    0.0862,
+    600
+   ]
+  ],
+  "line": "Did you know, the A12 through Newbury Park was a country lane until the 1920s?",
+  "fact": "Eastern Avenue, the A12 through Newbury Park, was a country lane called Hatch Lane until the 1920s.",
+  "source": "Wikipedia: Newbury Park, London",
+  "year": 1920,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-newbury-park-bus-shelter",
+  "kind": "modern",
+  "score": 6,
+  "place": "Newbury Park station, Newbury Park",
+  "points": [
+   [
+    51.57556,
+    0.09,
+    300
+   ]
+  ],
+  "line": "Did you know, the bus shelter at Newbury Park station won a Festival of Britain award?",
+  "fact": "Newbury Park station's copper-roofed bus shelter, designed by the architect Oliver Hill in 1937, won a Festival of Britain architecture award in 1951.",
+  "source": "Wikipedia: Newbury Park tube station",
+  "year": 1951,
+  "topic": "design",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-bridges-over-nothing",
+  "kind": "modern",
+  "score": 8,
+  "place": "Benton Road, Ilford",
+  "points": [
+   [
+    51.5638,
+    0.0887,
+    600
+   ]
+  ],
+  "line": "Did you know, three road bridges in Ilford cross a railway that was filled in and built over?",
+  "fact": "In Ilford, bridges on Vicarage Lane, Benton Road and Wards Road span nothing: the railway cutting below was filled in after its 1956 closure.",
+  "source": "Wikipedia: Newbury Park tube station",
+  "year": 1956,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-redbridge-station-names",
+  "kind": "modern",
+  "score": 5,
+  "place": "Redbridge station, Redbridge",
+  "points": [
+   [
+    51.57611,
+    0.04528,
+    300
+   ]
+  ],
+  "line": "Did you know, Redbridge tube station was nearly called West Ilford, then Red House?",
+  "fact": "Redbridge tube station, opened in 1947, was first to be named West Ilford, then Red House, before Redbridge was chosen.",
+  "source": "Wikipedia: Redbridge tube station",
+  "year": 1947,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-gants-hill-air-raid-shelter",
+  "kind": "modern",
+  "score": 6,
+  "place": "Gants Hill station, Gants Hill",
+  "points": [
+   [
+    51.57667,
+    0.06611,
+    300
+   ]
+  ],
+  "line": "Did you know, Gants Hill tube station was an air raid shelter years before its first train?",
+  "fact": "Gants Hill tube station was used as an air raid shelter in the Second World War, years before it opened to trains in December 1947.",
+  "source": "Wikipedia: Gants Hill tube station",
+  "year": 1940,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-aldborough-organ-pub",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Peter's Church, Aldborough Hatch",
+  "points": [
+   [
+    51.5811,
+    0.10167,
+    600
+   ]
+  ],
+  "line": "Did you know, the organ in St Peter's church, Aldborough Hatch, is said to have once stood in a pub?",
+  "fact": "The organ in St Peter's church, Aldborough Hatch, was built for the 1862 London Exhibition and is said to have later stood in an East End pub.",
+  "source": "Wikipedia: Aldborough Hatch",
+  "year": 1862,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-aldborough-vicar-stipend",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Peter's Church, Aldborough Hatch",
+  "points": [
+   [
+    51.5811,
+    0.10167,
+    600
+   ]
+  ],
+  "line": "Did you know, a vicar in Aldborough Hatch was once said to be paid more than his bishop?",
+  "fact": "After its vicarage land was sold in 1965 for £82,500, the vicar of St Peter's, Aldborough Hatch, was said to be paid more than the bishop.",
+  "source": "Wikipedia: Aldborough Hatch",
+  "year": 1965,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-aldborough-grange-deposit",
+  "kind": "modern",
+  "score": 6,
+  "place": "Aldborough Grange Estate, Aldborough Hatch",
+  "points": [
+   [
+    51.5811,
+    0.10167,
+    600
+   ]
+  ],
+  "line": "Did you know, 1930s houses in Aldborough Hatch sold from £695, with a £35 deposit?",
+  "fact": "In the 1930s new houses on the Aldborough Grange Estate in Aldborough Hatch cost from £695, and buyers could move in for a £35 deposit.",
+  "source": "Wikipedia: Aldborough Hatch",
+  "year": 1935,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-s-commercial-travellers-schools",
+  "kind": "victorian",
+  "score": 5,
+  "place": "Wanstead",
+  "points": [
+   [
+    51.57779,
+    0.02859,
+    600
+   ]
+  ],
+  "line": "Did you know, Wanstead once had schools for children of travelling salesmen who had died?",
+  "fact": "From 1845 to 1855 the Royal Commercial Travellers Schools in Wanstead housed and taught up to 130 children of salesmen who had died or couldn't work.",
+  "source": "Wikipedia: Wanstead",
+  "year": 1845,
+  "topic": "work",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-s"
+ },
+ {
+  "id": "rb2-n-claybury-hennell-mural",
+  "kind": "modern",
+  "score": 7,
+  "place": "Claybury Hospital, Woodford Bridge",
+  "points": [
+   [
+    51.6031,
+    0.0687,
+    350
+   ]
+  ],
+  "line": "Did you know, an artist treated at Claybury asylum painted a mural across three walls of its canteen?",
+  "fact": "In 1938 the artist Thomas Hennell, a patient at Claybury asylum in Woodford Bridge, painted a mural across three walls of its canteen.",
+  "source": "Wikipedia: Claybury Hospital",
+  "year": 1938,
+  "topic": "art",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-claybury-mott-syphilis",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Claybury Hospital, Woodford Bridge",
+  "points": [
+   [
+    51.6031,
+    0.0687,
+    350
+   ]
+  ],
+  "line": "Did you know, research at an asylum in Woodford Bridge helped show that syphilis could cause insanity?",
+  "fact": "At Claybury asylum in Woodford Bridge, the scientist Frederick Mott helped prove from 1895 that one form of insanity was caused by syphilis.",
+  "source": "Wikipedia: Claybury Hospital",
+  "year": 1895,
+  "topic": "science",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-claybury-chapel-pool",
+  "kind": "modern",
+  "score": 6,
+  "place": "Claybury Hospital, Woodford Bridge",
+  "points": [
+   [
+    51.6031,
+    0.0687,
+    350
+   ]
+  ],
+  "line": "Did you know, the chapel of a Victorian asylum in Woodford Bridge was turned into a swimming pool?",
+  "fact": "The chapel of Claybury, a Victorian asylum in Woodford Bridge, became a swimming pool for the Repton Park homes built on the site after 1997.",
+  "source": "Wikipedia: Claybury Hospital",
+  "year": 1997,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-simon-cat-letters",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ilford Animal Cemetery, Redbridge",
+  "points": [
+   [
+    51.5875,
+    0.04583,
+    300
+   ]
+  ],
+  "line": "Did you know, a medal-winning ship's cat buried in Ilford got so many letters an officer answered them?",
+  "fact": "Simon, a ship's cat buried at Ilford Animal Cemetery, won the Dickin Medal for bravery and got so many letters that an officer had to answer them.",
+  "source": "Wikipedia: Ilford Animal Cemetery",
+  "year": 1949,
+  "topic": "animals",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-peter-collie-rescue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Ilford Animal Cemetery, Redbridge",
+  "points": [
+   [
+    51.58694,
+    0.04583,
+    300
+   ]
+  ],
+  "line": "Did you know, a collie buried in Ilford was a hopeless pet before he became a wartime rescue dog?",
+  "fact": "Peter, a collie buried at Ilford Animal Cemetery, wrecked his owner's home and ignored every command. In 1945 he became a rescue dog in bombed London.",
+  "source": "Wikipedia: Peter (dog)",
+  "year": 1945,
+  "topic": "animals",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-hainault-depot-us-army",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hainault Depot, Hainault",
+  "points": [
+   [
+    51.60333,
+    0.09333,
+    350
+   ]
+  ],
+  "line": "Did you know, the US Army used Hainault's new tube depot before any tube trains did?",
+  "fact": "Hainault's Central line train depot was finished in 1939, but the US Army used it until 1945. Central line trains only moved in at the end of 1947.",
+  "source": "Wikipedia: Hainault tube station",
+  "year": 1939,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-hainault-station-shut",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hainault tube station, Hainault",
+  "points": [
+   [
+    51.60333,
+    0.09333,
+    350
+   ]
+  ],
+  "line": "Did you know, Hainault station closed five years after opening because too few people used it?",
+  "fact": "Hainault station opened in 1903 on a line meant to spur new suburbs, but so few people used it that it closed in 1908 and stayed shut until 1930.",
+  "source": "Wikipedia: Hainault tube station",
+  "year": 1908,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-fairlop-romany-name",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Fairlop",
+  "points": [
+   [
+    51.5999,
+    0.0833,
+    600
+   ]
+  ],
+  "line": "Did you know, Fairlop's Romany name means Great Tree Town?",
+  "fact": "Romany people called Fairlop Boro-rukenesky gav, Great Tree Town, after the Fairlop Oak, a famous giant tree in what was Hainault Forest.",
+  "source": "Wikipedia: Fairlop",
+  "year": 1800,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-fairlop-oak-pulpit",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Fairlop Waters, Fairlop",
+  "points": [
+   [
+    51.5878,
+    0.10278,
+    600
+   ]
+  ],
+  "line": "Did you know, a pulpit in a central London church was made from Fairlop's giant oak?",
+  "fact": "The Fairlop Oak, a giant Hainault Forest tree, blew down by 1820. Its prized wood went into the pulpit of St Pancras New Church in central London.",
+  "source": "Wikipedia: Fairlop",
+  "year": 1822,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-barnardo-cremated",
+  "kind": "modern",
+  "score": 7,
+  "place": "Dr Barnardo's Memorial, Barkingside",
+  "points": [
+   [
+    51.586,
+    0.08433,
+    300
+   ]
+  ],
+  "line": "Did you know, the founder of Barnardo's was cremated in 1905, unusual then, and his ashes lie in Barkingside?",
+  "fact": "Thomas Barnardo, founder of the charity Barnardo's, was cremated in 1905, unusual at the time. His ashes lie at his Barkingside children's village.",
+  "source": "Wikipedia: Dr Barnardo's Memorial",
+  "year": 1905,
+  "topic": "people",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-barnardo-frampton",
+  "kind": "modern",
+  "score": 6,
+  "place": "Dr Barnardo's Memorial, Barkingside",
+  "points": [
+   [
+    51.586,
+    0.08433,
+    300
+   ]
+  ],
+  "line": "Did you know, the sculptor of the Peter Pan statue made Barkingside's Barnardo memorial for free?",
+  "fact": "Dr Barnardo's memorial in Barkingside was made for free by George Frampton, sculptor of Peter Pan in Kensington Gardens.",
+  "source": "Wikipedia: Dr Barnardo's Memorial",
+  "year": 1908,
+  "topic": "art",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-clayhall-de-la-claie",
+  "kind": "medieval",
+  "score": 5,
+  "place": "Clayhall",
+  "points": [
+   [
+    51.5906,
+    0.0604,
+    600
+   ]
+  ],
+  "line": "Did you know, Clayhall first appears in 1203, as land granted to Adam and Matilda de la Claie?",
+  "fact": "Clayhall is named after an old manor house. Its land first appears in a document of 1203, granted to a couple, Adam and Matilda de la Claie.",
+  "source": "Wikipedia: Clayhall",
+  "year": 1203,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-victoria-line-south-woodford",
+  "kind": "modern",
+  "score": 6,
+  "place": "South Woodford tube station, South Woodford",
+  "points": [
+   [
+    51.59167,
+    0.0275,
+    350
+   ]
+  ],
+  "line": "Did you know, the Victoria line was once planned to run on to South Woodford?",
+  "fact": "The Victoria line was once planned to carry on to Woodford or South Woodford tube stations. In 1961 it was decided to stop it at Walthamstow Central.",
+  "source": "Wikipedia: South Woodford tube station",
+  "year": 1961,
+  "topic": "transport",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-st-marys-woodford-arson",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Mary's Church, Woodford",
+  "points": [
+   [
+    51.59792,
+    0.02017,
+    300
+   ]
+  ],
+  "line": "Did you know, Woodford's ancient parish church was rebuilt after an arson attack in 1969?",
+  "fact": "St Mary's, Woodford's ancient parish church, had to be completely rebuilt after an arson attack in 1969, so its inside is modern.",
+  "source": "Wikipedia: St Mary's Church, Woodford",
+  "year": 1969,
+  "topic": "religion",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-woodford-name-ford",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Woodford Bridge",
+  "points": [
+   [
+    51.605,
+    0.056,
+    500
+   ]
+  ],
+  "line": "Did you know, Woodford is named after a ford where a Roman road crossed the River Roding?",
+  "fact": "Woodford's name is Old English for a ford in or by the wood. The ford was where a Roman road from London crossed the River Roding.",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1062,
+  "topic": "names",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-woodford-cattle",
+  "kind": "modern",
+  "score": 8,
+  "place": "Woodford Green, Woodford",
+  "points": [
+   [
+    51.60482,
+    0.02742,
+    600
+   ]
+  ],
+  "line": "Did you know, cattle roamed freely on Woodford's forest land late into the 20th century?",
+  "fact": "Woodford was one of the last places in London with medieval grazing rights: cattle roamed its forest land freely late into the 20th century.",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1990,
+  "topic": "animals",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-sydney-smith-lemon",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Woodford",
+  "points": [
+   [
+    51.60475,
+    0.02979,
+    600
+   ]
+  ],
+  "line": "Did you know, the wit Sydney Smith, born in Woodford, said his Yorkshire parish was twelve miles from a lemon?",
+  "fact": "Sydney Smith, a clergyman known for his wit, was born in Woodford in 1771. He said his Yorkshire parish was \"twelve miles from a lemon\".",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1771,
+  "topic": "people",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-hilton-shangri-la",
+  "kind": "modern",
+  "score": 7,
+  "place": "Oak Hill Gardens, Woodford Green",
+  "points": [
+   [
+    51.60482,
+    0.02742,
+    600
+   ]
+  ],
+  "line": "Did you know, the name Shangri La was coined in a semi-detached house in Woodford?",
+  "fact": "The novelist James Hilton coined the name Shangri La in his book Lost Horizon, which he wrote in a semi-detached house on Oak Hill Gardens, Woodford.",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1933,
+  "topic": "books",
+  "area": "london-ne-area45",
+  "rough": true,
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-derek-b-top-of-the-pops",
+  "kind": "modern",
+  "score": 6,
+  "place": "Woodford",
+  "points": [
+   [
+    51.60475,
+    0.02979,
+    600
+   ]
+  ],
+  "line": "Did you know, a Woodford rapper was only the third ever to appear on Top of the Pops?",
+  "fact": "Derek B, a pioneer of British hip-hop who grew up in Woodford, was only the third rapper ever to appear on Top of the Pops, the BBC music show.",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1988,
+  "topic": "music",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-pankhurst-red-cottage",
+  "kind": "modern",
+  "score": 7,
+  "place": "High Road, Woodford Green",
+  "points": [
+   [
+    51.617,
+    0.0258,
+    300
+   ]
+  ],
+  "line": "Did you know, Sylvia Pankhurst lived unmarried with an Italian radical in a Woodford cottage?",
+  "fact": "The suffragette Sylvia Pankhurst defied the morals of her day by living unmarried with an Italian radical in Red Cottage, on Woodford's High Road.",
+  "source": "Wikipedia: Woodford, London",
+  "year": 1924,
+  "topic": "people",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-anti-air-mock-gravestone",
+  "kind": "modern",
+  "score": 8,
+  "place": "Anti-Air War Memorial, Woodford Green",
+  "points": [
+   [
+    51.617,
+    0.0258,
+    300
+   ]
+  ],
+  "line": "Did you know, a Woodford Green memorial is a mock gravestone for delegates who voted to keep bombing in 1932?",
+  "fact": "Woodford Green's Anti-Air War Memorial is a mock gravestone for delegates at a 1932 disarmament conference who voted to keep bombing from the air.",
+  "source": "Wikipedia: Anti–Air War Memorial",
+  "year": 1935,
+  "topic": "war",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-monkhams-arnold-hills",
+  "kind": "modern",
+  "score": 7,
+  "place": "Monkhams, Woodford Green",
+  "points": [
+   [
+    51.617,
+    0.026,
+    350
+   ]
+  ],
+  "line": "Did you know, West Ham United's founder sold his Woodford estate in 1901 to pay off debts?",
+  "fact": "Woodford's Monkhams estate was built after Arnold Hills, who founded the football club West Ham United, sold his land in 1901 to pay off debts.",
+  "source": "Wikipedia: Monkhams",
+  "year": 1901,
+  "topic": "buildings",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-attlee-rival-seat",
+  "kind": "modern",
+  "score": 8,
+  "place": "Monkhams Avenue, Woodford Green",
+  "points": [
+   [
+    51.617,
+    0.026,
+    350
+   ]
+  ],
+  "line": "Did you know, Clement Attlee lived in Woodford Green, in Winston Churchill's own constituency?",
+  "fact": "Clement Attlee, later Labour Prime Minister, lived in Woodford Green in the 1920s and 1930s: Winston Churchill's own constituency.",
+  "source": "Wikipedia: Woodford Green",
+  "year": 1925,
+  "topic": "politics",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-bancrofts-mile-end",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bancroft's School, Woodford Green",
+  "points": [
+   [
+    51.61968,
+    0.02665,
+    350
+   ]
+  ],
+  "line": "Did you know, a Woodford Green private school began in 1737 as a small East End charity school?",
+  "fact": "Bancroft's, a private school in Woodford Green, began in 1737 as a small charity day school for boys on Mile End Road in London's East End.",
+  "source": "Wikipedia: Bancroft's School",
+  "year": 1737,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-old-foresters-somebody-else",
+  "kind": "victorian",
+  "score": 7,
+  "place": "The Park, Snaresbrook",
+  "points": [
+   [
+    51.58787,
+    0.01352,
+    400
+   ]
+  ],
+  "line": "Did you know, a Snaresbrook football club won a cup three years running, then quit to give others a chance?",
+  "fact": "The Old Foresters, a Snaresbrook football club, won the Essex Senior Cup three years running, then withdrew \"to give somebody else a chance\".",
+  "source": "Wikipedia: Old Foresters F.C.",
+  "year": 1887,
+  "topic": "sport",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-redbridge-fc-ford",
+  "kind": "modern",
+  "score": 6,
+  "place": "Oakside Stadium, Barkingside",
+  "points": [
+   [
+    51.5853,
+    0.08941,
+    350
+   ]
+  ],
+  "line": "Did you know, Barkingside's football club began with teams from the Ford car factory in Dagenham?",
+  "fact": "Redbridge FC, the Barkingside football club, grew out of works teams at the Ford car factory in Dagenham, and played as Ford United until 2004.",
+  "source": "Wikipedia: Redbridge F.C.",
+  "year": 1959,
+  "topic": "sport",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ },
+ {
+  "id": "rb2-n-woodford-wells-spa",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Woodford Wells",
+  "points": [
+   [
+    51.615,
+    0.034,
+    500
+   ]
+  ],
+  "line": "Did you know, Woodford Wells was once a small spa?",
+  "fact": "Woodford Wells, on the edge of Epping Forest, is named after its mineral water wells. In the 18th century it was briefly a small spa.",
+  "source": "Wikipedia: Woodford Wells",
+  "year": 1750,
+  "topic": "everyday",
+  "area": "london-ne-area45",
+  "patch": "rb2-n"
+ }
+]

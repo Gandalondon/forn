@@ -1,11 +1,12 @@
 # Coverage (built by tools/coverage/coverage.py)
 
-3189 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
+3395 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
 
 ## By borough (first point of each fact)
 
 | Borough | Shipped | With waiting | Per 10 km² with waiting |
 |---|---|---|---|
+| Bromley | 197 | 199 | 13.3 |
 | Westminster | 170 | 170 | 77.2 |
 | Merton | 164 | 164 | 43.7 |
 | Wandsworth | 137 | 137 | 39.0 |
@@ -17,16 +18,17 @@
 | Islington | 117 | 117 | 78.7 |
 | Tower Hamlets | 116 | 116 | 53.8 |
 | Croydon | 115 | 115 | 13.3 |
+| Redbridge | 114 | 114 | 20.2 |
 | Hackney | 112 | 112 | 58.7 |
 | Newham | 111 | 111 | 28.7 |
 | Haringey | 106 | 106 | 35.8 |
 | Ealing | 102 | 102 | 18.4 |
 | Bexley | 100 | 100 | 15.6 |
 | Greenwich | 94 | 99 | 19.7 |
-| Bromley | 95 | 97 | 6.5 |
 | Lambeth | 91 | 93 | 34.2 |
 | Kensington and Chelsea | 92 | 92 | 74.3 |
 | Lewisham | 85 | 85 | 24.1 |
+| Barking and Dagenham | 84 | 84 | 22.2 |
 | Barnet | 76 | 76 | 8.7 |
 | Hounslow | 75 | 75 | 13.3 |
 | Kingston upon Thames | 69 | 69 | 18.6 |
@@ -37,8 +39,6 @@
 | Enfield | 55 | 55 | 6.7 |
 | Hillingdon | 55 | 55 | 4.8 |
 | Harrow | 51 | 51 | 10.1 |
-| Redbridge | 48 | 48 | 8.5 |
-| Barking and Dagenham | 46 | 46 | 12.2 |
 | Outside Greater London | 12 | 12 | |
 
 ## By ring from Charing Cross
@@ -48,8 +48,8 @@
 | 0 to 2km | 230 | 231 | 18.38 |
 | 2 to 5km | 547 | 547 | 8.29 |
 | 5 to 10km | 876 | 880 | 3.73 |
-| 10 to 15km | 757 | 759 | 1.93 |
-| 15 to 20km | 539 | 539 | 0.98 |
-| 20 to 30km | 231 | 233 | 0.15 |
+| 10 to 15km | 832 | 834 | 2.12 |
+| 15 to 20km | 631 | 631 | 1.15 |
+| 20 to 30km | 270 | 272 | 0.17 |
 
 Boroughs with nothing shipped or waiting: none.
