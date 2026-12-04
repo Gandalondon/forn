@@ -1,0 +1,1775 @@
+[
+ {
+  "id": "en2w-bowes-park-de-arcubus",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Bowes Park is named after a medieval family linked to a City of London church?",
+  "fact": "Bowes Park takes its name from the de Arcubus family, Latin for 'of the bows or arches', recorded there in 1274.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1274,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-macadie-avometer-tin-chapel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shaftesbury Hall, Herbert Road, Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the AVOmeter, an electrical meter, was put together in a tin chapel in Bowes Park?",
+  "fact": "Donald Macadie, who invented the AVOmeter, an electrical meter, rented Shaftesbury Hall, a tin chapel in Bowes Park, as the workshop to assemble it.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1923,
+  "topic": "invention",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-broomfield-maternity",
+  "kind": "modern",
+  "score": 6,
+  "place": "Broomfield House, Broomfield Park, Palmers Green",
+  "points": [
+   [
+    51.6176,
+    -0.1172,
+    300
+   ]
+  ],
+  "line": "Did you know, a 16th-century Palmers Green mansion became Southgate's first maternity centre?",
+  "fact": "In 1917 Broomfield House, a 16th-century mansion in Broomfield Park, Palmers Green, became a maternity centre for Southgate's mothers.",
+  "source": "Wikipedia: Broomfield House",
+  "year": 1917,
+  "topic": "everyday",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-christ-church-berners-wilson",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ Church, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.6246,
+    -0.12797,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the Church of England's first women priests once served at Christ Church, Southgate?",
+  "fact": "Angela Berners-Wilson, later one of the first women ordained priests in the Church of England, served at Christ Church, Southgate, from 1979 to 1982.",
+  "source": "Wikipedia: Christ Church, Southgate",
+  "year": 1979,
+  "topic": "religion",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-christ-church-morris-st-matthew",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Christ Church, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.6246,
+    -0.12797,
+    300
+   ]
+  ],
+  "line": "Did you know, a William Morris window in Christ Church, Southgate, is reputedly a self-portrait?",
+  "fact": "A stained glass St Matthew in Christ Church, Southgate, made in 1861 by the designer William Morris, is reputedly a portrait of Morris himself.",
+  "source": "Wikipedia: Christ Church, Southgate",
+  "year": 1861,
+  "topic": "art",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-christ-the-king-bosschaerts",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ the King, Bramley Road, Cockfosters",
+  "points": [
+   [
+    51.64518,
+    -0.13844,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cockfosters priory was designed by its founder, a monk who was secretary to a pope?",
+  "fact": "Christ the King, a 1940 concrete priory on Bramley Road, Cockfosters, was designed by its own founder, a Belgian monk.",
+  "source": "Wikipedia: Christ the King, Cockfosters",
+  "year": 1940,
+  "topic": "religion",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-chickenshed-chicken-shed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chickenshed Theatre, Chase Side, Cockfosters",
+  "points": [
+   [
+    51.64464,
+    -0.14609,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Chickenshed theatre company really did begin in a chicken shed?",
+  "fact": "Chickenshed, a theatre company that started the idea of inclusive theatre, open to all, began in 1975 in a real chicken shed in Cockfosters.",
+  "source": "Wikipedia: Cockfosters",
+  "year": 1975,
+  "topic": "art",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-cockfosters-cock-forester",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Cockfosters",
+  "points": [
+   [
+    51.6527,
+    -0.156,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Cockfosters may be named after the home of a chief forester?",
+  "fact": "Cockfosters, a name recorded by 1524, may come from a house on Enfield Chase that was home to the 'cock forester', or chief forester.",
+  "source": "Wikipedia: Cockfosters",
+  "year": 1524,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-cullands-grove-man-traps",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cullands Grove, Cannon Hill, Southgate",
+  "points": [
+   [
+    51.621,
+    -0.121,
+    300
+   ]
+  ],
+  "line": "Did you know, a Southgate mansion's auction once offered a fire engine and two 'humane man traps'?",
+  "fact": "When Cullands Grove, a lost Southgate mansion, was sold up in 1832, its 1,114 lots included a fire engine and two \"humane man traps\".",
+  "source": "Wikipedia: Cullands Grove",
+  "year": 1832,
+  "topic": "everyday",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-grovelands-chimneys",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Grovelands House, Grovelands Park, Southgate",
+  "points": [
+   [
+    51.6328,
+    -0.11528,
+    400
+   ]
+  ],
+  "line": "Did you know, a Southgate brewer bought up land so he wouldn't have to see other people's chimneys?",
+  "fact": "Walker Gray, a Quaker brewer, built Grovelands, a Southgate mansion, in 1797, then bought up the land around it to avoid seeing others' chimneys.",
+  "source": "Wikipedia: Grovelands Park",
+  "year": 1797,
+  "topic": "buildings",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-grovelands-pinochet",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grovelands House, Grovelands Park, Southgate",
+  "points": [
+   [
+    51.6328,
+    -0.11528,
+    400
+   ]
+  ],
+  "line": "Did you know, Chile's General Pinochet was held under house arrest at a Southgate mansion in 1998?",
+  "fact": "In 1998 General Augusto Pinochet, Chile's former ruler, was held under house arrest at Grovelands House, Southgate, while a patient at a clinic there.",
+  "source": "Wikipedia: Grovelands Park",
+  "year": 1998,
+  "topic": "politics",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-hadley-wood-name-from-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hadley Wood",
+  "points": [
+   [
+    51.662,
+    -0.17245,
+    600
+   ]
+  ],
+  "line": "Did you know, Hadley Wood took its name from a railway station a local farmer got built?",
+  "fact": "The name Hadley Wood began with its railway station, which a local farmer, Charles Jack, got the Great Northern Railway to open in the 1880s.",
+  "source": "Wikipedia: Hadley Wood",
+  "year": 1885,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-christ-church-cockfosters-bells",
+  "kind": "modern",
+  "score": 6,
+  "place": "Christ Church, Chalk Lane, Cockfosters",
+  "points": [
+   [
+    51.6515,
+    -0.1509,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cockfosters church's tubular bells remember schoolboys killed in the First World War?",
+  "fact": "Tubular bells at Christ Church, Cockfosters, were put in as a memorial to old boys of Heddon Court, a local school, who died in the First World War.",
+  "source": "Wikipedia: Christ Church, Cockfosters",
+  "year": 1920,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-new-southgate-station-asylum",
+  "kind": "victorian",
+  "score": 7,
+  "place": "New Southgate station, New Southgate",
+  "points": [
+   [
+    51.6142,
+    -0.1432,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, New Southgate station opened on magistrates' orders, to serve a new asylum?",
+  "fact": "New Southgate station opened in 1850 on the orders of Middlesex magistrates, who insisted trains stop daily for the new county asylum at Colney Hatch.",
+  "source": "Wikipedia: New Southgate railway station",
+  "year": 1850,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-jerome-millennium-green",
+  "kind": "modern",
+  "score": 6,
+  "place": "Millennium Green, Station Road, New Southgate",
+  "points": [
+   [
+    51.6136,
+    -0.1419,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a boat statue in New Southgate honours the writer of Three Men in a Boat?",
+  "fact": "A boat statue and a dog mosaic on New Southgate's Millennium Green honour Jerome K Jerome, the writer of Three Men in a Boat, who once lived nearby.",
+  "source": "Wikipedia: New Southgate",
+  "year": 2000,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-oakwood-park-ice-well",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Oakwood Park, Oakwood",
+  "points": [
+   [
+    51.641,
+    -0.121,
+    500
+   ]
+  ],
+  "line": "Did you know, Oakwood Park has kept the ice well of the lost house that gave it its name?",
+  "fact": "Oakwood Park in Oakwood kept the ice well of Oak Lodge, a lost Victorian merchant's house, long after the house itself was pulled down.",
+  "source": "Wikipedia: Oakwood Park, Enfield",
+  "year": 1868,
+  "topic": "everyday",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-slades-hill-hospital-doors",
+  "kind": "modern",
+  "score": 7,
+  "place": "Slades Hill army camp, Slades Hill, Enfield",
+  "points": [
+   [
+    51.65879,
+    -0.11234,
+    400
+   ]
+  ],
+  "line": "Did you know, Enfield's wartime guns were said to be loud enough to blast open a hospital's doors?",
+  "fact": "In the Second World War the anti-aircraft guns at Slades Hill, Enfield, were said to be so loud they blasted open Chase Farm Hospital's main doors.",
+  "source": "Wikipedia: Slades Hill army camp",
+  "year": 1940,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-southgate-station-free-ticket",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southgate station, Southgate",
+  "points": [
+   [
+    51.6323,
+    -0.12783,
+    300
+   ]
+  ],
+  "line": "Did you know, when Southgate tube station opened, locals got a free ride to Piccadilly Circus?",
+  "fact": "When Southgate tube station opened in 1933, people living nearby were given a free return ticket to Piccadilly Circus.",
+  "source": "Wikipedia: Southgate tube station",
+  "year": 1933,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-southgate-station-frankenstein",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southgate station, Southgate",
+  "points": [
+   [
+    51.6323,
+    -0.12783,
+    300
+   ]
+  ],
+  "line": "Did you know, Southgate tube station's rooftop light was made to look like something from Frankenstein's laboratory?",
+  "fact": "Southgate tube station, opened in 1933, was topped with a lit feature like a Tesla coil, made to look as if it came from Frankenstein's laboratory.",
+  "source": "Wikipedia: Southgate tube station",
+  "year": 1933,
+  "topic": "design",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-southgate-south-gate",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Chase Road, Southgate",
+  "points": [
+   [
+    51.6316,
+    -0.1265,
+    600
+   ]
+  ],
+  "line": "Did you know, Southgate is named after a gate into the King's hunting ground?",
+  "fact": "Southgate began as the south gate of Enfield Chase, the King's hunting ground. Chase Road, north from the station, was once the avenue into it.",
+  "source": "Wikipedia: Southgate, London",
+  "year": 1400,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-rising-sun-omnibus",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Rising Sun, Southgate",
+  "points": [
+   [
+    51.6316,
+    -0.1265,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Southgate pub was once the stop for a horse-drawn bus towards King's Cross?",
+  "fact": "Before the railways came, the Rising Sun, a Southgate pub, was where a horse-drawn bus set off for Colney Hatch, with links on to King's Cross.",
+  "source": "Wikipedia: Southgate, London",
+  "year": 1840,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-minchington-hall-nuns",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Minchington Hall, Southgate Green, Southgate",
+  "points": [
+   [
+    51.6244,
+    -0.1257,
+    300
+   ]
+  ],
+  "line": "Did you know, a lost Southgate mansion is thought to have been named after nuns?",
+  "fact": "Minchington Hall, a lost Southgate mansion, is believed to be named after nuns, myncen in Old English, who had a nunnery where Broomfield House is.",
+  "source": "Wikipedia: Minchington Hall",
+  "year": 1300,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-trent-park-peenemunde",
+  "kind": "modern",
+  "score": 8,
+  "place": "Trent Park, Cockfosters",
+  "points": [
+   [
+    51.66,
+    -0.13444,
+    500
+   ]
+  ],
+  "line": "Did you know, a bugged chat at Trent Park led Bomber Command to a German rocket site?",
+  "fact": "In the Second World War a German general held at Trent Park, Cockfosters, talked about a rocket site at Peenemünde. Bomber Command then attacked it.",
+  "source": "Wikipedia: Trent Park",
+  "year": 1943,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-southgate-cc-crowds",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Walker Cricket Ground, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.62586,
+    -0.13036,
+    300
+   ]
+  ],
+  "line": "Did you know, up to 10,000 people came to Southgate to watch a family's cricket team?",
+  "fact": "In Victorian times crowds of up to 10,000 came to Southgate Cricket Club, in Southgate, to watch the Marylebone Cricket Club take on the home side.",
+  "source": "Wikipedia: Southgate Cricket Club",
+  "year": 1860,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2w-leavitt-train-to-cockfosters",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cockfosters station, Cockfosters",
+  "points": [
+   [
+    51.65167,
+    -0.14889,
+    300
+   ]
+  ],
+  "line": "Did you know, a character in a David Leavitt novel is writing a book called The Train to Cockfosters?",
+  "fact": "Cockfosters tube station appears in While England Sleeps, a novel by the American writer David Leavitt, whose hero writes The Train to Cockfosters.",
+  "source": "Wikipedia: Cockfosters tube station",
+  "year": 1993,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-brimsdown-beckham-rovers",
+  "kind": "modern",
+  "score": 7,
+  "place": "Goldsdown Park, Brimsdown",
+  "points": [
+   [
+    51.6596,
+    -0.0255,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, David Beckham played youth football for a club in Brimsdown, Enfield?",
+  "fact": "David Beckham joined Brimsdown Rovers, a Brimsdown football club in Enfield, at 14 and played in its youth side.",
+  "source": "Wikipedia: Brimsdown",
+  "year": 1989,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-brimsdown-name-low-down",
+  "kind": "medieval",
+  "score": 5,
+  "place": "Brimsdown",
+  "points": [
+   [
+    51.6596,
+    -0.0255,
+    600
+   ]
+  ],
+  "line": "Did you know, Brimsdown's name calls it a hill, though it barely rises above the Lea?",
+  "fact": "Brimsdown, recorded as Grymesdoun in 1420, ends in down, an old word for a hill, though it sits only about 5 metres above the River Lea.",
+  "source": "Wikipedia: Brimsdown",
+  "year": 1420,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-deephams-works-railway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Deephams Sewage Treatment Works, Edmonton",
+  "points": [
+   [
+    51.6255,
+    -0.0391,
+    400
+   ]
+  ],
+  "line": "Did you know, Edmonton's sewage works once ran its own railway?",
+  "fact": "Deephams sewage works by Picketts Lock, Edmonton, ran its own little railway from the 1920s until about 1968, with six engines over its life.",
+  "source": "Wikipedia: Deephams Sewage Treatment Works",
+  "year": 1925,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-ecopark-greenpeace-chimney",
+  "kind": "modern",
+  "score": 6,
+  "place": "Edmonton EcoPark, Edmonton",
+  "points": [
+   [
+    51.6158,
+    -0.0414,
+    350
+   ]
+  ],
+  "line": "Did you know, Greenpeace protesters once shut down Edmonton's incinerator from the top of its chimney?",
+  "fact": "In October 2000 Greenpeace protesters climbed and occupied the chimney of Edmonton EcoPark, a waste incinerator, shutting it down for four days.",
+  "source": "Wikipedia: Edmonton EcoPark",
+  "year": 2000,
+  "topic": "politics",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-wright-almshouses-widows",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wright's Almshouses, Hertford Road, Enfield Highway",
+  "points": [
+   [
+    51.662,
+    -0.041,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, an Enfield Highway terrace was built in 1847 for six poor widows?",
+  "fact": "In 1847 Charles Wright built free homes on Hertford Road, Enfield Highway, for six poor widows over sixty, each given a ton of coal every winter.",
+  "source": "Wikipedia: Enfield Highway",
+  "year": 1847,
+  "topic": "everyday",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-enfield-highway-cocksmiths-end",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Hertford Road, Enfield Highway",
+  "points": [
+   [
+    51.662,
+    -0.041,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Highway was once known as Cocksmiths End?",
+  "fact": "In 1572 the hamlet along Hertford Road at Enfield Highway, in Enfield, was recorded under a different name: Cocksmiths End.",
+  "source": "Wikipedia: Enfield Highway",
+  "year": 1572,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-enfield-lock-station-ordnance-factory",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Enfield Lock station, Enfield Lock",
+  "points": [
+   [
+    51.6709,
+    -0.0284,
+    300
+   ]
+  ],
+  "line": "Did you know, Enfield Lock station's first name was Ordnance Factory?",
+  "fact": "Enfield Lock station opened in 1855 as Ordnance Factory, after the Royal Small Arms Factory, the rifle works it served. It was renamed in 1886.",
+  "source": "Wikipedia: Enfield Lock railway station",
+  "year": 1855,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-enfield-wash-horsepoolstones",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Hertford Road, Enfield Wash",
+  "points": [
+   [
+    51.6688,
+    -0.0396,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Wash was once called Horsepoolstones?",
+  "fact": "Enfield Wash, where Hertford Road crosses Turkey Brook, was known as Horsepoolstones, road and hamlet alike, until the 18th century.",
+  "source": "Wikipedia: Enfield Wash",
+  "year": 1700,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-lee-last-tug-vassal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lee Navigation, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.0325,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, by 1980 only one tug worked the Lee regularly, towing timber to Edmonton?",
+  "fact": "By 1980 just one tug, the Vassal, worked the Lee Navigation regularly, towing two barges of timber at a time from Bow to Hahn's Wharf, Edmonton.",
+  "source": "Wikipedia: Lee Navigation",
+  "year": 1980,
+  "topic": "work",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-picketts-lock-national-stadium",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lee Valley Leisure Complex, Picketts Lock",
+  "points": [
+   [
+    51.6307,
+    -0.0377,
+    500
+   ]
+  ],
+  "line": "Did you know, the 2005 World Athletics Championships were meant to be held at Picketts Lock?",
+  "fact": "In 2000 Picketts Lock, Edmonton, was picked for a 43,000-seat national stadium for the 2005 World Athletics Championships. It was scrapped in 2001.",
+  "source": "Wikipedia: Picketts Lock",
+  "year": 2000,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-picketts-lock-picot-marsh",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Pickett's Lock, Picketts Lock",
+  "points": [
+   [
+    51.6261,
+    -0.03245,
+    300
+   ]
+  ],
+  "line": "Did you know, Picketts Lock is named after a medieval family called 'of the marsh'?",
+  "fact": "Pickett's Lock in Edmonton is named after the Picot family. Their forebear Picot de Marisco, 'of the marsh', was recorded there in the 13th century.",
+  "source": "Wikipedia: Pickett's Lock (lock)",
+  "year": 1250,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-ponders-end-two-brewers-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Two Brewers site, High Street, Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.04319,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Ponders End pub was destroyed by a bomb in the Blitz?",
+  "fact": "On 30 September 1940 a German bomb hit the Two Brewers, a Ponders End pub, killing 20 people sheltering in its basement. The pub was never rebuilt.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1940,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-ponders-end-ediswan-lamp",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Ediswan factory, Lee Navigation, Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.03002,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Ponders End lamp factory also made mechanical pianos?",
+  "fact": "The Ediswan factory at Ponders End, known locally as The Lamp, made electric lamps, but also mechanical pianos and butter makers.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1882,
+  "topic": "work",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-ponders-end-chas-dave",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.04319,
+    600
+   ]
+  ],
+  "line": "Did you know, Chas and Dave once sang about a Ponders End allotments club?",
+  "fact": "The singing duo Chas and Dave put a track called Ponders End Allotments Club on their 1975 album One Fing 'n' Annuver.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1975,
+  "topic": "music",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-wrights-mill-reservoir-electric",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wright's Flour Mill, Wharf Road, Ponders End",
+  "points": [
+   [
+    51.6425,
+    -0.0329,
+    300
+   ]
+  ],
+  "line": "Did you know, building a reservoir cut off the water that drove a Ponders End mill?",
+  "fact": "In 1913 building the King George V Reservoir cut off the water that drove Wright's Flour Mill, Ponders End. Its machinery went electric.",
+  "source": "Wikipedia: Wright's Flour Mill",
+  "year": 1913,
+  "topic": "work",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-rammey-marsh-bee-orchids",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rammey Marsh, Enfield Lock",
+  "points": [
+   [
+    51.6755,
+    -0.0161,
+    500
+   ]
+  ],
+  "line": "Did you know, old gravel pits at Enfield Lock grew a colony of over 5000 wild orchids?",
+  "fact": "Rammey Marsh by Enfield Lock was dug for gravel, then filled with landfill. It went on to hold a colony of over 5000 bee orchids, a wild flower.",
+  "source": "Wikipedia: Rammey Marsh",
+  "year": 1950,
+  "topic": "nature",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-rammey-marsh-rams",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Rammey Marsh, Enfield Lock",
+  "points": [
+   [
+    51.6755,
+    -0.0161,
+    500
+   ]
+  ],
+  "line": "Did you know, Rammey Marsh at Enfield Lock is probably named after rams?",
+  "fact": "Rammey Marsh by Enfield Lock, written Ramhey in 1538, is probably named for a dry island in the marsh where rams were put to graze.",
+  "source": "Wikipedia: Rammey Marsh",
+  "year": 1538,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-salmons-brook-salemon",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Salmons Brook, Edmonton",
+  "points": [
+   [
+    51.609,
+    -0.044,
+    400
+   ]
+  ],
+  "line": "Did you know, Edmonton's Salmons Brook was probably named after a local family, not the fish?",
+  "fact": "Salmons Brook in Edmonton is probably not named after the fish, but after the family of John Salemon of Edmonton, recorded in 1274.",
+  "source": "Wikipedia: Salmons Brook",
+  "year": 1274,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-southbury-station-trams",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southbury station, Southbury Road, Enfield",
+  "points": [
+   [
+    51.6484,
+    -0.053,
+    300
+   ]
+  ],
+  "line": "Did you know, trams put Southbury station out of business in 1909?",
+  "fact": "When trams reached Waltham Cross in 1904, Southbury station in Enfield, then called Churchbury, lost its passengers. It closed in 1909.",
+  "source": "Wikipedia: Southbury railway station",
+  "year": 1909,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-rsaf-american-machine-shop",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Royal Small Arms Factory, Enfield Lock",
+  "points": [
+   [
+    51.6735,
+    -0.0285,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Enfield Lock's rifle factory copied American mass production in 1856?",
+  "fact": "In 1856 the Royal Small Arms Factory at Enfield Lock copied American mass production. By 1860 it was making about 1,700 rifles a week.",
+  "source": "Wikipedia: Royal Small Arms Factory",
+  "year": 1856,
+  "topic": "invention",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2e-lee-enfield-machine-guns",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Small Arms Factory, Enfield Lock",
+  "points": [
+   [
+    51.6735,
+    -0.0285,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a rifle partly designed in Enfield fired so fast that Germans mistook it for machine guns?",
+  "fact": "In the First World War, British troops fired the Lee–Enfield rifle, designed partly in Enfield, so fast that German attackers reported machine guns.",
+  "source": "Wikipedia: Lee-Enfield",
+  "year": 1914,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-enfield-palace-panelled-room",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gentleman's Row, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a room from Enfield's lost manor house was rebuilt inside a house on Gentleman's Row?",
+  "fact": "When the last of Enfield Palace, an old manor house, was cleared in 1928 for a department store, its panelled room went to a house on Gentleman's Row.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1928,
+  "topic": "buildings",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-market-never-revived",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Market Place, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1858 a writer predicted Enfield's medieval market would never come back?",
+  "fact": "In 1858 a local writer said Enfield's market, granted by Edward I in 1303, would probably never be revived. It was trading again by the 1870s.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1858,
+  "topic": "shops",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-enfield-fair-suppressed",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Market Place, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, Enfield's September fair was shut down in 1869 after local traders and clergy complained?",
+  "fact": "Enfield's September fair, held under a 1303 charter, was abolished in 1869 after local traders and clergy said it bred immorality and disorder.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1869,
+  "topic": "traditions",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-disraeli-station-house",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Enfield Town station, Enfield Town",
+  "points": [
+   [
+    51.6516,
+    -0.0792,
+    250
+   ]
+  ],
+  "line": "Did you know, Benjamin Disraeli's father is said to have been born on the site of Enfield Town station?",
+  "fact": "Isaac D'Israeli, Benjamin Disraeli's father, is said to have been born in a 17th-century house that stood where Enfield Town station is.",
+  "source": "Wikipedia: Enfield Town railway station",
+  "year": 1766,
+  "topic": "people",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-burleigh-house-mayoe",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Burleigh Way, Church Street, Enfield",
+  "points": [
+   [
+    51.653,
+    -0.083,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1600s lawyer used legal tricks to take an Enfield merchant's house?",
+  "fact": "In the mid-1600s the lawyer James Mayoe used legal manoeuvring to take an indebted merchant's Enfield house, and built Burleigh House on its site.",
+  "source": "Wikipedia: Burleigh House, Enfield",
+  "year": 1650,
+  "topic": "law",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-chase-farm-orphanage",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Chase Farm Hospital, The Ridgeway, Gordon Hill",
+  "points": [
+   [
+    51.667,
+    -0.103,
+    350
+   ]
+  ],
+  "line": "Did you know, Chase Farm Hospital in Enfield began as an orphanage for the poor?",
+  "fact": "Chase Farm Hospital in Gordon Hill, Enfield, began in 1886 as an orphanage for the poor. Its clock tower building was the orphanage's main block.",
+  "source": "Wikipedia: Chase Farm Hospital",
+  "year": 1886,
+  "topic": "everyday",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-karloff-enfield-grammar",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Enfield Grammar School, Enfield Town",
+  "points": [
+   [
+    51.6531,
+    -0.0831,
+    300
+   ]
+  ],
+  "line": "Did you know, the actor Boris Karloff was a pupil at Enfield Grammar School?",
+  "fact": "The actor Boris Karloff was a pupil at Enfield Grammar School, a boys' school by the market place in Enfield Town, under his real name, William Pratt.",
+  "source": "Wikipedia: Enfield Grammar School",
+  "year": 1900,
+  "topic": "film",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-uvedale-rival-school",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Enfield Grammar School, Enfield Town",
+  "points": [
+   [
+    51.6531,
+    -0.0831,
+    300
+   ]
+  ],
+  "line": "Did you know, a headmaster of Enfield Grammar School opened a rival school while keeping his job?",
+  "fact": "In about 1660 Robert Uvedale, head of Enfield Grammar School, opened a rival fee-paying boarding school, the Palace School, without leaving his post.",
+  "source": "Wikipedia: Enfield Grammar School",
+  "year": 1660,
+  "topic": "people",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-old-park-soldiers-wages",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Enfield Old Park, Grange Park",
+  "points": [
+   [
+    51.6493,
+    -0.103,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Old Park was handed to soldiers in place of their unpaid wages?",
+  "fact": "Under Oliver Cromwell, Enfield Old Park, a deer park listed in the Domesday Book, went to parliamentary soldiers in place of their overdue wages.",
+  "source": "Wikipedia: Enfield Old Park",
+  "year": 1655,
+  "topic": "politics",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-forty-hill-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Forty Hill",
+  "points": [
+   [
+    51.6657,
+    -0.06727,
+    600
+   ]
+  ],
+  "line": "Did you know, Forty Hill's name has nothing to do with the number forty?",
+  "fact": "Forty Hill has nothing to do with the number forty. Its name comes from Fortey, meaning an island of higher ground in the River Lea marshes.",
+  "source": "Wikipedia: Forty Hill",
+  "year": 1350,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-forty-hill-valley-floor",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Forty Hill",
+  "points": [
+   [
+    51.6657,
+    -0.06727,
+    600
+   ]
+  ],
+  "line": "Did you know, Forty Hill was once the bottom of the River Lea's valley?",
+  "fact": "Some 400,000 years ago Forty Hill was the floor of the River Lea's valley. River gravel protected its clay while the land around it wore away.",
+  "source": "Wikipedia: Forty Hill",
+  "year": -400000,
+  "topic": "nature",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-elsyng-rediscovered",
+  "kind": "modern",
+  "score": 7,
+  "place": "Elsyng Palace site, Forty Hall, Forty Hill",
+  "points": [
+   [
+    51.6723,
+    -0.06558,
+    350
+   ]
+  ],
+  "line": "Did you know, Elsyng, a Tudor palace Henry VIII used in Enfield, was lost until the 1960s?",
+  "fact": "Elsyng Palace, where Henry VIII hunted, vanished so fully that its site in Forty Hall's grounds was only found in the 1960s, by local archaeologists.",
+  "source": "Wikipedia: Elsyng Palace",
+  "year": 1960,
+  "topic": "ancient",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-elsyng-theobalds",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Elsyng Palace site, Forty Hall, Forty Hill",
+  "points": [
+   [
+    51.6723,
+    -0.06558,
+    350
+   ]
+  ],
+  "line": "Did you know, James I pulled down part of Elsyng Palace in Enfield to extend another house?",
+  "fact": "In 1608 James I had Elsyng, a Tudor palace in Enfield, partly pulled down and its materials used to extend Theobalds, a house nearby he preferred.",
+  "source": "Wikipedia: Elsyng Palace",
+  "year": 1608,
+  "topic": "royals",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-bowles-lunatic-asylum",
+  "kind": "modern",
+  "score": 6,
+  "place": "Myddelton House, Bulls Cross",
+  "points": [
+   [
+    51.675,
+    -0.06104,
+    300
+   ]
+  ],
+  "line": "Did you know, a noted gardener called one corner of his Bulls Cross garden the Lunatic Asylum?",
+  "fact": "The plantsman Edward Augustus Bowles put his oddest plants in a part of his Myddelton House garden, in Bulls Cross, that he called The Lunatic Asylum.",
+  "source": "Wikipedia: Myddelton House",
+  "year": 1910,
+  "topic": "nature",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-frances-perry-capel-manor",
+  "kind": "modern",
+  "score": 5,
+  "place": "Capel Manor, Bulls Cross",
+  "points": [
+   [
+    51.6785,
+    -0.0655,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a local gardener, Frances Perry, turned Capel Manor into a gardening college?",
+  "fact": "Capel Manor, a run-down Enfield estate, became a gardening college in 1968 thanks to Frances Perry, a local horticulturist. It began with 15 students.",
+  "source": "Wikipedia: Capel Manor",
+  "year": 1968,
+  "topic": "people",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-bosanquet-googly",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lavender Hill Cemetery, Cedar Road, Enfield",
+  "points": [
+   [
+    51.66694,
+    -0.095,
+    300
+   ]
+  ],
+  "line": "Did you know, the cricketer who invented the googly is buried in an Enfield cemetery?",
+  "fact": "Bernard Bosanquet, the cricketer who invented the googly, a deceptive bowling tactic, is buried in Lavender Hill Cemetery, Enfield.",
+  "source": "Wikipedia: Lavender Hill Cemetery",
+  "year": 1936,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-crews-hill-glasshouses",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crews Hill",
+  "points": [
+   [
+    51.6788,
+    -0.097,
+    600
+   ]
+  ],
+  "line": "Did you know, the garden centres of Crews Hill began as glasshouses feeding London?",
+  "fact": "Crews Hill's garden centres grew out of glasshouses, nicknamed Britain's horticultural mile, that sent London cut flowers, pot plants and vegetables.",
+  "source": "Wikipedia: Crews Hill",
+  "year": 1950,
+  "topic": "work",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-john-white-lightning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crews Hill Golf Course, Crews Hill",
+  "points": [
+   [
+    51.6788,
+    -0.097,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Tottenham Hotspur footballer was killed by lightning on a Crews Hill golf course?",
+  "fact": "In July 1964 John White, a Tottenham Hotspur and Scotland footballer, was killed by lightning while sheltering under a tree on Crews Hill Golf Course.",
+  "source": "Wikipedia: Crews Hill",
+  "year": 1964,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-chase-black-act",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Enfield Chase",
+  "points": [
+   [
+    51.6559,
+    -0.09793,
+    600
+   ]
+  ],
+  "line": "Did you know, lobbying from Enfield Chase helped bring in a 1723 law that made poaching punishable by death?",
+  "fact": "The rangers of Enfield Chase, a vast hunting common, were a major force behind the Black Act of 1723, a law making even poaching punishable by death.",
+  "source": "Wikipedia: Enfield Chase",
+  "year": 1723,
+  "topic": "law",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-chase-enclosure-poor",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Enfield Chase",
+  "points": [
+   [
+    51.6559,
+    -0.09793,
+    600
+   ]
+  ],
+  "line": "Did you know, when Enfield Chase was fenced off in 1777, the poor got no compensation?",
+  "fact": "When Enfield Chase, a vast common, was fenced off for farms in 1777, wealthier users were paid off. The poor lost grazing and wood rights for nothing.",
+  "source": "Wikipedia: Enfield Chase",
+  "year": 1777,
+  "topic": "politics",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-qeii-stadium-olympians",
+  "kind": "modern",
+  "score": 6,
+  "place": "Queen Elizabeth II Stadium, Enfield",
+  "points": [
+   [
+    51.65917,
+    -0.06389,
+    300
+   ]
+  ],
+  "line": "Did you know, three Olympic champions trained at an athletics stadium in Enfield?",
+  "fact": "Enfield's Queen Elizabeth II Stadium, finished in 1953, was a training track for Olympic champions Sebastian Coe, Daley Thompson and Linford Christie.",
+  "source": "Wikipedia: Queen Elizabeth II Stadium (Enfield)",
+  "year": 1980,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2mn-worlds-end-name",
+  "kind": "georgian",
+  "score": 6,
+  "place": "World's End, Enfield",
+  "points": [
+   [
+    51.6458,
+    -0.10917,
+    600
+   ]
+  ],
+  "line": "Did you know, World's End in Enfield is named after a remote farm on a parish boundary?",
+  "fact": "World's End in Enfield takes its playful name from a farm set up in 1777 in a remote spot on the boundary between Enfield and Edmonton parishes.",
+  "source": "Wikipedia: World's End, Enfield",
+  "year": 1777,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-all-saints-brick-churchwardens",
+  "kind": "georgian",
+  "score": 7,
+  "place": "All Saints' Church, Church Street, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.06581,
+    300
+   ]
+  ],
+  "line": "Did you know, a historian blamed the brick casing on Edmonton's medieval church on its churchwardens' trades?",
+  "fact": "In 1772 All Saints', Edmonton's medieval church, was cased in brick. A historian blamed its two churchwardens: a bricklayer and a carpenter.",
+  "source": "Wikipedia: All Saints' Church, Edmonton",
+  "year": 1772,
+  "topic": "buildings",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-alcazar-boxing-skating",
+  "kind": "modern",
+  "score": 6,
+  "place": "Alcazar, Fore Street, Edmonton",
+  "points": [
+   [
+    51.61554,
+    -0.06442,
+    300
+   ]
+  ],
+  "line": "Did you know, an Edmonton cinema also staged boxing, wrestling and roller skating?",
+  "fact": "The Alcazar, a 1913 cinema with a Moorish front on Fore Street, Edmonton, also staged boxing, wrestling and roller skating, with seats for 1,700.",
+  "source": "Wikipedia: Alcazar, Edmonton",
+  "year": 1913,
+  "topic": "sport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-bush-hill-park-boer-war",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Bush Hill Park",
+  "points": [
+   [
+    51.6429,
+    -0.0736,
+    600
+   ]
+  ],
+  "line": "Did you know, the Boer War rescued Bush Hill Park's half-built housing estate?",
+  "fact": "Bush Hill Park's housing estate stalled when its developer went bust in 1887. It revived in the Boer War, as Enfield's rifle factory grew.",
+  "source": "Wikipedia: Bush Hill Park",
+  "year": 1887,
+  "topic": "buildings",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-st-stephens-missing-spire",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Stephen's Church, Park Avenue, Bush Hill Park",
+  "points": [
+   [
+    51.64188,
+    -0.07845,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bush Hill Park church never got its planned 170ft spire?",
+  "fact": "St Stephen's, a Bush Hill Park church, was designed with a 170ft tower and spire to be a landmark for miles. Only the tower's bottom stage was built.",
+  "source": "Wikipedia: St Stephen's Church, Bush Hill Park",
+  "year": 1916,
+  "topic": "buildings",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-intimate-theatre-bbc-plays",
+  "kind": "modern",
+  "score": 6,
+  "place": "Intimate Theatre, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.6241,
+    -0.1029,
+    300
+   ]
+  ],
+  "line": "Did you know, the BBC televised 14 plays from a Palmers Green church hall in the 1940s?",
+  "fact": "In the late 1940s the BBC broadcast 14 plays on television from the Intimate Theatre, a church hall stage on Green Lanes, Palmers Green.",
+  "source": "Wikipedia: Intimate Theatre",
+  "year": 1948,
+  "topic": "film",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-north-mid-margaret-bromhall",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Middlesex Hospital, Edmonton",
+  "points": [
+   [
+    51.61306,
+    -0.075,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton hospital put a woman in charge of its radiotherapy department in 1934?",
+  "fact": "In 1934 Edmonton's North Middlesex Hospital put Margaret Bromhall in charge of radiotherapy, one of the first such posts in a British hospital.",
+  "source": "Wikipedia: North Middlesex University Hospital",
+  "year": 1934,
+  "topic": "science",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-palmers-green-station-fields",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Palmers Green station, Aldermans Hill, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Palmers Green station opened half a mile from the nearest houses?",
+  "fact": "When Palmers Green station opened in 1871, the nearest houses were half a mile away. The area's landowners refused to sell for building until 1902.",
+  "source": "Wikipedia: Palmers Green",
+  "year": 1871,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-palmers-greek",
+  "kind": "modern",
+  "score": 7,
+  "place": "Palmers Green",
+  "points": [
+   [
+    51.6147,
+    -0.10559,
+    600
+   ]
+  ],
+  "line": "Did you know, Palmers Green's Greek Cypriot community earned it the nickname Palmers Greek?",
+  "fact": "Palmers Green, a north London suburb, drew so many Greek Cypriots that it earned the nicknames Little Cyprus and Palmers Greek.",
+  "source": "Wikipedia: Oakthorpe Park",
+  "year": 2011,
+  "topic": "people",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-stevie-smith-avondale-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Avondale Road, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the poet Stevie Smith lived in the same Palmers Green house from 1905 to 1971?",
+  "fact": "The poet and novelist Stevie Smith lived in one Palmers Green house, 3 Avondale Road, from 1905 until she died in 1971.",
+  "source": "Wikipedia: Palmers Green",
+  "year": 1905,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-fox-horse-bus",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Fox, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.62046,
+    -0.1065,
+    300
+   ]
+  ],
+  "line": "Did you know, a Palmers Green pub was the terminus of a horse-drawn bus into London?",
+  "fact": "Before motor cars, the Fox, a Palmers Green pub, was the end of the line for a horse-drawn bus to London, run by the Davey family, its landlords.",
+  "source": "Wikipedia: The Fox, Palmers Green",
+  "year": 1890,
+  "topic": "transport",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-river-lea-broomfield-park",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Broomfield Park, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the River Lea once flowed past Broomfield Park in Palmers Green?",
+  "fact": "400,000 years ago, as an ice sheet retreated, the River Lea ran by the site of Broomfield Park, Palmers Green. It has crept east ever since.",
+  "source": "Wikipedia: Pymmes Brook",
+  "year": -400000,
+  "topic": "nature",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-the-angel-nickname",
+  "kind": "modern",
+  "score": 6,
+  "place": "Fore Street, Upper Edmonton",
+  "points": [
+   [
+    51.614,
+    -0.066,
+    500
+   ]
+  ],
+  "line": "Did you know, Upper Edmonton's nickname, The Angel, came from a pub demolished in 1968?",
+  "fact": "Upper Edmonton's Fore Street shops got the nickname The Angel from a pub of that name, knocked down in 1968 for North Circular Road improvements.",
+  "source": "Wikipedia: Upper Edmonton",
+  "year": 1968,
+  "topic": "names",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-robert-cecil-honeymoon",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Pymmes Park, Edmonton",
+  "points": [
+   [
+    51.61537,
+    -0.06971,
+    300
+   ]
+  ],
+  "line": "Did you know, Elizabeth I's future Secretary of State spent his honeymoon in Edmonton?",
+  "fact": "In 1589 Robert Cecil, later Elizabeth I's Secretary of State, spent his honeymoon at Pymmes, a private estate that became Pymmes Park, Edmonton.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1589,
+  "topic": "people",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-st-monica-builder-priest",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Monica's Church, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.6242,
+    -0.1025,
+    300
+   ]
+  ],
+  "line": "Did you know, a builder turned priest got a Palmers Green church built in two years?",
+  "fact": "St Monica's, a Palmers Green Catholic church, went up in just two years because its priest had been a builder and used his building trade contacts.",
+  "source": "Wikipedia: St Monica's Church, Palmers Green",
+  "year": 1914,
+  "topic": "religion",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-st-pauls-gas-lighting",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Paul's Church, Church Hill, Winchmore Hill",
+  "points": [
+   [
+    51.63545,
+    -0.10587,
+    300
+   ]
+  ],
+  "line": "Did you know, a Winchmore Hill church had gas lights 15 years before the village did?",
+  "fact": "St Paul's, an 1820s church on Church Hill, Winchmore Hill, got gas lighting in 1864, 15 years before the village's streets were lit by gas.",
+  "source": "Wikipedia: St Paul's Church, Winchmore Hill",
+  "year": 1864,
+  "topic": "invention",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-green-dragon-gallows",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Green Dragon, Green Lanes, Winchmore Hill",
+  "points": [
+   [
+    51.6339,
+    -0.099,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Winchmore Hill pub moved because a gallows for highwaymen stood by its door?",
+  "fact": "The Green Dragon, a Winchmore Hill pub, had gallows by its front door for hanging highwaymen. They stayed up so long that the pub moved away.",
+  "source": "Wikipedia: Winchmore Hill",
+  "year": 1780,
+  "topic": "crime",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-luke-howard-quaker-burial",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Quaker Meeting House, Winchmore Hill",
+  "points": [
+   [
+    51.6339,
+    -0.099,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the father of modern meteorology was buried in Winchmore Hill?",
+  "fact": "Luke Howard, the father of modern meteorology, the science of weather, was buried at Winchmore Hill's Quaker Meeting House, founded in 1688.",
+  "source": "Wikipedia: Winchmore Hill",
+  "year": 1864,
+  "topic": "science",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-latymer-red-cross",
+  "kind": "stuart",
+  "score": 6,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, Latymer School's first pupils had to wear a red cross on their sleeves?",
+  "fact": "Edward Latymer, a lawyer, left money in 1624 to school and clothe eight poor Edmonton boys. His will said they must wear a red cross on their sleeves.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1624,
+  "topic": "traditions",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-latymer-glider-poles",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton school planted poles in its playing fields to stop gliders landing?",
+  "fact": "In the Second World War the Latymer School in Edmonton dug trenches across its playing fields and put up tall poles to stop enemy gliders landing.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1940,
+  "topic": "war",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-latymer-choir-24-hours",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton school choir sang for 24 hours straight in 1974?",
+  "fact": "In 1974 the choir of the Latymer School, Edmonton, sang for 24 hours straight to fund a North American tour. It got into the Guinness Book of Records.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1974,
+  "topic": "music",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-merry-devil-of-edmonton",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Edmonton",
+  "points": [
+   [
+    51.6154,
+    -0.0708,
+    600
+   ]
+  ],
+  "line": "Did you know, around 1600 a play about a wizard from Edmonton was staged in London?",
+  "fact": "In about 1600 London audiences saw The Merry Devil of Edmonton, a play about a wizard living in Edmonton, then a village known for the supernatural.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1600,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-marie-lloyd-last-show",
+  "kind": "modern",
+  "score": 7,
+  "place": "Empire Music Hall, Edmonton",
+  "points": [
+   [
+    51.6242,
+    -0.0614,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the music hall star Marie Lloyd gave her last performance in Edmonton?",
+  "fact": "The music hall star Marie Lloyd's last show was at the Empire Music Hall, Edmonton, in 1922. She fell ill on stage and died days later.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1922,
+  "topic": "music",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-john-gilpin-bell-inn",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bell Inn site, Fore Street, Upper Edmonton",
+  "points": [
+   [
+    51.614,
+    -0.066,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a runaway horse in a 1782 comic poem bolted past an Edmonton inn?",
+  "fact": "In William Cowper's 1782 comic poem, John Gilpin's runaway horse bolts past Edmonton's Bell Inn, where he was meant to mark his wedding anniversary.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1782,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ },
+ {
+  "id": "en2ms-keats-surgeon-apprentice",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Keats Parade, Church Street, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.06581,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the poet John Keats trained as a surgeon's apprentice in Edmonton?",
+  "fact": "Before he was a poet, John Keats spent 1810 to 1816 as a surgeon's apprentice on Church Street, Edmonton.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1810,
+  "topic": "books",
+  "area": "London: Enfield (second pass), area 47"
+ }
+]

@@ -61123,5 +61123,2723 @@
   "source": "Wikipedia: Woodford Wells",
   "year": 1750,
   "topic": "everyday"
+ },
+ {
+  "id": "hw2n-aa-calls",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Broadway, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "line": "Did you know, the AA once handled up to 3,000 calls a day on The Broadway, Stanmore?",
+  "fact": "From the 1950s the AA, the motoring group, had a four-storey office on The Broadway, Stanmore, that handled up to 3,000 calls a day.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1955,
+  "topic": "work"
+ },
+ {
+  "id": "hw2n-hall-frankenstein",
+  "kind": "modern",
+  "score": 6,
+  "place": "Stanmore Hall, Wood Lane, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "line": "Did you know, a mock castle in Stanmore was a set for a Frankenstein film?",
+  "fact": "Stanmore Hall, an 1840s gothic castle on Wood Lane, was a set for the horror film Frankenstein Must Be Destroyed and the 1960s TV series The Avengers.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1969,
+  "topic": "film"
+ },
+ {
+  "id": "hw2n-hollond-creche",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Stanmore Hall, Wood Lane, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "line": "Did you know, a woman from a Stanmore castle founded one of London's first crèches?",
+  "fact": "Ellen Hollond, who lived at Stanmore Hall, a gothic castle on Wood Lane, founded one of London's first crèches, where small children were minded.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1850,
+  "topic": "people"
+ },
+ {
+  "id": "hw2n-attlee-heywood",
+  "kind": "modern",
+  "score": 6,
+  "place": "London Road, Stanmore",
+  "points": [
+   [
+    51.6208,
+    -0.29889,
+    600
+   ]
+  ],
+  "line": "Did you know, Clement Attlee lived in a big villa on London Road, Stanmore?",
+  "fact": "Clement Attlee, Labour's post-war Prime Minister, lived in Heywood, a large villa on London Road, Stanmore, later replaced by Heywood House flats.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1940,
+  "topic": "politics"
+ },
+ {
+  "id": "hw2n-lost-st-marys",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Old Church Lane, Stanmore",
+  "points": [
+   [
+    51.61611,
+    -0.31556,
+    500
+   ]
+  ],
+  "line": "Did you know, the last trace of Stanmore's first church was a tomb in a back garden?",
+  "fact": "St Mary's, Stanmore's first church, on Old Church Lane, was replaced in 1632 and later taken down. By the late 1900s one tomb was left, in a garden.",
+  "source": "Wikipedia: St John the Evangelist, Great Stanmore",
+  "year": 1632,
+  "topic": "religion"
+ },
+ {
+  "id": "hw2n-unroofed-church",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St John the Evangelist, Stanmore",
+  "points": [
+   [
+    51.61611,
+    -0.31556,
+    300
+   ]
+  ],
+  "line": "Did you know, Stanmore's old brick church became a ruin because its roof was pulled off?",
+  "fact": "Stanmore's 1632 brick church was made a ruin on purpose. After the new St John the Evangelist was built beside it in 1850, its roof was pulled off.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1850,
+  "topic": "buildings"
+ },
+ {
+  "id": "hw2n-gordon-bovril",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Stanmore branch line, Stanmore",
+  "points": [
+   [
+    51.6131,
+    -0.3131,
+    500
+   ]
+  ],
+  "line": "Did you know, money from Bovril and Pears soap helped pay for a railway to Stanmore?",
+  "fact": "The 1890 railway from Harrow to Stanmore was paid for mostly by the hotel millionaire Frederick Gordon, rich from firms like Pears soap and Bovril.",
+  "source": "Wikipedia: Stanmore branch line",
+  "year": 1890,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2n-banana-store",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow & Wealdstone station, Wealdstone",
+  "points": [
+   [
+    51.59239,
+    -0.3344,
+    400
+   ]
+  ],
+  "line": "Did you know, an old railway line from Harrow & Wealdstone station was used to store bananas?",
+  "fact": "When passenger trains to Stanmore ended in 1952, the branch line from Harrow & Wealdstone station was used on and off to store bananas until 1964.",
+  "source": "Wikipedia: Harrow & Wealdstone station",
+  "year": 1960,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2n-belmont-circle-tram",
+  "kind": "modern",
+  "score": 7,
+  "place": "Belmont Circle, Belmont",
+  "points": [
+   [
+    51.6013,
+    -0.31929,
+    500
+   ]
+  ],
+  "line": "Did you know, the round shape of Belmont Circle was made for a tram line across London?",
+  "fact": "Belmont Circle, the round parade of shops on Kenton Lane, was first laid out for a tram line that was meant to run across London.",
+  "source": "Wikipedia: Belmont, Harrow",
+  "year": 1935,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2n-bernays-date",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bernays Institute, Stanmore",
+  "points": [
+   [
+    51.6175,
+    -0.3103,
+    300
+   ]
+  ],
+  "line": "Did you know, the date on a Stanmore hall's front is the day a young man drowned?",
+  "fact": "The date 31 August 1870 on the Bernays Institute, a Stanmore hall, marks the day the rector's son Ernest Bernays drowned in Ireland, aged 22.",
+  "source": "Wikipedia: Bernays Institute",
+  "year": 1870,
+  "topic": "people"
+ },
+ {
+  "id": "hw2n-roman-pottery",
+  "kind": "roman",
+  "score": 7,
+  "place": "Brockley Hill, Stanmore",
+  "points": [
+   [
+    51.63,
+    -0.3,
+    600
+   ]
+  ],
+  "line": "Did you know, Brockley Hill in Stanmore was a big Roman pottery centre?",
+  "fact": "In Roman times Brockley Hill in Stanmore had one of the most important potteries in southern Britain, made from the sandy clay on the hilltop.",
+  "source": "Wikipedia: Brockley Hill",
+  "year": 80,
+  "topic": "ancient"
+ },
+ {
+  "id": "hw2n-arches-field",
+  "kind": "modern",
+  "score": 8,
+  "place": "Arches Field, Brockley Hill, Stanmore",
+  "points": [
+   [
+    51.63,
+    -0.3,
+    600
+   ]
+  ],
+  "line": "Did you know, a field below Brockley Hill was left with the base of an Underground viaduct never finished?",
+  "fact": "In Arches Field below Brockley Hill, Stanmore, a brick viaduct base was left from a Northern line extension to Bushey Heath, dropped in World War II.",
+  "source": "Wikipedia: Brockley Hill",
+  "year": 1939,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2n-chandos-army-pay",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, a Canons Park palace was paid for by speculating with army money?",
+  "fact": "James Brydges, Duke of Chandos, built Cannons, his Canons Park palace, with a fortune made speculating with army money he held as Paymaster General.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1713,
+  "topic": "politics"
+ },
+ {
+  "id": "hw2n-pope-timon",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, the poet Alexander Pope had to apologise over a poem read as mocking a Canons Park palace?",
+  "fact": "The poet Alexander Pope's poem Of Taste, mocking a showy lord's villa, was taken as a dig at Cannons, the Duke of Chandos's palace. Pope apologised.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1731,
+  "topic": "books"
+ },
+ {
+  "id": "hw2n-nlcs-camden",
+  "kind": "modern",
+  "score": 6,
+  "place": "North London Collegiate School, Canons Park",
+  "points": [
+   [
+    51.615,
+    -0.29472,
+    400
+   ]
+  ],
+  "line": "Did you know, a girls' school founded in Camden Town in 1850 moved to a duke's old estate near Stanmore?",
+  "fact": "North London Collegiate, the girls' school Frances Buss founded in Camden Town in 1850, moved in 1940 to Canons, on the site of a duke's palace.",
+  "source": "Wikipedia: North London Collegiate School",
+  "year": 1940,
+  "topic": "people"
+ },
+ {
+  "id": "hw2n-desaguliers-vicar",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Lawrence's Church, Little Stanmore",
+  "points": [
+   [
+    51.6083,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, a duke made a water engineer the vicar of a Little Stanmore church?",
+  "fact": "The Duke of Chandos made John Desaguliers, a water engineer, vicar of St Lawrence's, Little Stanmore. He was also the duke's engineering adviser.",
+  "source": "Wikipedia: St Lawrence's Church, Whitchurch",
+  "year": 1716,
+  "topic": "science"
+ },
+ {
+  "id": "hw2n-chandos-anthems",
+  "kind": "georgian",
+  "score": 6,
+  "place": "St Lawrence's Church, Little Stanmore",
+  "points": [
+   [
+    51.6083,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, Handel's Chandos Anthems are thought to have been first performed in a Little Stanmore church?",
+  "fact": "The composer Handel's Chandos Anthems, church music for the Duke of Chandos, are believed to have first been sung at St Lawrence's, Little Stanmore.",
+  "source": "Wikipedia: St Lawrence's Church, Whitchurch",
+  "year": 1718,
+  "topic": "music"
+ },
+ {
+  "id": "hw2n-canons-monks",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Canons Park",
+  "points": [
+   [
+    51.6093,
+    -0.2884,
+    600
+   ]
+  ],
+  "line": "Did you know, Canons Park is named after the monks who ran a London hospital?",
+  "fact": "Canons Park is named after monks: the canons of St Bartholomew's Priory in Smithfield, who ran St Bartholomew's Hospital and owned the land.",
+  "source": "Wikipedia: Canons Park",
+  "year": 1200,
+  "topic": "names"
+ },
+ {
+  "id": "hw2n-canons-gateposts",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Canons Drive, Canons Park",
+  "points": [
+   [
+    51.6093,
+    -0.2884,
+    500
+   ]
+  ],
+  "line": "Did you know, two pillars on Edgware Road were the gateposts of a duke's lost palace?",
+  "fact": "The two big pillars where Canons Drive meets Edgware Road were the gateposts of Cannons, the Duke of Chandos's palace, whose drive the road follows.",
+  "source": "Wikipedia: Canons Park",
+  "year": 1720,
+  "topic": "buildings"
+ },
+ {
+  "id": "hw2n-donkey-derby",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "line": "Did you know, a top jockey helped run a donkey derby in Pinner between the wars?",
+  "fact": "From 1925 to 1939 huge crowds came to Pinner's Donkey Derby, a charity race day run by a parish priest and Steve Donoghue, a leading flat-race jockey.",
+  "source": "Wikipedia: Pinner",
+  "year": 1925,
+  "topic": "sport"
+ },
+ {
+  "id": "hw2n-lear-pinner",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "line": "Did you know, Edward Lear wrote a nonsense rhyme about a very thin old person of Pinner?",
+  "fact": "Edward Lear, the nonsense poet, wrote a limerick about a thin old person of Pinner, who was dressed in white and rolled up tight.",
+  "source": "Wikipedia: Pinner",
+  "year": 1872,
+  "topic": "books"
+ },
+ {
+  "id": "hw2n-beeton-woodridings",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Woodridings, Hatch End",
+  "points": [
+   [
+    51.601,
+    -0.3743,
+    600
+   ]
+  ],
+  "line": "Did you know, Mrs Beeton's Book of Household Management came out while she lived in Hatch End?",
+  "fact": "Mrs Beeton's Book of Household Management, the Victorian cookbook, came out while Isabella Beeton lived on the Woodridings estate in Hatch End.",
+  "source": "Wikipedia: Pinner",
+  "year": 1861,
+  "topic": "books"
+ },
+ {
+  "id": "hw2n-episode-six",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hatch End",
+  "points": [
+   [
+    51.601,
+    -0.3743,
+    600
+   ]
+  ],
+  "line": "Did you know, Deep Purple's bass player started out in a Hatch End band?",
+  "fact": "Roger Glover, bass player of the rock band Deep Purple, began his professional music career in Episode Six, a band based in Hatch End.",
+  "source": "Wikipedia: Hatch End",
+  "year": 1964,
+  "topic": "music"
+ },
+ {
+  "id": "hw2n-goring-bust",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bentley Priory, Stanmore",
+  "points": [
+   [
+    51.62665,
+    -0.33423,
+    400
+   ]
+  ],
+  "line": "Did you know, a bust of Hermann Göring was among the RAF's war trophies at Bentley Priory?",
+  "fact": "A bust of Hermann Göring, Hitler's air force chief, was among the trophies the RAF took from the German air force to Bentley Priory, Stanmore.",
+  "source": "Wikipedia: RAF Bentley Priory",
+  "year": 1945,
+  "topic": "war"
+ },
+ {
+  "id": "hw2n-heriot-wood",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Bentley Priory Nature Reserve, Stanmore",
+  "points": [
+   [
+    51.622,
+    -0.33,
+    600
+   ]
+  ],
+  "line": "Did you know, a Stanmore hornbeam wood probably goes back 11,500 years, to the last Ice Age?",
+  "fact": "Heriot Wood, a hornbeam wood in Bentley Priory Nature Reserve, Stanmore, probably goes back 11,500 years, to the end of the last Ice Age.",
+  "source": "Wikipedia: Bentley Priory Nature Reserve",
+  "year": -9500,
+  "topic": "nature"
+ },
+ {
+  "id": "hw2n-common-no-owner",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow Weald Common, Harrow Weald",
+  "points": [
+   [
+    51.624,
+    -0.346,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1973 no owner could be found for Harrow Weald Common?",
+  "fact": "In 1973 a government commissioner ruled that Harrow Weald Common, a stretch of woodland and heath, had no known owner.",
+  "source": "Wikipedia: Harrow Weald Common",
+  "year": 1973,
+  "topic": "law"
+ },
+ {
+  "id": "hw2n-gilbert-lemurs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Grim's Dyke, Harrow Weald",
+  "points": [
+   [
+    51.6232,
+    -0.3522,
+    300
+   ]
+  ],
+  "line": "Did you know, W. S. Gilbert kept lemurs and a lynx at his Harrow Weald home?",
+  "fact": "At Grim's Dyke, his Harrow Weald house, W. S. Gilbert of Gilbert and Sullivan kept monkeys, lemurs and a lynx as well as his farm animals.",
+  "source": "Wikipedia: Grim's Dyke",
+  "year": 1900,
+  "topic": "animals"
+ },
+ {
+  "id": "hw2n-skenelsby-118",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St John the Baptist churchyard, Pinner",
+  "points": [
+   [
+    51.5946,
+    -0.37888,
+    300
+   ]
+  ],
+  "line": "Did you know, a man buried in a Pinner churchyard was said to have lived to 118?",
+  "fact": "William Skenelsby, buried in the churchyard of St John the Baptist, Pinner, was said to have been 118 years old when he died.",
+  "source": "Wikipedia: St John the Baptist, Pinner",
+  "year": 1775,
+  "topic": "people"
+ },
+ {
+  "id": "hw2n-small-barn-canopy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Headstone Manor, Harrow",
+  "points": [
+   [
+    51.5947,
+    -0.35424,
+    300
+   ]
+  ],
+  "line": "Did you know, a burnt-out Harrow barn spent 20 years under a plastic canopy before it was restored?",
+  "fact": "The Small Barn at Headstone Manor, Harrow, nearly burnt down in the 1970s. Its charred frame sat under a plastic canopy for 20 years until restored.",
+  "source": "Wikipedia: Headstone Manor",
+  "year": 1975,
+  "topic": "buildings"
+ },
+ {
+  "id": "hw2n-kodak-museum",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kodak works, Wealdstone",
+  "points": [
+   [
+    51.5945,
+    -0.3458,
+    400
+   ]
+  ],
+  "line": "Did you know, Wealdstone's Kodak factory had its own museum of photography?",
+  "fact": "From 1927 the Kodak works in Wealdstone had its own museum of photography. When it shut in 1985 the collection went to a national museum in Bradford.",
+  "source": "Wikipedia: Kodak Harrow",
+  "year": 1927,
+  "topic": "science"
+ },
+ {
+  "id": "hw2n-court-ration-books",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow Crown Court, Wealdstone",
+  "points": [
+   [
+    51.5939,
+    -0.3399,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow Crown Court was built where theatre posters and ration books were printed?",
+  "fact": "Harrow Crown Court, finished in 1991 on Headstone Drive, was built on the site of a printing works that turned out theatre posters and ration books.",
+  "source": "Wikipedia: Harrow Crown Court",
+  "year": 1940,
+  "topic": "work"
+ },
+ {
+  "id": "hw2s-rayners-winehouse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rayners pub, Village Way East, Rayners Lane",
+  "points": [
+   [
+    51.57732,
+    -0.36945,
+    300
+   ]
+  ],
+  "line": "Did you know, the singer Amy Winehouse gave her first performance in a Rayners Lane pub?",
+  "fact": "Rayners, a pub built in 1937 on Village Way East in Rayners Lane, was where the singer Amy Winehouse gave her first performance.",
+  "source": "Wikipedia: Rayners, Rayners Lane",
+  "year": 2000,
+  "topic": "music"
+ },
+ {
+  "id": "hw2s-le-bon-porter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Northwick Park Hospital, Northwick Park",
+  "points": [
+   [
+    51.5755,
+    -0.3215,
+    400
+   ]
+  ],
+  "line": "Did you know, Duran Duran's singer Simon Le Bon once worked as a porter at Northwick Park Hospital?",
+  "fact": "Before he was lead singer of the band Duran Duran, Simon Le Bon worked as a porter in the operating theatres at Northwick Park Hospital in Harrow.",
+  "source": "Wikipedia: Northwick Park Hospital",
+  "year": 1979,
+  "topic": "music"
+ },
+ {
+  "id": "hw2s-jeeves-robot-nurse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northwick Park Hospital, Northwick Park",
+  "points": [
+   [
+    51.5755,
+    -0.3215,
+    400
+   ]
+  ],
+  "line": "Did you know, a robot nurse at Northwick Park Hospital failed its probation in 1997?",
+  "fact": "In 1996 Northwick Park Hospital in Harrow took on Jeeves, a robot nurse, which failed its probation six months later.",
+  "source": "Wikipedia: Northwick Park Hospital",
+  "year": 1996,
+  "topic": "science"
+ },
+ {
+  "id": "hw2s-st-marks-dickens",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mark's Hospital, Northwick Park",
+  "points": [
+   [
+    51.57583,
+    -0.32028,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles Dickens backed St Mark's, the bowel hospital, after its founder operated on him?",
+  "fact": "Charles Dickens backed St Mark's, a bowel hospital later moved to Northwick Park, after its founder treated him. He blamed too much time at his desk.",
+  "source": "Wikipedia: St Mark's Hospital",
+  "year": 1838,
+  "topic": "people"
+ },
+ {
+  "id": "hw2s-squash-harrow",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, the sport squash grew out of rackets at Harrow School around 1830?",
+  "fact": "The sport squash grew out of the game rackets at Harrow School, Harrow on the Hill, in about 1830.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1830,
+  "topic": "sport"
+ },
+ {
+  "id": "hw2s-lyon-roads",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, Harrow School's founder left more money to two roads than to his school?",
+  "fact": "John Lyon, the farmer who founded Harrow School, left most of his estate to keeping up the Harrow Road and Edgware Road. The school got far less.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1592,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-harrow-foreigners",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, Harrow School was founded to teach poor local boys for free?",
+  "fact": "Harrow School was founded to teach 30 poor boys of the parish free. By 1825 it had 17 of them and 219 fee-paying outsiders, called foreigners.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1825,
+  "topic": "people"
+ },
+ {
+  "id": "hw2s-charles-last-look",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Mary's Church, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    500
+   ]
+  ],
+  "line": "Did you know, Charles I stopped on Harrow on the Hill for a last look at London?",
+  "fact": "In April 1646 Charles I, on his way to surrender to the Scottish Army, stopped by St Mary's Church on Harrow on the Hill for a last look at London.",
+  "source": "Wikipedia: Harrow on the Hill",
+  "year": 1646,
+  "topic": "royals"
+ },
+ {
+  "id": "hw2s-st-marys-pilots",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's Church, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    400
+   ]
+  ],
+  "line": "Did you know, pilots flying into RAF Northolt found their way by a Harrow church?",
+  "fact": "From WWI on, pilots flying in to RAF Northolt, an air base, used St Mary's Church on Harrow on the Hill as a landmark to find their way.",
+  "source": "Wikipedia: St Mary's Church, Harrow on the Hill",
+  "year": 1915,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-byron-peachey-tomb",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's churchyard, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    300
+   ]
+  ],
+  "line": "Did you know, Lord Byron had a favourite tombstone in a Harrow churchyard?",
+  "fact": "As a Harrow schoolboy, Lord Byron liked to sit dreaming by the Peachey Tomb in St Mary's churchyard, Harrow on the Hill, and wrote a poem about it.",
+  "source": "Wikipedia: St Mary's Church, Harrow on the Hill",
+  "year": 1805,
+  "topic": "books"
+ },
+ {
+  "id": "hw2s-skipping-katie",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Anns Road, Harrow",
+  "points": [
+   [
+    51.5807,
+    -0.33654,
+    500
+   ]
+  ],
+  "line": "Did you know, a Harrow statue came from its sculptor watching his daughter skip?",
+  "fact": "Skipping Katie, a statue put up on St Anns Road, Harrow, in 1987, came from the sculptor James Butler watching his own daughter skip.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1987,
+  "topic": "art"
+ },
+ {
+  "id": "hw2s-harrowing-buses",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow bus station, Harrow",
+  "points": [
+   [
+    51.5801,
+    -0.3377,
+    500
+   ]
+  ],
+  "line": "Did you know, Harrow's own bus company of the 1980s was nicknamed Harrowing Buses?",
+  "fact": "In 1987 Harrow got its own red and cream bus company, Harrow Buses. It went so badly that the local press nicknamed it Harrowing Buses.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1987,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-st-georges-picturedrome",
+  "kind": "modern",
+  "score": 6,
+  "place": "St George's Shopping Centre, Harrow",
+  "points": [
+   [
+    51.5811,
+    -0.33924,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow's St George's shopping centre was built where an early cinema had been?",
+  "fact": "From 1910 to 1914 the Harrow Empire and Picturedrome, an early cinema, showed films on the site later taken by St George's shopping centre, Harrow.",
+  "source": "Wikipedia: St George's Shopping Centre, Harrow",
+  "year": 1910,
+  "topic": "film"
+ },
+ {
+  "id": "hw2s-kodak-mural",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow Civic Centre, Station Road, Harrow",
+  "points": [
+   [
+    51.5892,
+    -0.3343,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow Civic Centre had a mural made of nearly 1,000 photographic tiles?",
+  "fact": "In 1974 Harrow Civic Centre got the Kodak Mural, a picture made of nearly 1,000 tiles, each bearing a photograph of Harrow.",
+  "source": "Wikipedia: Harrow Civic Centre",
+  "year": 1974,
+  "topic": "art"
+ },
+ {
+  "id": "hw2s-harrow-manchester-trains",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Harrow-on-the-Hill station, Harrow",
+  "points": [
+   [
+    51.5794,
+    -0.337,
+    300
+   ]
+  ],
+  "line": "Did you know, trains once ran from Harrow-on-the-Hill station to Manchester?",
+  "fact": "From 1899 Harrow-on-the-Hill station had trains to Leicester, Nottingham and Manchester. Government rail cuts ended them in 1966.",
+  "source": "Wikipedia: Harrow-on-the-Hill station",
+  "year": 1899,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-rayners-lane-boom",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rayners Lane station, Rayners Lane",
+  "points": [
+   [
+    51.57511,
+    -0.37103,
+    300
+   ]
+  ],
+  "line": "Did you know, Rayners Lane station went from 22,000 passengers a year to 4 million in seven years?",
+  "fact": "Rayners Lane station went from 22,000 passengers a year in 1930 to 4 million in 1937, as house building took off around it.",
+  "source": "Wikipedia: Rayners Lane tube station",
+  "year": 1937,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-betjeman-vaughan-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Vaughan Road, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "line": "Did you know, John Betjeman filmed part of his 1973 documentary Metro-land on Vaughan Road, West Harrow?",
+  "fact": "In Metro-land, his 1973 documentary, the poet John Betjeman stood on Vaughan Road, West Harrow, musing on its houses at the foot of Harrow Hill.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1973,
+  "topic": "film"
+ },
+ {
+  "id": "hw2s-swaminarayan-vaughan-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Vaughan Road, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "line": "Did you know, a Kenton temple began on Vaughan Road, West Harrow, in 1976?",
+  "fact": "The Shri Kutch Satsang Swaminarayan Temple began on Vaughan Road, West Harrow, in 1976. It outgrew the site and moved to Kenton in 1996.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1976,
+  "topic": "religion"
+ },
+ {
+  "id": "hw2s-west-harrow-halt",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Harrow station, West Harrow",
+  "points": [
+   [
+    51.57972,
+    -0.35333,
+    300
+   ]
+  ],
+  "line": "Did you know, West Harrow got a station only after residents pressed the railway for one?",
+  "fact": "The railway ran through West Harrow from 1904 with no station. A small wooden one came in 1913, after landowners and residents pressed for it.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1913,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-st-peters-reopened",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Peter's Church, West Harrow",
+  "points": [
+   [
+    51.57699,
+    -0.35076,
+    300
+   ]
+  ],
+  "line": "Did you know, St Peter's Church in West Harrow closed in 1982 and was reopened by local people?",
+  "fact": "St Peter's Church, West Harrow, consecrated in 1913, shut in 1982 as its congregation shrank. A campaign by local residents got it reopened in 1989.",
+  "source": "Wikipedia: St Peter's Church, West Harrow",
+  "year": 1982,
+  "topic": "religion"
+ },
+ {
+  "id": "hw2s-jubilee-carriages",
+  "kind": "modern",
+  "score": 8,
+  "place": "South Harrow station sidings, South Harrow",
+  "points": [
+   [
+    51.56472,
+    -0.35222,
+    300
+   ]
+  ],
+  "line": "Did you know, retired Jubilee line carriages were stored at South Harrow for seventeen years?",
+  "fact": "South Harrow station's sidings held nine retired Jubilee line carriages from 1998 to 2015, longer than their 14 years in service.",
+  "source": "Wikipedia: South Harrow tube station",
+  "year": 1998,
+  "topic": "transport"
+ },
+ {
+  "id": "hw2s-roxeth-moated-manor",
+  "kind": "modern",
+  "score": 6,
+  "place": "Roxeth, South Harrow",
+  "points": [
+   [
+    51.568,
+    -0.348,
+    600
+   ]
+  ],
+  "line": "Did you know, a medieval moated manor stood in Roxeth until the mid-20th century?",
+  "fact": "A medieval manor house with a moat stood in Roxeth, south of Harrow on the Hill, until the mid-20th century. Its site became a council housing estate.",
+  "source": "Wikipedia: Roxeth",
+  "year": 1950,
+  "topic": "buildings"
+ },
+ {
+  "id": "hw2s-earlsmead-anderson",
+  "kind": "modern",
+  "score": 7,
+  "place": "Earlsmead, South Harrow",
+  "points": [
+   [
+    51.5584,
+    -0.3723,
+    400
+   ]
+  ],
+  "line": "Did you know, a Harrow football terrace was roofed with old Anderson shelters?",
+  "fact": "In 1947-48 Harrow Borough, the football club, roofed part of its Earlsmead ground in Roxeth with sheeting from old Anderson air-raid shelters.",
+  "source": "Wikipedia: Rogers Family Stadium",
+  "year": 1947,
+  "topic": "sport"
+ },
+ {
+  "id": "hw2s-lower-mead-stand",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lower Mead, Station Road, Harrow",
+  "points": [
+   [
+    51.58584,
+    -0.334,
+    300
+   ]
+  ],
+  "line": "Did you know, Wealdstone's main stand at Lower Mead was second-hand from Earlsfield?",
+  "fact": "Wealdstone Football Club's main stand at Lower Mead, its Harrow ground, was second-hand: bought in 1928 from another club's ground in Earlsfield.",
+  "source": "Wikipedia: Lower Mead",
+  "year": 1928,
+  "topic": "sport"
+ },
+ {
+  "id": "hw2s-kenton-coena",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Kenton",
+  "points": [
+   [
+    51.583,
+    -0.3032,
+    600
+   ]
+  ],
+  "line": "Did you know, Kenton is named after a Saxon called Coena?",
+  "fact": "Kenton, first recorded as Keninton in 1232, means the farm of Coena, a Saxon whose family once lived nearby.",
+  "source": "Wikipedia: Kenton, London",
+  "year": 1232,
+  "topic": "names"
+ },
+ {
+  "id": "hw2s-hooking-green",
+  "kind": "modern",
+  "score": 6,
+  "place": "North Harrow",
+  "points": [
+   [
+    51.58394,
+    -0.36324,
+    500
+   ]
+  ],
+  "line": "Did you know, North Harrow was called Hooking Green before its tube station came?",
+  "fact": "Before North Harrow tube station opened and a suburb grew around it, the area went by the name Hooking Green.",
+  "source": "Wikipedia: North Harrow",
+  "year": 1915,
+  "topic": "names"
+ },
+ {
+  "id": "hw2s-janet-hoare",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rayners Lane Baptist Church, Rayners Lane",
+  "points": [
+   [
+    51.5737,
+    -0.3735,
+    500
+   ]
+  ],
+  "line": "Did you know, Rayners Lane Baptist Church was dedicated to a young missionary who died in India?",
+  "fact": "Rayners Lane Baptist Church, founded in 1934, was dedicated to Janet Hoare, a missionary who died young in India. Her father was its first minister.",
+  "source": "Wikipedia: Rayners Lane",
+  "year": 1934,
+  "topic": "religion"
+ },
+ {
+  "id": "hw2s-rayners-grain-road",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Rayners Lane",
+  "points": [
+   [
+    51.5737,
+    -0.3735,
+    600
+   ]
+  ],
+  "line": "Did you know, Rayners Lane began as a nameless road carrying grain to a Pinner mill?",
+  "fact": "In medieval times the road later named Rayners Lane had no name. It linked Pinner and Roxeth, and carried grain to the mill on Pinner Green.",
+  "source": "Wikipedia: Rayners Lane",
+  "year": 1300,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2w-bowes-park-de-arcubus",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    600
+   ]
+  ],
+  "line": "Did you know, Bowes Park is named after a medieval family linked to a City of London church?",
+  "fact": "Bowes Park takes its name from the de Arcubus family, Latin for 'of the bows or arches', recorded there in 1274.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1274,
+  "topic": "names"
+ },
+ {
+  "id": "en2w-macadie-avometer-tin-chapel",
+  "kind": "modern",
+  "score": 7,
+  "place": "Shaftesbury Hall, Herbert Road, Bowes Park",
+  "points": [
+   [
+    51.601,
+    -0.114,
+    600
+   ]
+  ],
+  "line": "Did you know, the AVOmeter, an electrical meter, was put together in a tin chapel in Bowes Park?",
+  "fact": "Donald Macadie, who invented the AVOmeter, an electrical meter, rented Shaftesbury Hall, a tin chapel in Bowes Park, as the workshop to assemble it.",
+  "source": "Wikipedia: Bowes Park",
+  "year": 1923,
+  "topic": "invention"
+ },
+ {
+  "id": "en2w-broomfield-maternity",
+  "kind": "modern",
+  "score": 6,
+  "place": "Broomfield House, Broomfield Park, Palmers Green",
+  "points": [
+   [
+    51.6176,
+    -0.1172,
+    300
+   ]
+  ],
+  "line": "Did you know, a 16th-century Palmers Green mansion became Southgate's first maternity centre?",
+  "fact": "In 1917 Broomfield House, a 16th-century mansion in Broomfield Park, Palmers Green, became a maternity centre for Southgate's mothers.",
+  "source": "Wikipedia: Broomfield House",
+  "year": 1917,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2w-christ-church-berners-wilson",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ Church, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.6246,
+    -0.12797,
+    300
+   ]
+  ],
+  "line": "Did you know, one of the Church of England's first women priests once served at Christ Church, Southgate?",
+  "fact": "Angela Berners-Wilson, later one of the first women ordained priests in the Church of England, served at Christ Church, Southgate, from 1979 to 1982.",
+  "source": "Wikipedia: Christ Church, Southgate",
+  "year": 1979,
+  "topic": "religion"
+ },
+ {
+  "id": "en2w-christ-church-morris-st-matthew",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Christ Church, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.6246,
+    -0.12797,
+    300
+   ]
+  ],
+  "line": "Did you know, a William Morris window in Christ Church, Southgate, is reputedly a self-portrait?",
+  "fact": "A stained glass St Matthew in Christ Church, Southgate, made in 1861 by the designer William Morris, is reputedly a portrait of Morris himself.",
+  "source": "Wikipedia: Christ Church, Southgate",
+  "year": 1861,
+  "topic": "art"
+ },
+ {
+  "id": "en2w-christ-the-king-bosschaerts",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ the King, Bramley Road, Cockfosters",
+  "points": [
+   [
+    51.64518,
+    -0.13844,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cockfosters priory was designed by its founder, a monk who was secretary to a pope?",
+  "fact": "Christ the King, a 1940 concrete priory on Bramley Road, Cockfosters, was designed by its own founder, a Belgian monk.",
+  "source": "Wikipedia: Christ the King, Cockfosters",
+  "year": 1940,
+  "topic": "religion"
+ },
+ {
+  "id": "en2w-chickenshed-chicken-shed",
+  "kind": "modern",
+  "score": 7,
+  "place": "Chickenshed Theatre, Chase Side, Cockfosters",
+  "points": [
+   [
+    51.64464,
+    -0.14609,
+    500
+   ]
+  ],
+  "line": "Did you know, the Chickenshed theatre company really did begin in a chicken shed?",
+  "fact": "Chickenshed, a theatre company that started the idea of inclusive theatre, open to all, began in 1975 in a real chicken shed in Cockfosters.",
+  "source": "Wikipedia: Cockfosters",
+  "year": 1975,
+  "topic": "art"
+ },
+ {
+  "id": "en2w-cockfosters-cock-forester",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Cockfosters",
+  "points": [
+   [
+    51.6527,
+    -0.156,
+    600
+   ]
+  ],
+  "line": "Did you know, Cockfosters may be named after the home of a chief forester?",
+  "fact": "Cockfosters, a name recorded by 1524, may come from a house on Enfield Chase that was home to the 'cock forester', or chief forester.",
+  "source": "Wikipedia: Cockfosters",
+  "year": 1524,
+  "topic": "names"
+ },
+ {
+  "id": "en2w-cullands-grove-man-traps",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cullands Grove, Cannon Hill, Southgate",
+  "points": [
+   [
+    51.621,
+    -0.121,
+    300
+   ]
+  ],
+  "line": "Did you know, a Southgate mansion's auction once offered a fire engine and two 'humane man traps'?",
+  "fact": "When Cullands Grove, a lost Southgate mansion, was sold up in 1832, its 1,114 lots included a fire engine and two \"humane man traps\".",
+  "source": "Wikipedia: Cullands Grove",
+  "year": 1832,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2w-grovelands-chimneys",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Grovelands House, Grovelands Park, Southgate",
+  "points": [
+   [
+    51.6328,
+    -0.11528,
+    400
+   ]
+  ],
+  "line": "Did you know, a Southgate brewer bought up land so he wouldn't have to see other people's chimneys?",
+  "fact": "Walker Gray, a Quaker brewer, built Grovelands, a Southgate mansion, in 1797, then bought up the land around it to avoid seeing others' chimneys.",
+  "source": "Wikipedia: Grovelands Park",
+  "year": 1797,
+  "topic": "buildings"
+ },
+ {
+  "id": "en2w-grovelands-pinochet",
+  "kind": "modern",
+  "score": 8,
+  "place": "Grovelands House, Grovelands Park, Southgate",
+  "points": [
+   [
+    51.6328,
+    -0.11528,
+    400
+   ]
+  ],
+  "line": "Did you know, Chile's General Pinochet was held under house arrest at a Southgate mansion in 1998?",
+  "fact": "In 1998 General Augusto Pinochet, Chile's former ruler, was held under house arrest at Grovelands House, Southgate, while a patient at a clinic there.",
+  "source": "Wikipedia: Grovelands Park",
+  "year": 1998,
+  "topic": "politics"
+ },
+ {
+  "id": "en2w-hadley-wood-name-from-station",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Hadley Wood",
+  "points": [
+   [
+    51.662,
+    -0.17245,
+    600
+   ]
+  ],
+  "line": "Did you know, Hadley Wood took its name from a railway station a local farmer got built?",
+  "fact": "The name Hadley Wood began with its railway station, which a local farmer, Charles Jack, got the Great Northern Railway to open in the 1880s.",
+  "source": "Wikipedia: Hadley Wood",
+  "year": 1885,
+  "topic": "names"
+ },
+ {
+  "id": "en2w-christ-church-cockfosters-bells",
+  "kind": "modern",
+  "score": 6,
+  "place": "Christ Church, Chalk Lane, Cockfosters",
+  "points": [
+   [
+    51.6515,
+    -0.1509,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cockfosters church's tubular bells remember schoolboys killed in the First World War?",
+  "fact": "Tubular bells at Christ Church, Cockfosters, were put in as a memorial to old boys of Heddon Court, a local school, who died in the First World War.",
+  "source": "Wikipedia: Christ Church, Cockfosters",
+  "year": 1920,
+  "topic": "war"
+ },
+ {
+  "id": "en2w-new-southgate-station-asylum",
+  "kind": "victorian",
+  "score": 7,
+  "place": "New Southgate station, New Southgate",
+  "points": [
+   [
+    51.6142,
+    -0.1432,
+    500
+   ]
+  ],
+  "line": "Did you know, New Southgate station opened on magistrates' orders, to serve a new asylum?",
+  "fact": "New Southgate station opened in 1850 on the orders of Middlesex magistrates, who insisted trains stop daily for the new county asylum at Colney Hatch.",
+  "source": "Wikipedia: New Southgate railway station",
+  "year": 1850,
+  "topic": "transport"
+ },
+ {
+  "id": "en2w-jerome-millennium-green",
+  "kind": "modern",
+  "score": 6,
+  "place": "Millennium Green, Station Road, New Southgate",
+  "points": [
+   [
+    51.6136,
+    -0.1419,
+    500
+   ]
+  ],
+  "line": "Did you know, a boat statue in New Southgate honours the writer of Three Men in a Boat?",
+  "fact": "A boat statue and a dog mosaic on New Southgate's Millennium Green honour Jerome K Jerome, the writer of Three Men in a Boat, who once lived nearby.",
+  "source": "Wikipedia: New Southgate",
+  "year": 2000,
+  "topic": "books"
+ },
+ {
+  "id": "en2w-oakwood-park-ice-well",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Oakwood Park, Oakwood",
+  "points": [
+   [
+    51.641,
+    -0.121,
+    500
+   ]
+  ],
+  "line": "Did you know, Oakwood Park has kept the ice well of the lost house that gave it its name?",
+  "fact": "Oakwood Park in Oakwood kept the ice well of Oak Lodge, a lost Victorian merchant's house, long after the house itself was pulled down.",
+  "source": "Wikipedia: Oakwood Park, Enfield",
+  "year": 1868,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2w-slades-hill-hospital-doors",
+  "kind": "modern",
+  "score": 7,
+  "place": "Slades Hill army camp, Slades Hill, Enfield",
+  "points": [
+   [
+    51.65879,
+    -0.11234,
+    400
+   ]
+  ],
+  "line": "Did you know, Enfield's wartime guns were said to be loud enough to blast open a hospital's doors?",
+  "fact": "In the Second World War the anti-aircraft guns at Slades Hill, Enfield, were said to be so loud they blasted open Chase Farm Hospital's main doors.",
+  "source": "Wikipedia: Slades Hill army camp",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "en2w-southgate-station-free-ticket",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southgate station, Southgate",
+  "points": [
+   [
+    51.6323,
+    -0.12783,
+    300
+   ]
+  ],
+  "line": "Did you know, when Southgate tube station opened, locals got a free ride to Piccadilly Circus?",
+  "fact": "When Southgate tube station opened in 1933, people living nearby were given a free return ticket to Piccadilly Circus.",
+  "source": "Wikipedia: Southgate tube station",
+  "year": 1933,
+  "topic": "transport"
+ },
+ {
+  "id": "en2w-southgate-station-frankenstein",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southgate station, Southgate",
+  "points": [
+   [
+    51.6323,
+    -0.12783,
+    300
+   ]
+  ],
+  "line": "Did you know, Southgate tube station's rooftop light was made to look like something from Frankenstein's laboratory?",
+  "fact": "Southgate tube station, opened in 1933, was topped with a lit feature like a Tesla coil, made to look as if it came from Frankenstein's laboratory.",
+  "source": "Wikipedia: Southgate tube station",
+  "year": 1933,
+  "topic": "design"
+ },
+ {
+  "id": "en2w-southgate-south-gate",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Chase Road, Southgate",
+  "points": [
+   [
+    51.6316,
+    -0.1265,
+    600
+   ]
+  ],
+  "line": "Did you know, Southgate is named after a gate into the King's hunting ground?",
+  "fact": "Southgate began as the south gate of Enfield Chase, the King's hunting ground. Chase Road, north from the station, was once the avenue into it.",
+  "source": "Wikipedia: Southgate, London",
+  "year": 1400,
+  "topic": "names"
+ },
+ {
+  "id": "en2w-rising-sun-omnibus",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Rising Sun, Southgate",
+  "points": [
+   [
+    51.6316,
+    -0.1265,
+    600
+   ]
+  ],
+  "line": "Did you know, a Southgate pub was once the stop for a horse-drawn bus towards King's Cross?",
+  "fact": "Before the railways came, the Rising Sun, a Southgate pub, was where a horse-drawn bus set off for Colney Hatch, with links on to King's Cross.",
+  "source": "Wikipedia: Southgate, London",
+  "year": 1840,
+  "topic": "transport"
+ },
+ {
+  "id": "en2w-minchington-hall-nuns",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Minchington Hall, Southgate Green, Southgate",
+  "points": [
+   [
+    51.6244,
+    -0.1257,
+    300
+   ]
+  ],
+  "line": "Did you know, a lost Southgate mansion is thought to have been named after nuns?",
+  "fact": "Minchington Hall, a lost Southgate mansion, is believed to be named after nuns, myncen in Old English, who had a nunnery where Broomfield House is.",
+  "source": "Wikipedia: Minchington Hall",
+  "year": 1300,
+  "topic": "names"
+ },
+ {
+  "id": "en2w-trent-park-peenemunde",
+  "kind": "modern",
+  "score": 8,
+  "place": "Trent Park, Cockfosters",
+  "points": [
+   [
+    51.66,
+    -0.13444,
+    500
+   ]
+  ],
+  "line": "Did you know, a bugged chat at Trent Park led Bomber Command to a German rocket site?",
+  "fact": "In the Second World War a German general held at Trent Park, Cockfosters, talked about a rocket site at Peenemünde. Bomber Command then attacked it.",
+  "source": "Wikipedia: Trent Park",
+  "year": 1943,
+  "topic": "war"
+ },
+ {
+  "id": "en2w-southgate-cc-crowds",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Walker Cricket Ground, Waterfall Road, Southgate",
+  "points": [
+   [
+    51.62586,
+    -0.13036,
+    300
+   ]
+  ],
+  "line": "Did you know, up to 10,000 people came to Southgate to watch a family's cricket team?",
+  "fact": "In Victorian times crowds of up to 10,000 came to Southgate Cricket Club, in Southgate, to watch the Marylebone Cricket Club take on the home side.",
+  "source": "Wikipedia: Southgate Cricket Club",
+  "year": 1860,
+  "topic": "sport"
+ },
+ {
+  "id": "en2w-leavitt-train-to-cockfosters",
+  "kind": "modern",
+  "score": 6,
+  "place": "Cockfosters station, Cockfosters",
+  "points": [
+   [
+    51.65167,
+    -0.14889,
+    300
+   ]
+  ],
+  "line": "Did you know, a character in a David Leavitt novel is writing a book called The Train to Cockfosters?",
+  "fact": "Cockfosters tube station appears in While England Sleeps, a novel by the American writer David Leavitt, whose hero writes The Train to Cockfosters.",
+  "source": "Wikipedia: Cockfosters tube station",
+  "year": 1993,
+  "topic": "books"
+ },
+ {
+  "id": "en2e-brimsdown-beckham-rovers",
+  "kind": "modern",
+  "score": 7,
+  "place": "Goldsdown Park, Brimsdown",
+  "points": [
+   [
+    51.6596,
+    -0.0255,
+    600
+   ]
+  ],
+  "line": "Did you know, David Beckham played youth football for a club in Brimsdown, Enfield?",
+  "fact": "David Beckham joined Brimsdown Rovers, a Brimsdown football club in Enfield, at 14 and played in its youth side.",
+  "source": "Wikipedia: Brimsdown",
+  "year": 1989,
+  "topic": "sport"
+ },
+ {
+  "id": "en2e-brimsdown-name-low-down",
+  "kind": "medieval",
+  "score": 5,
+  "place": "Brimsdown",
+  "points": [
+   [
+    51.6596,
+    -0.0255,
+    600
+   ]
+  ],
+  "line": "Did you know, Brimsdown's name calls it a hill, though it barely rises above the Lea?",
+  "fact": "Brimsdown, recorded as Grymesdoun in 1420, ends in down, an old word for a hill, though it sits only about 5 metres above the River Lea.",
+  "source": "Wikipedia: Brimsdown",
+  "year": 1420,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-deephams-works-railway",
+  "kind": "modern",
+  "score": 6,
+  "place": "Deephams Sewage Treatment Works, Edmonton",
+  "points": [
+   [
+    51.6255,
+    -0.0391,
+    400
+   ]
+  ],
+  "line": "Did you know, Edmonton's sewage works once ran its own railway?",
+  "fact": "Deephams sewage works by Picketts Lock, Edmonton, ran its own little railway from the 1920s until about 1968, with six engines over its life.",
+  "source": "Wikipedia: Deephams Sewage Treatment Works",
+  "year": 1925,
+  "topic": "transport"
+ },
+ {
+  "id": "en2e-ecopark-greenpeace-chimney",
+  "kind": "modern",
+  "score": 6,
+  "place": "Edmonton EcoPark, Edmonton",
+  "points": [
+   [
+    51.6158,
+    -0.0414,
+    350
+   ]
+  ],
+  "line": "Did you know, Greenpeace protesters once shut down Edmonton's incinerator from the top of its chimney?",
+  "fact": "In October 2000 Greenpeace protesters climbed and occupied the chimney of Edmonton EcoPark, a waste incinerator, shutting it down for four days.",
+  "source": "Wikipedia: Edmonton EcoPark",
+  "year": 2000,
+  "topic": "politics"
+ },
+ {
+  "id": "en2e-wright-almshouses-widows",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Wright's Almshouses, Hertford Road, Enfield Highway",
+  "points": [
+   [
+    51.662,
+    -0.041,
+    500
+   ]
+  ],
+  "line": "Did you know, an Enfield Highway terrace was built in 1847 for six poor widows?",
+  "fact": "In 1847 Charles Wright built free homes on Hertford Road, Enfield Highway, for six poor widows over sixty, each given a ton of coal every winter.",
+  "source": "Wikipedia: Enfield Highway",
+  "year": 1847,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2e-enfield-highway-cocksmiths-end",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Hertford Road, Enfield Highway",
+  "points": [
+   [
+    51.662,
+    -0.041,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Highway was once known as Cocksmiths End?",
+  "fact": "In 1572 the hamlet along Hertford Road at Enfield Highway, in Enfield, was recorded under a different name: Cocksmiths End.",
+  "source": "Wikipedia: Enfield Highway",
+  "year": 1572,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-enfield-lock-station-ordnance-factory",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Enfield Lock station, Enfield Lock",
+  "points": [
+   [
+    51.6709,
+    -0.0284,
+    300
+   ]
+  ],
+  "line": "Did you know, Enfield Lock station's first name was Ordnance Factory?",
+  "fact": "Enfield Lock station opened in 1855 as Ordnance Factory, after the Royal Small Arms Factory, the rifle works it served. It was renamed in 1886.",
+  "source": "Wikipedia: Enfield Lock railway station",
+  "year": 1855,
+  "topic": "transport"
+ },
+ {
+  "id": "en2e-enfield-wash-horsepoolstones",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Hertford Road, Enfield Wash",
+  "points": [
+   [
+    51.6688,
+    -0.0396,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Wash was once called Horsepoolstones?",
+  "fact": "Enfield Wash, where Hertford Road crosses Turkey Brook, was known as Horsepoolstones, road and hamlet alike, until the 18th century.",
+  "source": "Wikipedia: Enfield Wash",
+  "year": 1700,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-lee-last-tug-vassal",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lee Navigation, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.0325,
+    600
+   ]
+  ],
+  "line": "Did you know, by 1980 only one tug worked the Lee regularly, towing timber to Edmonton?",
+  "fact": "By 1980 just one tug, the Vassal, worked the Lee Navigation regularly, towing two barges of timber at a time from Bow to Hahn's Wharf, Edmonton.",
+  "source": "Wikipedia: Lee Navigation",
+  "year": 1980,
+  "topic": "work"
+ },
+ {
+  "id": "en2e-picketts-lock-national-stadium",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lee Valley Leisure Complex, Picketts Lock",
+  "points": [
+   [
+    51.6307,
+    -0.0377,
+    500
+   ]
+  ],
+  "line": "Did you know, the 2005 World Athletics Championships were meant to be held at Picketts Lock?",
+  "fact": "In 2000 Picketts Lock, Edmonton, was picked for a 43,000-seat national stadium for the 2005 World Athletics Championships. It was scrapped in 2001.",
+  "source": "Wikipedia: Picketts Lock",
+  "year": 2000,
+  "topic": "sport"
+ },
+ {
+  "id": "en2e-picketts-lock-picot-marsh",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Pickett's Lock, Picketts Lock",
+  "points": [
+   [
+    51.6261,
+    -0.03245,
+    300
+   ]
+  ],
+  "line": "Did you know, Picketts Lock is named after a medieval family called 'of the marsh'?",
+  "fact": "Pickett's Lock in Edmonton is named after the Picot family. Their forebear Picot de Marisco, 'of the marsh', was recorded there in the 13th century.",
+  "source": "Wikipedia: Pickett's Lock (lock)",
+  "year": 1250,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-ponders-end-two-brewers-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "Two Brewers site, High Street, Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.04319,
+    500
+   ]
+  ],
+  "line": "Did you know, a Ponders End pub was destroyed by a bomb in the Blitz?",
+  "fact": "On 30 September 1940 a German bomb hit the Two Brewers, a Ponders End pub, killing 20 people sheltering in its basement. The pub was never rebuilt.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "en2e-ponders-end-ediswan-lamp",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Ediswan factory, Lee Navigation, Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.03002,
+    500
+   ]
+  ],
+  "line": "Did you know, a Ponders End lamp factory also made mechanical pianos?",
+  "fact": "The Ediswan factory at Ponders End, known locally as The Lamp, made electric lamps, but also mechanical pianos and butter makers.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1882,
+  "topic": "work"
+ },
+ {
+  "id": "en2e-ponders-end-chas-dave",
+  "kind": "modern",
+  "score": 6,
+  "place": "Ponders End",
+  "points": [
+   [
+    51.642,
+    -0.04319,
+    600
+   ]
+  ],
+  "line": "Did you know, Chas and Dave once sang about a Ponders End allotments club?",
+  "fact": "The singing duo Chas and Dave put a track called Ponders End Allotments Club on their 1975 album One Fing 'n' Annuver.",
+  "source": "Wikipedia: Ponders End",
+  "year": 1975,
+  "topic": "music"
+ },
+ {
+  "id": "en2e-wrights-mill-reservoir-electric",
+  "kind": "modern",
+  "score": 7,
+  "place": "Wright's Flour Mill, Wharf Road, Ponders End",
+  "points": [
+   [
+    51.6425,
+    -0.0329,
+    300
+   ]
+  ],
+  "line": "Did you know, building a reservoir cut off the water that drove a Ponders End mill?",
+  "fact": "In 1913 building the King George V Reservoir cut off the water that drove Wright's Flour Mill, Ponders End. Its machinery went electric.",
+  "source": "Wikipedia: Wright's Flour Mill",
+  "year": 1913,
+  "topic": "work"
+ },
+ {
+  "id": "en2e-rammey-marsh-bee-orchids",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rammey Marsh, Enfield Lock",
+  "points": [
+   [
+    51.6755,
+    -0.0161,
+    500
+   ]
+  ],
+  "line": "Did you know, old gravel pits at Enfield Lock grew a colony of over 5000 wild orchids?",
+  "fact": "Rammey Marsh by Enfield Lock was dug for gravel, then filled with landfill. It went on to hold a colony of over 5000 bee orchids, a wild flower.",
+  "source": "Wikipedia: Rammey Marsh",
+  "year": 1950,
+  "topic": "nature"
+ },
+ {
+  "id": "en2e-rammey-marsh-rams",
+  "kind": "tudor",
+  "score": 5,
+  "place": "Rammey Marsh, Enfield Lock",
+  "points": [
+   [
+    51.6755,
+    -0.0161,
+    500
+   ]
+  ],
+  "line": "Did you know, Rammey Marsh at Enfield Lock is probably named after rams?",
+  "fact": "Rammey Marsh by Enfield Lock, written Ramhey in 1538, is probably named for a dry island in the marsh where rams were put to graze.",
+  "source": "Wikipedia: Rammey Marsh",
+  "year": 1538,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-salmons-brook-salemon",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Salmons Brook, Edmonton",
+  "points": [
+   [
+    51.609,
+    -0.044,
+    400
+   ]
+  ],
+  "line": "Did you know, Edmonton's Salmons Brook was probably named after a local family, not the fish?",
+  "fact": "Salmons Brook in Edmonton is probably not named after the fish, but after the family of John Salemon of Edmonton, recorded in 1274.",
+  "source": "Wikipedia: Salmons Brook",
+  "year": 1274,
+  "topic": "names"
+ },
+ {
+  "id": "en2e-southbury-station-trams",
+  "kind": "modern",
+  "score": 7,
+  "place": "Southbury station, Southbury Road, Enfield",
+  "points": [
+   [
+    51.6484,
+    -0.053,
+    300
+   ]
+  ],
+  "line": "Did you know, trams put Southbury station out of business in 1909?",
+  "fact": "When trams reached Waltham Cross in 1904, Southbury station in Enfield, then called Churchbury, lost its passengers. It closed in 1909.",
+  "source": "Wikipedia: Southbury railway station",
+  "year": 1909,
+  "topic": "transport"
+ },
+ {
+  "id": "en2e-rsaf-american-machine-shop",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Royal Small Arms Factory, Enfield Lock",
+  "points": [
+   [
+    51.6735,
+    -0.0285,
+    500
+   ]
+  ],
+  "line": "Did you know, Enfield Lock's rifle factory copied American mass production in 1856?",
+  "fact": "In 1856 the Royal Small Arms Factory at Enfield Lock copied American mass production. By 1860 it was making about 1,700 rifles a week.",
+  "source": "Wikipedia: Royal Small Arms Factory",
+  "year": 1856,
+  "topic": "invention"
+ },
+ {
+  "id": "en2e-lee-enfield-machine-guns",
+  "kind": "modern",
+  "score": 8,
+  "place": "Royal Small Arms Factory, Enfield Lock",
+  "points": [
+   [
+    51.6735,
+    -0.0285,
+    500
+   ]
+  ],
+  "line": "Did you know, a rifle partly designed in Enfield fired so fast that Germans mistook it for machine guns?",
+  "fact": "In the First World War, British troops fired the Lee–Enfield rifle, designed partly in Enfield, so fast that German attackers reported machine guns.",
+  "source": "Wikipedia: Lee-Enfield",
+  "year": 1914,
+  "topic": "war"
+ },
+ {
+  "id": "en2mn-enfield-palace-panelled-room",
+  "kind": "modern",
+  "score": 7,
+  "place": "Gentleman's Row, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    500
+   ]
+  ],
+  "line": "Did you know, a room from Enfield's lost manor house was rebuilt inside a house on Gentleman's Row?",
+  "fact": "When the last of Enfield Palace, an old manor house, was cleared in 1928 for a department store, its panelled room went to a house on Gentleman's Row.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1928,
+  "topic": "buildings"
+ },
+ {
+  "id": "en2mn-market-never-revived",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Market Place, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1858 a writer predicted Enfield's medieval market would never come back?",
+  "fact": "In 1858 a local writer said Enfield's market, granted by Edward I in 1303, would probably never be revived. It was trading again by the 1870s.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1858,
+  "topic": "shops"
+ },
+ {
+  "id": "en2mn-enfield-fair-suppressed",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Market Place, Enfield",
+  "points": [
+   [
+    51.65222,
+    -0.08083,
+    300
+   ]
+  ],
+  "line": "Did you know, Enfield's September fair was shut down in 1869 after local traders and clergy complained?",
+  "fact": "Enfield's September fair, held under a 1303 charter, was abolished in 1869 after local traders and clergy said it bred immorality and disorder.",
+  "source": "Wikipedia: Enfield, London",
+  "year": 1869,
+  "topic": "traditions"
+ },
+ {
+  "id": "en2mn-disraeli-station-house",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Enfield Town station, Enfield Town",
+  "points": [
+   [
+    51.6516,
+    -0.0792,
+    250
+   ]
+  ],
+  "line": "Did you know, Benjamin Disraeli's father is said to have been born on the site of Enfield Town station?",
+  "fact": "Isaac D'Israeli, Benjamin Disraeli's father, is said to have been born in a 17th-century house that stood where Enfield Town station is.",
+  "source": "Wikipedia: Enfield Town railway station",
+  "year": 1766,
+  "topic": "people"
+ },
+ {
+  "id": "en2mn-burleigh-house-mayoe",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Burleigh Way, Church Street, Enfield",
+  "points": [
+   [
+    51.653,
+    -0.083,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1600s lawyer used legal tricks to take an Enfield merchant's house?",
+  "fact": "In the mid-1600s the lawyer James Mayoe used legal manoeuvring to take an indebted merchant's Enfield house, and built Burleigh House on its site.",
+  "source": "Wikipedia: Burleigh House, Enfield",
+  "year": 1650,
+  "topic": "law"
+ },
+ {
+  "id": "en2mn-chase-farm-orphanage",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Chase Farm Hospital, The Ridgeway, Gordon Hill",
+  "points": [
+   [
+    51.667,
+    -0.103,
+    350
+   ]
+  ],
+  "line": "Did you know, Chase Farm Hospital in Enfield began as an orphanage for the poor?",
+  "fact": "Chase Farm Hospital in Gordon Hill, Enfield, began in 1886 as an orphanage for the poor. Its clock tower building was the orphanage's main block.",
+  "source": "Wikipedia: Chase Farm Hospital",
+  "year": 1886,
+  "topic": "everyday"
+ },
+ {
+  "id": "en2mn-karloff-enfield-grammar",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Enfield Grammar School, Enfield Town",
+  "points": [
+   [
+    51.6531,
+    -0.0831,
+    300
+   ]
+  ],
+  "line": "Did you know, the actor Boris Karloff was a pupil at Enfield Grammar School?",
+  "fact": "The actor Boris Karloff was a pupil at Enfield Grammar School, a boys' school by the market place in Enfield Town, under his real name, William Pratt.",
+  "source": "Wikipedia: Enfield Grammar School",
+  "year": 1900,
+  "topic": "film"
+ },
+ {
+  "id": "en2mn-uvedale-rival-school",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Enfield Grammar School, Enfield Town",
+  "points": [
+   [
+    51.6531,
+    -0.0831,
+    300
+   ]
+  ],
+  "line": "Did you know, a headmaster of Enfield Grammar School opened a rival school while keeping his job?",
+  "fact": "In about 1660 Robert Uvedale, head of Enfield Grammar School, opened a rival fee-paying boarding school, the Palace School, without leaving his post.",
+  "source": "Wikipedia: Enfield Grammar School",
+  "year": 1660,
+  "topic": "people"
+ },
+ {
+  "id": "en2mn-old-park-soldiers-wages",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Enfield Old Park, Grange Park",
+  "points": [
+   [
+    51.6493,
+    -0.103,
+    600
+   ]
+  ],
+  "line": "Did you know, Enfield Old Park was handed to soldiers in place of their unpaid wages?",
+  "fact": "Under Oliver Cromwell, Enfield Old Park, a deer park listed in the Domesday Book, went to parliamentary soldiers in place of their overdue wages.",
+  "source": "Wikipedia: Enfield Old Park",
+  "year": 1655,
+  "topic": "politics"
+ },
+ {
+  "id": "en2mn-forty-hill-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Forty Hill",
+  "points": [
+   [
+    51.6657,
+    -0.06727,
+    600
+   ]
+  ],
+  "line": "Did you know, Forty Hill's name has nothing to do with the number forty?",
+  "fact": "Forty Hill has nothing to do with the number forty. Its name comes from Fortey, meaning an island of higher ground in the River Lea marshes.",
+  "source": "Wikipedia: Forty Hill",
+  "year": 1350,
+  "topic": "names"
+ },
+ {
+  "id": "en2mn-forty-hill-valley-floor",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Forty Hill",
+  "points": [
+   [
+    51.6657,
+    -0.06727,
+    600
+   ]
+  ],
+  "line": "Did you know, Forty Hill was once the bottom of the River Lea's valley?",
+  "fact": "Some 400,000 years ago Forty Hill was the floor of the River Lea's valley. River gravel protected its clay while the land around it wore away.",
+  "source": "Wikipedia: Forty Hill",
+  "year": -400000,
+  "topic": "nature"
+ },
+ {
+  "id": "en2mn-elsyng-rediscovered",
+  "kind": "modern",
+  "score": 7,
+  "place": "Elsyng Palace site, Forty Hall, Forty Hill",
+  "points": [
+   [
+    51.6723,
+    -0.06558,
+    350
+   ]
+  ],
+  "line": "Did you know, Elsyng, a Tudor palace Henry VIII used in Enfield, was lost until the 1960s?",
+  "fact": "Elsyng Palace, where Henry VIII hunted, vanished so fully that its site in Forty Hall's grounds was only found in the 1960s, by local archaeologists.",
+  "source": "Wikipedia: Elsyng Palace",
+  "year": 1960,
+  "topic": "ancient"
+ },
+ {
+  "id": "en2mn-elsyng-theobalds",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Elsyng Palace site, Forty Hall, Forty Hill",
+  "points": [
+   [
+    51.6723,
+    -0.06558,
+    350
+   ]
+  ],
+  "line": "Did you know, James I pulled down part of Elsyng Palace in Enfield to extend another house?",
+  "fact": "In 1608 James I had Elsyng, a Tudor palace in Enfield, partly pulled down and its materials used to extend Theobalds, a house nearby he preferred.",
+  "source": "Wikipedia: Elsyng Palace",
+  "year": 1608,
+  "topic": "royals"
+ },
+ {
+  "id": "en2mn-bowles-lunatic-asylum",
+  "kind": "modern",
+  "score": 6,
+  "place": "Myddelton House, Bulls Cross",
+  "points": [
+   [
+    51.675,
+    -0.06104,
+    300
+   ]
+  ],
+  "line": "Did you know, a noted gardener called one corner of his Bulls Cross garden the Lunatic Asylum?",
+  "fact": "The plantsman Edward Augustus Bowles put his oddest plants in a part of his Myddelton House garden, in Bulls Cross, that he called The Lunatic Asylum.",
+  "source": "Wikipedia: Myddelton House",
+  "year": 1910,
+  "topic": "nature"
+ },
+ {
+  "id": "en2mn-frances-perry-capel-manor",
+  "kind": "modern",
+  "score": 5,
+  "place": "Capel Manor, Bulls Cross",
+  "points": [
+   [
+    51.6785,
+    -0.0655,
+    500
+   ]
+  ],
+  "line": "Did you know, a local gardener, Frances Perry, turned Capel Manor into a gardening college?",
+  "fact": "Capel Manor, a run-down Enfield estate, became a gardening college in 1968 thanks to Frances Perry, a local horticulturist. It began with 15 students.",
+  "source": "Wikipedia: Capel Manor",
+  "year": 1968,
+  "topic": "people"
+ },
+ {
+  "id": "en2mn-bosanquet-googly",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lavender Hill Cemetery, Cedar Road, Enfield",
+  "points": [
+   [
+    51.66694,
+    -0.095,
+    300
+   ]
+  ],
+  "line": "Did you know, the cricketer who invented the googly is buried in an Enfield cemetery?",
+  "fact": "Bernard Bosanquet, the cricketer who invented the googly, a deceptive bowling tactic, is buried in Lavender Hill Cemetery, Enfield.",
+  "source": "Wikipedia: Lavender Hill Cemetery",
+  "year": 1936,
+  "topic": "sport"
+ },
+ {
+  "id": "en2mn-crews-hill-glasshouses",
+  "kind": "modern",
+  "score": 6,
+  "place": "Crews Hill",
+  "points": [
+   [
+    51.6788,
+    -0.097,
+    600
+   ]
+  ],
+  "line": "Did you know, the garden centres of Crews Hill began as glasshouses feeding London?",
+  "fact": "Crews Hill's garden centres grew out of glasshouses, nicknamed Britain's horticultural mile, that sent London cut flowers, pot plants and vegetables.",
+  "source": "Wikipedia: Crews Hill",
+  "year": 1950,
+  "topic": "work"
+ },
+ {
+  "id": "en2mn-john-white-lightning",
+  "kind": "modern",
+  "score": 7,
+  "place": "Crews Hill Golf Course, Crews Hill",
+  "points": [
+   [
+    51.6788,
+    -0.097,
+    600
+   ]
+  ],
+  "line": "Did you know, a Tottenham Hotspur footballer was killed by lightning on a Crews Hill golf course?",
+  "fact": "In July 1964 John White, a Tottenham Hotspur and Scotland footballer, was killed by lightning while sheltering under a tree on Crews Hill Golf Course.",
+  "source": "Wikipedia: Crews Hill",
+  "year": 1964,
+  "topic": "sport"
+ },
+ {
+  "id": "en2mn-chase-black-act",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Enfield Chase",
+  "points": [
+   [
+    51.6559,
+    -0.09793,
+    600
+   ]
+  ],
+  "line": "Did you know, lobbying from Enfield Chase helped bring in a 1723 law that made poaching punishable by death?",
+  "fact": "The rangers of Enfield Chase, a vast hunting common, were a major force behind the Black Act of 1723, a law making even poaching punishable by death.",
+  "source": "Wikipedia: Enfield Chase",
+  "year": 1723,
+  "topic": "law"
+ },
+ {
+  "id": "en2mn-chase-enclosure-poor",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Enfield Chase",
+  "points": [
+   [
+    51.6559,
+    -0.09793,
+    600
+   ]
+  ],
+  "line": "Did you know, when Enfield Chase was fenced off in 1777, the poor got no compensation?",
+  "fact": "When Enfield Chase, a vast common, was fenced off for farms in 1777, wealthier users were paid off. The poor lost grazing and wood rights for nothing.",
+  "source": "Wikipedia: Enfield Chase",
+  "year": 1777,
+  "topic": "politics"
+ },
+ {
+  "id": "en2mn-qeii-stadium-olympians",
+  "kind": "modern",
+  "score": 6,
+  "place": "Queen Elizabeth II Stadium, Enfield",
+  "points": [
+   [
+    51.65917,
+    -0.06389,
+    300
+   ]
+  ],
+  "line": "Did you know, three Olympic champions trained at an athletics stadium in Enfield?",
+  "fact": "Enfield's Queen Elizabeth II Stadium, finished in 1953, was a training track for Olympic champions Sebastian Coe, Daley Thompson and Linford Christie.",
+  "source": "Wikipedia: Queen Elizabeth II Stadium (Enfield)",
+  "year": 1980,
+  "topic": "sport"
+ },
+ {
+  "id": "en2mn-worlds-end-name",
+  "kind": "georgian",
+  "score": 6,
+  "place": "World's End, Enfield",
+  "points": [
+   [
+    51.6458,
+    -0.10917,
+    600
+   ]
+  ],
+  "line": "Did you know, World's End in Enfield is named after a remote farm on a parish boundary?",
+  "fact": "World's End in Enfield takes its playful name from a farm set up in 1777 in a remote spot on the boundary between Enfield and Edmonton parishes.",
+  "source": "Wikipedia: World's End, Enfield",
+  "year": 1777,
+  "topic": "names"
+ },
+ {
+  "id": "en2ms-all-saints-brick-churchwardens",
+  "kind": "georgian",
+  "score": 7,
+  "place": "All Saints' Church, Church Street, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.06581,
+    300
+   ]
+  ],
+  "line": "Did you know, a historian blamed the brick casing on Edmonton's medieval church on its churchwardens' trades?",
+  "fact": "In 1772 All Saints', Edmonton's medieval church, was cased in brick. A historian blamed its two churchwardens: a bricklayer and a carpenter.",
+  "source": "Wikipedia: All Saints' Church, Edmonton",
+  "year": 1772,
+  "topic": "buildings"
+ },
+ {
+  "id": "en2ms-alcazar-boxing-skating",
+  "kind": "modern",
+  "score": 6,
+  "place": "Alcazar, Fore Street, Edmonton",
+  "points": [
+   [
+    51.61554,
+    -0.06442,
+    300
+   ]
+  ],
+  "line": "Did you know, an Edmonton cinema also staged boxing, wrestling and roller skating?",
+  "fact": "The Alcazar, a 1913 cinema with a Moorish front on Fore Street, Edmonton, also staged boxing, wrestling and roller skating, with seats for 1,700.",
+  "source": "Wikipedia: Alcazar, Edmonton",
+  "year": 1913,
+  "topic": "sport"
+ },
+ {
+  "id": "en2ms-bush-hill-park-boer-war",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Bush Hill Park",
+  "points": [
+   [
+    51.6429,
+    -0.0736,
+    600
+   ]
+  ],
+  "line": "Did you know, the Boer War rescued Bush Hill Park's half-built housing estate?",
+  "fact": "Bush Hill Park's housing estate stalled when its developer went bust in 1887. It revived in the Boer War, as Enfield's rifle factory grew.",
+  "source": "Wikipedia: Bush Hill Park",
+  "year": 1887,
+  "topic": "buildings"
+ },
+ {
+  "id": "en2ms-st-stephens-missing-spire",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Stephen's Church, Park Avenue, Bush Hill Park",
+  "points": [
+   [
+    51.64188,
+    -0.07845,
+    300
+   ]
+  ],
+  "line": "Did you know, a Bush Hill Park church never got its planned 170ft spire?",
+  "fact": "St Stephen's, a Bush Hill Park church, was designed with a 170ft tower and spire to be a landmark for miles. Only the tower's bottom stage was built.",
+  "source": "Wikipedia: St Stephen's Church, Bush Hill Park",
+  "year": 1916,
+  "topic": "buildings"
+ },
+ {
+  "id": "en2ms-intimate-theatre-bbc-plays",
+  "kind": "modern",
+  "score": 6,
+  "place": "Intimate Theatre, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.6241,
+    -0.1029,
+    300
+   ]
+  ],
+  "line": "Did you know, the BBC televised 14 plays from a Palmers Green church hall in the 1940s?",
+  "fact": "In the late 1940s the BBC broadcast 14 plays on television from the Intimate Theatre, a church hall stage on Green Lanes, Palmers Green.",
+  "source": "Wikipedia: Intimate Theatre",
+  "year": 1948,
+  "topic": "film"
+ },
+ {
+  "id": "en2ms-north-mid-margaret-bromhall",
+  "kind": "modern",
+  "score": 7,
+  "place": "North Middlesex Hospital, Edmonton",
+  "points": [
+   [
+    51.61306,
+    -0.075,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton hospital put a woman in charge of its radiotherapy department in 1934?",
+  "fact": "In 1934 Edmonton's North Middlesex Hospital put Margaret Bromhall in charge of radiotherapy, one of the first such posts in a British hospital.",
+  "source": "Wikipedia: North Middlesex University Hospital",
+  "year": 1934,
+  "topic": "science"
+ },
+ {
+  "id": "en2ms-palmers-green-station-fields",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Palmers Green station, Aldermans Hill, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    500
+   ]
+  ],
+  "line": "Did you know, Palmers Green station opened half a mile from the nearest houses?",
+  "fact": "When Palmers Green station opened in 1871, the nearest houses were half a mile away. The area's landowners refused to sell for building until 1902.",
+  "source": "Wikipedia: Palmers Green",
+  "year": 1871,
+  "topic": "transport"
+ },
+ {
+  "id": "en2ms-palmers-greek",
+  "kind": "modern",
+  "score": 7,
+  "place": "Palmers Green",
+  "points": [
+   [
+    51.6147,
+    -0.10559,
+    600
+   ]
+  ],
+  "line": "Did you know, Palmers Green's Greek Cypriot community earned it the nickname Palmers Greek?",
+  "fact": "Palmers Green, a north London suburb, drew so many Greek Cypriots that it earned the nicknames Little Cyprus and Palmers Greek.",
+  "source": "Wikipedia: Oakthorpe Park",
+  "year": 2011,
+  "topic": "people"
+ },
+ {
+  "id": "en2ms-stevie-smith-avondale-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Avondale Road, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    500
+   ]
+  ],
+  "line": "Did you know, the poet Stevie Smith lived in the same Palmers Green house from 1905 to 1971?",
+  "fact": "The poet and novelist Stevie Smith lived in one Palmers Green house, 3 Avondale Road, from 1905 until she died in 1971.",
+  "source": "Wikipedia: Palmers Green",
+  "year": 1905,
+  "topic": "books"
+ },
+ {
+  "id": "en2ms-fox-horse-bus",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Fox, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.62046,
+    -0.1065,
+    300
+   ]
+  ],
+  "line": "Did you know, a Palmers Green pub was the terminus of a horse-drawn bus into London?",
+  "fact": "Before motor cars, the Fox, a Palmers Green pub, was the end of the line for a horse-drawn bus to London, run by the Davey family, its landlords.",
+  "source": "Wikipedia: The Fox, Palmers Green",
+  "year": 1890,
+  "topic": "transport"
+ },
+ {
+  "id": "en2ms-river-lea-broomfield-park",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Broomfield Park, Palmers Green",
+  "points": [
+   [
+    51.6178,
+    -0.1092,
+    600
+   ]
+  ],
+  "line": "Did you know, the River Lea once flowed past Broomfield Park in Palmers Green?",
+  "fact": "400,000 years ago, as an ice sheet retreated, the River Lea ran by the site of Broomfield Park, Palmers Green. It has crept east ever since.",
+  "source": "Wikipedia: Pymmes Brook",
+  "year": -400000,
+  "topic": "nature"
+ },
+ {
+  "id": "en2ms-the-angel-nickname",
+  "kind": "modern",
+  "score": 6,
+  "place": "Fore Street, Upper Edmonton",
+  "points": [
+   [
+    51.614,
+    -0.066,
+    500
+   ]
+  ],
+  "line": "Did you know, Upper Edmonton's nickname, The Angel, came from a pub demolished in 1968?",
+  "fact": "Upper Edmonton's Fore Street shops got the nickname The Angel from a pub of that name, knocked down in 1968 for North Circular Road improvements.",
+  "source": "Wikipedia: Upper Edmonton",
+  "year": 1968,
+  "topic": "names"
+ },
+ {
+  "id": "en2ms-robert-cecil-honeymoon",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Pymmes Park, Edmonton",
+  "points": [
+   [
+    51.61537,
+    -0.06971,
+    300
+   ]
+  ],
+  "line": "Did you know, Elizabeth I's future Secretary of State spent his honeymoon in Edmonton?",
+  "fact": "In 1589 Robert Cecil, later Elizabeth I's Secretary of State, spent his honeymoon at Pymmes, a private estate that became Pymmes Park, Edmonton.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1589,
+  "topic": "people"
+ },
+ {
+  "id": "en2ms-st-monica-builder-priest",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Monica's Church, Green Lanes, Palmers Green",
+  "points": [
+   [
+    51.6242,
+    -0.1025,
+    300
+   ]
+  ],
+  "line": "Did you know, a builder turned priest got a Palmers Green church built in two years?",
+  "fact": "St Monica's, a Palmers Green Catholic church, went up in just two years because its priest had been a builder and used his building trade contacts.",
+  "source": "Wikipedia: St Monica's Church, Palmers Green",
+  "year": 1914,
+  "topic": "religion"
+ },
+ {
+  "id": "en2ms-st-pauls-gas-lighting",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Paul's Church, Church Hill, Winchmore Hill",
+  "points": [
+   [
+    51.63545,
+    -0.10587,
+    300
+   ]
+  ],
+  "line": "Did you know, a Winchmore Hill church had gas lights 15 years before the village did?",
+  "fact": "St Paul's, an 1820s church on Church Hill, Winchmore Hill, got gas lighting in 1864, 15 years before the village's streets were lit by gas.",
+  "source": "Wikipedia: St Paul's Church, Winchmore Hill",
+  "year": 1864,
+  "topic": "invention"
+ },
+ {
+  "id": "en2ms-green-dragon-gallows",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Green Dragon, Green Lanes, Winchmore Hill",
+  "points": [
+   [
+    51.6339,
+    -0.099,
+    600
+   ]
+  ],
+  "line": "Did you know, a Winchmore Hill pub moved because a gallows for highwaymen stood by its door?",
+  "fact": "The Green Dragon, a Winchmore Hill pub, had gallows by its front door for hanging highwaymen. They stayed up so long that the pub moved away.",
+  "source": "Wikipedia: Winchmore Hill",
+  "year": 1780,
+  "topic": "crime"
+ },
+ {
+  "id": "en2ms-luke-howard-quaker-burial",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Quaker Meeting House, Winchmore Hill",
+  "points": [
+   [
+    51.6339,
+    -0.099,
+    500
+   ]
+  ],
+  "line": "Did you know, the father of modern meteorology was buried in Winchmore Hill?",
+  "fact": "Luke Howard, the father of modern meteorology, the science of weather, was buried at Winchmore Hill's Quaker Meeting House, founded in 1688.",
+  "source": "Wikipedia: Winchmore Hill",
+  "year": 1864,
+  "topic": "science"
+ },
+ {
+  "id": "en2ms-latymer-red-cross",
+  "kind": "stuart",
+  "score": 6,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, Latymer School's first pupils had to wear a red cross on their sleeves?",
+  "fact": "Edward Latymer, a lawyer, left money in 1624 to school and clothe eight poor Edmonton boys. His will said they must wear a red cross on their sleeves.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1624,
+  "topic": "traditions"
+ },
+ {
+  "id": "en2ms-latymer-glider-poles",
+  "kind": "modern",
+  "score": 7,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton school planted poles in its playing fields to stop gliders landing?",
+  "fact": "In the Second World War the Latymer School in Edmonton dug trenches across its playing fields and put up tall poles to stop enemy gliders landing.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "en2ms-latymer-choir-24-hours",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Latymer School, Haselbury Road, Edmonton",
+  "points": [
+   [
+    51.625,
+    -0.0744,
+    400
+   ]
+  ],
+  "line": "Did you know, an Edmonton school choir sang for 24 hours straight in 1974?",
+  "fact": "In 1974 the choir of the Latymer School, Edmonton, sang for 24 hours straight to fund a North American tour. It got into the Guinness Book of Records.",
+  "source": "Wikipedia: The Latymer School",
+  "year": 1974,
+  "topic": "music"
+ },
+ {
+  "id": "en2ms-merry-devil-of-edmonton",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Edmonton",
+  "points": [
+   [
+    51.6154,
+    -0.0708,
+    600
+   ]
+  ],
+  "line": "Did you know, around 1600 a play about a wizard from Edmonton was staged in London?",
+  "fact": "In about 1600 London audiences saw The Merry Devil of Edmonton, a play about a wizard living in Edmonton, then a village known for the supernatural.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1600,
+  "topic": "books"
+ },
+ {
+  "id": "en2ms-marie-lloyd-last-show",
+  "kind": "modern",
+  "score": 7,
+  "place": "Empire Music Hall, Edmonton",
+  "points": [
+   [
+    51.6242,
+    -0.0614,
+    600
+   ]
+  ],
+  "line": "Did you know, the music hall star Marie Lloyd gave her last performance in Edmonton?",
+  "fact": "The music hall star Marie Lloyd's last show was at the Empire Music Hall, Edmonton, in 1922. She fell ill on stage and died days later.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1922,
+  "topic": "music"
+ },
+ {
+  "id": "en2ms-john-gilpin-bell-inn",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Bell Inn site, Fore Street, Upper Edmonton",
+  "points": [
+   [
+    51.614,
+    -0.066,
+    500
+   ]
+  ],
+  "line": "Did you know, a runaway horse in a 1782 comic poem bolted past an Edmonton inn?",
+  "fact": "In William Cowper's 1782 comic poem, John Gilpin's runaway horse bolts past Edmonton's Bell Inn, where he was meant to mark his wedding anniversary.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1782,
+  "topic": "books"
+ },
+ {
+  "id": "en2ms-keats-surgeon-apprentice",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Keats Parade, Church Street, Edmonton",
+  "points": [
+   [
+    51.6258,
+    -0.06581,
+    500
+   ]
+  ],
+  "line": "Did you know, the poet John Keats trained as a surgeon's apprentice in Edmonton?",
+  "fact": "Before he was a poet, John Keats spent 1810 to 1816 as a surgeon's apprentice on Church Street, Edmonton.",
+  "source": "Wikipedia: Edmonton, London",
+  "year": 1810,
+  "topic": "books"
  }
 ]

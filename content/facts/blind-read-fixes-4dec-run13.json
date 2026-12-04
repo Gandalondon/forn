@@ -1,0 +1,409 @@
+{
+ "run": "4 Dec 04:17 extra area run 13 (Harrow area 46, Enfield area 47)",
+ "pre_gate_drops": [
+  {
+   "id": "hw2n-pinner-fair-rides",
+   "fact": "Pinner Fair has run every year since Edward III granted it in 1336. When the pandemic stopped it in 2020, rides that didn't work were put up instead.",
+   "reason": "too recent (2020 pandemic)"
+  },
+  {
+   "id": "hw2s-pinochet-patient",
+   "fact": "In January 2000 Northwick Park Hospital in Harrow treated General Augusto Pinochet, who was then fighting extradition for murder and torture.",
+   "reason": "second Pinochet card (Grovelands kept)"
+  },
+  {
+   "id": "en2w-winehouse-stevens-schools",
+   "fact": "The singers Amy Winehouse and Rachel Stevens, of the pop group S Club 7, both went to Osidge Primary and then Ashmole School in Southgate.",
+   "reason": "school trivia of living and recent singers, second Winehouse card"
+  },
+  {
+   "id": "en2w-camlet-moat-camelot",
+   "fact": "Camlet Moat, a moated island in Trent Park, Cockfosters, takes its name from Camelot, worn down over time. It appears in local records from 1440.",
+   "reason": "point unknown (no article point; Trent Park house point is about 1km off)"
+  },
+  {
+   "id": "en2e-ponders-end-perrin-wives",
+   "fact": "In the sitcom The Fall and Rise of Reggie Perrin, Uncle Percy explains that his six previous wives all died and were buried at Ponders End.",
+   "reason": "a sitcom joke line, why does it matter (rule 4)"
+  },
+  {
+   "id": "en2e-freezywater-v1-teacher",
+   "fact": "In World War II a V1 flying bomb aimed at the Royal Small Arms Factory hit Chesterfield School, Freezywater, killing a teacher looking for her pupils.",
+   "reason": "grim: a single named-role civilian death"
+  },
+  {
+   "id": "en2mn-amy-winehouse-chase-farm",
+   "fact": "The singer Amy Winehouse was born in 1983 at Chase Farm Hospital in Gordon Hill, Enfield.",
+   "reason": "birth trivia, third Winehouse card"
+  }
+ ],
+ "blind_read": [
+  {
+   "id": "hw2n-aa-calls",
+   "action": "rewritten",
+   "before": "From the 1950s the AA, the motoring group, had an office on The Broadway, Stanmore, taking up to 3,000 calls a day. A Sainsbury's replaced it in 1999.",
+   "after": "From the 1950s the AA, the motoring group, had a four-storey office on The Broadway, Stanmore, that handled up to 3,000 calls a day."
+  },
+  {
+   "id": "hw2n-hall-frankenstein",
+   "action": "rewritten",
+   "before": "Stanmore Hall, an 1840s gothic castle on Wood Lane, was a location for the horror film Frankenstein Must Be Destroyed and the TV series The Avengers.",
+   "after": "Stanmore Hall, an 1840s gothic castle on Wood Lane, was a location for the horror film Frankenstein Must Be Destroyed and the 1960s TV series The Avengers."
+  },
+  {
+   "id": "hw2n-lost-st-marys",
+   "action": "rewritten",
+   "before": "St Mary's, Stanmore's old village church on Old Church Lane, was taken down after 1632. A single tomb from it survived in a local back garden.",
+   "after": "St Mary's, Stanmore's first village church on Old Church Lane, was replaced in 1632 and later taken down. By the late 1900s one tomb survived, in a back garden."
+  },
+  {
+   "id": "hw2n-bernays-dump",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "At a 1959 dinner held in honour of the Bernays Institute, a Stanmore hall, Harrow's mayor called it an eyesore and a dump, and vowed to replace it."
+  },
+  {
+   "id": "hw2n-brockley-rhyme",
+   "action": "dropped",
+   "reason": "blind read: garbled rhyme, Pennywell unknown",
+   "fact": "A rhyme said no heart could think what lay between Brockley Hill, Stanmore, and Pennywell, taken to mean Roman treasure."
+  },
+  {
+   "id": "hw2n-cannons-eclipse",
+   "action": "dropped",
+   "reason": "blind read: O'Kelly and Eclipse unexplained, weak",
+   "fact": "Canons, a villa built in 1760 where the Duke of Chandos's palace had been razed, later belonged to Dennis O’Kelly, owner of the racehorse Eclipse."
+  },
+  {
+   "id": "hw2n-pope-timon",
+   "action": "rewritten",
+   "before": "The poet Alexander Pope's Of Taste, mocking a showy lord's villa, was taken as a dig at Cannons, the Duke of Chandos's palace. Pope apologised.",
+   "after": "The poet Alexander Pope's poem Of Taste, mocking a showy lord's villa, was taken as a dig at Cannons, the Duke of Chandos's palace. Pope apologised."
+  },
+  {
+   "id": "hw2n-nlcs-camden",
+   "action": "rewritten",
+   "before": "Frances Buss, a pioneer of girls' education, started North London Collegiate in Camden Town in 1850. In 1940 it moved to a duke's old estate, Canons.",
+   "after": "North London Collegiate, the girls' school Frances Buss founded in Camden Town in 1850, moved in 1940 to Canons, on the site of a duke's palace."
+  },
+  {
+   "id": "hw2n-chandos-anthems",
+   "action": "rewritten",
+   "before": "Handel's Chandos Anthems, written for the Duke of Chandos, are thought to have been first performed at St Lawrence's Church, Little Stanmore.",
+   "after": "The composer Handel's Chandos Anthems, church music for the Duke of Chandos, are believed to have been first performed at St Lawrence's, Little Stanmore."
+  },
+  {
+   "id": "hw2n-beeton-woodridings",
+   "action": "rewritten",
+   "before": "Isabella Beeton, known as Mrs Beeton, lived on the Woodridings estate in Hatch End from 1856 to 1862, when her Book of Household Management came out.",
+   "after": "Isabella Beeton wrote Mrs Beeton's Book of Household Management, the Victorian cookery bible, while living on the Woodridings estate in Hatch End."
+  },
+  {
+   "id": "hw2n-czech-wellington",
+   "action": "dropped",
+   "reason": "blind read: grim, a fatal crash at the centre",
+   "fact": "In 1940 a lost Wellington bomber flown by Czechoslovak airmen hit a balloon cable at Bentley Priory, Stanmore, killing five of its six crew."
+  },
+  {
+   "id": "hw2n-goring-bust",
+   "action": "rewritten",
+   "before": "A bust of Hermann Göring was among the trophies the RAF took from the German air force after World War II and kept at Bentley Priory, Stanmore.",
+   "after": "A bust of Hermann Göring, Hitler's air force chief, was among the trophies the RAF took from the German air force and kept at Bentley Priory, Stanmore."
+  },
+  {
+   "id": "hw2n-common-no-owner",
+   "action": "rewritten",
+   "before": "In 1973 the Chief Commons Commissioner ruled that Harrow Weald Common, a stretch of woodland and heath once haunted by highwaymen, had no known owner.",
+   "after": "In 1973 a government commissioner ruled that Harrow Weald Common, a stretch of woodland and heath, had no known owner."
+  },
+  {
+   "id": "hw2n-grims-ditch-phone",
+   "action": "dropped",
+   "reason": "blind read: confusing, digits not in source",
+   "fact": "Grim's Ditch, an ancient Harrow Weald earthwork, named Stanmore's telephone exchange, a legacy kept in the first three digits of many local landlines."
+  },
+  {
+   "id": "hw2n-pinner-house-army",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "From 1924 Pinner House on Church Lane belonged to George Glanfield, a wholesale clothier whose firm made the British Army's clothing in World War I."
+  },
+  {
+   "id": "hw2s-le-bon-porter",
+   "action": "rewritten",
+   "before": "Before he was lead singer of the band Duran Duran, Simon Le Bon had a job as a theatre porter at Northwick Park Hospital in Harrow.",
+   "after": "Before he was lead singer of the band Duran Duran, Simon Le Bon worked as a porter in the operating theatres at Northwick Park Hospital in Harrow."
+  },
+  {
+   "id": "hw2s-st-marks-dickens",
+   "action": "rewritten",
+   "before": "Charles Dickens backed St Mark's, a bowel hospital later moved to Northwick Park, after its founder operated on him. He blamed too much desk work.",
+   "after": "Charles Dickens backed St Mark's, a bowel hospital later moved to Northwick Park, after its founder treated him. He blamed too much sitting at his desk."
+  },
+  {
+   "id": "hw2s-squash-harrow",
+   "action": "rewritten",
+   "before": "The sport squash was born at Harrow School in about 1830, as a spin-off of the game rackets. Its first name was Squasher.",
+   "after": "The sport squash grew out of the game rackets at Harrow School, Harrow on the Hill, in about 1830."
+  },
+  {
+   "id": "hw2s-st-anns-schools",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The St Anns shopping centre in Harrow, opened in 1987, was built where two schools had stood: Heathfield School for Girls and Greenhill School."
+  },
+  {
+   "id": "hw2s-st-georges-picturedrome",
+   "action": "rewritten",
+   "before": "Harrow's St George's shopping centre replaced Adam's, a furniture shop. From 1910 to 1914 that building was the Harrow Empire and Picturedrome cinema.",
+   "after": "From 1910 to 1914 the Harrow Empire and Picturedrome, an early cinema, showed films on the site later taken by St George's shopping centre, Harrow."
+  },
+  {
+   "id": "hw2s-school-for-scoundrels",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "A car dealer on Pinner Road, Harrow, was a location for School for Scoundrels, a 1960 comedy film."
+  },
+  {
+   "id": "hw2s-harrow-manchester-trains",
+   "action": "rewritten",
+   "before": "From 1899 Harrow-on-the-Hill station had trains to Leicester, Nottingham and Manchester. The Beeching cuts ended them in 1966.",
+   "after": "From 1899 Harrow-on-the-Hill station had trains to Leicester, Nottingham and Manchester. Government rail cuts ended them in 1966."
+  },
+  {
+   "id": "hw2s-betjeman-vaughan-road",
+   "action": "rewritten",
+   "before": "In Metro-land, his 1973 documentary, John Betjeman stood on Vaughan Road, West Harrow, musing on its houses at the foot of Harrow Hill.",
+   "after": "In Metro-land, his 1973 documentary, the poet John Betjeman stood on Vaughan Road, West Harrow, musing on its houses at the foot of Harrow Hill."
+  },
+  {
+   "id": "hw2s-west-harrow-halt",
+   "action": "rewritten",
+   "before": "The railway ran through West Harrow from 1904 with no station. A wooden halt came in 1913, after landowners and residents pressed for one.",
+   "after": "The railway ran through West Harrow from 1904 with no station. A small wooden one came in 1913, after landowners and residents pressed for it."
+  },
+  {
+   "id": "hw2s-koch-bird-cottage",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The nature sound recordist Ludwig Koch made his home at Bird Cottage, 39 Walton Avenue, South Harrow."
+  },
+  {
+   "id": "hw2s-roxeth-rooks-heath",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "Roxeth, the old hamlet below Harrow on the Hill, is thought to be named after Rooks Heath. Heath reached to Sudbury until the early 19th century."
+  },
+  {
+   "id": "hw2s-dabbs-field-battle",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "A forgotten battle is believed to have been fought around 850 AD on Dabbs Field in Roxeth, where Earlsmead football ground was built."
+  },
+  {
+   "id": "hw2s-lower-mead-stand",
+   "action": "rewritten",
+   "before": "Wealdstone Football Club's main stand at Lower Mead, its Harrow ground, was second-hand. It came in 1928 from Summerstown F.C. in Earlsfield.",
+   "after": "Wealdstone Football Club's main stand at Lower Mead, its Harrow ground, was second-hand: bought in 1928 from another club's ground in Earlsfield."
+  },
+  {
+   "id": "hw2s-st-panteleimon",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "St Panteleimon, a Greek Orthodox church on Kenton Road, began in 1932 as a mission church of St Mary's. Orthodox worshippers used it from 1989."
+  },
+  {
+   "id": "hw2s-harrow-mosque",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "Harrow Central Mosque began in 1985 in a house at 36 Station Road. In 2011 a purpose-built mosque replaced it next door, at number 34."
+  },
+  {
+   "id": "en2w-bowes-park-de-arcubus",
+   "action": "rewritten",
+   "before": "Bowes Park is named after the de Arcubus family, Latin for 'of the bows or arches', and many of them lived around St Mary-le-Bow, a City church.",
+   "after": "Bowes Park takes its name from the de Arcubus family, Latin for 'of the bows or arches', recorded there in 1274."
+  },
+  {
+   "id": "en2w-broomfield-maternity",
+   "action": "rewritten",
+   "before": "In 1917 Broomfield House, a 16th-century mansion in Broomfield Park, Palmers Green, became home to Southgate's first maternity centre.",
+   "after": "In 1917 Broomfield House, a 16th-century mansion in Broomfield Park, Palmers Green, became a maternity centre for Southgate's mothers."
+  },
+  {
+   "id": "en2w-chickenshed-chicken-shed",
+   "action": "rewritten",
+   "before": "Chickenshed, a theatre company in Cockfosters, began in 1975 in a chicken shed. It went on to pioneer the idea of inclusive theatre.",
+   "after": "Chickenshed, a theatre company that started the idea of inclusive theatre, open to all, began in 1975 in a real chicken shed in Cockfosters."
+  },
+  {
+   "id": "en2w-grovelands-pinochet",
+   "action": "rewritten",
+   "before": "In 1998 General Augusto Pinochet was first kept under house arrest at Grovelands House, Southgate, while he was a patient at the Priory Hospital.",
+   "after": "In 1998 General Augusto Pinochet, Chile's former ruler, was held under house arrest at Grovelands House, Southgate, while a patient at the Priory Hospital."
+  },
+  {
+   "id": "en2w-oakwood-park-ice-well",
+   "action": "rewritten",
+   "before": "Oakwood Park has kept the ice well of Oak Lodge, the merchant's house it was named after. The house was pulled down after the First World War.",
+   "after": "Oakwood Park in Oakwood kept the ice well of Oak Lodge, a lost Victorian merchant's house, long after the house itself was pulled down."
+  },
+  {
+   "id": "en2w-south-lodge-lake",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The lake at Lakeside was once the garden lake of South Lodge, one of the three lodges in Enfield Chase, the royal hunting ground."
+  },
+  {
+   "id": "en2w-slades-hill-hospital-doors",
+   "action": "rewritten",
+   "before": "The anti-aircraft guns on Hog Hill, Slades Hill, Enfield, were said to be so loud they blasted open the main doors of nearby Chase Farm Hospital.",
+   "after": "In the Second World War the anti-aircraft guns at Slades Hill, Enfield, were said to be so loud they blasted open Chase Farm Hospital's main doors."
+  },
+  {
+   "id": "en2w-rising-sun-omnibus",
+   "action": "rewritten",
+   "before": "Before the railways came, the Rising Sun, a Southgate pub, was the end of a horse-drawn bus route to Colney Hatch, and from there to King's Cross.",
+   "after": "Before the railways came, the Rising Sun, a Southgate pub, was where a horse-drawn bus set off for Colney Hatch, with links on to King's Cross."
+  },
+  {
+   "id": "en2w-trent-park-peenemunde",
+   "action": "rewritten",
+   "before": "At Trent Park, Cockfosters, a captured German general was overheard talking about rocket work at Peenemünde. Bomber Command then attacked the site.",
+   "after": "In the Second World War a captured German general held at Trent Park, Cockfosters, talked about a rocket site at Peenemünde. Bomber Command attacked it."
+  },
+  {
+   "id": "en2w-arnos-grove-midhurst-lodge",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The architect Charles Holden based Arnos Grove tube station's round ticket hall on a groundsman's lodge at Midhurst Sanatorium, said his assistant."
+  },
+  {
+   "id": "en2w-southgate-cc-crowds",
+   "action": "rewritten",
+   "before": "When the Marylebone Cricket Club visited Southgate Cricket Club, founded by the Walker brothers in 1855, crowds of up to 10,000 came to watch.",
+   "after": "In Victorian times crowds of up to 10,000 came to Southgate Cricket Club, in Southgate, to watch the Marylebone Cricket Club take on the home side."
+  },
+  {
+   "id": "en2w-beech-hill-park-russell",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "Beech Hill Park, a 1781 mansion in Hadley Wood, was built by Francis Russell on land he received for surveying the break-up of Enfield Chase."
+  },
+  {
+   "id": "en2e-angel-road-first-names",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "Angel Road station opened in 1840 as Edmonton, though it stood away from Edmonton village. It became Water Lane in 1849, then Angel Road in 1864."
+  },
+  {
+   "id": "en2e-ss-brimsdown-collier",
+   "action": "dropped",
+   "reason": "blind read: confusing point",
+   "fact": "In 1951 a coastal coal ship was named SS Brimsdown after Brimsdown Power Station. She was never meant to sail the Lee Navigation, the canal beside it."
+  },
+  {
+   "id": "en2e-deephams-works-railway",
+   "action": "rewritten",
+   "before": "Deephams sewage works by Picketts Lock, Edmonton, had its own railway from the 1920s to about 1968. Two of its engines were saved by private owners.",
+   "after": "Deephams sewage works by Picketts Lock, Edmonton, ran its own little railway from the 1920s until about 1968, with six engines over its life."
+  },
+  {
+   "id": "en2e-lee-conservancy-police",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The Lee Conservancy Board, set up in 1868 to run the River Lee, had its own police force, which merged into the British Transport Police in 1948."
+  },
+  {
+   "id": "en2e-rammey-marsh-rams",
+   "action": "rewritten",
+   "before": "Rammey Marsh by Enfield Lock, Ramhey in 1538, probably means an island of dry ground in the marsh where rams were put out to graze.",
+   "after": "Rammey Marsh by Enfield Lock, written Ramhey in 1538, is probably named for a dry island in the marsh where rams were put to graze."
+  },
+  {
+   "id": "en2e-st-james-rotting-roof",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "St James', a church on Hertford Road, Enfield Highway, opened in 1831. By 1841 its heavy roof was threatening to fall in, as the beam ends rotted."
+  },
+  {
+   "id": "en2e-st-john-pulpit-wife",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The pictures on the pulpit of St John the Evangelist, a 1905 church in Upper Edmonton, were painted by the wife of its architect."
+  },
+  {
+   "id": "en2e-rsaf-american-machine-shop",
+   "action": "rewritten",
+   "before": "In 1856 the Royal Small Arms Factory at Enfield Lock built a machine shop on American mass-production lines. By 1860 it averaged 1,744 rifles a week.",
+   "after": "In 1856 the Royal Small Arms Factory at Enfield Lock copied American mass production. By 1860 it was making about 1,700 rifles a week."
+  },
+  {
+   "id": "en2e-rsaf-government-row",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "Government Row, a terrace of cottages at Enfield Lock, was put up between two watercourses for workers at the Royal Small Arms Factory."
+  },
+  {
+   "id": "en2e-lee-enfield-machine-guns",
+   "action": "rewritten",
+   "before": "In the First World War, riflemen with the Lee–Enfield rifle, partly designed in Enfield, fired so fast that Germans reported facing machine guns.",
+   "after": "In the First World War, British troops fired the Lee–Enfield rifle, designed partly in Enfield, so fast that German attackers reported machine guns."
+  },
+  {
+   "id": "en2mn-rialto-cinema-burleigh",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "The Rialto Cinema opened in 1920 on the site of Burleigh House, a demolished Enfield house. As the Granada, it closed in 1971 and became a bingo hall."
+  },
+  {
+   "id": "en2mn-john-white-lightning",
+   "action": "rewritten",
+   "before": "In July 1964 John White, a Tottenham Hotspur and Scotland footballer, was struck dead by lightning sheltering under a tree at Crews Hill Golf Course.",
+   "after": "In July 1964 John White, a Tottenham Hotspur and Scotland footballer, was killed by lightning while sheltering under a tree on Crews Hill Golf Course."
+  },
+  {
+   "id": "en2mn-trinity-church-air-raid",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "In the Second World War the basement of Enfield's Methodist church, at Church Street and Gentlemen's Row, was an Air Raid Precautions control centre."
+  },
+  {
+   "id": "en2mn-beggars-hollow-brook-capture",
+   "action": "dropped",
+   "reason": "blind read: dull or weak (rule 4)",
+   "fact": "At Beggars Hollow, near the Rose and Crown pub in Clay Hill, Turkey Brook once broke through a low ridge and changed course to join Cuffley Brook."
+  },
+  {
+   "id": "en2ms-intimate-theatre-bbc-plays",
+   "action": "rewritten",
+   "before": "After the war the BBC broadcast 14 plays on television from the Intimate Theatre, a church hall stage on Green Lanes, Palmers Green.",
+   "after": "In the late 1940s the BBC broadcast 14 plays on television from the Intimate Theatre, a church hall stage on Green Lanes, Palmers Green."
+  },
+  {
+   "id": "en2ms-st-monica-builder-priest",
+   "action": "rewritten",
+   "before": "Patrick Gallagher, a County Mayo builder turned priest, used his trade contacts to build St Monica's, a Palmers Green Catholic church, in two years.",
+   "after": "St Monica's, a Palmers Green Catholic church, went up in just two years because its priest had been a builder and used his building trade contacts."
+  },
+  {
+   "id": "en2ms-green-dragon-gallows",
+   "action": "rewritten",
+   "before": "The Green Dragon, a Winchmore Hill pub on Green Lanes, had gallows by its door for highwaymen caught nearby. They stood so long the pub moved.",
+   "after": "The Green Dragon, a Winchmore Hill pub, had gallows by its front door for hanging highwaymen. They stayed up so long that the pub moved away."
+  },
+  {
+   "id": "en2ms-winchmore-hill-railway-deaths",
+   "action": "dropped",
+   "reason": "blind read: garbled and thin, deaths",
+   "fact": "In building the railway line through Winchmore Hill, opened in 1871, the hard terrain cost five workers their lives."
+  },
+  {
+   "id": "en2ms-keats-surgeon-apprentice",
+   "action": "rewritten",
+   "before": "The poet John Keats was a surgeon's apprentice on Church Street, Edmonton, from 1810 to 1816. The house made way for shops, Keats Parade, in 1931.",
+   "after": "Before he was a poet, John Keats spent 1810 to 1816 as a surgeon's apprentice on Church Street, Edmonton."
+  }
+ ],
+ "flagged": "61 of 177 (34%): 35 rewritten, 26 dropped"
+}

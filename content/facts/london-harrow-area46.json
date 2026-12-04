@@ -1,0 +1,1140 @@
+[
+ {
+  "id": "hw2n-aa-calls",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Broadway, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the AA once handled up to 3,000 calls a day on The Broadway, Stanmore?",
+  "fact": "From the 1950s the AA, the motoring group, had a four-storey office on The Broadway, Stanmore, that handled up to 3,000 calls a day.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1955,
+  "topic": "work",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-hall-frankenstein",
+  "kind": "modern",
+  "score": 6,
+  "place": "Stanmore Hall, Wood Lane, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a mock castle in Stanmore was a set for a Frankenstein film?",
+  "fact": "Stanmore Hall, an 1840s gothic castle on Wood Lane, was a set for the horror film Frankenstein Must Be Destroyed and the 1960s TV series The Avengers.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1969,
+  "topic": "film",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-hollond-creche",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Stanmore Hall, Wood Lane, Stanmore",
+  "points": [
+   [
+    51.617,
+    -0.325,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a woman from a Stanmore castle founded one of London's first crèches?",
+  "fact": "Ellen Hollond, who lived at Stanmore Hall, a gothic castle on Wood Lane, founded one of London's first crèches, where small children were minded.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1850,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-attlee-heywood",
+  "kind": "modern",
+  "score": 6,
+  "place": "London Road, Stanmore",
+  "points": [
+   [
+    51.6208,
+    -0.29889,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Clement Attlee lived in a big villa on London Road, Stanmore?",
+  "fact": "Clement Attlee, Labour's post-war Prime Minister, lived in Heywood, a large villa on London Road, Stanmore, later replaced by Heywood House flats.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1940,
+  "topic": "politics",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-lost-st-marys",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Old Church Lane, Stanmore",
+  "points": [
+   [
+    51.61611,
+    -0.31556,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the last trace of Stanmore's first church was a tomb in a back garden?",
+  "fact": "St Mary's, Stanmore's first church, on Old Church Lane, was replaced in 1632 and later taken down. By the late 1900s one tomb was left, in a garden.",
+  "source": "Wikipedia: St John the Evangelist, Great Stanmore",
+  "year": 1632,
+  "topic": "religion",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-unroofed-church",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St John the Evangelist, Stanmore",
+  "points": [
+   [
+    51.61611,
+    -0.31556,
+    300
+   ]
+  ],
+  "line": "Did you know, Stanmore's old brick church became a ruin because its roof was pulled off?",
+  "fact": "Stanmore's 1632 brick church was made a ruin on purpose. After the new St John the Evangelist was built beside it in 1850, its roof was pulled off.",
+  "source": "Wikipedia: Stanmore",
+  "year": 1850,
+  "topic": "buildings",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-gordon-bovril",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Stanmore branch line, Stanmore",
+  "points": [
+   [
+    51.6131,
+    -0.3131,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, money from Bovril and Pears soap helped pay for a railway to Stanmore?",
+  "fact": "The 1890 railway from Harrow to Stanmore was paid for mostly by the hotel millionaire Frederick Gordon, rich from firms like Pears soap and Bovril.",
+  "source": "Wikipedia: Stanmore branch line",
+  "year": 1890,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-banana-store",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow & Wealdstone station, Wealdstone",
+  "points": [
+   [
+    51.59239,
+    -0.3344,
+    400
+   ]
+  ],
+  "line": "Did you know, an old railway line from Harrow & Wealdstone station was used to store bananas?",
+  "fact": "When passenger trains to Stanmore ended in 1952, the branch line from Harrow & Wealdstone station was used on and off to store bananas until 1964.",
+  "source": "Wikipedia: Harrow & Wealdstone station",
+  "year": 1960,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-belmont-circle-tram",
+  "kind": "modern",
+  "score": 7,
+  "place": "Belmont Circle, Belmont",
+  "points": [
+   [
+    51.6013,
+    -0.31929,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the round shape of Belmont Circle was made for a tram line across London?",
+  "fact": "Belmont Circle, the round parade of shops on Kenton Lane, was first laid out for a tram line that was meant to run across London.",
+  "source": "Wikipedia: Belmont, Harrow",
+  "year": 1935,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-bernays-date",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Bernays Institute, Stanmore",
+  "points": [
+   [
+    51.6175,
+    -0.3103,
+    300
+   ]
+  ],
+  "line": "Did you know, the date on a Stanmore hall's front is the day a young man drowned?",
+  "fact": "The date 31 August 1870 on the Bernays Institute, a Stanmore hall, marks the day the rector's son Ernest Bernays drowned in Ireland, aged 22.",
+  "source": "Wikipedia: Bernays Institute",
+  "year": 1870,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-roman-pottery",
+  "kind": "roman",
+  "score": 7,
+  "place": "Brockley Hill, Stanmore",
+  "points": [
+   [
+    51.63,
+    -0.3,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Brockley Hill in Stanmore was a big Roman pottery centre?",
+  "fact": "In Roman times Brockley Hill in Stanmore had one of the most important potteries in southern Britain, made from the sandy clay on the hilltop.",
+  "source": "Wikipedia: Brockley Hill",
+  "year": 80,
+  "topic": "ancient",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-arches-field",
+  "kind": "modern",
+  "score": 8,
+  "place": "Arches Field, Brockley Hill, Stanmore",
+  "points": [
+   [
+    51.63,
+    -0.3,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a field below Brockley Hill was left with the base of an Underground viaduct never finished?",
+  "fact": "In Arches Field below Brockley Hill, Stanmore, a brick viaduct base was left from a Northern line extension to Bushey Heath, dropped in World War II.",
+  "source": "Wikipedia: Brockley Hill",
+  "year": 1939,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-chandos-army-pay",
+  "kind": "stuart",
+  "score": 8,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, a Canons Park palace was paid for by speculating with army money?",
+  "fact": "James Brydges, Duke of Chandos, built Cannons, his Canons Park palace, with a fortune made speculating with army money he held as Paymaster General.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1713,
+  "topic": "politics",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-pope-timon",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cannons, Canons Park",
+  "points": [
+   [
+    51.60937,
+    -0.29216,
+    400
+   ]
+  ],
+  "line": "Did you know, the poet Alexander Pope had to apologise over a poem read as mocking a Canons Park palace?",
+  "fact": "The poet Alexander Pope's poem Of Taste, mocking a showy lord's villa, was taken as a dig at Cannons, the Duke of Chandos's palace. Pope apologised.",
+  "source": "Wikipedia: Cannons (house)",
+  "year": 1731,
+  "topic": "books",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-nlcs-camden",
+  "kind": "modern",
+  "score": 6,
+  "place": "North London Collegiate School, Canons Park",
+  "points": [
+   [
+    51.615,
+    -0.29472,
+    400
+   ]
+  ],
+  "line": "Did you know, a girls' school founded in Camden Town in 1850 moved to a duke's old estate near Stanmore?",
+  "fact": "North London Collegiate, the girls' school Frances Buss founded in Camden Town in 1850, moved in 1940 to Canons, on the site of a duke's palace.",
+  "source": "Wikipedia: North London Collegiate School",
+  "year": 1940,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-desaguliers-vicar",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Lawrence's Church, Little Stanmore",
+  "points": [
+   [
+    51.6083,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, a duke made a water engineer the vicar of a Little Stanmore church?",
+  "fact": "The Duke of Chandos made John Desaguliers, a water engineer, vicar of St Lawrence's, Little Stanmore. He was also the duke's engineering adviser.",
+  "source": "Wikipedia: St Lawrence's Church, Whitchurch",
+  "year": 1716,
+  "topic": "science",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-chandos-anthems",
+  "kind": "georgian",
+  "score": 6,
+  "place": "St Lawrence's Church, Little Stanmore",
+  "points": [
+   [
+    51.6083,
+    -0.28931,
+    300
+   ]
+  ],
+  "line": "Did you know, Handel's Chandos Anthems are thought to have been first performed in a Little Stanmore church?",
+  "fact": "The composer Handel's Chandos Anthems, church music for the Duke of Chandos, are believed to have first been sung at St Lawrence's, Little Stanmore.",
+  "source": "Wikipedia: St Lawrence's Church, Whitchurch",
+  "year": 1718,
+  "topic": "music",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-canons-monks",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Canons Park",
+  "points": [
+   [
+    51.6093,
+    -0.2884,
+    600
+   ]
+  ],
+  "line": "Did you know, Canons Park is named after the monks who ran a London hospital?",
+  "fact": "Canons Park is named after monks: the canons of St Bartholomew's Priory in Smithfield, who ran St Bartholomew's Hospital and owned the land.",
+  "source": "Wikipedia: Canons Park",
+  "year": 1200,
+  "topic": "names",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-canons-gateposts",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Canons Drive, Canons Park",
+  "points": [
+   [
+    51.6093,
+    -0.2884,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, two pillars on Edgware Road were the gateposts of a duke's lost palace?",
+  "fact": "The two big pillars where Canons Drive meets Edgware Road were the gateposts of Cannons, the Duke of Chandos's palace, whose drive the road follows.",
+  "source": "Wikipedia: Canons Park",
+  "year": 1720,
+  "topic": "buildings",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-donkey-derby",
+  "kind": "modern",
+  "score": 7,
+  "place": "Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "line": "Did you know, a top jockey helped run a donkey derby in Pinner between the wars?",
+  "fact": "From 1925 to 1939 huge crowds came to Pinner's Donkey Derby, a charity race day run by a parish priest and Steve Donoghue, a leading flat-race jockey.",
+  "source": "Wikipedia: Pinner",
+  "year": 1925,
+  "topic": "sport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-lear-pinner",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Pinner",
+  "points": [
+   [
+    51.5932,
+    -0.3894,
+    600
+   ]
+  ],
+  "line": "Did you know, Edward Lear wrote a nonsense rhyme about a very thin old person of Pinner?",
+  "fact": "Edward Lear, the nonsense poet, wrote a limerick about a thin old person of Pinner, who was dressed in white and rolled up tight.",
+  "source": "Wikipedia: Pinner",
+  "year": 1872,
+  "topic": "books",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-beeton-woodridings",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Woodridings, Hatch End",
+  "points": [
+   [
+    51.601,
+    -0.3743,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Mrs Beeton's Book of Household Management came out while she lived in Hatch End?",
+  "fact": "Mrs Beeton's Book of Household Management, the Victorian cookbook, came out while Isabella Beeton lived on the Woodridings estate in Hatch End.",
+  "source": "Wikipedia: Pinner",
+  "year": 1861,
+  "topic": "books",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-episode-six",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hatch End",
+  "points": [
+   [
+    51.601,
+    -0.3743,
+    600
+   ]
+  ],
+  "line": "Did you know, Deep Purple's bass player started out in a Hatch End band?",
+  "fact": "Roger Glover, bass player of the rock band Deep Purple, began his professional music career in Episode Six, a band based in Hatch End.",
+  "source": "Wikipedia: Hatch End",
+  "year": 1964,
+  "topic": "music",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-goring-bust",
+  "kind": "modern",
+  "score": 7,
+  "place": "Bentley Priory, Stanmore",
+  "points": [
+   [
+    51.62665,
+    -0.33423,
+    400
+   ]
+  ],
+  "line": "Did you know, a bust of Hermann Göring was among the RAF's war trophies at Bentley Priory?",
+  "fact": "A bust of Hermann Göring, Hitler's air force chief, was among the trophies the RAF took from the German air force to Bentley Priory, Stanmore.",
+  "source": "Wikipedia: RAF Bentley Priory",
+  "year": 1945,
+  "topic": "war",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-heriot-wood",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "Bentley Priory Nature Reserve, Stanmore",
+  "points": [
+   [
+    51.622,
+    -0.33,
+    600
+   ]
+  ],
+  "line": "Did you know, a Stanmore hornbeam wood probably goes back 11,500 years, to the last Ice Age?",
+  "fact": "Heriot Wood, a hornbeam wood in Bentley Priory Nature Reserve, Stanmore, probably goes back 11,500 years, to the end of the last Ice Age.",
+  "source": "Wikipedia: Bentley Priory Nature Reserve",
+  "year": -9500,
+  "topic": "nature",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-common-no-owner",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow Weald Common, Harrow Weald",
+  "points": [
+   [
+    51.624,
+    -0.346,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1973 no owner could be found for Harrow Weald Common?",
+  "fact": "In 1973 a government commissioner ruled that Harrow Weald Common, a stretch of woodland and heath, had no known owner.",
+  "source": "Wikipedia: Harrow Weald Common",
+  "year": 1973,
+  "topic": "law",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-gilbert-lemurs",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Grim's Dyke, Harrow Weald",
+  "points": [
+   [
+    51.6232,
+    -0.3522,
+    300
+   ]
+  ],
+  "line": "Did you know, W. S. Gilbert kept lemurs and a lynx at his Harrow Weald home?",
+  "fact": "At Grim's Dyke, his Harrow Weald house, W. S. Gilbert of Gilbert and Sullivan kept monkeys, lemurs and a lynx as well as his farm animals.",
+  "source": "Wikipedia: Grim's Dyke",
+  "year": 1900,
+  "topic": "animals",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-skenelsby-118",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St John the Baptist churchyard, Pinner",
+  "points": [
+   [
+    51.5946,
+    -0.37888,
+    300
+   ]
+  ],
+  "line": "Did you know, a man buried in a Pinner churchyard was said to have lived to 118?",
+  "fact": "William Skenelsby, buried in the churchyard of St John the Baptist, Pinner, was said to have been 118 years old when he died.",
+  "source": "Wikipedia: St John the Baptist, Pinner",
+  "year": 1775,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-small-barn-canopy",
+  "kind": "modern",
+  "score": 6,
+  "place": "Headstone Manor, Harrow",
+  "points": [
+   [
+    51.5947,
+    -0.35424,
+    300
+   ]
+  ],
+  "line": "Did you know, a burnt-out Harrow barn spent 20 years under a plastic canopy before it was restored?",
+  "fact": "The Small Barn at Headstone Manor, Harrow, nearly burnt down in the 1970s. Its charred frame sat under a plastic canopy for 20 years until restored.",
+  "source": "Wikipedia: Headstone Manor",
+  "year": 1975,
+  "topic": "buildings",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-kodak-museum",
+  "kind": "modern",
+  "score": 6,
+  "place": "Kodak works, Wealdstone",
+  "points": [
+   [
+    51.5945,
+    -0.3458,
+    400
+   ]
+  ],
+  "line": "Did you know, Wealdstone's Kodak factory had its own museum of photography?",
+  "fact": "From 1927 the Kodak works in Wealdstone had its own museum of photography. When it shut in 1985 the collection went to a national museum in Bradford.",
+  "source": "Wikipedia: Kodak Harrow",
+  "year": 1927,
+  "topic": "science",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2n-court-ration-books",
+  "kind": "modern",
+  "score": 7,
+  "place": "Harrow Crown Court, Wealdstone",
+  "points": [
+   [
+    51.5939,
+    -0.3399,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow Crown Court was built where theatre posters and ration books were printed?",
+  "fact": "Harrow Crown Court, finished in 1991 on Headstone Drive, was built on the site of a printing works that turned out theatre posters and ration books.",
+  "source": "Wikipedia: Harrow Crown Court",
+  "year": 1940,
+  "topic": "work",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-rayners-winehouse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rayners pub, Village Way East, Rayners Lane",
+  "points": [
+   [
+    51.57732,
+    -0.36945,
+    300
+   ]
+  ],
+  "line": "Did you know, the singer Amy Winehouse gave her first performance in a Rayners Lane pub?",
+  "fact": "Rayners, a pub built in 1937 on Village Way East in Rayners Lane, was where the singer Amy Winehouse gave her first performance.",
+  "source": "Wikipedia: Rayners, Rayners Lane",
+  "year": 2000,
+  "topic": "music",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-le-bon-porter",
+  "kind": "modern",
+  "score": 7,
+  "place": "Northwick Park Hospital, Northwick Park",
+  "points": [
+   [
+    51.5755,
+    -0.3215,
+    400
+   ]
+  ],
+  "line": "Did you know, Duran Duran's singer Simon Le Bon once worked as a porter at Northwick Park Hospital?",
+  "fact": "Before he was lead singer of the band Duran Duran, Simon Le Bon worked as a porter in the operating theatres at Northwick Park Hospital in Harrow.",
+  "source": "Wikipedia: Northwick Park Hospital",
+  "year": 1979,
+  "topic": "music",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-jeeves-robot-nurse",
+  "kind": "modern",
+  "score": 8,
+  "place": "Northwick Park Hospital, Northwick Park",
+  "points": [
+   [
+    51.5755,
+    -0.3215,
+    400
+   ]
+  ],
+  "line": "Did you know, a robot nurse at Northwick Park Hospital failed its probation in 1997?",
+  "fact": "In 1996 Northwick Park Hospital in Harrow took on Jeeves, a robot nurse, which failed its probation six months later.",
+  "source": "Wikipedia: Northwick Park Hospital",
+  "year": 1996,
+  "topic": "science",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-st-marks-dickens",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mark's Hospital, Northwick Park",
+  "points": [
+   [
+    51.57583,
+    -0.32028,
+    300
+   ]
+  ],
+  "line": "Did you know, Charles Dickens backed St Mark's, the bowel hospital, after its founder operated on him?",
+  "fact": "Charles Dickens backed St Mark's, a bowel hospital later moved to Northwick Park, after its founder treated him. He blamed too much time at his desk.",
+  "source": "Wikipedia: St Mark's Hospital",
+  "year": 1838,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-squash-harrow",
+  "kind": "georgian",
+  "score": 8,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, the sport squash grew out of rackets at Harrow School around 1830?",
+  "fact": "The sport squash grew out of the game rackets at Harrow School, Harrow on the Hill, in about 1830.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1830,
+  "topic": "sport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-lyon-roads",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, Harrow School's founder left more money to two roads than to his school?",
+  "fact": "John Lyon, the farmer who founded Harrow School, left most of his estate to keeping up the Harrow Road and Edgware Road. The school got far less.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1592,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-harrow-foreigners",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Harrow School, Harrow on the Hill",
+  "points": [
+   [
+    51.5725,
+    -0.335,
+    400
+   ]
+  ],
+  "line": "Did you know, Harrow School was founded to teach poor local boys for free?",
+  "fact": "Harrow School was founded to teach 30 poor boys of the parish free. By 1825 it had 17 of them and 219 fee-paying outsiders, called foreigners.",
+  "source": "Wikipedia: Harrow School",
+  "year": 1825,
+  "topic": "people",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-charles-last-look",
+  "kind": "stuart",
+  "score": 8,
+  "place": "St Mary's Church, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Charles I stopped on Harrow on the Hill for a last look at London?",
+  "fact": "In April 1646 Charles I, on his way to surrender to the Scottish Army, stopped by St Mary's Church on Harrow on the Hill for a last look at London.",
+  "source": "Wikipedia: Harrow on the Hill",
+  "year": 1646,
+  "topic": "royals",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-st-marys-pilots",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Mary's Church, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    400
+   ]
+  ],
+  "line": "Did you know, pilots flying into RAF Northolt found their way by a Harrow church?",
+  "fact": "From WWI on, pilots flying in to RAF Northolt, an air base, used St Mary's Church on Harrow on the Hill as a landmark to find their way.",
+  "source": "Wikipedia: St Mary's Church, Harrow on the Hill",
+  "year": 1915,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-byron-peachey-tomb",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's churchyard, Harrow on the Hill",
+  "points": [
+   [
+    51.5742,
+    -0.33739,
+    300
+   ]
+  ],
+  "line": "Did you know, Lord Byron had a favourite tombstone in a Harrow churchyard?",
+  "fact": "As a Harrow schoolboy, Lord Byron liked to sit dreaming by the Peachey Tomb in St Mary's churchyard, Harrow on the Hill, and wrote a poem about it.",
+  "source": "Wikipedia: St Mary's Church, Harrow on the Hill",
+  "year": 1805,
+  "topic": "books",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-skipping-katie",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Anns Road, Harrow",
+  "points": [
+   [
+    51.5807,
+    -0.33654,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Harrow statue came from its sculptor watching his daughter skip?",
+  "fact": "Skipping Katie, a statue put up on St Anns Road, Harrow, in 1987, came from the sculptor James Butler watching his own daughter skip.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1987,
+  "topic": "art",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-harrowing-buses",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow bus station, Harrow",
+  "points": [
+   [
+    51.5801,
+    -0.3377,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Harrow's own bus company of the 1980s was nicknamed Harrowing Buses?",
+  "fact": "In 1987 Harrow got its own red and cream bus company, Harrow Buses. It went so badly that the local press nicknamed it Harrowing Buses.",
+  "source": "Wikipedia: Harrow, London",
+  "year": 1987,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-st-georges-picturedrome",
+  "kind": "modern",
+  "score": 6,
+  "place": "St George's Shopping Centre, Harrow",
+  "points": [
+   [
+    51.5811,
+    -0.33924,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow's St George's shopping centre was built where an early cinema had been?",
+  "fact": "From 1910 to 1914 the Harrow Empire and Picturedrome, an early cinema, showed films on the site later taken by St George's shopping centre, Harrow.",
+  "source": "Wikipedia: St George's Shopping Centre, Harrow",
+  "year": 1910,
+  "topic": "film",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-kodak-mural",
+  "kind": "modern",
+  "score": 6,
+  "place": "Harrow Civic Centre, Station Road, Harrow",
+  "points": [
+   [
+    51.5892,
+    -0.3343,
+    300
+   ]
+  ],
+  "line": "Did you know, Harrow Civic Centre had a mural made of nearly 1,000 photographic tiles?",
+  "fact": "In 1974 Harrow Civic Centre got the Kodak Mural, a picture made of nearly 1,000 tiles, each bearing a photograph of Harrow.",
+  "source": "Wikipedia: Harrow Civic Centre",
+  "year": 1974,
+  "topic": "art",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-harrow-manchester-trains",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Harrow-on-the-Hill station, Harrow",
+  "points": [
+   [
+    51.5794,
+    -0.337,
+    300
+   ]
+  ],
+  "line": "Did you know, trains once ran from Harrow-on-the-Hill station to Manchester?",
+  "fact": "From 1899 Harrow-on-the-Hill station had trains to Leicester, Nottingham and Manchester. Government rail cuts ended them in 1966.",
+  "source": "Wikipedia: Harrow-on-the-Hill station",
+  "year": 1899,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-rayners-lane-boom",
+  "kind": "modern",
+  "score": 8,
+  "place": "Rayners Lane station, Rayners Lane",
+  "points": [
+   [
+    51.57511,
+    -0.37103,
+    300
+   ]
+  ],
+  "line": "Did you know, Rayners Lane station went from 22,000 passengers a year to 4 million in seven years?",
+  "fact": "Rayners Lane station went from 22,000 passengers a year in 1930 to 4 million in 1937, as house building took off around it.",
+  "source": "Wikipedia: Rayners Lane tube station",
+  "year": 1937,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-betjeman-vaughan-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Vaughan Road, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, John Betjeman filmed part of his 1973 documentary Metro-land on Vaughan Road, West Harrow?",
+  "fact": "In Metro-land, his 1973 documentary, the poet John Betjeman stood on Vaughan Road, West Harrow, musing on its houses at the foot of Harrow Hill.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1973,
+  "topic": "film",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-swaminarayan-vaughan-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Vaughan Road, West Harrow",
+  "points": [
+   [
+    51.5747,
+    -0.34913,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Kenton temple began on Vaughan Road, West Harrow, in 1976?",
+  "fact": "The Shri Kutch Satsang Swaminarayan Temple began on Vaughan Road, West Harrow, in 1976. It outgrew the site and moved to Kenton in 1996.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1976,
+  "topic": "religion",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-west-harrow-halt",
+  "kind": "modern",
+  "score": 6,
+  "place": "West Harrow station, West Harrow",
+  "points": [
+   [
+    51.57972,
+    -0.35333,
+    300
+   ]
+  ],
+  "line": "Did you know, West Harrow got a station only after residents pressed the railway for one?",
+  "fact": "The railway ran through West Harrow from 1904 with no station. A small wooden one came in 1913, after landowners and residents pressed for it.",
+  "source": "Wikipedia: West Harrow",
+  "year": 1913,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-st-peters-reopened",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Peter's Church, West Harrow",
+  "points": [
+   [
+    51.57699,
+    -0.35076,
+    300
+   ]
+  ],
+  "line": "Did you know, St Peter's Church in West Harrow closed in 1982 and was reopened by local people?",
+  "fact": "St Peter's Church, West Harrow, consecrated in 1913, shut in 1982 as its congregation shrank. A campaign by local residents got it reopened in 1989.",
+  "source": "Wikipedia: St Peter's Church, West Harrow",
+  "year": 1982,
+  "topic": "religion",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-jubilee-carriages",
+  "kind": "modern",
+  "score": 8,
+  "place": "South Harrow station sidings, South Harrow",
+  "points": [
+   [
+    51.56472,
+    -0.35222,
+    300
+   ]
+  ],
+  "line": "Did you know, retired Jubilee line carriages were stored at South Harrow for seventeen years?",
+  "fact": "South Harrow station's sidings held nine retired Jubilee line carriages from 1998 to 2015, longer than their 14 years in service.",
+  "source": "Wikipedia: South Harrow tube station",
+  "year": 1998,
+  "topic": "transport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-roxeth-moated-manor",
+  "kind": "modern",
+  "score": 6,
+  "place": "Roxeth, South Harrow",
+  "points": [
+   [
+    51.568,
+    -0.348,
+    600
+   ]
+  ],
+  "line": "Did you know, a medieval moated manor stood in Roxeth until the mid-20th century?",
+  "fact": "A medieval manor house with a moat stood in Roxeth, south of Harrow on the Hill, until the mid-20th century. Its site became a council housing estate.",
+  "source": "Wikipedia: Roxeth",
+  "year": 1950,
+  "topic": "buildings",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-earlsmead-anderson",
+  "kind": "modern",
+  "score": 7,
+  "place": "Earlsmead, South Harrow",
+  "points": [
+   [
+    51.5584,
+    -0.3723,
+    400
+   ]
+  ],
+  "line": "Did you know, a Harrow football terrace was roofed with old Anderson shelters?",
+  "fact": "In 1947-48 Harrow Borough, the football club, roofed part of its Earlsmead ground in Roxeth with sheeting from old Anderson air-raid shelters.",
+  "source": "Wikipedia: Rogers Family Stadium",
+  "year": 1947,
+  "topic": "sport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-lower-mead-stand",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lower Mead, Station Road, Harrow",
+  "points": [
+   [
+    51.58584,
+    -0.334,
+    300
+   ]
+  ],
+  "line": "Did you know, Wealdstone's main stand at Lower Mead was second-hand from Earlsfield?",
+  "fact": "Wealdstone Football Club's main stand at Lower Mead, its Harrow ground, was second-hand: bought in 1928 from another club's ground in Earlsfield.",
+  "source": "Wikipedia: Lower Mead",
+  "year": 1928,
+  "topic": "sport",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-kenton-coena",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Kenton",
+  "points": [
+   [
+    51.583,
+    -0.3032,
+    600
+   ]
+  ],
+  "line": "Did you know, Kenton is named after a Saxon called Coena?",
+  "fact": "Kenton, first recorded as Keninton in 1232, means the farm of Coena, a Saxon whose family once lived nearby.",
+  "source": "Wikipedia: Kenton, London",
+  "year": 1232,
+  "topic": "names",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-hooking-green",
+  "kind": "modern",
+  "score": 6,
+  "place": "North Harrow",
+  "points": [
+   [
+    51.58394,
+    -0.36324,
+    500
+   ]
+  ],
+  "line": "Did you know, North Harrow was called Hooking Green before its tube station came?",
+  "fact": "Before North Harrow tube station opened and a suburb grew around it, the area went by the name Hooking Green.",
+  "source": "Wikipedia: North Harrow",
+  "year": 1915,
+  "topic": "names",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-janet-hoare",
+  "kind": "modern",
+  "score": 6,
+  "place": "Rayners Lane Baptist Church, Rayners Lane",
+  "points": [
+   [
+    51.5737,
+    -0.3735,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Rayners Lane Baptist Church was dedicated to a young missionary who died in India?",
+  "fact": "Rayners Lane Baptist Church, founded in 1934, was dedicated to Janet Hoare, a missionary who died young in India. Her father was its first minister.",
+  "source": "Wikipedia: Rayners Lane",
+  "year": 1934,
+  "topic": "religion",
+  "area": "London: Harrow (second pass), area 46"
+ },
+ {
+  "id": "hw2s-rayners-grain-road",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Rayners Lane",
+  "points": [
+   [
+    51.5737,
+    -0.3735,
+    600
+   ]
+  ],
+  "line": "Did you know, Rayners Lane began as a nameless road carrying grain to a Pinner mill?",
+  "fact": "In medieval times the road later named Rayners Lane had no name. It linked Pinner and Roxeth, and carried grain to the mill on Pinner Green.",
+  "source": "Wikipedia: Rayners Lane",
+  "year": 1300,
+  "topic": "everyday",
+  "area": "London: Harrow (second pass), area 46"
+ }
+]
