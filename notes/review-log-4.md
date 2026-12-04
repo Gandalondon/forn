@@ -105,3 +105,7 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 4 Dec 2026, morning: extra area run 14 (no answers to log)
 - Spot check batches 23 (quality pass) and 24 still unanswered: collections empty. Nothing pulled.
 - Second passes on Hillingdon (94) and Havering (65) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 45 of 177 (25%): dull leftovers (disused platforms, station moves, manor names), old money (3s 4d, £1 6s), jargon (packet boats, Wrens, Huguenot, tithe barn), garbled cards (the High Street bridge, the Cottage Hospital court case, Gidea Hall's builder) and stray second details. 27 fixed, 18 dropped before shipping. Hillingdon's and Havering's Wikipedia seams are close to used up.
+
+## 4 Dec 2026, late morning: extra area run 15, the final one (no answers to log)
+- Spot check batches 23 (quality pass) and 24 still unanswered: collections empty. Nothing pulled.
+- Second passes on Waltham Forest (86) and Sutton (61) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 51 of 163 (31%): dull leftovers (a matron's honour, a vicar's patron, Sutton Green, Mason Road, the Buxton diary), unexplained people and things (Spem in alium, the Dymocks, the Lumleys, the Board of Guardians), stray second facts (Disraeli and Nightingale's father, Henry VIII's death, Cheam School's move) and confusing ones (the Adult School team, Roundshaw's acid house). 33 fixed, 16 dropped before shipping. spots.json is 3,852 facts for the store build.

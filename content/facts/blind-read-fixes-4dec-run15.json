@@ -1,0 +1,240 @@
+{
+ "rewritten": {
+  "wf2s-colegrave-arms-mosque": {
+   "old": "The Colegrave Arms, a pub on Cann Hall Road, was named after the Colegrave family, who bought Cann Hall in 1671. The pub later became a mosque.",
+   "new": "The Colegrave Arms, a pub halfway along Cann Hall Road in Leytonstone, was later turned into a mosque.",
+   "old_line": "Did you know, a Cann Hall pub named after a landowning family became a mosque?"
+  },
+  "wf2s-turpin-green-man": {
+   "old": "In 1737 the highwayman Dick Turpin is said to have robbed Joseph Major outside the Green Man, a Leytonstone pub, and taken his horse.",
+   "new": "In 1737 the highwayman Dick Turpin is said to have robbed a man, Joseph Major, outside the Green Man, a Leytonstone pub, and taken his horse."
+  },
+  "wf2s-lightning-seeds-video": {
+   "old": "The band the Lightning Seeds filmed the video for Sugar Coated Iceberg, from their 1996 album, inside Lee Valley Ice Centre in Leyton.",
+   "new": "The band the Lightning Seeds filmed the video for their 1996 song Sugar Coated Iceberg inside Lee Valley Ice Centre, an ice rink in Leyton."
+  },
+  "wf2s-library-shops-below": {
+   "old": "Leytonstone Library, built in 1934, put shops on its ground floor and the library upstairs, so a much larger building could be built.",
+   "new": "Leytonstone Library, built in 1934, rented out its ground floor as shops, which let the council put up a much larger building."
+  },
+  "wf2s-thermos-neckties": {
+   "old": "By the 1920s Leyton was a busy factory district known for making neckties, and for its Thermos factory, which made vacuum flasks.",
+   "new": "By the 1920s Leyton was a busy factory district known for making neckties."
+  },
+  "wf2s-leytonstone-house-school": {
+   "old": "In 1867 Leytonstone House, the Buxton family home, was bought by Bethnal Green's poor law guardians as a school and home for poor children.",
+   "new": "In 1867 Leytonstone House, a family mansion, was bought by Bethnal Green's workhouse board and turned into a school and home for poor children."
+  },
+  "wf2s-old-parishioner-aisles": {
+   "old": "In 1822 labourers and servants stood in the aisles of St Mary's Church, Leyton, until 'The Old Parishioner', a donor, paid £1,000 for more room.",
+   "new": "In 1822 labourers and servants had to stand in the aisles of St Mary's Church, Leyton, for lack of room, until an unnamed donor gave £1,000."
+  },
+  "wf2s-ferrari-mausoleum": {
+   "old": "St Patrick's, a Roman Catholic cemetery in Leytonstone, holds the Ferrari mausoleum, a modernist tomb of 1965 for Lucia Ferrari, 'Mamma adorabile'.",
+   "new": "St Patrick's, a Catholic cemetery in Leytonstone, holds a striking modernist tomb of 1965 for a mother, Lucia Ferrari, 'Mamma adorabile'."
+  },
+  "wf2s-harrow-green-cage": {
+   "old": "In 1812 a 'cage', a lock-up for wrongdoers, was built at Harrow Green in Leytonstone, a village that already had its own stocks.",
+   "new": "In 1812 Leytonstone built a 'cage', a small lock-up for wrongdoers, at Harrow Green."
+  },
+  "wf2s-st-john-bells-women": {
+   "old": "The six bells of St John the Baptist's Church in Leytonstone are each named after a woman of the Davis and Cotton families.",
+   "new": "The six bells of St John the Baptist's Church in Leytonstone, given by a local man, are each named after a woman from two local families."
+  },
+  "wf2m-engine-house-tunnels": {
+   "old": "Under the Marine Engine House, an 1894 pumping station at Walthamstow Wetlands, ran chambers and pipes reaching as far as Stoke Newington.",
+   "new": "Under the Marine Engine House, an 1894 pumping station at Walthamstow Wetlands, hidden reservoirs and pipes reached as far as Stoke Newington."
+  },
+  "wf2m-ancient-house-timber": {
+   "old": "The Ancient House, a 15th-century house in Walthamstow Village, hid its medieval timber frame under weatherboarding until a 1934 restoration.",
+   "new": "The Ancient House, a 15th-century house in Walthamstow Village, hid its medieval timber frame under wooden cladding until a 1934 restoration."
+  },
+  "wf2m-disraeli-higham-hill": {
+   "old": "Benjamin Disraeli, the future Prime Minister, went to Higham Hill School in Walthamstow, as did Florence Nightingale's father.",
+   "new": "Benjamin Disraeli, the future Prime Minister, went to Higham Hill School in Walthamstow."
+  },
+  "wf2n-all-saints-home-from-sea": {
+   "old": "Home from Sea, a painting by Arthur Hughes, was painted in 1856 in the ivy-covered churchyard of All Saints, Chingford's old hilltop church.",
+   "new": "The painter Arthur Hughes painted Home from Sea in 1856 in the ivy-covered churchyard of All Saints, Chingford's old hilltop church."
+  },
+  "wf2n-ching-pile-dwellings": {
+   "old": "The remains of pile dwellings, homes on posts, were found by the mouth of the River Ching in Chingford while reservoirs were built, 1869 to 1901.",
+   "new": "Remains of homes built on posts were found by the mouth of the River Ching in Chingford while reservoirs were being dug there, 1869 to 1901."
+  },
+  "wf2n-harold-harefoot": {
+   "old": "Chingford's name may mean the King's ford. There is evidence that King Harold Harefoot, an 11th-century king, lived in and around Chingford.",
+   "new": "There is evidence that Harold Harefoot, an 11th-century king, lived in and around Chingford."
+  },
+  "wf2n-butlers-retreat-temperance": {
+   "old": "Butler's Retreat, an old barn in the forest at Chingford, was a Victorian retreat that served only non-alcoholic drinks, for the Temperance movement.",
+   "new": "Butler's Retreat, a barn in the forest at Chingford, was a Victorian refreshment house that served no alcohol, backing the Temperance movement."
+  },
+  "wf2n-henry-viii-deer-park": {
+   "old": "In 1544 Henry VIII bought two Chingford manors to enlarge the deer park he had made there. He died in 1547, and the park was discontinued in 1553.",
+   "new": "In 1544 Henry VIII bought two Chingford manors to enlarge the royal deer park he had made there a few years before.",
+   "old_line": "Did you know, Henry VIII made a deer park in Chingford that was given up after he died?"
+  },
+  "wf2n-highams-park-prefabs": {
+   "old": "The Highams Park was covered with 176 prefabricated bungalows. Following their removal, residents lobbied the council to make the land a park again.",
+   "new": "After 176 prefab bungalows were cleared from an open space in Highams Park, residents got the council to turn the land back into a park.",
+   "old_line": "Did you know, The Highams Park was once covered with 176 prefabricated bungalows?"
+  },
+  "su2w-nonsuch-dig-crowds": {
+   "old": "The 1959 dig at Nonsuch Palace, Henry VIII's lost palace near Cheam, was led by Martin Biddle, aged 22. Over 75,000 people came to watch.",
+   "new": "Over 75,000 people came to watch the 1959 dig at Nonsuch Palace, Henry VIII's lost palace near Cheam."
+  },
+  "su2w-nonsuch-spem-in-alium": {
+   "old": "The composer Thomas Tallis's masterwork Spem in alium was perhaps first performed in a tower of Nonsuch Palace, Henry VIII's lost palace near Cheam.",
+   "new": "The composer Thomas Tallis's Spem in alium, a choral piece, was perhaps first sung in a tower of Nonsuch Palace, Henry VIII's lost palace near Cheam."
+  },
+  "su2w-cheam-school-whitehall": {
+   "old": "Cheam School, which Prince Philip went to, began in 1645 in Whitehall, a timber-framed house in Cheam Village. It moved to Berkshire in 1934.",
+   "new": "Cheam School, which Prince Philip went to, began in 1645 in a timber-framed house called Whitehall in Cheam Village."
+  },
+  "su2w-gander-chelsea-seats": {
+   "old": "The red and blue seats in Gander Green Lane's Main Stand, home of Sutton United, the football club, were a gift from Chelsea, not the club's colours.",
+   "new": "The red and blue seats in the Main Stand at Gander Green Lane, Sutton United's football ground, were a gift from Chelsea, not the club's own colours."
+  },
+  "su2w-belmont-asylum-prison": {
+   "old": "Belmont, the Sutton village, first grew thanks to Banstead Asylum, a mental hospital. The asylum's site became HM Prison High Down.",
+   "new": "Belmont, a village in Sutton, first grew up around Banstead Asylum, a mental hospital whose site later became HM Prison High Down."
+  },
+  "su2w-st-matthias-ellis": {
+   "old": "St Matthias, Worcester Park's Catholic church, began in 1906 as a chapel paid for by Francis Elizabeth Ellis. She had given half a dozen others.",
+   "new": "St Matthias, Worcester Park's Catholic church, began in 1906 as a chapel paid for by Francis Elizabeth Ellis, who had funded half a dozen others."
+  },
+  "su2m-cock-cockfighting": {
+   "old": "The Cock Hotel, the old hotel and pub at the Sutton crossroads, was named after cockfighting: London and Sutton were a historic centre for the sport.",
+   "new": "The Cock Hotel, an old hotel and pub at the Sutton crossroads, was named after cockfighting, a sport Sutton was long known for."
+  },
+  "su2m-angel-hill-legend": {
+   "old": "A local legend said the Angel Hill cutting in Sutton was dug for the Prince Regent's horses. In fact road trustees dug it in the 1770s, to drain mud.",
+   "new": "Legend says the road cut through Angel Hill in Sutton was dug for the Prince Regent's horses. In fact local road managers dug it in the 1770s.",
+   "old_line": "Did you know, the Angel Hill cutting in Sutton wasn't dug for the Prince Regent's horses?"
+  },
+  "su2m-counterfeit-coins": {
+   "old": "In 1685 Morgan Bourne of Stepney was executed for forging half crown coins in Sutton, at a time when fake coins came in handy for paying highwaymen.",
+   "new": "In 1685 Morgan Bourne of Stepney was executed for making fake half crown coins in Sutton."
+  },
+  "su2m-muschamp-apprentices": {
+   "old": "Christopher Muschamp, who died in 1660, left £200 to buy land by Green Wrythe Lane, St Helier. Its rent paid apprenticeships for two poor children.",
+   "new": "Christopher Muschamp, who died in 1660, left £200 for land by Green Wrythe Lane, St Helier, whose rent paid apprenticeships for two poor children."
+  },
+  "su2e-cliff-richard-stanley-park": {
+   "old": "The singer Cliff Richard went to Stanley Park Junior School in Carshalton-on-the-Hill, on the high chalk ground south of Carshalton Park.",
+   "new": "The singer Cliff Richard went to Stanley Park Junior School in Carshalton-on-the-Hill."
+  },
+  "su2e-beggars-bush-russell-hill": {
+   "old": "For centuries Russell Hill, near Purley, was Beggar's Bush. It was renamed for Earl Russell, the prime minister, who led a school built there in 1866.",
+   "new": "For centuries Russell Hill, near Purley, was called Beggar's Bush. It was renamed after the prime minister Earl Russell, head of a school built there."
+  },
+  "su2e-warehousemen-orphans": {
+   "old": "The red-brick Venetian gothic school on Russell Hill, near Purley, opened in 1866 as a boarding school for orphans of warehousemen and clerks.",
+   "new": "The red-brick school on Russell Hill, near Purley, opened in 1866 as a boarding school for orphans of warehousemen and clerks."
+  },
+  "su2e-dymock-gauntlet": {
+   "old": "Wallington's old coat of arms had an armoured arm throwing down a gauntlet: the Dymocks, Hereditary Champions of England, once held the manor.",
+   "new": "Wallington's old coat of arms showed an armoured arm throwing down a gauntlet, for the Dymocks, the King's champions, who once held the manor."
+  }
+ },
+ "dropped": {
+  "wf2s-blitz-rubble-marsh": {
+   "fact": "After World War II, rubble from buildings bombed in the Blitz was dumped on Leyton Marsh, an open space in Leyton.",
+   "why": "dull"
+  },
+  "wf2s-elizabeth-buxton-diary": {
+   "fact": "Elizabeth Ellen Buxton, born in 1848, wrote and drew a record of daily family life at Leytonstone House, the Buxton home until 1867.",
+   "why": "dull"
+  },
+  "wf2s-cricket-bbc-balcony": {
+   "fact": "When the BBC covered a 1927 cricket match at Leyton Cricket Ground, its commentator Frank Gillingham sat on the pavilion balcony to catch crowd noise.",
+   "why": "rests on a one-source first"
+  },
+  "wf2m-st-peter-warner-vicar": {
+   "fact": "In 1859 the right to choose the vicar of St Peter-in-the-Forest, a Walthamstow church, went to Edward Warner, who had given £1,000 for a vicarage.",
+   "why": "dull, jargon"
+  },
+  "wf2m-letitia-clark-matron": {
+   "fact": "When the Whipps Cross infirmary treated wounded troops in the First World War, its matron, Letitia Sarah Clark, was honoured for her work.",
+   "why": "dull"
+  },
+  "wf2n-kray-twins-grave": {
+   "fact": "Chingford Mount Cemetery holds the graves of the Kray twins and of other members of their crime family.",
+   "why": "headline, crime family graves"
+  },
+  "wf2n-friday-hill-john-friday": {
+   "fact": "Friday Hill in Chingford is named after John Friday, a landholder there in the fifteenth century. It was once called Jackatt Hill.",
+   "why": "dull"
+  },
+  "wf2n-mason-road-freemasonry": {
+   "fact": "Mason Road on the Highams Estate, laid out in 1933, was named after the Freemasonry of the Warner family, who built the estate.",
+   "why": "thin"
+  },
+  "su2w-charter-fair-1259": {
+   "fact": "Cheam became a town in 1259 by a charter from Henry III. The Cheam Charter Fair, held every 15 May, is thought to date back to that charter.",
+   "why": "stale present tense"
+  },
+  "su2w-gander-adult-school": {
+   "fact": "Sutton United, the football club, came to Gander Green Lane in 1912, but had to leave after one season when Sutton Adult School formed its own team.",
+   "why": "confusing"
+  },
+  "su2m-sutton-green-kept": {
+   "fact": "Sutton Green dates from 1810, when Sutton Common was divided up. The green was the part awarded to the people of Sutton.",
+   "why": "dull"
+  },
+  "su2m-rosehill-gaumont": {
+   "fact": "The Mecca Bingo hall at Rosehill in Sutton was built as the Gaumont, a 1930s art deco cinema. It was listed as a good surviving example.",
+   "why": "dull, stale tense"
+  },
+  "su2m-arms-parrot": {
+   "fact": "The coat of arms of Sutton and Cheam, a borough from 1934 to 1965, had a parrot on top, taken from the arms of the Lumley family.",
+   "why": "Lumleys unexplained, dull"
+  },
+  "su2m-mitcham-ac-women": {
+   "fact": "Mitcham AC, an athletics club formed in 1920 and a forerunner of Sutton and District AC, was one of the early clubs to welcome women athletes.",
+   "why": "dull"
+  },
+  "su2e-lovelock-grove": {
+   "fact": "Charles Lovelock, clerk to Carshalton's council, talked the lord of the manor into selling The Grove and land round the upper ponds to the council.",
+   "why": "dull"
+  },
+  "su2e-roundshaw-acid-house": {
+   "fact": "Roundshaw, a 1960s housing estate in south Wallington, was closely tied to the rise of acid house, the dance music, in the late 1980s.",
+   "why": "vague"
+  }
+ },
+ "pre_gate_drops": [
+  {
+   "id": "wf2m-st-andrews-hymnathon",
+   "fact": "In 2012 the choir of St Andrew's Church, Leytonstone, sang every hymn in The English Hymnal, 31 hours non-stop, to pay for organ repairs."
+  },
+  {
+   "id": "wf2m-ray-dudley-way",
+   "fact": "Ray Dudley Way, a footpath between two Walthamstow stations opened in 2014, was named after a local man who campaigned for it for many years."
+  },
+  {
+   "id": "su2w-belmont-little-hell",
+   "fact": "Before Belmont, a Sutton village, existed, maps of 1796 marked its spot on the road from London to Brighton as Little Hell."
+  },
+  {
+   "id": "su2m-austenasia",
+   "fact": "In 2008 a family's suburban house in Carshalton declared independence as Austenasia, a micronation, and wrote to the local Member of Parliament."
+  },
+  {
+   "id": "su2m-pearson-cycles",
+   "fact": "Pearson Cycles on Sutton High Street began as a blacksmith's in the 1860s. Guinness World Records named it the world's oldest bicycle shop."
+  },
+  {
+   "id": "su2e-mutton-beeves-rhyme",
+   "fact": "An old Surrey rhyme went: \"Sutton for mutton, Carshalton for beeves, Epsom for whores, and Ewell for thieves.\" In it, beeves meant beef cattle."
+  },
+  {
+   "id": "su2e-bedzed-gas-boiler",
+   "fact": "BedZED, Hackbridge's zero-carbon housing, was meant to run on heat and power from wood chips. The plant failed and a gas boiler ran from 2005 to 2017."
+  },
+  {
+   "id": "su2m-stamford-bridge-seats",
+   "fact": "The grandstand seats at Gander Green Lane, home of Sutton United, the football club, came from Chelsea's Stamford Bridge when it was remodelled."
+  }
+ ]
+}

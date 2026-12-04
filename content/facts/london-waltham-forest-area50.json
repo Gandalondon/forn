@@ -1,0 +1,1650 @@
+[
+ {
+  "id": "wf2s-491-gallery-squat",
+  "kind": "modern",
+  "score": 6,
+  "place": "491 Gallery, Grove Green Road, Leytonstone",
+  "points": [
+   [
+    51.567,
+    0.0063,
+    300
+   ]
+  ],
+  "line": "Did you know, an old Leytonstone factory became an art gallery run by squatters?",
+  "fact": "From 2001 to 2013 a former factory at 491 Grove Green Road, Leytonstone, was the 491 Gallery, an art space and social centre run by squatters.",
+  "source": "Wikipedia: 491 Gallery",
+  "year": 2001,
+  "topic": "art",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-colegrave-arms-mosque",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Colegrave Arms, Cann Hall Road, Cann Hall",
+  "points": [
+   [
+    51.558,
+    0.012,
+    500
+   ]
+  ],
+  "line": "Did you know, a Cann Hall Road pub became a mosque?",
+  "fact": "The Colegrave Arms, a pub halfway along Cann Hall Road in Leytonstone, was later turned into a mosque.",
+  "source": "Wikipedia: Cann Hall",
+  "year": 1671,
+  "topic": "names",
+  "area": "london-waltham-forest-area50",
+  "rough": true
+ },
+ {
+  "id": "wf2s-eton-manor-wilderness",
+  "kind": "modern",
+  "score": 7,
+  "place": "Eton Manor, Leyton",
+  "points": [
+   [
+    51.554,
+    -0.015,
+    500
+   ]
+  ],
+  "line": "Did you know, an old Leyton rubbish tip became a sports ground for East End boys?",
+  "fact": "In 1920 an old rubbish tip in Leyton became The Wilderness, sports ground of Eton Manor Boys' Club, set up by Old Etonian donors for East End boys.",
+  "source": "Wikipedia: Eton Manor",
+  "year": 1920,
+  "topic": "sport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-turpin-green-man",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Green Man, High Road, Leytonstone",
+  "points": [
+   [
+    51.57056,
+    0.01556,
+    300
+   ]
+  ],
+  "line": "Did you know, a highwayman is said to have struck outside a Leytonstone pub?",
+  "fact": "In 1737 the highwayman Dick Turpin is said to have robbed a man, Joseph Major, outside the Green Man, a Leytonstone pub, and taken his horse.",
+  "source": "Wikipedia: Green Man, Leytonstone",
+  "year": 1737,
+  "topic": "crime",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-cutthroat-lane",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Crownfield Road, Leytonstone",
+  "points": [
+   [
+    51.55444,
+    0.00472,
+    500
+   ]
+  ],
+  "line": "Did you know, a quiet Leytonstone street once had a far grimmer name?",
+  "fact": "Crownfield Road, a street in the south of Leytonstone, was once called Cutthroat Lane.",
+  "source": "Wikipedia: Holloway Down",
+  "year": 1875,
+  "topic": "names",
+  "area": "london-waltham-forest-area50",
+  "rough": true
+ },
+ {
+  "id": "wf2s-holloway-down-prioress",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Holloway Down, Leytonstone",
+  "points": [
+   [
+    51.55444,
+    0.00472,
+    400
+   ]
+  ],
+  "line": "Did you know, a lost Leytonstone village was named after the head of a nunnery?",
+  "fact": "Holloway Down, a lost village in Leytonstone, was named after the Prioress of Holywell, head of a nunnery, who was granted the land in 1201.",
+  "source": "Wikipedia: Holloway Down",
+  "year": 1201,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-britannia-billingsgate",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lea Bridge Stadium, Lea Bridge Road, Leyton",
+  "points": [
+   [
+    51.5666,
+    -0.0381,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1933 film shot its speedway scenes on Lea Bridge Road?",
+  "fact": "In 1933 the speedway scenes of the film Britannia of Billingsgate were shot at Lea Bridge Stadium, a speedway and football ground in Leyton.",
+  "source": "Wikipedia: Lea Bridge Stadium",
+  "year": 1933,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-lea-bridge-station-bell",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Lea Bridge station, Lea Bridge",
+  "points": [
+   [
+    51.5672,
+    -0.0363,
+    300
+   ]
+  ],
+  "line": "Did you know, a bell on the roof of Lea Bridge station warned of each train?",
+  "fact": "Lea Bridge station, opened in 1840, had a bell in a turret on its roof, which was rung whenever a train was due.",
+  "source": "Wikipedia: Lea Bridge railway station",
+  "year": 1840,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-torvill-dean-ice-centre",
+  "kind": "modern",
+  "score": 7,
+  "place": "Lee Valley Ice Centre, Lea Bridge Road, Leyton",
+  "points": [
+   [
+    51.5636,
+    -0.0446,
+    300
+   ]
+  ],
+  "line": "Did you know, a famous pair of ice dancers opened Leyton's ice rink?",
+  "fact": "Lee Valley Ice Centre, an ice rink in Leyton, was opened in 1984 by Torvill and Dean, the ice dancing pair.",
+  "source": "Wikipedia: Lee Valley Ice Centre",
+  "year": 1984,
+  "topic": "sport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-lightning-seeds-video",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lee Valley Ice Centre, Lea Bridge Road, Leyton",
+  "points": [
+   [
+    51.5636,
+    -0.0446,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1990s pop video was filmed on the ice in Leyton?",
+  "fact": "The band the Lightning Seeds filmed the video for their 1996 song Sugar Coated Iceberg inside Lee Valley Ice Centre, an ice rink in Leyton.",
+  "source": "Wikipedia: Lee Valley Ice Centre",
+  "year": 1996,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-lammas-grazing",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Leyton Marsh, Leyton",
+  "points": [
+   [
+    51.56708,
+    -0.04545,
+    500
+   ]
+  ],
+  "line": "Did you know, locals once had the right to graze cattle on Leyton Marsh each winter?",
+  "fact": "Leyton Marsh was Lammas land, cut into strips for hay. After the hay harvest, locals could graze cattle and horses there from 1 August to 25 March.",
+  "source": "Wikipedia: Leyton Marsh",
+  "year": 1892,
+  "topic": "traditions",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-midland-road-zeppelin",
+  "kind": "modern",
+  "score": 7,
+  "place": "Leyton Midland Road station, Leyton",
+  "points": [
+   [
+    51.5693,
+    -0.0072,
+    300
+   ]
+  ],
+  "line": "Did you know, a German airship bombed a Leyton railway station in 1915?",
+  "fact": "In August 1915 bombs from a German Zeppelin hit the station later named Leyton Midland Road, wrecking its ticket office and a billiard hall below.",
+  "source": "Wikipedia: Leyton Midland Road railway station",
+  "year": 1915,
+  "topic": "war",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-high-road-hoist",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Leytonstone High Road station, Leytonstone",
+  "points": [
+   [
+    51.5634,
+    0.0087,
+    300
+   ]
+  ],
+  "line": "Did you know, goods wagons were once lowered from Leytonstone's railway arches?",
+  "fact": "At Leytonstone High Road station, opened in 1894, goods wagons were lowered from the railway arches to the yard below by a hydraulic hoist.",
+  "source": "Wikipedia: Leytonstone High Road railway station",
+  "year": 1894,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-library-shops-below",
+  "kind": "modern",
+  "score": 6,
+  "place": "Leytonstone Library, Church Lane, Leytonstone",
+  "points": [
+   [
+    51.5682,
+    0.0104,
+    300
+   ]
+  ],
+  "line": "Did you know, Leytonstone Library was built with shops underneath it?",
+  "fact": "Leytonstone Library, built in 1934, rented out its ground floor as shops, which let the council put up a much larger building.",
+  "source": "Wikipedia: Leytonstone Library",
+  "year": 1934,
+  "topic": "buildings",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-thermos-neckties",
+  "kind": "modern",
+  "score": 7,
+  "place": "Leyton",
+  "points": [
+   [
+    51.56056,
+    -0.01546,
+    600
+   ]
+  ],
+  "line": "Did you know, Leyton was once known for making neckties?",
+  "fact": "By the 1920s Leyton was a busy factory district known for making neckties.",
+  "source": "Wikipedia: Leyton",
+  "year": 1920,
+  "topic": "work",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-leytonstone-house-school",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Leytonstone House, Leytonstone",
+  "points": [
+   [
+    51.569,
+    0.01,
+    600
+   ]
+  ],
+  "line": "Did you know, a Leytonstone family mansion became a school for poor children?",
+  "fact": "In 1867 Leytonstone House, a family mansion, was bought by Bethnal Green's workhouse board and turned into a school and home for poor children.",
+  "source": "Wikipedia: Leytonstone",
+  "year": 1867,
+  "topic": "people",
+  "area": "london-waltham-forest-area50",
+  "rough": true
+ },
+ {
+  "id": "wf2s-high-stone-name",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Leytonstone",
+  "points": [
+   [
+    51.569,
+    0.01,
+    600
+   ]
+  ],
+  "line": "Did you know, Leytonstone is named after a stone?",
+  "fact": "Leytonstone began as Leyton-atte-Stone, a hamlet named after the High Stone, a milestone traditionally said to be Roman.",
+  "source": "Wikipedia: Leytonstone",
+  "year": 1300,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-hitchcock-greengrocer",
+  "kind": "victorian",
+  "score": 7,
+  "place": "517 High Road, Leytonstone",
+  "points": [
+   [
+    51.568,
+    0.006,
+    400
+   ]
+  ],
+  "line": "Did you know, a great film director was born above a Leytonstone shop?",
+  "fact": "Alfred Hitchcock, the film director, was born in 1899 in the flat above his parents' greengrocer's shop at 517 High Road, Leytonstone.",
+  "source": "Wikipedia: Alfred Hitchcock",
+  "year": 1899,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-tank-julian",
+  "kind": "modern",
+  "score": 7,
+  "place": "Leyton Cricket Ground, High Road, Leyton",
+  "points": [
+   [
+    51.56734,
+    -0.01078,
+    300
+   ]
+  ],
+  "line": "Did you know, a wartime tank was put on show at a Leyton cricket ground?",
+  "fact": "In March 1918 a British tank nicknamed Julian was put on show at Leyton Cricket Ground, to get people to buy war bonds.",
+  "source": "Wikipedia: Leyton Cricket Ground",
+  "year": 1918,
+  "topic": "war",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-lloyd-webber-bet",
+  "kind": "modern",
+  "score": 8,
+  "place": "Brisbane Road, Leyton",
+  "points": [
+   [
+    51.56,
+    -0.012,
+    300
+   ]
+  ],
+  "line": "Did you know, an album began with a bet on a Leyton Orient match?",
+  "fact": "Andrew Lloyd Webber's 1978 album Variations, written for his brother Julian, a cellist, came from a bet on a Leyton Orient football match.",
+  "source": "Wikipedia: Leyton Orient F.C.",
+  "year": 1978,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-orient-for-a-fiver",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brisbane Road, Leyton",
+  "points": [
+   [
+    51.56,
+    -0.012,
+    300
+   ]
+  ],
+  "line": "Did you know, Leyton Orient football club was once up for sale for £5?",
+  "fact": "In 1995 Leyton Orient, the Brisbane Road football club, was put up for sale for £5 by its chairman, Tony Wood, after he lost his business.",
+  "source": "Wikipedia: Leyton Orient F.C.",
+  "year": 1995,
+  "topic": "sport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-orient-steam-name",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Brisbane Road, Leyton",
+  "points": [
+   [
+    51.56,
+    -0.012,
+    300
+   ]
+  ],
+  "line": "Did you know, Leyton Orient football club is named after a shipping company?",
+  "fact": "Leyton Orient, the football club, took its name from the Orient Steam Navigation Company, where one of its players, Jack R Dearing, worked.",
+  "source": "Wikipedia: Leyton Orient F.C.",
+  "year": 1888,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-greek-church-st-lukes",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Luke's, Ruckholt Road, Leyton",
+  "points": [
+   [
+    51.5567,
+    -0.0111,
+    300
+   ]
+  ],
+  "line": "Did you know, a Leyton parish church passed to a Greek Orthodox community?",
+  "fact": "In 1984 a Greek Orthodox community moved into St Luke's, a Church of England church of grey terracotta from 1914, at 113 Ruckholt Road, Leyton.",
+  "source": "Wikipedia: St Eleutherius, St Anthia and St Luke the Evangelist",
+  "year": 1984,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-strype-68-years",
+  "kind": "stuart",
+  "score": 7,
+  "place": "St Mary's Church, Church Road, Leyton",
+  "points": [
+   [
+    51.5638,
+    -0.01508,
+    300
+   ]
+  ],
+  "line": "Did you know, one Leyton curate held his post for 68 years?",
+  "fact": "John Strype, a historian, was curate of St Mary's Church, Leyton, for 68 years, from 1669 until his death in 1737.",
+  "source": "Wikipedia: St Mary's Church, Leyton",
+  "year": 1669,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-old-parishioner-aisles",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary's Church, Church Road, Leyton",
+  "points": [
+   [
+    51.5638,
+    -0.01508,
+    300
+   ]
+  ],
+  "line": "Did you know, an unnamed donor ended standing room only at Leyton's parish church?",
+  "fact": "In 1822 labourers and servants had to stand in the aisles of St Mary's Church, Leyton, for lack of room, until an unnamed donor gave £1,000.",
+  "source": "Wikipedia: St Mary's Church, Leyton",
+  "year": 1822,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-ferrari-mausoleum",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Patrick's Roman Catholic Cemetery, Leytonstone",
+  "points": [
+   [
+    51.5575,
+    -0.00196,
+    400
+   ]
+  ],
+  "line": "Did you know, a Leytonstone cemetery holds a modernist tomb for a much-loved mother?",
+  "fact": "St Patrick's, a Catholic cemetery in Leytonstone, holds a striking modernist tomb of 1965 for a mother, Lucia Ferrari, 'Mamma adorabile'.",
+  "source": "Wikipedia: St Patrick's Roman Catholic Cemetery",
+  "year": 1965,
+  "topic": "art",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-spitalfields-moves-out",
+  "kind": "modern",
+  "score": 6,
+  "place": "New Spitalfields Market, Leyton",
+  "points": [
+   [
+    51.5567,
+    -0.01953,
+    400
+   ]
+  ],
+  "line": "Did you know, London's Spitalfields fruit market moved out to Leyton in 1991?",
+  "fact": "Spitalfields, the fruit and vegetable market by Bishopsgate, moved to a new site in Leyton in May 1991, away from the traffic jams of the City.",
+  "source": "Wikipedia: New Spitalfields Market",
+  "year": 1991,
+  "topic": "shops",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-harrow-green-cage",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Harrow Green, Leytonstone",
+  "points": [
+   [
+    51.5578,
+    0.00167,
+    600
+   ]
+  ],
+  "line": "Did you know, Leytonstone once had a cage for locking up wrongdoers?",
+  "fact": "In 1812 Leytonstone built a 'cage', a small lock-up for wrongdoers, at Harrow Green.",
+  "source": "Wikipedia: Municipal Borough of Leyton",
+  "year": 1812,
+  "topic": "law",
+  "area": "london-waltham-forest-area50",
+  "rough": true
+ },
+ {
+  "id": "wf2s-st-john-bells-women",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St John the Baptist's Church, High Road, Leytonstone",
+  "points": [
+   [
+    51.56876,
+    0.0109,
+    300
+   ]
+  ],
+  "line": "Did you know, the bells of a Leytonstone church are named after women?",
+  "fact": "The six bells of St John the Baptist's Church in Leytonstone, given by a local man, are each named after a woman from two local families.",
+  "source": "Wikipedia: St John the Baptist's Church, Leytonstone",
+  "year": 1833,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2s-green-man-pond-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Henry Reynolds Park, Bushwood, Leytonstone",
+  "points": [
+   [
+    51.5679,
+    0.0147,
+    500
+   ]
+  ],
+  "line": "Did you know, a Leytonstone park was once a gravel pit and then a pond?",
+  "fact": "Henry Reynolds Park in Bushwood, Leytonstone, began as a gravel pit. It became Green Man Pond, which was drained in the 1970s to make the park.",
+  "source": "Wikipedia: Bushwood, Leytonstone",
+  "year": 1970,
+  "topic": "nature",
+  "area": "london-waltham-forest-area50",
+  "rough": true
+ },
+ {
+  "id": "wf2s-bushwood-face-keystones",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Bushwood, Leytonstone",
+  "points": [
+   [
+    51.5679,
+    0.0147,
+    500
+   ]
+  ],
+  "line": "Did you know, faces gaze down from the doorways of Leytonstone houses?",
+  "fact": "Many Victorian houses in Bushwood, Leytonstone, were built with carved stone faces above their front doors, mostly on Leyspring and Leybourne Roads.",
+  "source": "Wikipedia: Bushwood, Leytonstone",
+  "year": 1850,
+  "topic": "design",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-east-17-postcode",
+  "kind": "modern",
+  "score": 6,
+  "place": "Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "line": "Did you know, the boy band East 17 took their name from Walthamstow's postcode?",
+  "fact": "East 17, the 1990s boy band from Walthamstow, named themselves after the town's E17 postcode and called their debut album Walthamstow.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1992,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-walthamstow-studios",
+  "kind": "modern",
+  "score": 6,
+  "place": "Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "line": "Did you know, Walthamstow had its own film studio from 1914 to 1930?",
+  "fact": "Walthamstow had its own film studio: the Walthamstow Studios made early British films there from 1914 to 1930.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1914,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-wood-street-market-cinema",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wood Street Indoor Market, Wood Street",
+  "points": [
+   [
+    51.5864,
+    -0.0021,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wood Street Indoor Market in Walthamstow was once a cinema?",
+  "fact": "Wood Street Indoor Market in Walthamstow was a cinema from 1912 to 1955, run by the Penny Picture Theatre Co.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1912,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-lost-commons",
+  "kind": "victorian",
+  "score": 5,
+  "place": "Church Common, Walthamstow Village",
+  "points": [
+   [
+    51.58507,
+    -0.01187,
+    400
+   ]
+  ],
+  "line": "Did you know, Walthamstow once had two commons, both sold off to builders?",
+  "fact": "Walthamstow once had two commons, Church Common beside St Mary's Church and Markhouse Common. Both were sold to developers in the 19th century.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1850,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-place-of-welcome",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "line": "Did you know, Walthamstow's name once meant the Place of Welcome?",
+  "fact": "Walthamstow's name began as Wilcumestowe, meaning the Place of Welcome. The Domesday Book of 1086 spelt it Wilcumestou.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1086,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-countess-judith",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "line": "Did you know, Walthamstow once belonged to a niece of William the Conqueror?",
+  "fact": "After Earl Waltheof, the Saxon lord of Walthamstow, was executed, his land passed to his wife, Countess Judith, a niece of William the Conqueror.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1076,
+  "topic": "people",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-starley-bicycle",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Church Hill, Walthamstow",
+  "points": [
+   [
+    51.58507,
+    -0.01187,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the man who designed the modern bicycle came from Walthamstow?",
+  "fact": "John Kemp Starley, the inventor who designed the modern bicycle in 1885, came from Church Hill in Walthamstow.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1885,
+  "topic": "invention",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-stanshall-grove-road",
+  "kind": "modern",
+  "score": 5,
+  "place": "Grove Road, Walthamstow",
+  "points": [
+   [
+    51.58359,
+    -0.01234,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Vivian Stanshall of the Bonzo Dog Doo-Dah Band grew up in Walthamstow?",
+  "fact": "Vivian Stanshall, the singer best known for the Bonzo Dog Doo-Dah Band, grew up on Grove Road in Walthamstow.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1950,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-granada-hitchcock",
+  "kind": "modern",
+  "score": 6,
+  "place": "Granada, Hoe Street, Walthamstow",
+  "points": [
+   [
+    51.586,
+    -0.02043,
+    300
+   ]
+  ],
+  "line": "Did you know, Alfred Hitchcock was a regular at a Walthamstow cinema?",
+  "fact": "Alfred Hitchcock, the film director, was a regular at the Granada, a cinema on Hoe Street in Walthamstow built in 1930.",
+  "source": "Wikipedia: Soho Theatre Walthamstow",
+  "year": 1930,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-granada-1896",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Granada, Hoe Street, Walthamstow",
+  "points": [
+   [
+    51.586,
+    -0.02043,
+    300
+   ]
+  ],
+  "line": "Did you know, films were shown on Walthamstow's Hoe Street as early as 1896?",
+  "fact": "Walthamstow's Granada, a 1930 cinema on Hoe Street, was built on a site that had been showing films since as early as 1896.",
+  "source": "Wikipedia: Soho Theatre Walthamstow",
+  "year": 1896,
+  "topic": "film",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-lockwood-horses",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Lockwood Reservoir, Walthamstow",
+  "points": [
+   [
+    51.595,
+    -0.0479,
+    400
+   ]
+  ],
+  "line": "Did you know, 50 horses helped dig a Walthamstow reservoir?",
+  "fact": "Lockwood Reservoir in Walthamstow, finished in 1897, took 1,250 men to dig, with steam cranes and a team of 50 horses.",
+  "source": "Wikipedia: Lockwood Reservoir",
+  "year": 1897,
+  "topic": "work",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-wetlands-150-years",
+  "kind": "modern",
+  "score": 5,
+  "place": "Walthamstow Wetlands, Walthamstow",
+  "points": [
+   [
+    51.58635,
+    -0.05235,
+    600
+   ]
+  ],
+  "line": "Did you know, the Walthamstow reservoirs were closed to the public for 150 years?",
+  "fact": "The Walthamstow reservoirs were closed to the public for 150 years, until they opened as Walthamstow Wetlands, a nature reserve, in 2017.",
+  "source": "Wikipedia: Walthamstow Wetlands",
+  "year": 2017,
+  "topic": "nature",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-engine-house-tunnels",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Marine Engine House, Ferry Lane, Walthamstow",
+  "points": [
+   [
+    51.58635,
+    -0.05235,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, pipes under a Walthamstow pumping station reached as far as Stoke Newington?",
+  "fact": "Under the Marine Engine House, an 1894 pumping station at Walthamstow Wetlands, hidden reservoirs and pipes reached as far as Stoke Newington.",
+  "source": "Wikipedia: Walthamstow Wetlands",
+  "year": 1894,
+  "topic": "secrets",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-coppermill-paper",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Coppermill, Coppermill Lane, Walthamstow",
+  "points": [
+   [
+    51.58489,
+    -0.05442,
+    300
+   ]
+  ],
+  "line": "Did you know, Walthamstow's Coppermill was a paper mill long before it made copper?",
+  "fact": "Before it made copper, Walthamstow's Coppermill was a paper mill from 1659 to 1703, and its stream was known as the Paper-mill River.",
+  "source": "Wikipedia: Walthamstow Wetlands",
+  "year": 1659,
+  "topic": "work",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-hillyers-turnpike",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Ferry Lane, Walthamstow",
+  "points": [
+   [
+    51.58695,
+    -0.05252,
+    300
+   ]
+  ],
+  "line": "Did you know, a Walthamstow toll bridge was named after a pub landlord?",
+  "fact": "From 1760 the bridge by the Ferry Boat Inn, a Walthamstow pub on the Lea, was a toll bridge named after the inn's landlord: Hillyer's Turnpike.",
+  "source": "Wikipedia: Ferry Boat Inn, Walthamstow",
+  "year": 1760,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-bracey-soho-signs",
+  "kind": "modern",
+  "score": 7,
+  "place": "God's Own Junkyard, Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.00822,
+    300
+   ]
+  ],
+  "line": "Did you know, a Walthamstow neon maker lit up nearly all of Soho's sex venues?",
+  "fact": "Chris Bracey of God's Own Junkyard, a Walthamstow neon sign firm, said he made signs for 99% of Soho's sex establishments for 20 years.",
+  "source": "Wikipedia: God's Own Junkyard",
+  "year": 1975,
+  "topic": "design",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-bracey-welsh-miner",
+  "kind": "modern",
+  "score": 6,
+  "place": "God's Own Junkyard, Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.00822,
+    300
+   ]
+  ],
+  "line": "Did you know, a Walthamstow neon sign firm was founded by a Welsh miner?",
+  "fact": "Dick Bracey, who founded the Walthamstow neon firm God's Own Junkyard in 1952, was a Welsh miner who had come to London by horse and cart.",
+  "source": "Wikipedia: God's Own Junkyard",
+  "year": 1952,
+  "topic": "work",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-vestry-house-workhouse",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Vestry House Museum, Walthamstow Village",
+  "points": [
+   [
+    51.58409,
+    -0.01279,
+    300
+   ]
+  ],
+  "line": "Did you know, Walthamstow's local history museum began as a workhouse?",
+  "fact": "Vestry House Museum in Walthamstow Village opened in 1730 as the parish workhouse, and later served as a police station.",
+  "source": "Wikipedia: Vestry House Museum",
+  "year": 1730,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-old-town-hall-temple",
+  "kind": "modern",
+  "score": 6,
+  "place": "Old Town Hall, Orford Road, Walthamstow",
+  "points": [
+   [
+    51.58288,
+    -0.01228,
+    300
+   ]
+  ],
+  "line": "Did you know, Walthamstow's old town hall became a temple?",
+  "fact": "Walthamstow's Old Town Hall on Orford Road, completed in 1866, later became a hospital entrance, then a temple of I-Kuan Tao, a Chinese faith.",
+  "source": "Wikipedia: Old Town Hall, Walthamstow",
+  "year": 1977,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-connaught-hospital-tudors",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Connaught Hospital, Orford Road, Walthamstow",
+  "points": [
+   [
+    51.58288,
+    -0.01228,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Walthamstow hospital began in a private house?",
+  "fact": "Walthamstow's Connaught Hospital started in 1878, when a Mr and Mrs Tudor opened a small children's hospital in a private house.",
+  "source": "Wikipedia: Old Town Hall, Walthamstow",
+  "year": 1878,
+  "topic": "people",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-ancient-house-timber",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Ancient House, Walthamstow Village",
+  "points": [
+   [
+    51.58443,
+    -0.01157,
+    300
+   ]
+  ],
+  "line": "Did you know, a 15th-century Walthamstow house hid its timber frame until 1934?",
+  "fact": "The Ancient House, a 15th-century house in Walthamstow Village, hid its medieval timber frame under wooden cladding until a 1934 restoration.",
+  "source": "Wikipedia: The Ancient House, Walthamstow",
+  "year": 1934,
+  "topic": "buildings",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-st-andrews-chilton",
+  "kind": "modern",
+  "score": 5,
+  "place": "St Andrew's Church, Leytonstone",
+  "points": [
+   [
+    51.5755,
+    0.00754,
+    300
+   ]
+  ],
+  "line": "Did you know, many windows in a Leytonstone church were made by one woman?",
+  "fact": "Many of the stained glass windows at St Andrew's Church, Leytonstone, were made by one woman, the artist Margaret Chilton, from 1919 to 1957.",
+  "source": "Wikipedia: St Andrew's Church, Leytonstone",
+  "year": 1919,
+  "topic": "art",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-whipps-cross-workhouse",
+  "kind": "modern",
+  "score": 6,
+  "place": "Whipps Cross Hospital, Whipps Cross",
+  "points": [
+   [
+    51.5779,
+    0.00197,
+    400
+   ]
+  ],
+  "line": "Did you know, Whipps Cross Hospital started out as a workhouse infirmary?",
+  "fact": "Whipps Cross Hospital began as the infirmary of a West Ham workhouse. When it opened in 1903, it had 672 beds in 24 wards.",
+  "source": "Wikipedia: Whipps Cross University Hospital",
+  "year": 1903,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-the-batho",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Batho, Hollow Pond",
+  "points": [
+   [
+    51.57974,
+    0.00925,
+    400
+   ]
+  ],
+  "line": "Did you know, the first pool by Hollow Pond was dug by hand to give jobless people work?",
+  "fact": "The first swimming pool by Hollow Pond, known locally as the Batho, was dug by hand in 1905 to give work to the unemployed.",
+  "source": "Wikipedia: Whipps Cross",
+  "year": 1905,
+  "topic": "work",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-victoria-line-no-ceremony",
+  "kind": "modern",
+  "score": 6,
+  "place": "Walthamstow Central station, Walthamstow",
+  "points": [
+   [
+    51.58286,
+    -0.02025,
+    300
+   ]
+  ],
+  "line": "Did you know, the Victoria line opened with no ceremony at all?",
+  "fact": "The Victoria line opened in 1968 with no ceremony: the first train simply left Walthamstow Central at 7:32 in the morning.",
+  "source": "Wikipedia: Victoria line",
+  "year": 1968,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-blackhorse-road-industry",
+  "kind": "victorian",
+  "score": 5,
+  "place": "Blackhorse Road station, Walthamstow",
+  "points": [
+   [
+    51.58694,
+    -0.04139,
+    400
+   ]
+  ],
+  "line": "Did you know, a station opening turned part of Walthamstow from suburb to industry?",
+  "fact": "When Blackhorse Road station opened in 1894, the area around it in Walthamstow changed from a well-off suburb to an industrial district.",
+  "source": "Wikipedia: Blackhorse Road station",
+  "year": 1894,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-market-marsh-street",
+  "kind": "victorian",
+  "score": 5,
+  "place": "Walthamstow Market, High Street, Walthamstow",
+  "points": [
+   [
+    51.5848,
+    -0.02,
+    400
+   ]
+  ],
+  "line": "Did you know, Walthamstow High Street was once a country lane called Marsh Street?",
+  "fact": "Walthamstow High Street, home of its street market since 1885, was a rural lane called Marsh Street until Victorian building changed it.",
+  "source": "Wikipedia: Walthamstow Market",
+  "year": 1885,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-lloyd-park-theatre",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lloyd Park, Walthamstow",
+  "points": [
+   [
+    51.5913,
+    -0.02035,
+    400
+   ]
+  ],
+  "line": "Did you know, Lloyd Park in Walthamstow once had a theatre on its moated island?",
+  "fact": "From 1972 a pavilion on the moated island in Lloyd Park, Walthamstow, was the Waltham Forest Theatre, where the actor Jack Watling put on plays.",
+  "source": "Wikipedia: William Morris Gallery",
+  "year": 1972,
+  "topic": "art",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-water-house-lloyd",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Water House, Lloyd Park, Walthamstow",
+  "points": [
+   [
+    51.5913,
+    -0.02035,
+    400
+   ]
+  ],
+  "line": "Did you know, Lloyd Park is named after a newspaper owner, not William Morris?",
+  "fact": "Lloyd Park, behind Walthamstow's William Morris Gallery, is named after Edward Lloyd, a newspaper owner who bought the Morris family home in 1856.",
+  "source": "Wikipedia: William Morris Gallery",
+  "year": 1856,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-bakers-almshouses-road",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bakers' almshouses, Lea Bridge Road, Leyton",
+  "points": [
+   [
+    51.5753,
+    -0.0129,
+    300
+   ]
+  ],
+  "line": "Did you know, Leyton's almshouses for poor bakers were nearly knocked down for a wider road?",
+  "fact": "In the late 1960s the bakers' almshouses in Leyton, charity homes for poor bakers, were bought for a road widening, but saved for their architecture.",
+  "source": "Wikipedia: Bakers Arms",
+  "year": 1968,
+  "topic": "buildings",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-mabel-elliott-spy",
+  "kind": "modern",
+  "score": 7,
+  "place": "Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "line": "Did you know, a Walthamstow woman uncovered a German spy in the First World War?",
+  "fact": "Mabel Elliott, a Walthamstow woman working as a British censor, uncovered a German spy during the First World War.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1915,
+  "topic": "war",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-ercolani-claremont-road",
+  "kind": "modern",
+  "score": 5,
+  "place": "Claremont Road, Walthamstow",
+  "points": [
+   [
+    51.584,
+    -0.0211,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the founder of the furniture company Ercol lived in Walthamstow?",
+  "fact": "The 1911 census found Lucian Ercolani, founder of the furniture company Ercol, at 27 Claremont Road in Walthamstow.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1911,
+  "topic": "design",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2m-disraeli-higham-hill",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Higham Hill, Walthamstow",
+  "points": [
+   [
+    51.591,
+    -0.0399,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Benjamin Disraeli went to school in Walthamstow?",
+  "fact": "Benjamin Disraeli, the future Prime Minister, went to Higham Hill School in Walthamstow.",
+  "source": "Wikipedia: Walthamstow",
+  "year": 1815,
+  "topic": "people",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-cemetery-housing-halted",
+  "kind": "modern",
+  "score": 6,
+  "place": "Chingford Mount Cemetery, Chingford Mount",
+  "points": [
+   [
+    51.6222,
+    -0.01253,
+    300
+   ]
+  ],
+  "line": "Did you know, Chingford Mount Cemetery was nearly part built over with housing in the 1970s?",
+  "fact": "When the company running Chingford Mount Cemetery collapsed in the 1970s, plans to build houses on its unused land were halted by local objections.",
+  "source": "Wikipedia: Chingford Mount Cemetery",
+  "year": 1975,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-all-saints-pawned-chalice",
+  "kind": "tudor",
+  "score": 7,
+  "place": "All Saints, Old Church Road, Chingford",
+  "points": [
+   [
+    51.6225,
+    -0.01698,
+    300
+   ]
+  ],
+  "line": "Did you know, in 1547 Chingford's old church pawned its chalice and cross to fix the roof?",
+  "fact": "In 1547 the churchwardens of All Saints, Chingford's hilltop old church, had to pawn a chalice and a cross to pay for a new roof.",
+  "source": "Wikipedia: All Saints, Chingford",
+  "year": 1547,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-all-saints-home-from-sea",
+  "kind": "victorian",
+  "score": 7,
+  "place": "All Saints, Old Church Road, Chingford",
+  "points": [
+   [
+    51.6225,
+    -0.01698,
+    300
+   ]
+  ],
+  "line": "Did you know, a painting in Oxford's Ashmolean Museum was painted in a Chingford churchyard in 1856?",
+  "fact": "The painter Arthur Hughes painted Home from Sea in 1856 in the ivy-covered churchyard of All Saints, Chingford's old hilltop church.",
+  "source": "Wikipedia: All Saints, Chingford",
+  "year": 1856,
+  "topic": "art",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-ching-pile-dwellings",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Mouth of the River Ching, South Chingford",
+  "points": [
+   [
+    51.6084,
+    -0.0346,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, reservoir builders in Chingford found the remains of homes raised on posts?",
+  "fact": "Remains of homes built on posts were found by the mouth of the River Ching in Chingford while reservoirs were being dug there, 1869 to 1901.",
+  "source": "Wikipedia: Chingford",
+  "year": 1869,
+  "topic": "ancient",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-ching-named-after-chingford",
+  "kind": "saxon",
+  "score": 6,
+  "place": "River Ching, Chingford",
+  "points": [
+   [
+    51.6084,
+    -0.0346,
+    500
+   ]
+  ],
+  "line": "Did you know, the River Ching was named after Chingford, not the other way round?",
+  "fact": "Chingford wasn't named after the River Ching: old maps named the town long before the river had a name, so the river most likely took the town's.",
+  "source": "Wikipedia: Chingford",
+  "year": 913,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-harold-harefoot",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Chingford",
+  "points": [
+   [
+    51.631,
+    0.016,
+    600
+   ]
+  ],
+  "line": "Did you know, an 11th-century king seems to have lived in Chingford?",
+  "fact": "There is evidence that Harold Harefoot, an 11th-century king, lived in and around Chingford.",
+  "source": "Wikipedia: Chingford",
+  "year": 1037,
+  "topic": "royals",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-aldrich-blake-surgeon",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Chingford",
+  "points": [
+   [
+    51.631,
+    0.016,
+    600
+   ]
+  ],
+  "line": "Did you know, Louisa Aldrich-Blake, a surgeon who championed medical education for women, was born in Chingford?",
+  "fact": "Dame Louisa Aldrich-Blake, a surgeon and a pioneer of medical education for women, was born in Chingford.",
+  "source": "Wikipedia: Chingford",
+  "year": 1865,
+  "topic": "people",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-paul-dianno-iron-maiden",
+  "kind": "modern",
+  "score": 5,
+  "place": "Chingford",
+  "points": [
+   [
+    51.631,
+    0.016,
+    600
+   ]
+  ],
+  "line": "Did you know, a former lead singer of the band Iron Maiden was born in Chingford?",
+  "fact": "Paul Di'Anno, a former lead singer of the heavy metal band Iron Maiden, was born and grew up in Chingford.",
+  "source": "Wikipedia: Chingford",
+  "year": 1958,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-station-tourist-trap",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Chingford station, Chingford",
+  "points": [
+   [
+    51.6331,
+    0.0094,
+    300
+   ]
+  ],
+  "line": "Did you know, Chingford station was moved to the forest's edge in 1878 to catch tourists?",
+  "fact": "In 1878 the railway moved Chingford station to the edge of town, by Epping Forest, to catch tourists heading for the forest rather than serve locals.",
+  "source": "Wikipedia: Chingford railway station",
+  "year": 1878,
+  "topic": "transport",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-butlers-retreat-temperance",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Butler's Retreat, Rangers Road, Chingford",
+  "points": [
+   [
+    51.63447,
+    0.01848,
+    250
+   ]
+  ],
+  "line": "Did you know, Butler's Retreat in Chingford served forest visitors only non-alcoholic drinks?",
+  "fact": "Butler's Retreat, a barn in the forest at Chingford, was a Victorian refreshment house that served no alcohol, backing the Temperance movement.",
+  "source": "Wikipedia: Butler's Retreat",
+  "year": 1891,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-st-peter-paul-rector-paid",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Peter and St Paul, Chingford Green, Chingford",
+  "points": [
+   [
+    51.6312,
+    0.0012,
+    300
+   ]
+  ],
+  "line": "Did you know, Chingford's parish church was paid for by its rector out of his own money?",
+  "fact": "In 1844 Chingford's rector paid £5,000 of his own money to build St Peter and St Paul church, worried by the poor state of the old one.",
+  "source": "Wikipedia: St Peter and St Paul, Chingford",
+  "year": 1844,
+  "topic": "religion",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-hale-end-thomas-hale",
+  "kind": "stuart",
+  "score": 5,
+  "place": "Hale End, Highams Park",
+  "points": [
+   [
+    51.6047,
+    0.00207,
+    500
+   ]
+  ],
+  "line": "Did you know, Hale End took its name from Thomas Hale, who lived there in the 17th century?",
+  "fact": "Hale End, by Highams Park, was a forest clearing called North End or Wood End. It became Hale End in the 17th century, when a Thomas Hale lived there.",
+  "source": "Wikipedia: Hale End",
+  "year": 1650,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-hawkwood-chemistry-living-room",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hawkwood, Chingford",
+  "points": [
+   [
+    51.64139,
+    -0.00222,
+    400
+   ]
+  ],
+  "line": "Did you know, a Chingford grammar school once taught chemistry in a mansion's living room?",
+  "fact": "In 1938 the new Chingford County High School began in Hawkwood House, a Victorian mansion, where even chemistry was taught in the living room.",
+  "source": "Wikipedia: Hawkwood, London",
+  "year": 1938,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-hawkwood-v1",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hawkwood, Chingford",
+  "points": [
+   [
+    51.64139,
+    -0.00222,
+    400
+   ]
+  ],
+  "line": "Did you know, a German flying bomb hit Hawkwood, a Chingford mansion, in 1944?",
+  "fact": "A German V-1 flying bomb crashed into Hawkwood, an empty Chingford mansion, at 11:23 pm on 21 October 1944. There were no casualties.",
+  "source": "Wikipedia: Hawkwood, London",
+  "year": 1944,
+  "topic": "war",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-pole-hill-pauls-fee",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Pole Hill, Chingford",
+  "points": [
+   [
+    51.636,
+    0.0,
+    500
+   ]
+  ],
+  "line": "Did you know, Pole Hill in Chingford was first recorded as Pauls Fee, land of St Paul's Cathedral?",
+  "fact": "Pole Hill in Chingford was first recorded in 1498 as Pauls Fee: land in a manor that belonged to St Paul's Cathedral in London.",
+  "source": "Wikipedia: Pole Hill",
+  "year": 1498,
+  "topic": "names",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-henry-viii-deer-park",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Henry VIII's deer park, Chingford",
+  "points": [
+   [
+    51.6344,
+    0.01753,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Henry VIII made a royal deer park in Chingford?",
+  "fact": "In 1544 Henry VIII bought two Chingford manors to enlarge the royal deer park he had made there a few years before.",
+  "source": "Wikipedia: Hawkwood, London",
+  "year": 1544,
+  "topic": "royals",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-stadium-churchill-crowd",
+  "kind": "modern",
+  "score": 6,
+  "place": "Walthamstow Stadium, Chingford Road, Walthamstow",
+  "points": [
+   [
+    51.6038,
+    -0.01595,
+    300
+   ]
+  ],
+  "line": "Did you know, Churchill spoke to 20,000 people at Walthamstow's greyhound track as the war ended?",
+  "fact": "As the war ended, Winston Churchill addressed 20,000 people at Walthamstow Stadium, a greyhound track, while campaigning for re-election.",
+  "source": "Wikipedia: Walthamstow Stadium",
+  "year": 1945,
+  "topic": "politics",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-stadium-charlie-chans",
+  "kind": "modern",
+  "score": 6,
+  "place": "Walthamstow Stadium, Chingford Road, Walthamstow",
+  "points": [
+   [
+    51.6038,
+    -0.01595,
+    300
+   ]
+  ],
+  "line": "Did you know, Walthamstow's greyhound track had a nightclub in the foundations of its clock tower?",
+  "fact": "In 1984 a nightclub called Charlie Chan's opened in the foundations of the clock tower at Walthamstow Stadium, a greyhound track.",
+  "source": "Wikipedia: Walthamstow Stadium",
+  "year": 1984,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-highams-estate-healthy-air",
+  "kind": "modern",
+  "score": 5,
+  "place": "Highams Estate, Highams Park",
+  "points": [
+   [
+    51.609,
+    0.015,
+    500
+   ]
+  ],
+  "line": "Did you know, homes on the Highams Estate were sold in the 1930s on their health-giving air?",
+  "fact": "The 1930s publicity for the Highams Estate promised homes 230 feet above sea level, with \"a bracing atmosphere of decidedly health-giving quality\".",
+  "source": "Wikipedia: Highams Estate",
+  "year": 1932,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-highams-park-prefabs",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Highams Park, Highams Park",
+  "points": [
+   [
+    51.609,
+    0.015,
+    500
+   ]
+  ],
+  "line": "Did you know, a Highams Park open space was covered with 176 prefab bungalows?",
+  "fact": "After 176 prefab bungalows were cleared from an open space in Highams Park, residents got the council to turn the land back into a park.",
+  "source": "Wikipedia: Highams Estate",
+  "year": 1960,
+  "topic": "everyday",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-johnny-dankworth",
+  "kind": "modern",
+  "score": 5,
+  "place": "Highams Park",
+  "points": [
+   [
+    51.6059,
+    -0.0151,
+    600
+   ]
+  ],
+  "line": "Did you know, the jazz saxophonist John Dankworth grew up in Highams Park?",
+  "fact": "John Dankworth, the jazz saxophonist who also wrote film scores, spent his childhood in Highams Park.",
+  "source": "Wikipedia: Chingford",
+  "year": 1927,
+  "topic": "music",
+  "area": "london-waltham-forest-area50"
+ },
+ {
+  "id": "wf2n-chingford-odeon",
+  "kind": "modern",
+  "score": 5,
+  "place": "Chingford Mount",
+  "points": [
+   [
+    51.6173,
+    -0.01825,
+    400
+   ]
+  ],
+  "line": "Did you know, the Art Deco Odeon cinema at Chingford Mount was demolished for a supermarket?",
+  "fact": "The Chingford Odeon, an Art Deco cinema at Chingford Mount opened in 1935, was knocked down in 1972 so a supermarket could be built.",
+  "source": "Wikipedia: Chingford Mount",
+  "year": 1935,
+  "topic": "buildings",
+  "area": "london-waltham-forest-area50"
+ }
+]

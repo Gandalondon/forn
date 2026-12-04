@@ -1,0 +1,1182 @@
+[
+ {
+  "id": "su2w-nonsuch-dig-crowds",
+  "kind": "modern",
+  "score": 7,
+  "place": "Nonsuch Palace site, Nonsuch Park",
+  "points": [
+   [
+    51.352,
+    -0.23,
+    500
+   ]
+  ],
+  "line": "Did you know, over 75,000 people came to watch the 1959 dig for a lost Tudor palace near Cheam?",
+  "fact": "Over 75,000 people came to watch the 1959 dig at Nonsuch Palace, Henry VIII's lost palace near Cheam.",
+  "source": "Wikipedia: Nonsuch Palace",
+  "year": 1959,
+  "topic": "ancient",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-nonsuch-spem-in-alium",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Nonsuch Palace site, Nonsuch Park",
+  "points": [
+   [
+    51.352,
+    -0.23,
+    500
+   ]
+  ],
+  "line": "Did you know, a Tallis masterpiece was perhaps first sung in a tower of a lost palace near Cheam?",
+  "fact": "The composer Thomas Tallis's Spem in alium, a choral piece, was perhaps first sung in a tower of Nonsuch Palace, Henry VIII's lost palace near Cheam.",
+  "source": "Wikipedia: Nonsuch Palace",
+  "year": 1570,
+  "topic": "music",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-nonsuch-mansion-1543-stone",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Nonsuch Mansion, Nonsuch Park",
+  "points": [
+   [
+    51.352,
+    -0.23,
+    600
+   ]
+  ],
+  "line": "Did you know, a stone from Henry VIII's vanished palace is built into Nonsuch Mansion's porch?",
+  "fact": "Built into the north porch of Nonsuch Mansion, in Nonsuch Park, Cheam, is a block from Henry VIII's vanished palace, inscribed with the year 1543.",
+  "source": "Wikipedia: Cheam",
+  "year": 1543,
+  "topic": "buildings",
+  "area": "london-sutton-area51",
+  "rough": true
+ },
+ {
+  "id": "su2w-whitehall-killick-family",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Whitehall, Cheam",
+  "points": [
+   [
+    51.3594,
+    -0.21722,
+    300
+   ]
+  ],
+  "line": "Did you know, one family lived in a Cheam house for over two centuries?",
+  "fact": "Whitehall, a timber-framed Cheam house built around 1500, was home to one family, the Killicks, for over two centuries, from 1741 until 1963.",
+  "source": "Wikipedia: Whitehall, Cheam",
+  "year": 1741,
+  "topic": "everyday",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-cheam-school-whitehall",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Whitehall, Cheam",
+  "points": [
+   [
+    51.3594,
+    -0.21722,
+    300
+   ]
+  ],
+  "line": "Did you know, Prince Philip's old school began in a timber house in Cheam in 1645?",
+  "fact": "Cheam School, which Prince Philip went to, began in 1645 in a timber-framed house called Whitehall in Cheam Village.",
+  "source": "Wikipedia: Cheam",
+  "year": 1645,
+  "topic": "people",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-old-farmhouse-tudor-kitchen",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Old Farmhouse, Cheam",
+  "points": [
+   [
+    51.3606,
+    -0.2161,
+    500
+   ]
+  ],
+  "line": "Did you know, a whole Tudor kitchen was found buried under an old Cheam farmhouse?",
+  "fact": "A large Tudor kitchen, with its hearth and hood, was found by excavation and ground scans under the Old Farmhouse, a timber house in Cheam Village.",
+  "source": "Wikipedia: Cheam",
+  "year": 1550,
+  "topic": "buildings",
+  "area": "london-sutton-area51",
+  "rough": true
+ },
+ {
+  "id": "su2w-lumley-chapel-remnant",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Lumley Chapel, Cheam",
+  "points": [
+   [
+    51.3606,
+    -0.2161,
+    300
+   ]
+  ],
+  "line": "Did you know, a Cheam chapel is the last scrap of a medieval church demolished in 1864?",
+  "fact": "Lumley Chapel in Cheam is the last scrap of a medieval church. When the church was pulled down in 1864, its east end was kept to hold the monuments.",
+  "source": "Wikipedia: Lumley Chapel",
+  "year": 1864,
+  "topic": "religion",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-spurgeon-baptist-church",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Cheam Baptist Church, Cheam",
+  "points": [
+   [
+    51.3606,
+    -0.2161,
+    300
+   ]
+  ],
+  "line": "Did you know, the preacher Charles Spurgeon founded a church in Cheam Village?",
+  "fact": "Cheam Baptist Church, next to St Dunstan's in Cheam Village, was founded in 1862 by the preacher Charles Spurgeon.",
+  "source": "Wikipedia: Cheam",
+  "year": 1862,
+  "topic": "religion",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-cheam-forged-charter",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Cheam Village, Cheam",
+  "points": [
+   [
+    51.3478,
+    -0.2113,
+    600
+   ]
+  ],
+  "line": "Did you know, the charter of 727 that first names Cheam is thought to be a fake?",
+  "fact": "Cheam's first mention, in a charter of 727 giving it to the monastery of Chertsey, is regarded as an obvious fake.",
+  "source": "Wikipedia: Cheam",
+  "year": 727,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-jane-dee-cheam",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Cheam",
+  "points": [
+   [
+    51.3478,
+    -0.2113,
+    600
+   ]
+  ],
+  "line": "Did you know, the wife of the occultist John Dee was born in Cheam?",
+  "fact": "Jane Dee, an Elizabethan lady-in-waiting and wife of the occultist John Dee, was born in Cheam.",
+  "source": "Wikipedia: Cheam",
+  "year": 1555,
+  "topic": "people",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-gander-chelsea-seats",
+  "kind": "modern",
+  "score": 6,
+  "place": "Gander Green Lane, Sutton",
+  "points": [
+   [
+    51.3675,
+    -0.20444,
+    400
+   ]
+  ],
+  "line": "Did you know, Sutton United's grandstand seats came from Chelsea?",
+  "fact": "The red and blue seats in the Main Stand at Gander Green Lane, Sutton United's football ground, were a gift from Chelsea, not the club's own colours.",
+  "source": "Wikipedia: Gander Green Lane",
+  "year": 1951,
+  "topic": "sport",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-gander-leeds-record",
+  "kind": "modern",
+  "score": 5,
+  "place": "Gander Green Lane, Sutton",
+  "points": [
+   [
+    51.3675,
+    -0.20444,
+    400
+   ]
+  ],
+  "line": "Did you know, Sutton United's record crowd of 14,000 saw them lose 6–0 to Leeds United?",
+  "fact": "The biggest crowd at Gander Green Lane, 14,000, came in the 1969–70 FA Cup to see Sutton United, the football club, lose 6–0 to Leeds United.",
+  "source": "Wikipedia: Gander Green Lane",
+  "year": 1970,
+  "topic": "sport",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-belmont-asylum-prison",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Belmont, Sutton",
+  "points": [
+   [
+    51.34328,
+    -0.20239,
+    600
+   ]
+  ],
+  "line": "Did you know, Belmont grew up around an asylum whose site became a prison?",
+  "fact": "Belmont, a village in Sutton, first grew up around Banstead Asylum, a mental hospital whose site later became HM Prison High Down.",
+  "source": "Wikipedia: Belmont, Sutton",
+  "year": 1880,
+  "topic": "buildings",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-mad-mile-starting-grids",
+  "kind": "modern",
+  "score": 7,
+  "place": "Brighton Road, Belmont",
+  "points": [
+   [
+    51.34328,
+    -0.20239,
+    600
+   ]
+  ],
+  "line": "Did you know, bikers once painted their own starting grids on a main road near Belmont?",
+  "fact": "In the early 1980s bikers marked out illegal starting grids at both ends of the Mad Mile, a stretch of the A217 near Belmont used for street races.",
+  "source": "Wikipedia: A217 road",
+  "year": 1982,
+  "topic": "transport",
+  "area": "london-sutton-area51",
+  "rough": true
+ },
+ {
+  "id": "su2w-worcester-park-earl",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Worcester Park",
+  "points": [
+   [
+    51.3752,
+    -0.239,
+    600
+   ]
+  ],
+  "line": "Did you know, Worcester Park is named after an earl who looked after a royal deer park?",
+  "fact": "Worcester Park takes its name from the Earl of Worcester, made keeper of the Great Park of Nonsuch, a royal deer park, in 1606.",
+  "source": "Wikipedia: Worcester Park",
+  "year": 1606,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2w-st-matthias-ellis",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Matthias Church, Worcester Park",
+  "points": [
+   [
+    51.3752,
+    -0.239,
+    600
+   ]
+  ],
+  "line": "Did you know, one woman paid for Worcester Park's Catholic church and half a dozen others?",
+  "fact": "St Matthias, Worcester Park's Catholic church, began in 1906 as a chapel paid for by Francis Elizabeth Ellis, who had funded half a dozen others.",
+  "source": "Wikipedia: Worcester Park",
+  "year": 1906,
+  "topic": "religion",
+  "area": "london-sutton-area51",
+  "rough": true
+ },
+ {
+  "id": "su2w-wolstenholme-worcester-park",
+  "kind": "modern",
+  "score": 7,
+  "place": "Worcester Park",
+  "points": [
+   [
+    51.3752,
+    -0.239,
+    600
+   ]
+  ],
+  "line": "Did you know, the commentator who said \"They think it's all over\" lived in Worcester Park?",
+  "fact": "Kenneth Wolstenholme, the BBC commentator who said \"They think it's all over\" at the 1966 World Cup Final, lived in Worcester Park.",
+  "source": "Wikipedia: Worcester Park",
+  "year": 1966,
+  "topic": "sport",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-gomelsky-red-lion",
+  "kind": "modern",
+  "score": 7,
+  "place": "Winning Post, Sutton High Street",
+  "points": [
+   [
+    51.36552,
+    -0.19409,
+    400
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Rolling Stones were first spotted by a manager in a Sutton pub?",
+  "fact": "In 1963 the manager Giorgio Gomelsky spotted the band the Rolling Stones at the Red Lion, a Sutton High Street pub, months before they hit the charts.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1963,
+  "topic": "music",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-gentleman-jackson-cock",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Cock crossroads, Sutton",
+  "points": [
+   [
+    51.36119,
+    -0.19206,
+    300
+   ]
+  ],
+  "line": "Did you know, a champion boxer once owned the Cock Hotel in Sutton?",
+  "fact": "The Cock Hotel, a hotel and pub at the Sutton crossroads, was once owned by a boxer known as Gentleman Jackson, who won the title Champion of England.",
+  "source": "Wikipedia: The Cock sign",
+  "year": 1810,
+  "topic": "sport",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-cock-cockfighting",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Cock crossroads, Sutton",
+  "points": [
+   [
+    51.36119,
+    -0.19206,
+    300
+   ]
+  ],
+  "line": "Did you know, the Cock Hotel in Sutton was named after a blood sport?",
+  "fact": "The Cock Hotel, an old hotel and pub at the Sutton crossroads, was named after cockfighting, a sport Sutton was long known for.",
+  "source": "Wikipedia: The Cock sign",
+  "year": 1800,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-sutton-lodge-prince",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Sutton Lodge, Brighton Road, Sutton",
+  "points": [
+   [
+    51.355,
+    -0.1935,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Sutton farmhouse may have hidden a future king and his mistresses?",
+  "fact": "Sutton Lodge, a Georgian farmhouse on Brighton Road in Sutton, may once have been a secret retreat for the future King George IV and his mistresses.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1790,
+  "topic": "royals",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-mr-bean-high-street",
+  "kind": "modern",
+  "score": 6,
+  "place": "Sutton High Street, Sutton",
+  "points": [
+   [
+    51.36552,
+    -0.19409,
+    400
+   ]
+  ],
+  "line": "Did you know, Mr Bean went shopping on Sutton High Street?",
+  "fact": "The Return of Mr Bean, an episode of the comedy series Mr Bean, was filmed on Sutton High Street.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1990,
+  "topic": "film",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-noel-coward-lenham",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lenham Road, Sutton",
+  "points": [
+   [
+    51.3615,
+    -0.1865,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the playwright Noël Coward spent part of his childhood in Sutton?",
+  "fact": "The actor and playwright Noël Coward lived on Lenham Road in Sutton as a boy, from the age of seven to ten.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1907,
+  "topic": "people",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-copper-beech-society",
+  "kind": "modern",
+  "score": 6,
+  "place": "Christchurch Park, Sutton",
+  "points": [
+   [
+    51.3555,
+    -0.1925,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a row of copper beech trees started Sutton's local heritage society?",
+  "fact": "In 1959 George Edgar Alcock, a Sutton resident, fought to save a rare avenue of copper beech trees. His campaign founded the Sutton and Cheam Society.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1959,
+  "topic": "nature",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-thanet-sands-water",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Sutton town centre, Sutton",
+  "points": [
+   [
+    51.3656,
+    -0.1963,
+    600
+   ]
+  ],
+  "line": "Did you know, Sutton could only spread once water came by pipe?",
+  "fact": "Sutton grew up on a narrow belt of sand where wells gave clean water. Only when water mains came, from 1863, could houses spread beyond it.",
+  "source": "Wikipedia: Sutton, London",
+  "year": 1863,
+  "topic": "everyday",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-benhilton-beans",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Benhill Street, Benhilton",
+  "points": [
+   [
+    51.3747,
+    -0.1935,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Benhilton in Sutton is probably named after broad beans?",
+  "fact": "Benhilton in Sutton is named after Benhill Farm, once Bean Hill. The name suggests the farm grew broad beans, a staple food for poor country people.",
+  "source": "Wikipedia: Benhilton",
+  "year": 1385,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-angel-hill-legend",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Angel Hill, Benhilton",
+  "points": [
+   [
+    51.3747,
+    -0.1935,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the road through Angel Hill in Sutton wasn't dug for the Prince Regent's horses?",
+  "fact": "Legend says the road cut through Angel Hill in Sutton was dug for the Prince Regent's horses. In fact local road managers dug it in the 1770s.",
+  "source": "Wikipedia: Benhilton",
+  "year": 1775,
+  "topic": "transport",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-bonhill-common-fight",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Benhill Road, Benhilton",
+  "points": [
+   [
+    51.3747,
+    -0.1935,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Sutton's villagers fought off a land grab on their common in 1741?",
+  "fact": "In 1741 the lord of the manor fenced and ploughed Bonhill Common, by Benhilton in Sutton. The tenants fought him and won back their grazing rights.",
+  "source": "Wikipedia: Sutton Common",
+  "year": 1741,
+  "topic": "law",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-benfleet-war-hospital",
+  "kind": "modern",
+  "score": 6,
+  "place": "Benfleet Close, Benhilton",
+  "points": [
+   [
+    51.3747,
+    -0.1935,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Benhilton villa became a war hospital paid for by its neighbours?",
+  "fact": "In June 1915 Benfleet Hall, a large villa in Benhilton, Sutton, became a temporary military hospital, paid for entirely by local donations.",
+  "source": "Wikipedia: Benhilton",
+  "year": 1915,
+  "topic": "war",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-cobbett-villainous",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Sutton Common Road, Sutton Common",
+  "points": [
+   [
+    51.3833,
+    -0.2,
+    600
+   ]
+  ],
+  "line": "Did you know, William Cobbett called the road through Sutton one of England's worst?",
+  "fact": "In 1823 the journalist William Cobbett called the road from London to Reigate through Sutton \"about as villainous a tract as England contains\".",
+  "source": "Wikipedia: Sutton Common",
+  "year": 1823,
+  "topic": "books",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-simpson-highwayman",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Sutton Common",
+  "points": [
+   [
+    51.3833,
+    -0.2,
+    600
+   ]
+  ],
+  "line": "Did you know, a mail coach robber lay low at his sister's in Sutton?",
+  "fact": "George Simpson, a highwayman whose gang robbed London mail coaches, hid with his sister in Sutton in 1721. He was later caught in London and hanged.",
+  "source": "Wikipedia: Sutton Common",
+  "year": 1721,
+  "topic": "crime",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-common-cows",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Sutton Common",
+  "points": [
+   [
+    51.3833,
+    -0.2,
+    600
+   ]
+  ],
+  "line": "Did you know, every Sutton household could once graze a cow on the common?",
+  "fact": "From 1750 every Sutton household could turn one cow out on Sutton Common, and those with more land could graze up to six.",
+  "source": "Wikipedia: Sutton Common",
+  "year": 1750,
+  "topic": "everyday",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-counterfeit-coins",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Sutton town centre, Sutton",
+  "points": [
+   [
+    51.3656,
+    -0.1963,
+    600
+   ]
+  ],
+  "line": "Did you know, a man was executed in 1685 for making fake coins in Sutton?",
+  "fact": "In 1685 Morgan Bourne of Stepney was executed for making fake half crown coins in Sutton.",
+  "source": "Wikipedia: Sutton Common",
+  "year": 1685,
+  "topic": "crime",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-fern-hill",
+  "kind": "tudor",
+  "score": 6,
+  "place": "Rose Hill, Rosehill",
+  "points": [
+   [
+    51.383,
+    -0.183,
+    500
+   ]
+  ],
+  "line": "Did you know, Rose Hill in Sutton was once called Fern Hill?",
+  "fact": "Rose Hill in Sutton went by a different plant in the 1400s: a survey of 1496 calls it Fern Hill.",
+  "source": "Wikipedia: Rosehill, London",
+  "year": 1496,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-muschamp-apprentices",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Green Wrythe Lane, St Helier",
+  "points": [
+   [
+    51.38256,
+    -0.18361,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, land by Green Wrythe Lane once paid for poor children's apprenticeships?",
+  "fact": "Christopher Muschamp, who died in 1660, left £200 for land by Green Wrythe Lane, St Helier, whose rent paid apprenticeships for two poor children.",
+  "source": "Wikipedia: St Helier, London",
+  "year": 1660,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-john-major-born",
+  "kind": "modern",
+  "score": 6,
+  "place": "St Helier Hospital, St Helier",
+  "points": [
+   [
+    51.3803,
+    -0.1836,
+    300
+   ]
+  ],
+  "line": "Did you know, a future Prime Minister was born in St Helier Hospital?",
+  "fact": "John Major, Prime Minister from 1990 to 1997, was born in St Helier Hospital, Sutton, in 1943.",
+  "source": "Wikipedia: St Helier Hospital",
+  "year": 1943,
+  "topic": "people",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-messenger-ground",
+  "kind": "modern",
+  "score": 6,
+  "place": "Quadrant House, Sutton",
+  "points": [
+   [
+    51.35944,
+    -0.19056,
+    300
+   ]
+  ],
+  "line": "Did you know, the bronze horse by Sutton station was meant to stand high above a lobby?",
+  "fact": "The Messenger, a bronze horse and rider by Sutton station, was meant to stand high above an office lobby. The sculptor David Wynne chose ground level.",
+  "source": "Wikipedia: The Messenger (David Wynne sculpture)",
+  "year": 1981,
+  "topic": "art",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-mosaic-flour-glue",
+  "kind": "modern",
+  "score": 6,
+  "place": "Trinity Square, Sutton",
+  "points": [
+   [
+    51.36194,
+    -0.19278,
+    300
+   ]
+  ],
+  "line": "Did you know, Sutton's huge heritage mosaic was first stuck together with flour and water?",
+  "fact": "The Sutton Heritage Mosaic, a three-storey wall of local history, has over 100,000 tiles, first stuck to paper with flour-and-water glue.",
+  "source": "Wikipedia: Sutton Heritage Mosaic",
+  "year": 1994,
+  "topic": "art",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-civic-no-chamber",
+  "kind": "modern",
+  "score": 5,
+  "place": "Sutton Civic Offices, Sutton",
+  "points": [
+   [
+    51.3616,
+    -0.195,
+    300
+   ]
+  ],
+  "line": "Did you know, Sutton Civic Offices were built without a council chamber?",
+  "fact": "Sutton Civic Offices, built in the 1970s, never got their planned council chamber, for lack of money. The council met in the library's Europa Gallery.",
+  "source": "Wikipedia: Sutton Civic Offices",
+  "year": 1975,
+  "topic": "politics",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2m-roundshaw-yellow-rattle",
+  "kind": "modern",
+  "score": 6,
+  "place": "Roundshaw Downs, Roundshaw",
+  "points": [
+   [
+    51.3555,
+    -0.1265,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the old Croydon Airport land shelters a nationally protected wildflower?",
+  "fact": "Roundshaw Downs, once part of Croydon Airport, has greater yellow rattle, a protected wildflower. Sutton and Croydon are its national strongholds.",
+  "source": "Wikipedia: London Borough of Sutton",
+  "year": 1950,
+  "topic": "nature",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-strawberry-lodge-gunpowder",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Strawberry Lodge, Mill Lane, Carshalton",
+  "points": [
+   [
+    51.366,
+    -0.163,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Carshalton house was built in 1685 by a London clothworker who ran a gunpowder mill?",
+  "fact": "Strawberry Lodge in Carshalton was built in 1685 by Josias Dewye, a London clothworker who moved there to work a gunpowder mill by the River Wandle.",
+  "source": "Wikipedia: Carshalton Ponds",
+  "year": 1685,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-carshalton-springs-name",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Carshalton Ponds, Carshalton",
+  "points": [
+   [
+    51.367,
+    -0.164,
+    600
+   ]
+  ],
+  "line": "Did you know, Carshalton's name may come from its springs, and the Domesday Book calls it Aultone?",
+  "fact": "Carshalton's name may come from its springs: aul meant a well or spring, and ton a farm. In the Domesday Book the village was simply Aultone.",
+  "source": "Wikipedia: Carshalton Ponds",
+  "year": 1086,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-fuller-walnuts-trout",
+  "kind": "stuart",
+  "score": 5,
+  "place": "Carshalton Ponds, Carshalton",
+  "points": [
+   [
+    51.367,
+    -0.164,
+    600
+   ]
+  ],
+  "line": "Did you know, a 17th-century historian knew Carshalton for its walnuts and trout?",
+  "fact": "Thomas Fuller, a 17th-century historian, singled out Carshalton in his History of the Worthies of England for two things: its walnuts and its trout.",
+  "source": "Wikipedia: Carshalton Ponds",
+  "year": 1662,
+  "topic": "nature",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-honeywood-hidden-house",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Honeywood Museum, Carshalton",
+  "points": [
+   [
+    51.366,
+    -0.163,
+    300
+   ]
+  ],
+  "line": "Did you know, a 17th-century flint and chalk house hides behind the front of Carshalton's Honeywood museum?",
+  "fact": "Honeywood, the local history museum by Carshalton Ponds, hides a 17th-century house of flint and chalk in a chequer pattern behind its front.",
+  "source": "Wikipedia: Carshalton Ponds",
+  "year": 1650,
+  "topic": "buildings",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-leoni-bridge",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Leoni Bridge, Grove Park, Carshalton",
+  "points": [
+   [
+    51.3667,
+    -0.1625,
+    300
+   ]
+  ],
+  "line": "Did you know, a Carshalton bridge may be by a Venetian architect whose mansion there was never built?",
+  "fact": "Grove Park's white stone Leoni Bridge in Carshalton may be by Giacomo Leoni, a Venetian architect whose mansion for Carshalton Park was never built.",
+  "source": "Wikipedia: Grove Park (Sutton)",
+  "year": 1720,
+  "topic": "buildings",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-council-museum-flop",
+  "kind": "modern",
+  "score": 6,
+  "place": "Old council offices, The Square, Carshalton",
+  "points": [
+   [
+    51.36473,
+    -0.16218,
+    250
+   ]
+  ],
+  "line": "Did you know, Carshalton opened a museum in its old council offices in 1931 and shut it two years later?",
+  "fact": "Carshalton's old council offices in The Square became a library and museum in 1931. The museum drew so few visitors it was shut two years later.",
+  "source": "Wikipedia: Carshalton Council Offices",
+  "year": 1931,
+  "topic": "everyday",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-hog-pit-reservoir",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Hog Pit, Carshalton Park, Carshalton",
+  "points": [
+   [
+    51.3616,
+    -0.16106,
+    300
+   ]
+  ],
+  "line": "Did you know, a dry hollow in Carshalton Park once held water to drive mills?",
+  "fact": "Hog Pit, the dry bowl by Carshalton Park's main north entrance, was a reservoir in the late 18th century, holding water to power mills.",
+  "source": "Wikipedia: Carshalton Park",
+  "year": 1780,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-cliff-richard-stanley-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Stanley Park Junior School, Carshalton-on-the-Hill",
+  "points": [
+   [
+    51.3616,
+    -0.16106,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Cliff Richard went to a junior school in Carshalton?",
+  "fact": "The singer Cliff Richard went to Stanley Park Junior School in Carshalton-on-the-Hill.",
+  "source": "Wikipedia: Carshalton Ponds",
+  "year": 1950,
+  "topic": "music",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-smee-garden",
+  "kind": "victorian",
+  "score": 6,
+  "place": "The Grange, Wallington",
+  "points": [
+   [
+    51.3647,
+    -0.1403,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, the Bank of England's own surgeon made a grand garden by Wallington's mill pond?",
+  "fact": "In the 1860s Alfred Smee, surgeon to the Bank of England, laid out a lavish garden by Wallington's old mill pond, then wrote a book on it, My Garden.",
+  "source": "Wikipedia: Wallington, London",
+  "year": 1865,
+  "topic": "nature",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-holy-trinity-copy",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Holy Trinity Church, Manor Road, Wallington",
+  "points": [
+   [
+    51.3647,
+    -0.1403,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wallington's 1866 church was built to look like the village's vanished medieval chapel?",
+  "fact": "Holy Trinity, Wallington's parish church, was put up in 1866 to match old descriptions of the village's lost chapel, in the style of the 14th century.",
+  "source": "Wikipedia: Wallington, London",
+  "year": 1866,
+  "topic": "religion",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-john-jakson-pub",
+  "kind": "victorian",
+  "score": 5,
+  "place": "Woodcote Road, Wallington",
+  "points": [
+   [
+    51.3592,
+    -0.1533,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, a Wallington pub was named after a local lavender farmer?",
+  "fact": "A pub on Woodcote Road in Wallington took its name from John Jakson, a lavender farmer at Little Woodcote Farm, from when lavender covered the area.",
+  "source": "Wikipedia: Wallington, London",
+  "year": 1900,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-fit-heroes",
+  "kind": "modern",
+  "score": 7,
+  "place": "Little Woodcote Estate, Little Woodcote",
+  "points": [
+   [
+    51.338,
+    -0.159,
+    500
+   ]
+  ],
+  "line": "Did you know, the Little Woodcote Estate was made as homes for men back from the First World War?",
+  "fact": "The Little Woodcote Estate, south of Carshalton on the Hill, was made after the First World War as \"Homes for Fit Heroes\", for returning soldiers.",
+  "source": "Wikipedia: Little Woodcote",
+  "year": 1919,
+  "topic": "war",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-roundshaw-aviation-roads",
+  "kind": "modern",
+  "score": 7,
+  "place": "Mollison Drive, Roundshaw",
+  "points": [
+   [
+    51.3539,
+    -0.13161,
+    400
+   ]
+  ],
+  "line": "Did you know, Roundshaw's roads are named after pilots and aircraft makers from Croydon Airport days?",
+  "fact": "Roundshaw estate, on old Croydon Airport, named its roads after flying: Lindbergh Road, Avro Way, and Mollison Drive for the aviator Jim Mollison.",
+  "source": "Wikipedia: Roundshaw",
+  "year": 1965,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-beggars-bush-russell-hill",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Russell Hill, Purley",
+  "points": [
+   [
+    51.3533,
+    -0.12671,
+    500
+   ]
+  ],
+  "line": "Did you know, Russell Hill near Purley was long known as Beggar's Bush?",
+  "fact": "For centuries Russell Hill, near Purley, was called Beggar's Bush. It was renamed after the prime minister Earl Russell, head of a school built there.",
+  "source": "Wikipedia: Russell Hill, Croydon",
+  "year": 1866,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-warehousemen-orphans",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Russell Hill, Purley",
+  "points": [
+   [
+    51.3533,
+    -0.12671,
+    500
+   ]
+  ],
+  "line": "Did you know, the big red-brick school on Russell Hill was built for orphans of warehousemen and clerks?",
+  "fact": "The red-brick school on Russell Hill, near Purley, opened in 1866 as a boarding school for orphans of warehousemen and clerks.",
+  "source": "Wikipedia: Russell Hill, Croydon",
+  "year": 1866,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-dymock-gauntlet",
+  "kind": "modern",
+  "score": 6,
+  "place": "Wallington Town Hall, Wallington",
+  "points": [
+   [
+    51.361,
+    -0.138,
+    500
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, Wallington's old coat of arms recalled a family who were England's hereditary champions?",
+  "fact": "Wallington's old coat of arms showed an armoured arm throwing down a gauntlet, for the Dymocks, the King's champions, who once held the manor.",
+  "source": "Wikipedia: Municipal Borough of Beddington and Wallington",
+  "year": 1937,
+  "topic": "traditions",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-wilderness-copper-mills",
+  "kind": "stuart",
+  "score": 7,
+  "place": "Wilderness Island, Carshalton",
+  "points": [
+   [
+    51.3736,
+    -0.1578,
+    300
+   ]
+  ],
+  "line": "Did you know, a Carshalton nature reserve was once home to copper mills?",
+  "fact": "Wilderness Island, a wooded nature reserve between the rivers Wandle and Wrythe in Carshalton, was the site of copper mills from the 17th century.",
+  "source": "Wikipedia: Wilderness Island",
+  "year": 1650,
+  "topic": "work",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-st-mary-morris-screen",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Mary's Church, Beddington",
+  "points": [
+   [
+    51.37,
+    -0.14,
+    400
+   ]
+  ],
+  "line": "Did you know, Beddington's medieval church holds an organ screen by William Morris?",
+  "fact": "St Mary's, a 14th-century flint church in Beddington Park, has an organ screen by William Morris, part of its elaborate Victorian decoration.",
+  "source": "Wikipedia: Beddington",
+  "year": 1869,
+  "topic": "art",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-carew-oranges",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Carew Manor, Beddington",
+  "points": [
+   [
+    51.369,
+    -0.143,
+    300
+   ]
+  ],
+  "line": "Did you know, a Tudor knight grew orange trees at Beddington?",
+  "fact": "Sir Francis Carew planted orange trees at Carew Manor in Beddington in the 16th century, and an orangery was later built round them.",
+  "source": "Wikipedia: Beddington",
+  "year": 1590,
+  "topic": "nature",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-joe-elvin-water-rats",
+  "kind": "modern",
+  "score": 6,
+  "place": "Bandon Hill Cemetery, Wallington",
+  "points": [
+   [
+    51.3651,
+    -0.13472,
+    300
+   ]
+  ],
+  "line": "Did you know, a founder of the Water Rats show business charity lies in a Wallington cemetery?",
+  "fact": "Joe Elvin, a Cockney music hall comedian who helped found the Grand Order of Water Rats, the show business charity, lies in Bandon Hill Cemetery.",
+  "source": "Wikipedia: Bandon Hill Cemetery",
+  "year": 1935,
+  "topic": "comedy",
+  "area": "london-sutton-area51"
+ },
+ {
+  "id": "su2e-hakebrug",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Wandle bridge, Hackbridge",
+  "points": [
+   [
+    51.3778,
+    -0.1539,
+    600
+   ]
+  ],
+  "rough": true,
+  "line": "Did you know, part of Wallington was called Hakebrug in the 13th century, after a bridge on the Wandle?",
+  "fact": "By the 13th century part of Wallington was known as Hakebrug, after a bridge over the River Wandle.",
+  "source": "Wikipedia: Wallington, London",
+  "year": 1250,
+  "topic": "names",
+  "area": "london-sutton-area51"
+ }
+]

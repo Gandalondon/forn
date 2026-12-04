@@ -7,7 +7,7 @@ from shapely.geometry import shape, Point
 
 SPOTS = "app/src/main/assets/spots.json"
 REWRITES = sorted(glob.glob("content/facts/rewrites-short*.json"))
-AREAS = ["content/facts/london-bromley-area16.json", "content/facts/london-lambeth-area17.json",
+AREAS = ["content/facts/london-waltham-forest-area50.json", "content/facts/london-sutton-area51.json", "content/facts/london-bromley-area16.json", "content/facts/london-lambeth-area17.json",
          "content/facts/london-city-area18.json", "content/facts/london-greenwich-area19.json",
          "content/facts/london-camden-area20.json", "content/facts/london-croydon-area21.json",
          "content/facts/london-haringey-area22.json", "content/facts/london-barking-havering-area23.json",
@@ -116,7 +116,7 @@ def borough(p):
     for nm, g in boro:
         if g.contains(pt): return nm
     return None
-EXPECT = {"london-hillingdon-area48.json": {"Hillingdon"}, "london-havering-area49.json": {"Havering"},
+EXPECT = {"london-waltham-forest-area50.json": {"Waltham Forest"}, "london-sutton-area51.json": {"Sutton"}, "london-hillingdon-area48.json": {"Hillingdon"}, "london-havering-area49.json": {"Havering"},
           "london-bromley-area16.json": {"Bromley"}, "london-lambeth-area17.json": {"Lambeth", "Wandsworth"},
           "london-city-area18.json": {"City of London"}, "london-greenwich-area19.json": {"Greenwich"},
           "london-camden-area20.json": {"Camden"}, "london-croydon-area21.json": {"Croydon"},
