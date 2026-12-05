@@ -23,6 +23,6 @@ Tell me more
 Want to dig deeper? Tap Tell me more and Forn hands a question about that place to the app you pick: your AI, a search or your notes.
 
 London only, for now
-Facts are written from Historic England and local history sources. Other cities later.
+Facts are written from Wikipedia and local history sources. Other cities later.
 
 Questions or ideas: hello@getforn.app
