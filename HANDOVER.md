@@ -22,6 +22,9 @@ After launch
 
 
 
+### 5 Dec 18:10: About credit fixed
+- About said facts were written from Historic England, but 3,903 of the 3,939 shipped facts come from Wikipedia (the rest from British History Online, local history societies and, Scotland only, Historic Environment Scotland). Now: Facts written from Wikipedia and local history sources (plus Historic Environment Scotland in the Obtainium build). Listing and site don't name sources, so nothing else changes.
+
 ### 3 Dec 16:25: aim for Play closed testing on Fri 4 Dec (Tony)
 - Content is past target (2,914 facts, go bar met). The last five extra runs are re-aimed at the thinnest boroughs: 3 Dec 19:47 does Merton (Tony's SW20) in two halves; 22:41, 4 Dec 04:17 and 07:43 take the next thinnest; 4 Dec 11:13 is the final one and must push by 13:30 so the store build has the final set.
 - Friday afternoon (needs Tony's Mac and Chrome on): add the upload key secrets, run the Play build, set availability to UK only, upload the signed .aab to a closed testing track, add the testers (friends' Google account emails, as a list), fill Data safety and the location declaration (video needed), then send for review. Google's review of a first closed test can take from hours to a few days.
