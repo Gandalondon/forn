@@ -3,7 +3,8 @@
 ## To fix before launch (master list, 27 Nov 01:05; tick off here)
 Play Store (needs Tony's Mac and Chrome on)
 - [ ] Availability: UK only (the price is set for other countries too; a London app sold abroad means refunds)
-- [ ] Repo secrets UPLOAD_KEYSTORE_B64 and UPLOAD_PASSWORD (upload key made 26 Nov, alias forn), copy the keystore and password to the Mac
+- [x] Repo secrets UPLOAD_KEYSTORE_B64 and UPLOAD_PASSWORD added by Tony (5 Dec); key, password and README backed up on his Mac in ~/Ganda/Forn keys
+- [x] Signed Play build: run 47553623419 (5 Dec), artifact forn-play-5 (Forn-1.0-5.aab, 7.5 MB): app.getforn, version 1.0 (5), target API 36, 3,931 London facts, no test tools. Play release name: 1.0 (5)
 - [ ] Data safety: re-check the wording once the signed store build is in
 - [ ] Internal testing with the signed .aab, then the location declaration video (item 2 below)
 - [ ] Listing: Tony to approve marketing/play-listing (privacy line fixed 26 Nov); maybe hidden history in the copy
@@ -21,6 +22,10 @@ After launch
 - [ ] Share today's ring (1.1, not decided): card says Uncovered, not Walked past; image share needs a FileProvider; privacy copy and Data safety to update
 
 
+
+### 5 Dec 18:30: Play upload in progress
+- Forn already exists in Play Console as a draft (app.getforn, created 24 Nov). Tony approved the listing text (5 Dec) and recorded and uploaded the location video (where: to confirm). Testers' emails: Tony, later. Tony gave his OK for the final Send for review.
+- Left to do in Chrome: download Forn-1.0-5.aab from the run's artifacts, upload to a closed testing track, UK only and £2.99, Data safety, content rating, target audience, background location declaration (video), listing text from marketing/play-listing, then the play-release-check skill before Send for review. Chrome disconnected at 18:30.
 
 ### 5 Dec 18:10: About credit fixed
 - About said facts were written from Historic England, but 3,903 of the 3,939 shipped facts come from Wikipedia (the rest from British History Online, local history societies and, Scotland only, Historic Environment Scotland). Now: Facts written from Wikipedia and local history sources (plus Historic Environment Scotland in the Obtainium build). Listing and site don't name sources, so nothing else changes.
