@@ -1,0 +1,173 @@
+{
+ "pre_gate": [
+  {
+   "id": "bn2-n-billy-fury-grave",
+   "fact": "Billy Fury, the 1960s pop singer, was born Ronald Wycherley. He was buried in Mill Hill Cemetery on Milespit Hill.",
+   "line": "Did you know, the 1960s pop singer Billy Fury is buried in Mill Hill Cemetery?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-n-secrets-and-lies",
+   "fact": "Whitehouse Way, a road in Osidge, was the backdrop to scenes in Secrets and Lies, a film by the director Mike Leigh.",
+   "line": "Did you know, scenes in Mike Leigh's film Secrets and Lies were shot on an Osidge road?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-n-dickens-sairey-gamp",
+   "fact": "Charles Dickens thought up Sairey Gamp, from his novel Martin Chuzzlewit, on a walk in Finchley in 1843, while staying at Fallow Corner.",
+   "line": "Did you know, Charles Dickens thought up the character Sairey Gamp on a walk in Finchley?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-n-milligan-pound",
+   "fact": "In 1974 the comedian Spike Milligan bought Monkenhurst in New Barnet. He also paid to repair the old livestock pound on Monken Hadley Common.",
+   "line": "Did you know, Spike Milligan paid to repair the old livestock pound on Monken Hadley Common?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-s-henlys-sabbath-crossing",
+   "fact": "In 2012 Henlys Corner got a hands-free pedestrian crossing, so Jewish walkers going to Kinloss Synagogue on the Sabbath need not operate machinery.",
+   "line": "Did you know, Henlys Corner has a crossing that works hands-free on the Sabbath for Jewish walkers?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-s-mill-hill-supernova",
+   "fact": "In January 2014 a supernova, an exploding star, was discovered at the UCL Observatory in Mill Hill by a staff member teaching four undergraduates.",
+   "line": "Did you know, a supernova was discovered at a Mill Hill observatory during a student class in 2014?",
+   "why": "pre-gate drop"
+  },
+  {
+   "id": "bn2-s-wyldes-bill-sikes",
+   "action": "dropped",
+   "why": "pre-gate: Dickens at Wyldes already shipped"
+  },
+  {
+   "id": "bn2-s-north-end-archives",
+   "action": "dropped",
+   "why": "pre-gate: too close to shipped North End bunker card"
+  }
+ ],
+ "blind_read": [
+  {
+   "id": "bn2-n-high-barnet-fairground",
+   "old_fact": "High Barnet's station was opened in 1872 by the Great Northern Railway, and it was built on the original site of Barnet Fair.",
+   "new_fact": "High Barnet station, opened in 1872, was built on the original site of Barnet Fair, the town's old horse fair.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-high-barnet-bell",
+   "old_fact": "A bell was rung for each departing steam train at High Barnet station from 1872. In 1940, as Northern line trains arrived, it went to Barnet Museum.",
+   "new_fact": "High Barnet station rang a bell for every departing steam train from 1872. When Northern line trains came in 1940, the bell went to Barnet Museum.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-hadley-beacon",
+   "old_fact": "St Mary the Virgin, Monken Hadley's church, had a medieval copper beacon on its tower, mended after it blew down in 1779 though no longer needed.",
+   "new_fact": "St Mary the Virgin, Monken Hadley's church, has a medieval copper fire beacon for signals on its tower. It blew down in 1779 and was carefully mended.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-nimr-wrens",
+   "old_fact": "Mill Hill's building for the National Institute for Medical Research, begun in 1937, was used in World War Two by the Women's Royal Naval Service.",
+   "action": "dropped",
+   "why": "dull (blind read)"
+  },
+  {
+   "id": "bn2-n-mill-hill-vocabulary",
+   "old_fact": "In wartime the Maudsley Hospital took over Mill Hill School, where John C. Raven devised an intelligence test, the Mill Hill Vocabulary scale.",
+   "new_fact": "In World War II the Maudsley, a mental hospital, moved into Mill Hill School, where John C. Raven devised the Mill Hill Vocabulary intelligence test.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-chas-wright-respirators",
+   "old_fact": "From 1937 to 1943 Chas. Wright, an engineering firm in Edgware, made 94 million metal parts for respirator filters, its biggest job of World War II.",
+   "new_fact": "Between 1937 and 1943 Chas. Wright, an Edgware engineering firm, made 94 million metal parts for gas mask filters.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-hastings-false-news",
+   "old_fact": "Some of Lord Hastings' men, routed early in the 1471 Battle of Barnet, fled to London spreading news of a Lancastrian win. Their Yorkist side won.",
+   "action": "dropped",
+   "why": "jargon, fourth card on the battle point (blind read)"
+  },
+  {
+   "id": "bn2-n-cannons-overshot",
+   "old_fact": "The night before the 1471 Battle of Barnet, the Earl of Warwick's cannons fired all night at the Yorkists, who had crept so close the shots flew over.",
+   "new_fact": "The night before the 1471 Battle of Barnet, the Earl of Warwick's cannons fired all night at the enemy, who had crept so close the shots flew over.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-new-barnet-mile",
+   "old_fact": "New Barnet began in 1850, when the Great Northern Railway built a station for High Barnet about a mile from the town. A new suburb grew up around it.",
+   "new_fact": "New Barnet grew up from 1850 around a station the Great Northern Railway built for High Barnet, but about a mile from its town centre.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-whetstone-mounting-block",
+   "old_fact": "Legend says soldiers bound for the 1471 Battle of Barnet used the whetstone outside the Griffin, a Whetstone pub. Experts think it's a mounting block.",
+   "new_fact": "Legend says soldiers bound for the 1471 Battle of Barnet used the Whetstone, a stone by the Griffin pub. Experts think it's a mounting block.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-savoy-vaults",
+   "old_fact": "In 1875 Queen Victoria was given her own plot in New Southgate Cemetery, to rebury the dead of a German chapel cleared away from beside the Strand.",
+   "new_fact": "When a German chapel off the Strand was cleared in 1875, Queen Victoria was given a plot at New Southgate Cemetery to rebury its dead.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-gateway-guns",
+   "old_fact": "The forward guns of the museum ship berthed by Tower Bridge are trained on London Gateway services on the M1, 11.7 miles away, to show their range.",
+   "new_fact": "The forward guns of the museum ship moored by Tower Bridge have been aimed at London Gateway services on the M1, 11.7 miles away, to show their range.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-barnet-tunnel-straight",
+   "old_fact": "The Barnet railway tunnel under Russell Lane is dead straight, like the line's other eight to Peterborough: curved tunnels weren't possible in 1849.",
+   "new_fact": "The Barnet railway tunnel, built from 1849, is dead straight, like the 8 others from King's Cross to Peterborough: curves weren't yet possible.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-abbey-folk-park",
+   "old_fact": "In 1934 the Abbey Folk Park opened on Park Road, New Barnet. By 1937 it had 46 old buildings, among them a 17th-century smithy saved from East Barnet.",
+   "new_fact": "In 1934 the Abbey Folk Park, an open-air museum of old buildings, opened on Park Road, New Barnet. By 1937 it held 46 of them.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-n-brockley-pennywell-saying",
+   "old_fact": "An old saying claimed no tongue could tell what lay between Brockley Hill and Pennywell, thought to mean Roman treasure. The M1 and A41 run there.",
+   "action": "dropped",
+   "why": "flat ending, Pennywell unexplained (blind read)"
+  },
+  {
+   "id": "bn2-s-welsh-harp-tanks",
+   "old_fact": "From 1916 the War Office secretly tested its new weapon, the tank, on the Welsh Harp reservoir by West Hendon, among them the amphibious Mark IX.",
+   "new_fact": "From 1916 the War Office secretly tested its new weapon, the tank, on the Welsh Harp reservoir by West Hendon.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-s-sephardi-flat-stones",
+   "old_fact": "On the Sephardi side of Hoop Lane Jewish Cemetery, Golders Green, gravestones lie flat, as old burial grounds were too unstable for upright stones.",
+   "action": "dropped",
+   "why": "confusing reason (blind read)"
+  },
+  {
+   "id": "bn2-s-hawthorne-dene-milligan",
+   "old_fact": "Hawthorne Dene, an 1826 East Finchley house with concrete and cast iron ceilings, was listed in 1962 after a campaign by the comedian Spike Milligan.",
+   "new_fact": "Hawthorne Dene, an 1826 house in East Finchley, was listed as a protected building in 1962 after a campaign by the comedian Spike Milligan.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-s-ironside-font-cover",
+   "old_fact": "The font cover at Christ Church, North Finchley, is carved in Esfahan style for Catherine Ironside, who went to Iran as a missionary doctor.",
+   "new_fact": "Christ Church, North Finchley, has a font cover carved in Iran's Esfahan style, for Catherine Ironside, who served there as a missionary doctor.",
+   "action": "rewritten"
+  },
+  {
+   "id": "bn2-s-patterson-square",
+   "old_fact": "Patterson Square, Colindale, honours Gabrielle Patterson, a flying instructor who taught pilots on Mosquitos and Wellingtons in the Second World War.",
+   "new_fact": "Patterson Square, Colindale, honours Gabrielle Patterson, a flying instructor who taught pilots on Mosquito and Wellington warplanes in World War II.",
+   "action": "rewritten"
+  }
+ ],
+ "blind_read_flagged": "20 of 91"
+}

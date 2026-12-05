@@ -69349,5 +69349,1571 @@
   "source": "Wikipedia: Wallington, London",
   "year": 1250,
   "topic": "names"
+ },
+ {
+  "id": "bn2-n-barnet-fair-hair",
+  "kind": "tudor",
+  "score": 8,
+  "place": "Barnet Fair, Chipping Barnet",
+  "points": [
+   [
+    51.6444,
+    -0.1997,
+    500
+   ]
+  ],
+  "line": "Did you know, the slang word barnet, meaning hair, comes from Barnet Fair, a horse fair in Chipping Barnet?",
+  "fact": "Barnet Fair, a horse fair in Chipping Barnet dating back to 1588, gave Cockney rhyming slang its word for hair: barnet.",
+  "source": "Wikipedia: Chipping Barnet",
+  "year": 1588,
+  "topic": "names"
+ },
+ {
+  "id": "bn2-n-town-of-inns",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Mitre Inn, High Street, Chipping Barnet",
+  "points": [
+   [
+    51.6531,
+    -0.19942,
+    300
+   ]
+  ],
+  "line": "Did you know, 150 coaches a day passed through Chipping Barnet by 1817?",
+  "fact": "By 1817, 150 coaches a day passed through Chipping Barnet on the Great North Road. Its many inns earned it the nickname the Town of Inns.",
+  "source": "Wikipedia: Mitre Inn, Chipping Barnet",
+  "year": 1817,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-n-mitre-monck",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Mitre Inn, High Street, Chipping Barnet",
+  "points": [
+   [
+    51.6531,
+    -0.19942,
+    300
+   ]
+  ],
+  "line": "Did you know, General Monck may have stopped at a Barnet inn on his way to restore Charles II?",
+  "fact": "In 1660 General Monck, marching on London to put Charles II back on the throne, is supposed to have stayed at the Mitre, a Chipping Barnet inn.",
+  "source": "Wikipedia: Mitre Inn, Chipping Barnet",
+  "year": 1660,
+  "topic": "politics"
+ },
+ {
+  "id": "bn2-n-high-barnet-fairground",
+  "kind": "victorian",
+  "score": 7,
+  "place": "High Barnet station, Chipping Barnet",
+  "points": [
+   [
+    51.65056,
+    -0.19417,
+    300
+   ]
+  ],
+  "line": "Did you know, High Barnet station was built on the original site of Barnet Fair?",
+  "fact": "High Barnet station, opened in 1872, was built on the original site of Barnet Fair, the town's old horse fair.",
+  "source": "Wikipedia: High Barnet tube station",
+  "year": 1872,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-n-high-barnet-bell",
+  "kind": "victorian",
+  "score": 6,
+  "place": "High Barnet station, Chipping Barnet",
+  "points": [
+   [
+    51.65056,
+    -0.19417,
+    300
+   ]
+  ],
+  "line": "Did you know, a bell was rung for every steam train leaving High Barnet station?",
+  "fact": "High Barnet station rang a bell for every departing steam train from 1872. When Northern line trains came in 1940, the bell went to Barnet Museum.",
+  "source": "Wikipedia: High Barnet tube station",
+  "year": 1872,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-n-chandos-fuel-land",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Barnet Common, Chipping Barnet",
+  "points": [
+   [
+    51.644,
+    -0.224,
+    600
+   ]
+  ],
+  "line": "Did you know, Barnet's poor got winter fuel in return for losing part of their common?",
+  "fact": "In 1729 the Duke of Chandos fenced off part of Barnet Common. For the lost grazing, he set aside land whose rent bought winter fuel for the poor.",
+  "source": "Wikipedia: Barnet Common",
+  "year": 1729,
+  "topic": "everyday"
+ },
+ {
+  "id": "bn2-n-pinney-manor",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Monken Hadley",
+  "points": [
+   [
+    51.6624,
+    -0.199,
+    600
+   ]
+  ],
+  "line": "Did you know, a corrupt lawyer left the manor of Monken Hadley to Hester Pinney, who lived with him?",
+  "fact": "When the corrupt lawyer George Booth died in 1726, he left the manor of Monken Hadley to Hester Pinney, who had lived with him there for three years.",
+  "source": "Wikipedia: Monken Hadley",
+  "year": 1726,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-n-hadley-beacon",
+  "kind": "georgian",
+  "score": 7,
+  "place": "St Mary the Virgin, Monken Hadley",
+  "points": [
+   [
+    51.6616,
+    -0.19393,
+    300
+   ]
+  ],
+  "line": "Did you know, Monken Hadley's church tower was topped with a medieval signal beacon?",
+  "fact": "St Mary the Virgin, Monken Hadley's church, has a medieval copper fire beacon for signals on its tower. It blew down in 1779 and was carefully mended.",
+  "source": "Wikipedia: St Mary the Virgin, Monken Hadley",
+  "year": 1779,
+  "topic": "buildings"
+ },
+ {
+  "id": "bn2-n-trollope-debtors",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Hadley Common, Monken Hadley",
+  "points": [
+   [
+    51.66028,
+    -0.19219,
+    400
+   ]
+  ],
+  "line": "Did you know, Anthony Trollope's mother moved to Hadley Common after the family fled debtors' prison?",
+  "fact": "In 1836 Anthony Trollope's mother, the writer Frances Trollope, took a house on Hadley Common, having fled to Belgium to escape debtors' prison.",
+  "source": "Wikipedia: Lemmons",
+  "year": 1836,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-n-martin-amis-lemmons",
+  "kind": "modern",
+  "score": 6,
+  "place": "Lemmons, Hadley Common",
+  "points": [
+   [
+    51.66028,
+    -0.19219,
+    300
+   ]
+  ],
+  "line": "Did you know, Martin Amis wrote his first two novels in a bedroom on Hadley Common?",
+  "fact": "Martin Amis wrote his first two novels, The Rachel Papers and Dead Babies, in his bedroom at Lemmons, his father Kingsley's Hadley Common house.",
+  "source": "Wikipedia: Lemmons",
+  "year": 1973,
+  "topic": "books"
+ },
+ {
+  "id": "bn2-n-mill-hill-vocabulary",
+  "kind": "modern",
+  "score": 6,
+  "place": "Mill Hill School, The Ridgeway, Mill Hill",
+  "points": [
+   [
+    51.62,
+    -0.23,
+    600
+   ]
+  ],
+  "line": "Did you know, the Mill Hill Vocabulary scale, an intelligence test, came from a wartime hospital at Mill Hill School?",
+  "fact": "In World War II the Maudsley, a mental hospital, moved into Mill Hill School, where John C. Raven devised the Mill Hill Vocabulary intelligence test.",
+  "source": "Wikipedia: Mill Hill",
+  "year": 1940,
+  "topic": "science"
+ },
+ {
+  "id": "bn2-n-chas-wright-respirators",
+  "kind": "modern",
+  "score": 6,
+  "place": "Chas. Wright Ltd, Edgware",
+  "points": [
+   [
+    51.6185,
+    -0.2729,
+    600
+   ]
+  ],
+  "line": "Did you know, an Edgware firm made 94 million metal parts for respirator filters before and during World War II?",
+  "fact": "Between 1937 and 1943 Chas. Wright, an Edgware engineering firm, made 94 million metal parts for gas mask filters.",
+  "source": "Wikipedia: Edgware",
+  "year": 1940,
+  "topic": "work"
+ },
+ {
+  "id": "bn2-n-turpin-earlsbury",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Earlsbury Farm, Edgware",
+  "points": [
+   [
+    51.6185,
+    -0.2729,
+    600
+   ]
+  ],
+  "line": "Did you know, the highwayman Dick Turpin's gang raided an Edgware farm in 1735?",
+  "fact": "In 1735 the highwayman Dick Turpin and four of his gang broke into Earlsbury Farm in Edgware and beat its owner, Joseph Lawrence, then at least 70.",
+  "source": "Wikipedia: Edgware",
+  "year": 1735,
+  "topic": "crime"
+ },
+ {
+  "id": "bn2-n-cannons-overshot",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Battle of Barnet site, Hadley Green",
+  "points": [
+   [
+    51.66583,
+    -0.19889,
+    500
+   ]
+  ],
+  "line": "Did you know, Warwick's cannons fired all night before the Battle of Barnet and missed?",
+  "fact": "The night before the 1471 Battle of Barnet, the Earl of Warwick's cannons fired all night at the enemy, who had crept so close the shots flew over.",
+  "source": "Wikipedia: Battle of Barnet",
+  "year": 1471,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-n-warwick-on-foot",
+  "kind": "medieval",
+  "score": 7,
+  "place": "Battle of Barnet site, Hadley Green",
+  "points": [
+   [
+    51.66583,
+    -0.19889,
+    500
+   ]
+  ],
+  "line": "Did you know, Warwick left his horse behind at the Battle of Barnet to show he wouldn't run?",
+  "fact": "At the 1471 Battle of Barnet the Earl of Warwick sent his horse to the rear, as troops distrusted mounted commanders. He died fleeing on horseback.",
+  "source": "Wikipedia: Battle of Barnet",
+  "year": 1471,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-n-british-restaurant",
+  "kind": "modern",
+  "score": 6,
+  "place": "Church House, Wood Street, Chipping Barnet",
+  "points": [
+   [
+    51.65321,
+    -0.20188,
+    300
+   ]
+  ],
+  "line": "Did you know, Church House in Chipping Barnet became a wartime communal kitchen?",
+  "fact": "In 1940 Church House in Chipping Barnet became a British Restaurant: a communal kitchen for people bombed out or out of ration coupons.",
+  "source": "Wikipedia: Church House, Barnet",
+  "year": 1940,
+  "topic": "everyday"
+ },
+ {
+  "id": "bn2-n-parson-ovid",
+  "kind": "medieval",
+  "score": 6,
+  "place": "St John the Baptist, Wood Street, Chipping Barnet",
+  "points": [
+   [
+    51.6532,
+    -0.2009,
+    300
+   ]
+  ],
+  "line": "Did you know, the first known parson of Barnet, in 1258, owned the works of the poet Ovid?",
+  "fact": "The first priest on record at Chipping Barnet's church, in 1258, was noted as owning a copy of the works of Ovid, the Latin poet.",
+  "source": "Wikipedia: St John the Baptist Church, Chipping Barnet",
+  "year": 1258,
+  "topic": "books"
+ },
+ {
+  "id": "bn2-n-tower-urals",
+  "kind": "medieval",
+  "score": 6,
+  "place": "St John the Baptist, Wood Street, Chipping Barnet",
+  "points": [
+   [
+    51.6532,
+    -0.2009,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnet's church tower claims nothing is higher between it and the Ural Mountains?",
+  "fact": "Chipping Barnet's church, St John the Baptist, claims no ground is higher between its tower and the Ural Mountains, as do numerous other places.",
+  "source": "Wikipedia: Chipping Barnet",
+  "year": 1400,
+  "topic": "buildings"
+ },
+ {
+  "id": "bn2-n-east-barnet-mother-church",
+  "kind": "medieval",
+  "score": 6,
+  "place": "St Mary the Virgin, Church Hill, East Barnet",
+  "points": [
+   [
+    51.6353,
+    -0.15609,
+    300
+   ]
+  ],
+  "line": "Did you know, Chipping Barnet's church waited 600 years to stop being a chapel of East Barnet's?",
+  "fact": "Chipping Barnet's hilltop church began in the 13th century as a chapel of St Mary the Virgin, East Barnet, and waited 600 years for its own parish.",
+  "source": "Wikipedia: St Mary the Virgin, East Barnet",
+  "year": 1250,
+  "topic": "religion"
+ },
+ {
+  "id": "bn2-n-yew-berry-stile",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Mary the Virgin, Church Hill, East Barnet",
+  "points": [
+   [
+    51.6353,
+    -0.15609,
+    300
+   ]
+  ],
+  "line": "Did you know, a stile at East Barnet's church kept grazing animals off poisonous yew berries?",
+  "fact": "A stile beside the 1872 churchyard gate of St Mary the Virgin, East Barnet, stopped animals getting in to graze on poisonous yew berries.",
+  "source": "Wikipedia: St Mary the Virgin, East Barnet",
+  "year": 1872,
+  "topic": "animals"
+ },
+ {
+  "id": "bn2-n-underhill-slope",
+  "kind": "modern",
+  "score": 6,
+  "place": "Underhill Stadium, Chipping Barnet",
+  "points": [
+   [
+    51.64616,
+    -0.19173,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnet Football Club's old Underhill ground sloped from one end to the other?",
+  "fact": "Underhill, home of Barnet Football Club from 1907 to 2013, was famous for its slope, running down from the north end to the south.",
+  "source": "Wikipedia: Underhill Stadium",
+  "year": 1907,
+  "topic": "sport"
+ },
+ {
+  "id": "bn2-n-compshop-uk101",
+  "kind": "modern",
+  "score": 6,
+  "place": "Station Approach, New Barnet",
+  "points": [
+   [
+    51.644,
+    -0.1708,
+    500
+   ]
+  ],
+  "line": "Did you know, the UK101, a pioneering kit computer, came from a firm in New Barnet?",
+  "fact": "CompShop, a computer firm on Station Approach in New Barnet, produced the UK101, a pioneering microcomputer sold as a kit for buyers to put together.",
+  "source": "Wikipedia: New Barnet",
+  "year": 1979,
+  "topic": "invention"
+ },
+ {
+  "id": "bn2-n-new-barnet-mile",
+  "kind": "victorian",
+  "score": 6,
+  "place": "New Barnet",
+  "points": [
+   [
+    51.644,
+    -0.1708,
+    600
+   ]
+  ],
+  "line": "Did you know, New Barnet grew up around a station built a mile from Barnet itself?",
+  "fact": "New Barnet grew up from 1850 around a station the Great Northern Railway built for High Barnet, but about a mile from its town centre.",
+  "source": "Wikipedia: New Barnet",
+  "year": 1850,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-n-whetstone-mounting-block",
+  "kind": "medieval",
+  "score": 7,
+  "place": "The Griffin, High Road, Whetstone",
+  "points": [
+   [
+    51.626,
+    -0.1715,
+    500
+   ]
+  ],
+  "line": "Did you know, the whetstone outside a Whetstone pub was really a step for climbing onto horses?",
+  "fact": "Legend says soldiers bound for the 1471 Battle of Barnet used the Whetstone, a stone by the Griffin pub. Experts think it's a mounting block.",
+  "source": "Wikipedia: Whetstone, London",
+  "year": 1471,
+  "topic": "secrets"
+ },
+ {
+  "id": "bn2-n-savoy-vaults",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Savoy Vaults, New Southgate Cemetery, Brunswick Park",
+  "points": [
+   [
+    51.62417,
+    -0.14139,
+    300
+   ]
+  ],
+  "line": "Did you know, Queen Victoria had her own burial plot in New Southgate Cemetery?",
+  "fact": "When a German chapel off the Strand was cleared in 1875, Queen Victoria was given a plot at New Southgate Cemetery to rebury its dead.",
+  "source": "Wikipedia: Savoy Vaults",
+  "year": 1875,
+  "topic": "royals"
+ },
+ {
+  "id": "bn2-n-dorothy-lawrence",
+  "kind": "modern",
+  "score": 8,
+  "place": "New Southgate Cemetery, Brunswick Park",
+  "points": [
+   [
+    51.624,
+    -0.1441,
+    400
+   ]
+  ],
+  "line": "Did you know, a woman who passed as a soldier on the Western Front was buried in a pauper's grave?",
+  "fact": "Dorothy Lawrence, a journalist who passed as a male soldier at the Western Front in World War I, lies in a pauper's grave in New Southgate Cemetery.",
+  "source": "Wikipedia: New Southgate Cemetery",
+  "year": 1964,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-n-fairholt-roger-moore",
+  "kind": "modern",
+  "score": 6,
+  "place": "Fairholt, Hadley Green Road, Hadley Green",
+  "points": [
+   [
+    51.66065,
+    -0.19729,
+    300
+   ]
+  ],
+  "line": "Did you know, a house on Hadley Green played Roger Moore's home in a 1970 film?",
+  "fact": "Fairholt, a house of about 1750 facing Hadley Green, was the home of the actor Roger Moore's character in the 1970 film The Man Who Haunted Himself.",
+  "source": "Wikipedia: Fairholt, Hadley Green",
+  "year": 1970,
+  "topic": "film"
+ },
+ {
+  "id": "bn2-n-folly-farm-pigs",
+  "kind": "modern",
+  "score": 6,
+  "place": "Folly Farm, Monken Hadley Common",
+  "points": [
+   [
+    51.6568,
+    -0.1696,
+    400
+   ]
+  ],
+  "line": "Did you know, Folly Farm by Monken Hadley Common fattened pigs in winter and drew visitors in summer?",
+  "fact": "Before the Second World War, the Frusher family ran Folly Farm, by Monken Hadley Common, as a pig farm in winter and a day out in summer.",
+  "source": "Wikipedia: Folly Farm, Barnet",
+  "year": 1935,
+  "topic": "work"
+ },
+ {
+  "id": "bn2-n-bringer-of-peace",
+  "kind": "modern",
+  "score": 6,
+  "place": "Friary Park, Friern Barnet",
+  "points": [
+   [
+    51.6185,
+    -0.1624,
+    400
+   ]
+  ],
+  "line": "Did you know, Friary Park's Bringer of Peace statue went up the day after King Edward VII died?",
+  "fact": "The Bringer of Peace, a statue in Friary Park, Friern Barnet, was put up on 7 May 1910 in memory of King Edward VII, who had died the day before.",
+  "source": "Wikipedia: Friary Park",
+  "year": 1910,
+  "topic": "royals"
+ },
+ {
+  "id": "bn2-n-gateway-guns",
+  "kind": "modern",
+  "score": 8,
+  "place": "London Gateway services, Edgware",
+  "points": [
+   [
+    51.631,
+    -0.264,
+    400
+   ]
+  ],
+  "line": "Did you know, the guns of a museum ship by Tower Bridge are aimed at an M1 service station?",
+  "fact": "The forward guns of the museum ship moored by Tower Bridge have been aimed at London Gateway services on the M1, 11.7 miles away, to show their range.",
+  "source": "Wikipedia: London Gateway services",
+  "year": 1971,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-n-st-peter-arkley-bricks",
+  "kind": "victorian",
+  "score": 6,
+  "place": "St Peter's Church, Arkley",
+  "points": [
+   [
+    51.64734,
+    -0.23208,
+    300
+   ]
+  ],
+  "line": "Did you know, Arkley's church was built by a brickworks owner for his own workers?",
+  "fact": "St Peter's Church in Arkley was paid for by Enosh Durant, a local brickworks owner, and built in 1840 from local bricks for his tenants and workers.",
+  "source": "Wikipedia: St Peter's Church, Arkley",
+  "year": 1840,
+  "topic": "work"
+ },
+ {
+  "id": "bn2-n-rowley-peat-bog",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Rowley Green Common, Rowley Green",
+  "points": [
+   [
+    51.6502,
+    -0.2433,
+    400
+   ]
+  ],
+  "line": "Did you know, Rowley Green Common holds one of London's few surviving peat bogs?",
+  "fact": "Rowley Green Common, in the borough of Barnet, holds a peat bog, one of very few left in London. It formed in hollows left where gravel was once dug.",
+  "source": "Wikipedia: Rowley Green Common",
+  "year": 1800,
+  "topic": "nature"
+ },
+ {
+  "id": "bn2-n-totteridge-yew",
+  "kind": "prehistory",
+  "score": 7,
+  "place": "St Andrew's Church, Totteridge",
+  "points": [
+   [
+    51.63233,
+    -0.20022,
+    300
+   ]
+  ],
+  "line": "Did you know, the yew in Totteridge churchyard is thought to be about 2,000 years old?",
+  "fact": "St Andrew's Church in Totteridge has a churchyard yew that Kew Gardens experts reckon is about 2,000 years old.",
+  "source": "Wikipedia: Totteridge",
+  "year": 26,
+  "topic": "nature"
+ },
+ {
+  "id": "bn2-n-barnet-tunnel-straight",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Barnet Tunnel, Russell Lane, Oakleigh Park",
+  "points": [
+   [
+    51.6295,
+    -0.1582,
+    400
+   ]
+  ],
+  "line": "Did you know, the Barnet railway tunnel is perfectly straight because curved ones couldn't be built then?",
+  "fact": "The Barnet railway tunnel, built from 1849, is dead straight, like the 8 others from King's Cross to Peterborough: curves weren't yet possible.",
+  "source": "Wikipedia: Barnet Tunnel",
+  "year": 1849,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-n-abbey-folk-park",
+  "kind": "modern",
+  "score": 6,
+  "place": "Abbey Folk Park, Park Road, New Barnet",
+  "points": [
+   [
+    51.6508,
+    -0.1611,
+    300
+   ]
+  ],
+  "line": "Did you know, New Barnet had a folk park of 46 old buildings in the 1930s?",
+  "fact": "In 1934 the Abbey Folk Park, an open-air museum of old buildings, opened on Park Road, New Barnet. By 1937 it held 46 of them.",
+  "source": "Wikipedia: Abbey Arts Centre",
+  "year": 1934,
+  "topic": "buildings"
+ },
+ {
+  "id": "bn2-n-town-hall-bells",
+  "kind": "modern",
+  "score": 7,
+  "place": "East Barnet Town Hall, Station Road, New Barnet",
+  "points": [
+   [
+    51.65,
+    -0.1757,
+    300
+   ]
+  ],
+  "line": "Did you know, East Barnet Town Hall's stolen bells were recovered, then stolen again from a museum?",
+  "fact": "The bells of East Barnet Town Hall were stolen while it stood empty. Some were found and shown at Barnet Museum, but in 2010 they were stolen again.",
+  "source": "Wikipedia: East Barnet Town Hall",
+  "year": 2010,
+  "topic": "crime"
+ },
+ {
+  "id": "bn2-n-osidge-heretics",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Osidge",
+  "points": [
+   [
+    51.6345,
+    -0.1423,
+    600
+   ]
+  ],
+  "line": "Did you know, the woods of Osidge may once have had to supply firewood for burning heretics?",
+  "fact": "According to one history, whoever held Osidge after the monasteries closed had to supply bundles of firewood from its woods for burning heretics.",
+  "source": "Wikipedia: Osidge",
+  "year": 1540,
+  "topic": "religion"
+ },
+ {
+  "id": "bn2-n-scratchwood-ice-age",
+  "kind": "prehistory",
+  "score": 6,
+  "place": "Scratchwood, Mill Hill",
+  "points": [
+   [
+    51.64,
+    -0.264,
+    600
+   ]
+  ],
+  "line": "Did you know, parts of Scratchwood in Mill Hill may date back to the end of the last ice age?",
+  "fact": "Some of Scratchwood, a Mill Hill country park, could descend from woods that sprang up when the last ice age ended, 11,500 years ago.",
+  "source": "Wikipedia: Scratchwood",
+  "year": -9500,
+  "topic": "nature"
+ },
+ {
+  "id": "bn2-n-navvy-mission",
+  "kind": "victorian",
+  "score": 6,
+  "place": "Christ Church, North Finchley",
+  "points": [
+   [
+    51.61712,
+    -0.17426,
+    500
+   ]
+  ],
+  "line": "Did you know, a North Finchley church began as a mission to the navvies building the railway?",
+  "fact": "Christ Church, North Finchley, began as a mission the Reverend Henry Stephens opened for navvies, or labourers, building a railway through Finchley.",
+  "source": "Wikipedia: North Finchley",
+  "year": 1864,
+  "topic": "religion"
+ },
+ {
+  "id": "bn2-n-tally-ho-myth",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Tally Ho Corner, North Finchley",
+  "points": [
+   [
+    51.61712,
+    -0.17426,
+    400
+   ]
+  ],
+  "line": "Did you know, Tally Ho Corner may be named after a coaching company that never existed?",
+  "fact": "Tally Ho Corner in North Finchley is said to be named after a coaching company that changed horses there, but historians doubt it ever existed.",
+  "source": "Wikipedia: North Finchley",
+  "year": 1830,
+  "topic": "names"
+ },
+ {
+  "id": "bn2-n-edgware-ecgi-weir",
+  "kind": "saxon",
+  "score": 6,
+  "place": "Edgware",
+  "points": [
+   [
+    51.6185,
+    -0.2729,
+    600
+   ]
+  ],
+  "line": "Did you know, Edgware is named after a Saxon called Ecgi and his fishing pond?",
+  "fact": "Edgware's name, first written in the 970s, means Ecgi's weir: a pond where the people of a Saxon called Ecgi caught fish.",
+  "source": "Wikipedia: Edgware",
+  "year": 975,
+  "topic": "names"
+ },
+ {
+  "id": "bn2-n-market-charter-1199",
+  "kind": "medieval",
+  "score": 6,
+  "place": "Barnet Market, Chipping Barnet",
+  "points": [
+   [
+    51.6563,
+    -0.2029,
+    300
+   ]
+  ],
+  "line": "Did you know, Barnet's market was granted by King John in 1199?",
+  "fact": "Barnet Market began with a charter King John gave the Abbot of St Albans on 23 August 1199, one of the oldest market charters on record.",
+  "source": "Wikipedia: Barnet Market",
+  "year": 1199,
+  "topic": "shops"
+ },
+ {
+  "id": "bn2-s-dracula-kingstead",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Mary's Churchyard, Hendon",
+  "points": [
+   [
+    51.591,
+    -0.22872,
+    300
+   ]
+  ],
+  "line": "Did you know, Hendon's old churchyard may lie behind a graveyard in the novel Dracula?",
+  "fact": "Bram Stoker perhaps had St Mary's churchyard, Hendon, in mind for Kingstead, where the vampire's victim Lucy Westenra lies in his novel Dracula.",
+  "source": "Wikipedia: Hendon",
+  "year": 1897,
+  "topic": "books"
+ },
+ {
+  "id": "bn2-s-salisbury-plain-pens",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Brent Street, Hendon",
+  "points": [
+   [
+    51.5837,
+    -0.2252,
+    600
+   ]
+  ],
+  "line": "Did you know, a scrap of Hendon waste ground called Salisbury Plain once penned animals bound for Smithfield?",
+  "fact": "Salisbury Plain, waste ground on Brent Street in Hendon, is where farm animals bound for Smithfield meat market were penned overnight.",
+  "source": "Wikipedia: Hendon",
+  "year": 1800,
+  "topic": "animals"
+ },
+ {
+  "id": "bn2-s-killers-cover",
+  "kind": "modern",
+  "score": 7,
+  "place": "Etchingham Court, North Finchley",
+  "points": [
+   [
+    51.6033,
+    -0.1838,
+    500
+   ]
+  ],
+  "line": "Did you know, a block of flats in North Finchley is on the cover of an Iron Maiden album?",
+  "fact": "The cover of Killers, the second album by the heavy metal band Iron Maiden, shows Etchingham Court, North Finchley, home of its artist Derek Riggs.",
+  "source": "Wikipedia: Finchley",
+  "year": 1981,
+  "topic": "music"
+ },
+ {
+  "id": "bn2-s-chuzzlewit-farm",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Victoria Park, Finchley",
+  "points": [
+   [
+    51.6033,
+    -0.1838,
+    400
+   ]
+  ],
+  "line": "Did you know, Charles Dickens wrote part of a novel on a farm that became a Finchley park?",
+  "fact": "Much of Victoria Park in Finchley was once Colby's Farm, where Charles Dickens wrote part of his novel Martin Chuzzlewit.",
+  "source": "Wikipedia: Victoria Park, Finchley",
+  "year": 1843,
+  "topic": "books"
+ },
+ {
+  "id": "bn2-s-scoop-lord-copper",
+  "kind": "modern",
+  "score": 6,
+  "place": "High Road, East Finchley",
+  "points": [
+   [
+    51.59016,
+    -0.17534,
+    500
+   ]
+  ],
+  "line": "Did you know, Evelyn Waugh gave a press baron in his novel Scoop a country seat in East Finchley?",
+  "fact": "In Evelyn Waugh's comic novel Scoop, Lord Copper, owner of the Daily Beast newspaper, has his editor to dinner at his country seat in East Finchley.",
+  "source": "Wikipedia: East Finchley",
+  "year": 1938,
+  "topic": "books"
+ },
+ {
+  "id": "bn2-s-turpins-oak",
+  "kind": "modern",
+  "score": 7,
+  "place": "Oak Lane, East Finchley",
+  "points": [
+   [
+    51.6,
+    -0.165,
+    400
+   ]
+  ],
+  "line": "Did you know, East Finchley had a Turpin's Oak, though Dick Turpin never robbed anyone on Finchley Common?",
+  "fact": "Turpin's Oak, a big tree on Oak Lane in East Finchley, stood until 1952. The highwayman Dick Turpin was never known to rob anyone on Finchley Common.",
+  "source": "Wikipedia: Finchley Common",
+  "year": 1952,
+  "topic": "crime"
+ },
+ {
+  "id": "bn2-s-paper-money-highwaymen",
+  "kind": "georgian",
+  "score": 7,
+  "place": "Finchley Common, East Finchley",
+  "points": [
+   [
+    51.604,
+    -0.163,
+    600
+   ]
+  ],
+  "line": "Did you know, paper money helped end the highwaymen of Finchley Common?",
+  "fact": "From 1797, when paper money came in, highwaymen faded from Finchley Common. It was easily traced, so travellers to London stopped carrying gold.",
+  "source": "Wikipedia: Finchley Common",
+  "year": 1797,
+  "topic": "crime"
+ },
+ {
+  "id": "bn2-s-acdc-hippodrome",
+  "kind": "modern",
+  "score": 7,
+  "place": "Golders Green Hippodrome, Golders Green",
+  "points": [
+   [
+    51.5719,
+    -0.19333,
+    300
+   ]
+  ],
+  "line": "Did you know, the rock band AC/DC played a 1977 concert at the Golders Green Hippodrome for the BBC?",
+  "fact": "In 1977 the rock band AC/DC played the Golders Green Hippodrome, an old music hall, for the BBC. The show later came out as Live '77.",
+  "source": "Wikipedia: Golders Green Hippodrome",
+  "year": 1977,
+  "topic": "music"
+ },
+ {
+  "id": "bn2-s-orpheum-site",
+  "kind": "modern",
+  "score": 6,
+  "place": "850 Finchley Road, Temple Fortune",
+  "points": [
+   [
+    51.582,
+    -0.199,
+    500
+   ]
+  ],
+  "line": "Did you know, a Temple Fortune housing block stands on the site of a theatre built to rival the Hippodrome?",
+  "fact": "Birnbeck Court, at 850 Finchley Road, Temple Fortune, stands on the site of the Orpheum, a 1930 theatre built to rival the Golders Green Hippodrome.",
+  "source": "Wikipedia: Temple Fortune",
+  "year": 1930,
+  "topic": "buildings"
+ },
+ {
+  "id": "bn2-s-spaniards-turpin",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Spaniards Inn, Hampstead Heath",
+  "points": [
+   [
+    51.56986,
+    -0.17411,
+    300
+   ]
+  ],
+  "line": "Did you know, Dick Turpin's father is thought to have run the Spaniards Inn on Hampstead Heath?",
+  "fact": "The highwayman Dick Turpin is thought to have drunk at the Spaniards Inn, a pub on Hampstead Heath, because his father had once run it.",
+  "source": "Wikipedia: Spaniards Inn",
+  "year": 1730,
+  "topic": "crime"
+ },
+ {
+  "id": "bn2-s-heath-hall-blind",
+  "kind": "modern",
+  "score": 6,
+  "place": "Heath Hall, The Bishops Avenue",
+  "points": [
+   [
+    51.5751,
+    -0.1707,
+    300
+   ]
+  ],
+  "line": "Did you know, a sugar heir's mansion on The Bishops Avenue became a home for elderly blind people?",
+  "fact": "Heath Hall, a Bishops Avenue mansion built in 1910 for the sugar heir William Park Lyle, became a home for elderly blind people in the 1950s.",
+  "source": "Wikipedia: Heath Hall",
+  "year": 1950,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-s-colney-hatch-fire",
+  "kind": "modern",
+  "score": 7,
+  "place": "Friern Hospital, Friern Barnet",
+  "points": [
+   [
+    51.614,
+    -0.14839,
+    400
+   ]
+  ],
+  "line": "Did you know, 52 women died in 1903 when a hut at the Colney Hatch asylum burned down?",
+  "fact": "In 1903 fire swept through a wood and iron hut at the Colney Hatch asylum in Friern Barnet, killing 52 women. It had been built despite fire warnings.",
+  "source": "Wikipedia: Friern Hospital",
+  "year": 1903,
+  "topic": "everyday"
+ },
+ {
+  "id": "bn2-s-britannia-hospital",
+  "kind": "modern",
+  "score": 6,
+  "place": "Friern Hospital, Friern Barnet",
+  "points": [
+   [
+    51.614,
+    -0.14839,
+    400
+   ]
+  ],
+  "line": "Did you know, the old Colney Hatch asylum in Friern Barnet played the hospital in a 1982 film comedy?",
+  "fact": "Friern Hospital, the old Colney Hatch asylum in Friern Barnet, appears in outdoor scenes of Britannia Hospital, a 1982 film by Lindsay Anderson.",
+  "source": "Wikipedia: Friern Hospital",
+  "year": 1982,
+  "topic": "film"
+ },
+ {
+  "id": "bn2-s-paulhan-manchester",
+  "kind": "modern",
+  "score": 7,
+  "place": "Hendon Aerodrome, Colindale",
+  "points": [
+   [
+    51.6,
+    -0.246,
+    500
+   ]
+  ],
+  "line": "Did you know, the 1910 London to Manchester air prize was won by a pilot who took off in Colindale?",
+  "fact": "In 1910 the French aviator Louis Paulhan won the Daily Mail's London to Manchester flying prize, setting off from a field in Colindale.",
+  "source": "Wikipedia: Hendon Aerodrome",
+  "year": 1910,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-s-cicely-wilkinson",
+  "kind": "modern",
+  "score": 8,
+  "place": "Hendon Aerodrome, Colindale",
+  "points": [
+   [
+    51.6,
+    -0.246,
+    500
+   ]
+  ],
+  "line": "Did you know, in 1916 a woman qualified as a pilot at Hendon, perhaps the only one in wartime Britain?",
+  "fact": "In 1916 Cicely Wilkinson qualified as a pilot at Hendon Aerodrome, perhaps the only woman in Britain to do so during the First World War.",
+  "source": "Wikipedia: Hendon Aerodrome",
+  "year": 1916,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-millionaires-squadron",
+  "kind": "modern",
+  "score": 7,
+  "place": "RAF Museum, Colindale",
+  "points": [
+   [
+    51.59889,
+    -0.23861,
+    400
+   ]
+  ],
+  "line": "Did you know, Hendon's air base once had a Millionaires' Squadron?",
+  "fact": "From 1927 to 1939 RAF Hendon was home to No. 601 Squadron, nicknamed the Millionaires' Squadron for its wealthy, upper-class volunteer pilots.",
+  "source": "Wikipedia: Royal Air Force Museum London",
+  "year": 1927,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-trolleybus-scrapyard",
+  "kind": "modern",
+  "score": 7,
+  "place": "Edgware Road, Colindale",
+  "points": [
+   [
+    51.593,
+    -0.2479,
+    600
+   ]
+  ],
+  "line": "Did you know, nearly all of London's trolleybuses were scrapped behind a depot in Colindale?",
+  "fact": "From 1959 to 1962 most of London's 1,891 trolleybuses were broken up for scrap on land behind Colindale's trolleybus depot, on Edgware Road.",
+  "source": "Wikipedia: Colindale",
+  "year": 1960,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-s-tesco-watling-avenue",
+  "kind": "modern",
+  "score": 7,
+  "place": "Watling Avenue, Burnt Oak",
+  "points": [
+   [
+    51.60278,
+    -0.26389,
+    400
+   ]
+  ],
+  "line": "Did you know, one of the first Tesco stores opened in Burnt Oak in 1931?",
+  "fact": "In September 1931 Jack Cohen opened one of the very first stores of Tesco, the supermarket chain, at 54 Watling Avenue in Burnt Oak.",
+  "source": "Wikipedia: Burnt Oak",
+  "year": 1931,
+  "topic": "shops"
+ },
+ {
+  "id": "bn2-s-redhill-workhouse-vicar",
+  "kind": "victorian",
+  "score": 7,
+  "place": "Edgware Community Hospital, Burnt Oak",
+  "points": [
+   [
+    51.6093,
+    -0.2588,
+    600
+   ]
+  ],
+  "line": "Did you know, Burnt Oak's workhouse was run by Hendon's vicar, who was known for cruelty?",
+  "fact": "Edgware Community Hospital, Burnt Oak, is on the site of Redhill Workhouse, run by Hendon's vicar Theodore Williams, known for cruelty to inmates.",
+  "source": "Wikipedia: Burnt Oak",
+  "year": 1863,
+  "topic": "everyday"
+ },
+ {
+  "id": "bn2-s-east-german-unions",
+  "kind": "modern",
+  "score": 8,
+  "place": "110 West Hendon Broadway, West Hendon",
+  "points": [
+   [
+    51.5823,
+    -0.24783,
+    400
+   ]
+  ],
+  "line": "Did you know, a West Hendon building with a floral clock was rumoured to be an East German spy base?",
+  "fact": "From the 1970s to 1990, 110 West Hendon Broadway seems to have been the UK base of an East German trade union body, suspected locally of spying.",
+  "source": "Wikipedia: West Hendon",
+  "year": 1975,
+  "topic": "secrets"
+ },
+ {
+  "id": "bn2-s-west-hendon-bomb",
+  "kind": "modern",
+  "score": 7,
+  "place": "York Park, West Hendon",
+  "points": [
+   [
+    51.5823,
+    -0.24783,
+    500
+   ]
+  ],
+  "line": "Did you know, one Luftwaffe bomb killed 85 people in West Hendon in 1941?",
+  "fact": "On 13 February 1941 a single huge Luftwaffe bomb fell on West Hendon, west of Edgware Road, killing 85 people and leaving over a thousand homeless.",
+  "source": "Wikipedia: West Hendon",
+  "year": 1941,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-frozen-welsh-harp",
+  "kind": "victorian",
+  "score": 8,
+  "place": "Welsh Harp, West Hendon",
+  "points": [
+   [
+    51.57,
+    -0.247,
+    600
+   ]
+  ],
+  "line": "Did you know, in 1893 a coach and four horses was driven across the frozen Welsh Harp reservoir?",
+  "fact": "In February 1893 the Welsh Harp, the reservoir by West Hendon, froze so hard that a coach pulled by four horses was driven right across the ice.",
+  "source": "Wikipedia: Brent Reservoir",
+  "year": 1893,
+  "topic": "nature"
+ },
+ {
+  "id": "bn2-s-welsh-harp-tanks",
+  "kind": "modern",
+  "score": 7,
+  "place": "Welsh Harp, West Hendon",
+  "points": [
+   [
+    51.5781,
+    -0.2508,
+    600
+   ]
+  ],
+  "line": "Did you know, the army secretly tested tanks on the Welsh Harp reservoir from 1916?",
+  "fact": "From 1916 the War Office secretly tested its new weapon, the tank, on the Welsh Harp reservoir by West Hendon.",
+  "source": "Wikipedia: Brent Reservoir",
+  "year": 1916,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-michael-rennie-benares",
+  "kind": "modern",
+  "score": 8,
+  "place": "St Jude's Church, Hampstead Garden Suburb",
+  "points": [
+   [
+    51.5801,
+    -0.19003,
+    300
+   ]
+  ],
+  "line": "Did you know, a church painting shows a vicar's son who died rescuing children from a torpedoed ship?",
+  "fact": "A painting in St Jude's, Hampstead Garden Suburb, shows the vicar's son Michael Rennie, who died in 1940 after saving children from a torpedoed ship.",
+  "source": "Wikipedia: St Jude's Church, Hampstead Garden Suburb",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-sophia-duleep-singh",
+  "kind": "modern",
+  "score": 7,
+  "place": "Golders Green Crematorium, Golders Green",
+  "points": [
+   [
+    51.57695,
+    -0.19396,
+    300
+   ]
+  ],
+  "line": "Did you know, a Sikh princess who fought for votes for women was cremated at Golders Green?",
+  "fact": "Sophia Duleep Singh, an Indian princess, suffragette and daughter of the last Sikh Maharaja, was cremated at Golders Green. Her ashes went to Punjab.",
+  "source": "Wikipedia: Golders Green Crematorium",
+  "year": 1948,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-s-perfect-cure-jumps",
+  "kind": "victorian",
+  "score": 7,
+  "place": "St Pancras and Islington Cemetery, East Finchley",
+  "points": [
+   [
+    51.6,
+    -0.165,
+    500
+   ]
+  ],
+  "line": "Did you know, a comic singer buried in East Finchley jumped up to 400 times in one song?",
+  "fact": "James Hurst Stead, a comic singer of the mid-1800s buried in East Finchley, jumped on the spot up to 400 times while singing The Perfect Cure.",
+  "source": "Wikipedia: St Pancras and Islington Cemetery",
+  "year": 1860,
+  "topic": "music"
+ },
+ {
+  "id": "bn2-s-pigs-prospect-place",
+  "kind": "modern",
+  "score": 7,
+  "place": "Prospect Place, East Finchley",
+  "points": [
+   [
+    51.5903,
+    -0.16639,
+    300
+   ]
+  ],
+  "line": "Did you know, a herd of pigs was kept in Finchley as late as 1955?",
+  "fact": "As late as 1955 a herd of 25 pigs lived on Prospect Place in Finchley, near Market Place, once the biggest pig market in Middlesex.",
+  "source": "Wikipedia: Market Place, Finchley",
+  "year": 1955,
+  "topic": "animals"
+ },
+ {
+  "id": "bn2-s-gangrene-gertie",
+  "kind": "modern",
+  "score": 6,
+  "place": "La Délivrance, Henlys Corner",
+  "points": [
+   [
+    51.5909,
+    -0.20002,
+    300
+   ]
+  ],
+  "line": "Did you know, Finchley's bronze nude statue was nicknamed Gangrene Gertie?",
+  "fact": "La Délivrance, the bronze nude at Henlys Corner, Finchley, went so green with corrosion before a 1938 restoration that it was called Gangrene Gertie.",
+  "source": "Wikipedia: La Délivrance",
+  "year": 1938,
+  "topic": "art"
+ },
+ {
+  "id": "bn2-s-rossetti-found-calf",
+  "kind": "victorian",
+  "score": 7,
+  "place": "East End Road, Finchley",
+  "points": [
+   [
+    51.59528,
+    -0.18944,
+    400
+   ]
+  ],
+  "line": "Did you know, the calf in a Rossetti painting was painted at a farm on Finchley's East End Road?",
+  "fact": "The painter Dante Gabriel Rossetti painted the calf and cart for his picture Found at Manor Farm, beside Finchley's old manor house on East End Road.",
+  "source": "Wikipedia: Church End, Finchley",
+  "year": 1854,
+  "topic": "art"
+ },
+ {
+  "id": "bn2-s-finchley-central-song",
+  "kind": "modern",
+  "score": 6,
+  "place": "Finchley Central station, Church End",
+  "points": [
+   [
+    51.60111,
+    -0.19333,
+    300
+   ]
+  ],
+  "line": "Did you know, a 1967 pop song named after Finchley Central station reached number 11?",
+  "fact": "Finchley Central, a 1967 song named after the tube station by the New Vaudeville Band, a 1960s pop group, reached number 11 in the UK charts.",
+  "source": "Wikipedia: Finchley Central tube station",
+  "year": 1967,
+  "topic": "music"
+ },
+ {
+  "id": "bn2-s-strawberry-vale-studio",
+  "kind": "modern",
+  "score": 7,
+  "place": "Strawberry Vale, East Finchley",
+  "points": [
+   [
+    51.6019,
+    -0.1698,
+    500
+   ]
+  ],
+  "line": "Did you know, a film studio in East Finchley made a Robin Hood film from 1911?",
+  "fact": "From 1911 to about 1916 British and Colonial Films had studios at Newstead House, Strawberry Vale, East Finchley, and made Robin Hood Outlawed there.",
+  "source": "Wikipedia: Strawberry Vale Estate",
+  "year": 1911,
+  "topic": "film"
+ },
+ {
+  "id": "bn2-s-hawthorne-dene-milligan",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hawthorne Dene, East Finchley",
+  "points": [
+   [
+    51.6017,
+    -0.17206,
+    300
+   ]
+  ],
+  "line": "Did you know, the comedian Spike Milligan campaigned to save an 1826 concrete house in East Finchley?",
+  "fact": "Hawthorne Dene, an 1826 house in East Finchley, was listed as a protected building in 1962 after a campaign by the comedian Spike Milligan.",
+  "source": "Wikipedia: Hawthorne Dene (house)",
+  "year": 1962,
+  "topic": "buildings"
+ },
+ {
+  "id": "bn2-s-good-shepherd-reformatory",
+  "kind": "victorian",
+  "score": 6,
+  "place": "East End Road, East Finchley",
+  "points": [
+   [
+    51.5935,
+    -0.1819,
+    300
+   ]
+  ],
+  "line": "Did you know, an East Finchley convent took in women leaving prison from 1873?",
+  "fact": "From 1873 the Convent of the Good Shepherd in East Finchley was a reformatory for women released from prison.",
+  "source": "Wikipedia: Convent of the Good Shepherd, Finchley",
+  "year": 1873,
+  "topic": "religion"
+ },
+ {
+  "id": "bn2-s-coppetts-prize-fights",
+  "kind": "stuart",
+  "score": 6,
+  "place": "Coppetts Wood, Friern Barnet",
+  "points": [
+   [
+    51.6087,
+    -0.1574,
+    400
+   ]
+  ],
+  "line": "Did you know, Coppetts Wood in Friern Barnet was once a venue for bare-knuckle boxing and pigeon shooting?",
+  "fact": "In the 1600s and 1700s Coppetts Wood, then a common in Friern Barnet, hosted bare-knuckle boxing, horse races and pigeon shooting.",
+  "source": "Wikipedia: Coppetts Wood and Scrublands",
+  "year": 1700,
+  "topic": "sport"
+ },
+ {
+  "id": "bn2-s-ironside-font-cover",
+  "kind": "modern",
+  "score": 7,
+  "place": "Christ Church, North Finchley",
+  "points": [
+   [
+    51.61089,
+    -0.17482,
+    300
+   ]
+  ],
+  "line": "Did you know, a North Finchley church's font cover honours a woman who was a missionary doctor in Iran?",
+  "fact": "Christ Church, North Finchley, has a font cover carved in Iran's Esfahan style, for Catherine Ironside, who served there as a missionary doctor.",
+  "source": "Wikipedia: Christ Church North Finchley",
+  "year": 1922,
+  "topic": "people"
+ },
+ {
+  "id": "bn2-s-barnett-homestead-widows",
+  "kind": "modern",
+  "score": 6,
+  "place": "Barnett Homestead, Hampstead Garden Suburb",
+  "points": [
+   [
+    51.5864,
+    -0.1933,
+    300
+   ]
+  ],
+  "line": "Did you know, a shipbuilder paid for homes for soldiers' widows in Hampstead Garden Suburb in 1916?",
+  "fact": "Barnett Homestead in Hampstead Garden Suburb, 12 flats for soldiers' widows and children, was paid for in 1916 by the shipbuilder Sir Alfred Yarrow.",
+  "source": "Wikipedia: Barnett Homestead",
+  "year": 1916,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-munks-refugees",
+  "kind": "modern",
+  "score": 6,
+  "place": "The Riding, Golders Green",
+  "points": [
+   [
+    51.5735,
+    -0.20264,
+    300
+   ]
+  ],
+  "line": "Did you know, a Golders Green synagogue was founded in a school in 1934 by refugees from Nazi Germany?",
+  "fact": "Golders Green Beth Hamedrash, a synagogue known as Munk's, was founded in 1934 by refugees from Nazi Germany, who first met in the King Alfred School.",
+  "source": "Wikipedia: Golders Green Beth Hamedrash",
+  "year": 1934,
+  "topic": "religion"
+ },
+ {
+  "id": "bn2-s-st-edward-zeppelin",
+  "kind": "modern",
+  "score": 7,
+  "place": "St Edward the Confessor, Golders Green",
+  "points": [
+   [
+    51.57653,
+    -0.19643,
+    300
+   ]
+  ],
+  "line": "Did you know, a Zeppelin raid on London put off the opening of a Golders Green church in 1915?",
+  "fact": "St Edward the Confessor, a Golders Green Catholic church, was to open on 8 September 1915. A Zeppelin raid on London that evening put it off a month.",
+  "source": "Wikipedia: St Edward the Confessor Church, Golders Green",
+  "year": 1915,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-hendon-park-cafe-shelter",
+  "kind": "modern",
+  "score": 6,
+  "place": "Hendon Park, Hendon",
+  "points": [
+   [
+    51.582,
+    -0.222,
+    400
+   ]
+  ],
+  "line": "Did you know, the café in Hendon Park began as a World War II bomb shelter?",
+  "fact": "The café in Hendon Park started out as a World War II bomb shelter, a squat lead-lined building of solid brick with a flat roof.",
+  "source": "Wikipedia: Hendon Park",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-staples-m1-plan",
+  "kind": "modern",
+  "score": 7,
+  "place": "Staples Corner, Cricklewood",
+  "points": [
+   [
+    51.5718,
+    -0.2287,
+    400
+   ]
+  ],
+  "line": "Did you know, Staples Corner was built for an M1 that would have run on stilts through Cricklewood?",
+  "fact": "Staples Corner was built so the M1 could carry on south through Cricklewood on an elevated road to West Hampstead. The plan was dropped in 1973.",
+  "source": "Wikipedia: Staples Corner",
+  "year": 1973,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-s-tomorrow-never-dies",
+  "kind": "modern",
+  "score": 6,
+  "place": "Brent Cross Shopping Centre, Brent Cross",
+  "points": [
+   [
+    51.57684,
+    -0.22372,
+    400
+   ]
+  ],
+  "line": "Did you know, the Brent Cross Shopping Centre car park was a location in a James Bond film?",
+  "fact": "The car park of Brent Cross Shopping Centre, opened in 1976, was a filming location for Tomorrow Never Dies, the 1997 James Bond film.",
+  "source": "Wikipedia: Brent Cross Shopping Centre",
+  "year": 1997,
+  "topic": "film"
+ },
+ {
+  "id": "bn2-s-handley-page-meal",
+  "kind": "modern",
+  "score": 7,
+  "place": "Cricklewood Aerodrome, Cricklewood",
+  "points": [
+   [
+    51.5631,
+    -0.21306,
+    500
+   ]
+  ],
+  "line": "Did you know, an airline flying from Cricklewood in the 1920s served one of the first in-flight meals?",
+  "fact": "Handley Page Transport, an airline that flew London to Paris from Cricklewood Aerodrome from 1920, served one of the first in-flight meals.",
+  "source": "Wikipedia: Handley Page Transport",
+  "year": 1920,
+  "topic": "transport"
+ },
+ {
+  "id": "bn2-s-patterson-square",
+  "kind": "modern",
+  "score": 6,
+  "place": "Patterson Square, Colindale",
+  "points": [
+   [
+    51.59717,
+    -0.24519,
+    300
+   ]
+  ],
+  "line": "Did you know, a Colindale square is named after a woman who taught Second World War pilots to fly?",
+  "fact": "Patterson Square, Colindale, honours Gabrielle Patterson, a flying instructor who taught pilots on Mosquito and Wellington warplanes in World War II.",
+  "source": "Wikipedia: 2 Bristol Avenue",
+  "year": 1940,
+  "topic": "war"
+ },
+ {
+  "id": "bn2-s-wolsey-ashley-lane",
+  "kind": "tudor",
+  "score": 7,
+  "place": "Ashley Lane, Hendon",
+  "points": [
+   [
+    51.6015,
+    -0.217,
+    400
+   ]
+  ],
+  "line": "Did you know, Cardinal Wolsey rode along a Hendon lane on his last journey north in 1530?",
+  "fact": "Ashley Lane, a Hendon bridleway, was an important medieval road. In 1530 Cardinal Wolsey rode along it on his last journey to York.",
+  "source": "Wikipedia: Ashley Lane (Hendon)",
+  "year": 1530,
+  "topic": "royals"
+ },
+ {
+  "id": "bn2-s-constable-childs-hill",
+  "kind": "georgian",
+  "score": 6,
+  "place": "Cricklewood Lane, Childs Hill",
+  "points": [
+   [
+    51.563,
+    -0.197,
+    600
+   ]
+  ],
+  "line": "Did you know, John Constable painted the view along what is now Cricklewood Lane in 1825?",
+  "fact": "In 1825 the painter John Constable painted Childs Hill with Harrow in the Distance, looking along the road that became Cricklewood Lane.",
+  "source": "Wikipedia: Childs Hill",
+  "year": 1825,
+  "topic": "art"
  }
 ]

@@ -109,3 +109,8 @@ Reject rate: 16: 1 of 12; 17: 5 of 12; 18: 0 of 12.
 ## 4 Dec 2026, late morning: extra area run 15, the final one (no answers to log)
 - Spot check batches 23 (quality pass) and 24 still unanswered: collections empty. Nothing pulled.
 - Second passes on Waltham Forest (86) and Sutton (61) shipped on the automatic gate and went to the spot-check backlog (no page this run). The blind read flagged 51 of 163 (31%): dull leftovers (a matron's honour, a vicar's patron, Sutton Green, Mason Road, the Buxton diary), unexplained people and things (Spem in alium, the Dymocks, the Lumleys, the Board of Guardians), stray second facts (Disraeli and Nightingale's father, Henry VIII's death, Cheam School's move) and confusing ones (the Adult School team, Roundshaw's acid house). 33 fixed, 16 dropped before shipping. spots.json is 3,852 facts for the store build.
+
+## 5 Dec 2026, early hours: nightly run (no answers to log)
+- Spot check batches 23 (quality pass) and 24 still unanswered: collections empty, no comments. Nothing pulled.
+- A second pass on Barnet (87) shipped on the automatic gate, the first run on the smaller plan (one area, two writers). Spot check batch 25 published from everything shipped since batch 24 (areas 46 to 52); backlog cleared. Three pages wait (23, 24, 25).
+- The blind read flagged 20 of 91 (22%): things left unexplained (the Maudsley, Barnet Fair, the folk park, Lancastrians and Yorkists), jargon (respirator filters, Esfahan style), muddled cards (the High Barnet bell, the Savoy chapel, New Barnet's station) and stray second details (the Mark IX tank, Hawthorne Dene's ceilings). 16 fixed, 4 dropped before shipping.

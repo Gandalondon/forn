@@ -1,6 +1,6 @@
 # Coverage (built by tools/coverage/coverage.py)
 
-3852 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
+3939 shipped, 9 drafted and not shipped. Map: notes/coverage.png (off-black = shipped, grey = waiting).
 
 ## By borough (first point of each fact)
 
@@ -8,6 +8,7 @@
 |---|---|---|---|
 | Bromley | 197 | 199 | 13.3 |
 | Westminster | 170 | 170 | 77.2 |
+| Barnet | 167 | 167 | 19.2 |
 | Merton | 164 | 164 | 43.7 |
 | Waltham Forest | 151 | 151 | 38.9 |
 | Hillingdon | 149 | 149 | 12.9 |
@@ -35,7 +36,6 @@
 | Kensington and Chelsea | 92 | 92 | 74.3 |
 | Lewisham | 85 | 85 | 24.1 |
 | Barking and Dagenham | 84 | 84 | 22.2 |
-| Barnet | 80 | 80 | 9.2 |
 | Hounslow | 75 | 75 | 13.3 |
 | Brent | 71 | 71 | 16.4 |
 | Kingston upon Thames | 69 | 69 | 18.6 |
@@ -47,9 +47,9 @@
 |---|---|---|---|
 | 0 to 2km | 230 | 231 | 18.38 |
 | 2 to 5km | 547 | 547 | 8.29 |
-| 5 to 10km | 891 | 895 | 3.80 |
-| 10 to 15km | 944 | 946 | 2.41 |
-| 15 to 20km | 806 | 806 | 1.47 |
+| 5 to 10km | 905 | 909 | 3.86 |
+| 10 to 15km | 987 | 989 | 2.52 |
+| 15 to 20km | 836 | 836 | 1.52 |
 | 20 to 30km | 424 | 426 | 0.27 |
 
 Boroughs with nothing shipped or waiting: none.
